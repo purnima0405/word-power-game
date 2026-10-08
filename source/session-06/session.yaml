@@ -1,0 +1,488 @@
+# Session 6 — Chapter 4, Origins and Related Words (continued)
+# Transcribed from the user's copy of Word Power Made Easy (pp. 67–75).
+# Teaser answers transcribed from Chapter 18.
+#
+# Word list = the book's two "Can you pronounce the words?" lists for this session.
+
+number: 6
+chapter: 4
+title: Origins and Related Words
+subtitle: "orthos, odontos, kardia, neuron, algos, psyche, geras — and -osis"
+intro: >-
+  Orthopedist, cardiologist, neurologist, psychiatrist — the straighteners, the heart,
+  the nervous system, and the mind.
+
+words:
+  # ---- 1. the straighteners -------------------------------------------------------
+  - word: orthopedics
+    pronunciation: awr-thə-PEE'-diks
+    partOfSpeech: noun
+    definition: The medical specialty dealing with bones and joints; treatment of skeletal deformities
+    explanation: >-
+      The orthopedist is so called from the Greek roots orthos, straight or correct, and
+      paidos, child. The orthopedist, by etymology, straightens children. Today the
+      specialty treats deformities, injuries, and diseases of the bones and joints (of
+      adults as well as children, of course), often by surgical procedures.
+    roots: [orthos, paidos]
+    keywords:
+      - [bone*, joint*, skelet*, spine, spinal, deformit*, fractur*]
+
+  - word: orthopedic
+    pronunciation: awr-thə-PEE'-dik
+    partOfSpeech: adjective
+    definition: Pertaining to the treatment of bones and joints
+    explanation: "Adjective: orthopedic."
+    roots: [orthos, paidos]
+    keywords:
+      - [bone*, joint*, skelet*, spine, spinal, deformit*, orthopedics]
+
+  - word: orthodontia
+    pronunciation: awr-thə-DON'-shə
+    partOfSpeech: noun
+    definition: The straightening of teeth
+    explanation: Orthodontia, the straightening of teeth, is built on orthos plus odontos, tooth.
+    roots: [orthos, odontos]
+    keywords:
+      - [straighten*, straight, correct*, brace*, align*, bite]
+      - [teeth, tooth, dental]
+
+  - word: orthodontist
+    pronunciation: awr-thə-DON'-tist
+    partOfSpeech: noun
+    definition: A specialist who straightens teeth
+    explanation: >-
+      The orthodontist specializes in improving your "bite," retracting "buck teeth," and
+      by means of braces and other techniques seeing to it that every molar, incisor,
+      bicuspid, etc. is exactly where it belongs in your mouth.
+    roots: [orthos, odontos, -ist]
+    keywords:
+      - [straighten*, straight, correct*, brace*, align*, bite]
+      - [teeth, tooth, dental, dentist*]
+
+  - word: orthodontic
+    pronunciation: awr-thə-DON'-tik
+    partOfSpeech: adjective
+    definition: Pertaining to the straightening of teeth
+    explanation: "Adjective: orthodontic."
+    roots: [orthos, odontos]
+    keywords:
+      - [straighten*, straight, correct*, brace*, align*, bite, orthodontia]
+      - [teeth, tooth, dental, orthodontia]
+
+  # ---- 2. the heart ---------------------------------------------------------------
+  - word: cardiology
+    pronunciation: kahr-dee-OL'-ə-jee
+    partOfSpeech: noun
+    definition: The medical specialty dealing with the heart
+    explanation: >-
+      Cardiologist combines Greek kardia, heart, and logos, science. The specialty is
+      cardiology.
+    roots: [kardia, logos]
+    keywords:
+      - [heart*, cardiac, circulat*]
+
+  - word: cardiological
+    pronunciation: kahr'-dee-ə-LOJ'-ə-kəl
+    partOfSpeech: adjective
+    definition: Pertaining to the medical specialty of the heart
+    explanation: The adjective is cardiological.
+    roots: [kardia, logos]
+    keywords:
+      - [heart*, cardiac, circulat*, cardiology]
+
+  - word: cardiac
+    pronunciation: KAHR'-dee-ak
+    partOfSpeech: adjective
+    definition: Pertaining to the heart
+    explanation: So a cardiac condition refers to some malfunctioning of the heart.
+    roots: [kardia]
+    examples:
+      - A cardiac patient has a heart ailment.
+    keywords:
+      - [heart*]
+
+  - word: cardiogram
+    pronunciation: KAHR'-dee-ə-gram'
+    partOfSpeech: noun
+    definition: An electrically produced record of the heartbeat
+    explanation: A cardiogram is an electrically produced record of the heartbeat.
+    roots: [kardia]
+    keywords:
+      - [record*, chart*, graph*, trac*, printout, reading]
+      - [heart*]
+
+  - word: cardiograph
+    pronunciation: KAHR'-dee-ə-graf'
+    partOfSpeech: noun
+    definition: An instrument for recording heartbeats
+    explanation: The instrument that produces this record is called a cardiograph.
+    roots: [kardia]
+    examples:
+      - A cardiograph is a device for recording heartbeats.
+    keywords:
+      - [instrument*, device*, machine*, apparatus, tool*, equipment]
+      - [heart*]
+
+  # ---- 3. the nervous system ------------------------------------------------------
+  - word: neurology
+    pronunciation: noor-OL'-ə-jee
+    partOfSpeech: noun
+    definition: The medical specialty dealing with the nervous system
+    explanation: >-
+      Neurologist derives from Greek neuron, nerve, plus logos, science. Specialty:
+      neurology.
+    roots: [neuron, logos]
+    keywords:
+      - [nerv*, brain*, neural, spinal cord]
+
+  - word: neurological
+    pronunciation: noor-ə-LOJ'-ə-kəl
+    partOfSpeech: adjective
+    definition: Pertaining to the medical specialty of the nervous system
+    explanation: "Adjective: neurological."
+    roots: [neuron, logos]
+    keywords:
+      - [nerv*, brain*, neural, spinal cord, neurology]
+
+  - word: neuralgia
+    pronunciation: noor-AL'-jə
+    partOfSpeech: noun
+    definition: Acute pain along the nerves and their branches; nerve pain
+    explanation: >-
+      Neuralgia is acute pain along the nerves and their branches; the word comes from
+      neuron plus algos, pain.
+    roots: [neuron, algos]
+    keywords:
+      - [pain*, ache*, hurt*]
+      - [nerv*]
+
+  - word: neuritis
+    pronunciation: noor-Ī'-tis
+    partOfSpeech: noun
+    definition: Inflammation of the nerves
+    explanation: Neuritis is inflammation of the nerves.
+    roots: [neuron, -itis]
+    examples:
+      - Neuritis is inflammation of the nerves.
+    keywords:
+      - [inflam*, swell*, swollen, irritat*]
+      - [nerv*]
+
+  - word: neurosis
+    pronunciation: noor-Ō'-sis
+    partOfSpeech: noun
+    definition: An emotional or personality disorder
+    explanation: >-
+      Neurosis, combining neuron with -osis, a suffix meaning abnormal or diseased
+      condition, is not, despite its etymology, a disorder of the nerves, but rather, as
+      described by the late Eric Berne, a psychiatrist, "…an illness characterized by
+      excessive use of energy for unproductive purposes so that personality development is
+      hindered or stopped."
+    roots: [neuron, -osis]
+    keywords:
+      - [emotion*, personality, anxi*, mental*, psycholog*]
+      - [disorder*, disturb*, illness*, problem*, condition*]
+
+  - word: neurotic
+    pronunciation: noor-OT'-ik
+    partOfSpeech: adjective; noun
+    definition: Suffering from neurosis; a person suffering from neurosis
+    explanation: Neurotic is both the adjective form and the term for a person suffering from neurosis.
+    roots: [neuron, -osis]
+    keywords:
+      - [neurosis, emotion*, personality, anxi*, nervous*, disturb*, disorder*]
+
+  # ---- 4. the mind ----------------------------------------------------------------
+  - word: psychosis
+    pronunciation: sī-KŌ'-sis
+    partOfSpeech: noun
+    definition: A full-blown mental disorder; mental unbalance
+    explanation: >-
+      A neurosis is not a form of mental unbalance. A full-blown mental disorder is called
+      a psychosis, a word built on Greek psyche, spirit, soul, or mind, plus -osis.
+    roots: [psyche, -osis]
+    keywords:
+      - [mental*, mind*, insan*, unbalanc*, madness, reality, psychotic]
+
+  - word: psychotic
+    pronunciation: sī-KOT'-ik
+    partOfSpeech: adjective; noun
+    definition: Mentally unbalanced; one who has lost contact with reality
+    explanation: >-
+      A true psychotic has lost contact with reality — at least with reality as most of us
+      perceive it. (Note that this word, like neurotic, is both a noun and an adjective.)
+    roots: [psyche, -osis]
+    keywords:
+      - [mental*, insan*, unbalanc*, mad, crazy, reality, psychosis, unhinged]
+
+  - word: psychiatry
+    pronunciation: sī- or sə-KĪ'-ə-tree
+    partOfSpeech: noun
+    definition: The medical specialty dealing with emotional disturbances and mental illness
+    explanation: >-
+      Built on psyche plus iatreia, medical healing, a psychiatrist by etymology is a
+      mind-healer. The specialty is psychiatry.
+    roots: [psyche, iatreia]
+    keywords:
+      - [mental*, mind*, emotion*, personality, psycholog*, psychotherap*]
+
+  - word: psychiatric
+    pronunciation: sī-kee-AT'-rik
+    partOfSpeech: adjective
+    definition: Pertaining to the treatment of mental and emotional disturbances
+    explanation: The adjective is psychiatric.
+    roots: [psyche, iatreia]
+    examples:
+      - Psychiatric treatment is designed to relieve tensions, fears, and insecurities.
+    keywords:
+      - [mental*, mind*, emotion*, personality, psycholog*, psychiatry]
+
+  - word: geriatrics
+    pronunciation: jair'-ee-AT'-riks
+    partOfSpeech: noun
+    definition: The specialty dealing with the particular medical needs of the elderly
+    explanation: >-
+      Geriatrics, the specialty dealing with the particular medical needs of the elderly.
+      (This word combines iatreia with Greek geras, old age.)
+    roots: [geras, iatreia]
+    keywords:
+      - [elder*, old*, aged, aging, ageing, senior*]
+
+  - word: geriatrician
+    pronunciation: jair'-ee-ə-TRISH'-ən
+    partOfSpeech: noun
+    definition: A specialist in the medical needs of the elderly
+    explanation: The specialist is a geriatrician.
+    roots: [geras, iatreia, -ician]
+    keywords:
+      - [elder*, old*, aged, aging, ageing, senior*]
+
+  - word: geriatric
+    pronunciation: jair'-ee-AT'-rik
+    partOfSpeech: adjective
+    definition: Pertaining to medical treatment of the elderly
+    explanation: The adjective is geriatric.
+    roots: [geras, iatreia]
+    keywords:
+      - [elder*, old*, aged, aging, ageing, senior*, geriatrics]
+
+roots:
+  # 1. the straighteners
+  - value: orthos
+    meaning: straight, correct
+    origin: Greek
+    note: The orthopedist is so called from the Greek roots orthos, straight or correct, and paidos, child.
+    words: [orthopedist]
+    distractors: [tooth, heart, old age]
+  - value: paidos
+    meaning: child
+    origin: Greek
+    words: [orthopedist]
+  - value: odontos
+    meaning: tooth
+    origin: Greek
+    note: Orthodontia, the straightening of teeth, is built on orthos plus odontos, tooth.
+  # 2. the heart
+  - value: kardia
+    meaning: heart
+    origin: Greek
+    note: Cardiologist combines Greek kardia, heart, and logos, science.
+    words: [cardiologist]
+  - value: logos
+    meaning: science; study
+    origin: Greek
+    words: [cardiologist, neurologist]
+  # 3. the nervous system
+  - value: neuron
+    meaning: nerve
+    origin: Greek
+    note: Neurologist derives from Greek neuron, nerve, plus logos, science.
+    words: [neurologist]
+  - value: algos
+    meaning: pain
+    origin: Greek
+    note: Neuralgia is acute pain along the nerves and their branches; the word comes from neuron plus algos, pain.
+  - value: -osis
+    meaning: abnormal or diseased condition
+    note: Neurosis combines neuron with -osis, a suffix meaning abnormal or diseased condition.
+    distractors: [inflammation, expert, person who]
+  - value: -itis
+    meaning: inflammation
+    note: Neuritis is inflammation of the nerves.
+    words: [dermatitis]
+    distractors: [abnormal or diseased condition, expert, person who]
+  # 4. the mind
+  - value: psyche
+    meaning: spirit, soul, mind
+    origin: Greek
+    note: A psychosis, a word built on Greek psyche, spirit, soul, or mind, plus -osis.
+    words: [psychiatrist]
+  - value: iatreia
+    meaning: medical healing
+    origin: Greek
+    note: Built on psyche plus iatreia, medical healing, a psychiatrist by etymology is a mind-healer.
+    words: [psychiatrist, pediatrics, pediatric]
+  - value: geras
+    meaning: old age
+    origin: Greek
+    note: This word combines iatreia with Greek geras, old age.
+  - value: -ician
+    meaning: expert
+    words: [optician]
+
+flow:
+  - topic: "1. the straighteners"
+    roots: [orthos, paidos, odontos]
+    words: [orthopedics, orthopedic, orthodontia, orthodontist, orthodontic]
+  - topic: "2. the heart"
+    roots: [kardia, logos]
+    words: [cardiology, cardiological, cardiac, cardiogram, cardiograph]
+  - topic: "3. the nervous system"
+    roots: [neuron, algos, -osis, -itis]
+    words: [neurology, neurological, neuralgia, neuritis, neurosis, neurotic]
+  - topic: "4. the mind"
+    roots: [psyche, iatreia, geras]
+    words: [psychosis, psychotic, psychiatry, psychiatric, geriatrics, geriatrician, geriatric]
+  - exercise: etymology
+  - pronounce: [orthopedics, orthopedic, orthodontia, orthodontist, orthodontic, cardiology, cardiological, cardiac, cardiogram, cardiograph]
+    heading: Can you pronounce the words? (I)
+  - pronounce: [neurology, neurological, neuralgia, neuritis, neurosis, neurotic, psychosis, psychotic, psychiatry, psychiatric, geriatrics, geriatrician, geriatric]
+    heading: Can you pronounce the words? (II)
+  - exercise: work-1
+  - exercise: work-2
+  - exercise: understand
+  - exercise: recall
+  - exercise: review-words
+  - exercise: review-roots
+  - exercise: teasers
+
+exercises:
+  # The book prints "paidos (ped-)"; written as "paidos" so the item links to the root.
+  - id: etymology
+    type: roots
+    title: Review of etymology
+    items:
+      - [orthos, "straight, correct"]
+      - [paidos, child]
+      - [odontos, tooth]
+      - [kardia, heart]
+      - [logos, science; study]
+      - [neuron, nerve]
+      - [algos, pain]
+      - [-osis, abnormal or diseased condition]
+      - [-itis, inflammation]
+      - [psyche, "spirit, soul, mind"]
+      - [iatreia, medical healing]
+      - [geras, old age]
+
+  - id: work-1
+    type: match
+    title: Can you work with the words? (I)
+    pairs:
+      - [orthopedics, treatment of skeletal deformities]
+      - [orthodontia, straightening of teeth]
+      - [neuralgia, nerve pain]
+      - [neuritis, inflammation of the nerves]
+      - [geriatrics, specialty dealing with medical problems of the elderly]
+
+  - id: work-2
+    type: match
+    title: Can you work with the words? (II)
+    pairs:
+      - [cardiogram, record of heart beats]
+      - [cardiograph, instrument for recording heartbeats]
+      - [neurosis, emotional disturbance]
+      - [psychosis, mental unbalance]
+      - [psychiatry, treatment of personality disorders]
+
+  - id: understand
+    type: yesno
+    labels: [True, False]
+    title: Do you understand the words?
+    items:
+      - [gynecologist-ch4, A gynecologist's patients are mostly men., false]
+      - [ophthalmology, Ophthalmology is the study of eye diseases., true]
+      - [orthopedics, Orthopedics is the specialty dealing with the bones and joints., true]
+      - [cardiac, A cardiac patient has a heart ailment., true]
+      - [orthodontia, "A person with a bad \"bite\" may profit from orthodontia.", true]
+      - [neuralgia, Neuralgia is a disease of the bones., false]
+      - [neurosis, A neurosis is the same as a psychosis., false]
+      - [neuritis, Neuritis is inflammation of the nerves., true]
+      - [psychiatry, "Psychiatry is a medical specialty that deals with mental, emotional, and personality disturbances.", true]
+      - [cardiograph, A cardiograph is a device for recording heartbeats., true]
+      - [psychiatric, "Psychiatric treatment is designed to relieve tensions, fears, and insecurities.", true]
+      - [pediatrics, A doctor who specializes in pediatrics has very old patients., false]
+      - [geriatrician, A geriatrician has very young patients., false]
+
+  - id: recall
+    type: recall
+    title: Can you recall the words?
+    items:
+      - [orthodontist, specialist who straightens teeth]
+      - [neuralgia, nerve pain]
+      - [orthopedics, medical specialty dealing with bones and joints]
+      - [psychiatry, medical specialty dealing with emotional disturbances and mental illness]
+      - [neuritis, inflammation of the nerves]
+      - [neurosis, emotional or personality disorder]
+      - [psychotic, mentally unbalanced]
+      - [cardiac, pertaining to the heart]
+      - [geriatrics, specialty dealing with medical problems of the elderly]
+      - [cardiograph, instrument that records heart action]
+      - [cardiogram, record produced by such an instrument]
+
+  # Item 3: the book prints the option as "opthalmologist" (misspelled); corrected so it
+  # matches the word taught in Session 4.
+  - id: review-words
+    type: choice
+    title: "Chapter review · A. Do you recognize the words?"
+    items:
+      - { question: "Specialist in female ailments", options: [obstetrician, gynecologist, dermatologist], answer: gynecologist, word: gynecologist-ch4 }
+      - { question: "Specialist in children's diseases", options: [orthopedist, pediatrician, internist], answer: pediatrician }
+      - { question: "Specialist in eye diseases", options: [cardiologist, ophthalmologist, optician], answer: ophthalmologist }
+      - { question: "Specialist in emotional disorders", options: [neurologist, demagogue, psychiatrist], answer: psychiatrist }
+      - { question: "Pertaining to medical treatment of the elderly", options: [neurological, obstetric, geriatric], answer: geriatric }
+      - { question: "Straightening of teeth", options: [orthodontia, orthopedic, optometry], answer: orthodontia }
+      - { question: "Personality disorder", options: [neuritis, neuralgia, neurosis], answer: neurosis }
+      - { question: "Mentally unbalanced", options: [neurotic, psychotic, cardiac], answer: psychotic }
+      - { question: "Principles of teaching", options: [demagoguery, pedagogy, psychosis], answer: pedagogy }
+
+  # The book prints "paidos (ped-)" for item 2; written as "paidos" so it links to the root.
+  - id: review-roots
+    type: roots
+    title: "Chapter review · B. Can you recognize roots?"
+    items:
+      - [internus, inside, internist]
+      - [paidos, child, pediatrician]
+      - [pedis, foot, pedestrian]
+      - [agogos, leading, pedagogue]
+      - [demos, people, demagogue]
+      - [derma, skin, dermatologist]
+      - [hypos, under, hypodermic]
+      - [ophthalmos, eye, ophthalmologist]
+      - [oculus, eye, monocle]
+      - ["opsis, optikos", "view, vision, sight", optician]
+      - [metron, measurement, optometrist]
+      - [orthos, "straight, correct", orthopedist]
+      - [odontos, tooth, orthodontist]
+      - [kardia, heart, cardiologist]
+      - [logos, "science, study", anthropologist]
+      - [neuron, nerve, neurologist]
+      - [algos, pain, neuralgia]
+      - [psyche, mind, psychiatrist]
+      - [iatreia, medical healing, psychiatry]
+      - [geras, old age, geriatrics]
+
+  - id: teasers
+    type: teaser
+    title: Teaser questions for the amateur etymologist
+    items:
+      - - pedodontia
+        - >-
+          Pedodontia is the specialty of child dentistry — paidos, child, plus odontos,
+          tooth. Specialist: pedodontist. Adjective: pedodontic.
+      - - cardialgia
+        - Cardialgia, heart pain — kardia, heart, plus algos, pain.
+      - - odontalgia
+        - Odontalgia, toothache.
+      - - nostos + algos → homesickness
+        - "Nostalgia. Adjective: nostalgic."

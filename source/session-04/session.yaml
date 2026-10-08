@@ -1,0 +1,211 @@
+# Session 4 — Chapter 4, How to Talk About Doctors
+# Transcribed from the user's copy of Word Power Made Easy (pp. 54–59).
+#
+# Word list = the book's "Can you pronounce the words?" list for this session.
+# gynecologist was already taught in Session 3; it is listed again here, so it gets its own id.
+
+number: 4
+chapter: 4
+title: Doctors
+subtitle: Ten medical specialists
+intro: >-
+  In this chapter we discuss ten medical specialists — what they do, how they do it,
+  what they are called.
+teaser:
+  prompt: What is the title of the doctor who specializes in…
+  items:
+    - internal medicine?
+    - female ailments?
+    - pregnancy and childbirth?
+    - the treatment and care of infants and young children?
+    - skin disorders?
+    - diseases of the eye?
+    - heart problems?
+    - the brain and nervous system?
+    - mental and emotional disturbances?
+
+words:
+  - word: internist
+    pronunciation: in-TURN'-ist
+    partOfSpeech: noun
+    definition: A specialist in internal medicine — diagnosis; internal organs
+    idea:
+      title: what's wrong with you?
+      text: >-
+        To find out what ails you and why, this specialist gives you a thorough physical
+        examination, using an impressive array of tests: X ray, blood chemistry,
+        urinalysis, cardiogram, and so on.
+    keywords:
+      - [internal*, inside, diagnos*, checkup, check-up, examin*, general, organs]
+
+  - word: gynecologist
+    id: gynecologist-ch4
+    pronunciation: gīn' (or jin' or jīn')-ə-KOL'-ə-jist
+    partOfSpeech: noun
+    definition: A specialist who treats the female reproductive and sexual organs
+    idea:
+      title: female troubles?
+      text: This specialist treats the female reproductive and sexual organs.
+    keywords:
+      - [wom*, female*, women's, reproductive]
+
+  - word: obstetrician
+    pronunciation: ob-stə-TRISH'-ən
+    partOfSpeech: noun
+    definition: A specialist who delivers babies and cares for the mother during and after pregnancy
+    idea:
+      title: having a baby?
+      text: >-
+        This specialist delivers babies and takes care of the mother during and
+        immediately after the period of her pregnancy.
+    keywords:
+      - [pregnan*, childbirth, birth*, deliver*, bab*, mother*, midwif*, labor, labour]
+
+  - word: pediatrician
+    pronunciation: pee'-dee-ə-TRISH'-ən
+    partOfSpeech: noun
+    definition: A specialist in the treatment and care of infants and young children
+    idea:
+      title: is your baby ill?
+      text: >-
+        You know the common childhood maladies — mumps, whooping cough, chicken pox,
+        measles. This specialist limits his practice to youngsters, taking care of babies
+        directly after birth, supervising their diet and watching over their growth and
+        development.
+    keywords:
+      - [child*, infant*, bab*, kid*, young*, youngster*]
+
+  - word: dermatologist
+    pronunciation: dur-mə-TOL'-ə-jist
+    partOfSpeech: noun
+    definition: A specialist who treats skin diseases
+    idea:
+      title: skin clear?
+      text: >-
+        Our outer covering, like so many of our internal organs, is subject to diseases
+        and infections of various kinds, running the gamut from simple acne and eczemas
+        through impetigo, psoriasis, and cancer. There is a specialist who treats all such
+        skin diseases.
+    keywords:
+      - [skin*]
+
+  - word: ophthalmologist
+    pronunciation: off-thal-MOL'-ə-jist
+    partOfSpeech: noun
+    definition: A physician whose specialty is disorders of vision; an eye specialist
+    idea:
+      title: eyes okay?
+      text: >-
+        The physician whose specialty is disorders of vision (myopia, astigmatism,
+        cataracts, glaucoma, etc.) may prescribe glasses, administer drugs, or perform
+        surgery.
+    keywords:
+      - [eye*, vision, sight, visual]
+
+  - word: orthopedist
+    pronunciation: awr-thə-PEE'-dist
+    partOfSpeech: noun
+    definition: A specialist who deals with the skeletal structure of the body
+    idea:
+      title: how are your bones?
+      text: >-
+        This specialist deals with the skeletal structure of the body, treating bone
+        fractures, slipped discs, clubfoot, curvature of the spine, dislocations of the
+        hip, etc., and may correct a condition either by surgery or by the use of braces
+        or other appliances.
+    keywords:
+      - [bone*, skelet*, spine, spinal, joint*, fractur*]
+
+  - word: cardiologist
+    pronunciation: kahr-dee-OL'-ə-jist
+    partOfSpeech: noun
+    definition: A specialist who treats diseases of the heart and circulatory system
+    idea:
+      title: does your heart go pitter-patter?
+      text: This specialist treats diseases of the heart and circulatory system.
+    keywords:
+      - [heart*, cardiac, circulat*]
+
+  - word: neurologist
+    pronunciation: noor-OL'-ə-jist
+    partOfSpeech: noun
+    definition: A physician who treats disorders of the brain, spinal cord, and the rest of the nervous system
+    idea:
+      title: is your brain working?
+      text: >-
+        This physician specializes in the treatment of disorders of the brain, spinal
+        cord, and the rest of the nervous system.
+    keywords:
+      - [nerv*, brain*, neural, spinal cord]
+
+  - word: psychiatrist
+    pronunciation: sī (or sə)-KĪ'-ə-trist
+    partOfSpeech: noun
+    definition: A specialist who treats mental and emotional disturbances
+    idea:
+      title: are you neurotic?
+      text: >-
+        This specialist attempts to alleviate mental and emotional disturbances by means
+        of various techniques, occasionally drugs or electroshock, more often private or
+        group psychotherapy.
+    keywords:
+      - [mental*, mind*, emotion*, psycholog*, psychotherap*, personality]
+
+roots: []
+
+flow:
+  - ideas: [internist, gynecologist-ch4, obstetrician, pediatrician, dermatologist, ophthalmologist, orthopedist, cardiologist, neurologist, psychiatrist]
+  - pronounce: [internist, gynecologist-ch4, obstetrician, pediatrician, dermatologist, ophthalmologist, orthopedist, cardiologist, neurologist, psychiatrist]
+  - exercise: work
+  - exercise: understand
+  - exercise: recall
+
+exercises:
+  # Printed key reads "8-b" for heart (b = gynecologist, already used for 6);
+  # OCR damage — the only doctor that fits "heart" is h. cardiologist.
+  - id: work
+    type: match
+    title: Can you work with the words?
+    instructions: Match each doctor to the field.
+    pairs:
+      - [psychiatrist, mental or emotional disturbances]
+      - [neurologist, nervous system]
+      - [dermatologist, skin]
+      - [internist, diagnosis; internal organs]
+      - [pediatrician, infants]
+      - [gynecologist-ch4, female reproductive organs]
+      - [ophthalmologist, eyes]
+      - [cardiologist, heart]
+      - [obstetrician, "pregnancy, childbirth"]
+      - [orthopedist, skeletal system]
+
+  - id: understand
+    type: yesno
+    title: Do you understand the words?
+    items:
+      - [internist, Is an internist an expert in diagnosis?, yes]
+      - [gynecologist-ch4, Is a gynecologist familiar with the female reproductive organs?, yes]
+      - [obstetrician, Does an obstetrician specialize in diseases of childhood?, no]
+      - [pediatrician, Does a pediatrician deliver babies?, no]
+      - [dermatologist, "If you had a skin disease, would you visit a dermatologist?", yes]
+      - [orthopedist, If you had trouble with your vision would you visit an orthopedist?, no]
+      - [ophthalmologist, Is an ophthalmologist an eye specialist?, yes]
+      - [cardiologist, Does a cardiologist treat bone fractures?, no]
+      - [neurologist, Is a neurologist a nerve specialist?, yes]
+      - [psychiatrist, "If you were nervous, tense, overly anxious, constantly fearful for no apparent reasons, would a psychiatrist be the specialist to see?", yes]
+
+  - id: recall
+    type: recall
+    title: Can you recall the words?
+    instructions: Write the name of the specialist you might visit or be referred to.
+    items:
+      - [neurologist, for a suspected brain disorder]
+      - [internist, for a thorough internal checkup]
+      - [dermatologist, if you have a skin disease]
+      - [cardiologist, if you have a heart problem]
+      - [psychiatrist, "if you are tense, fearful, insecure"]
+      - [obstetrician, if you are pregnant]
+      - [gynecologist-ch4, for some disorder of the female reproductive organs]
+      - [pediatrician, for a checkup for your two-month-old child]
+      - [ophthalmologist, for faulty vision]
+      - [orthopedist, for curvature of the spine]

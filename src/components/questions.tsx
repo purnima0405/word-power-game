@@ -51,7 +51,8 @@ function ContinueBar({ onClick, label = 'Continue', children }: { onClick: () =>
 
 function ChoiceQuestion({ question: q, onComplete, continueLabel }: QuestionProps<Of<'choice'>>) {
   const [picked, setPicked] = useState<string | null>(null);
-  const correct = picked === q.answerId;
+  const isRight = (id: string) => id === q.answerId || !!q.alsoCorrectIds?.includes(id);
+  const correct = picked !== null && isRight(picked);
   const sentence = q.variant === 'context' || q.variant === 'reverse' || q.variant === 'book' || q.variant === 'odd-one-out';
 
   return (
@@ -80,7 +81,7 @@ function ChoiceQuestion({ question: q, onComplete, continueLabel }: QuestionProp
       )}
       <div className="mt-7 grid gap-2.5" role="list">
         {q.options.map((o, i) => {
-          const isAnswer = o.id === q.answerId;
+          const isAnswer = isRight(o.id);
           const isPicked = o.id === picked;
           const state = picked === null ? 'idle' : isAnswer ? 'right' : isPicked ? 'wrong' : 'dim';
           return (

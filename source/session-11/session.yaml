@@ -1,0 +1,203 @@
+# Session 11 — Chapter 6, How to Talk About Science and Scientists
+# Transcribed from the user's copy of Word Power Made Easy (pp. 115–120).
+#
+# Word list = the book's "Can you pronounce the words?" list for this session.
+# "anthropologist" was already taught in Session 3, so this session's entry has
+# the explicit id anthropologist-ch6.
+
+number: 11
+chapter: 6
+title: Science and Scientists
+subtitle: Ten explorers of knowledge
+intro: >-
+  A true scientist lives up to the etymological meaning of his title "one who knows."
+  Who are some of the more important explorers of knowledge — and by what terms are
+  they known?
+teaser:
+  prompt: "What scientist:"
+  items:
+    - is interested in the development of the human race?
+    - is a student of the heavens?
+    - explores the physical qualities of the earth?
+    - studies all living matter?
+    - is a student of plant life?
+    - is a student of animal life?
+    - is professionally involved in insects?
+    - is a student of language?
+    - is a student of the psychological effects of words?
+    - studies the culture, structure, and customs of different societies?
+
+words:
+  - word: anthropologist
+    id: anthropologist-ch6
+    pronunciation: an'-thrə-POL'-ə-jist
+    partOfSpeech: noun
+    definition: A scientist whose field is the development of the human race
+    idea:
+      title: whither mankind?
+      text: >-
+        The field is all mankind — how we developed in mind and body from primitive
+        cultures and early forms.
+    keywords:
+      - [human*, mankind, people, man, humankind, race, culture*, primitive]
+      - [develop*, evolution, evolv*, origin*, stud*, scien*, history]
+
+  - word: astronomer
+    pronunciation: ə-STRON'-ə-mər
+    partOfSpeech: noun
+    definition: A student of the heavens — planets, galaxies, stars, and other universes
+    idea:
+      title: what's above?
+      text: >-
+        The field is the heavens and all that's in them — planets, galaxies, stars, and
+        other universes.
+    keywords:
+      - [heaven*, star*, planet*, galax*, celestial, universe*, space, sky, skies, cosmos]
+
+  - word: geologist
+    pronunciation: jee-OL'-ə-jist
+    partOfSpeech: noun
+    definition: A scientist who explores the physical qualities of the earth
+    idea:
+      title: and what's below?
+      text: >-
+        The field is the comparatively little and insignificant whirling ball on which
+        we live — the earth. How did our planet come into being, what is it made of, how
+        were its mountains, oceans, rivers, plains, and valleys formed, and what's down
+        deep if you start digging?
+    keywords:
+      - [earth, rock*, ground, planet, soil, mountain*, mineral*, geolog*]
+
+  - word: biologist
+    pronunciation: bī-OL'-ə-jist
+    partOfSpeech: noun
+    definition: A scientist who studies all forms of living matter
+    idea:
+      title: what is life?
+      text: >-
+        The field is all living organisms — from the simplest one-celled amoeba to the
+        amazingly complex and mystifying structure we call a human being. Plant or animal,
+        flesh or vegetable, denizen of water, earth, or air — if it lives and grows, this
+        scientist wants to know more about it.
+    keywords:
+      - [life, living, live, organism*, biolog*, plants and animals]
+
+  - word: botanist
+    pronunciation: BOT'-ə-nist
+    partOfSpeech: noun
+    definition: A student of plant life
+    idea:
+      title: flora
+      text: >-
+        Biology classifies life into two great divisions — plant and animal. This
+        scientist's province is the former category — flowers, trees, shrubs, mosses,
+        marine vegetation, blossoms, fruits, seeds, grasses, and all the rest that make up
+        the plant kingdom.
+    keywords:
+      - [plant*, flora, flower*, tree*, vegetation, botan*]
+
+  - word: zoologist
+    pronunciation: zō-OL'-ə-jist
+    partOfSpeech: noun
+    definition: A student of animal life
+    idea:
+      title: and fauna
+      text: >-
+        Animals of every description, kind, and condition, from birds to bees, fish to
+        fowl, reptiles to humans, are the special area of exploration of this scientist.
+    keywords:
+      - [animal*, fauna, creature*, beast*, zoolog*, wildlife]
+
+  - word: entomologist
+    pronunciation: en'-tə-MOL'-ə-jist
+    partOfSpeech: noun
+    definition: A scientist professionally involved in insects
+    idea:
+      title: and all the little bugs
+      text: >-
+        There are over 650,000 different species of insects, and millions of individuals
+        of every species — and this scientist is interested in every one of them.
+    keywords:
+      - [insect*, bug*, beetle*, entomolog*]
+
+  - word: philologist
+    pronunciation: fə-LOL'-ə-jist
+    partOfSpeech: noun
+    definition: A student of language
+    idea:
+      title: tower of Babel
+      text: >-
+        This linguistic scientist explores the subtle, intangible, elusive uses of that
+        unique tool that distinguishes human beings from all other forms of life — to wit:
+        language. This person is, in short, a student of linguistics, ancient and modern,
+        primitive and cultured.
+    keywords:
+      - [language*, linguist*, tongue*, philolog*, speech]
+
+  - word: semanticist
+    pronunciation: sə-MAN'-tə-sist
+    partOfSpeech: noun
+    definition: A student of the meanings and psychological effects of words
+    idea:
+      title: what do you really mean?
+      text: >-
+        This linguistic scientist explores the subtle, intangible, elusive relationship
+        between language and thinking, between meaning and words; and is interested in
+        determining the psychological causes and effects of what people say and write.
+    keywords:
+      - [meaning*, word*, language, semantic*, psycholog*, effect*, say, said]
+
+  - word: sociologist
+    pronunciation: sō'-shee-OL'-ə-jist or sō'-see-OL'-ə-jist
+    partOfSpeech: noun
+    definition: A student of the ways people live together — community and family life, social structures and customs
+    idea:
+      title: who are your friends and neighbors?
+      text: >-
+        This scientist is a student of the ways in which people live together, their
+        family and community structures and customs, their housing, their social
+        relationships, their forms of government, and their layers of caste and class.
+    keywords:
+      - [societ*, social*, communit*, famil*, group*, custom*, people live, living together, live together, class]
+
+roots: []
+
+flow:
+  - ideas: [anthropologist-ch6, astronomer, geologist, biologist, botanist, zoologist, entomologist, philologist, semanticist, sociologist]
+  - pronounce: [anthropologist-ch6, astronomer, geologist, biologist, botanist, zoologist, entomologist, philologist, semanticist, sociologist]
+    heading: Can you pronounce the words?
+  - exercise: work
+  - exercise: recall
+
+exercises:
+  - id: work
+    type: match
+    title: Can you work with the words?
+    instructions: Match each scientist with his or her professional field.
+    pairs:
+      - [anthropologist-ch6, development of the human race]
+      - [astronomer, celestial phenomena]
+      - [geologist, the earth]
+      - [biologist, all forms of living matter]
+      - [botanist, plant life]
+      - [zoologist, animal life]
+      - [entomologist, insect forms]
+      - [philologist, language]
+      - [semanticist, meanings and psychological effects of words]
+      - [sociologist, community and family life]
+
+  - id: recall
+    type: recall
+    title: Can you recall the words?
+    instructions: Write the name of the scientist who studies each field.
+    items:
+      - [entomologist, insects]
+      - [philologist, language]
+      - [sociologist, social conditions]
+      - [anthropologist-ch6, history of development of mankind]
+      - [semanticist, meanings of words]
+      - [botanist, plants]
+      - [geologist, the earth]
+      - [astronomer, the heavenly bodies]
+      - [biologist, all living things]
+      - [zoologist, animals]

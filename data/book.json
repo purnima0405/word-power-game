@@ -162,91 +162,91 @@
     {
       "number": 4,
       "chapter": 4,
-      "imported": false,
+      "imported": true,
       "kind": "lesson"
     },
     {
       "number": 5,
       "chapter": 4,
-      "imported": false,
+      "imported": true,
       "kind": "lesson"
     },
     {
       "number": 6,
       "chapter": 4,
-      "imported": false,
+      "imported": true,
       "kind": "lesson"
     },
     {
       "number": 7,
       "chapter": 5,
-      "imported": false,
+      "imported": true,
       "kind": "lesson"
     },
     {
       "number": 8,
       "chapter": 5,
-      "imported": false,
+      "imported": true,
       "kind": "lesson"
     },
     {
       "number": 9,
       "chapter": 5,
-      "imported": false,
+      "imported": true,
       "kind": "lesson"
     },
     {
       "number": 10,
       "chapter": 5,
-      "imported": false,
+      "imported": true,
       "kind": "lesson"
     },
     {
       "number": 11,
       "chapter": 6,
-      "imported": false,
+      "imported": true,
       "kind": "lesson"
     },
     {
       "number": 12,
       "chapter": 6,
-      "imported": false,
+      "imported": true,
       "kind": "lesson"
     },
     {
       "number": 13,
       "chapter": 6,
-      "imported": false,
+      "imported": true,
       "kind": "lesson"
     },
     {
       "number": 14,
       "chapter": 7,
-      "imported": false,
+      "imported": true,
       "kind": "lesson"
     },
     {
       "number": 15,
       "chapter": 7,
-      "imported": false,
+      "imported": true,
       "kind": "lesson"
     },
     {
       "number": 16,
       "chapter": 7,
-      "imported": false,
+      "imported": true,
       "kind": "lesson"
     },
     {
       "number": 17,
       "chapter": 7,
-      "imported": false,
+      "imported": true,
       "kind": "lesson"
     },
     {
       "number": 18,
       "chapter": 8,
-      "imported": false,
+      "imported": true,
       "kind": "test"
     },
     {

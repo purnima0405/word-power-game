@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { content, type Word } from '../content';
+import { content, distinctWordCount, type Word } from '../content';
 import { WordDetail } from '../components/WordDetail';
 import { ButtonLink, Card, Eyebrow, Lock, cx } from '../components/ui';
 import { currentSessionNumber, unlockedWordIds, useProgress } from '../state/progress';
@@ -13,12 +13,13 @@ export function VocabMap() {
 
   const sessions = content.sessions.filter((s) => s.wordIds.some((id) => unlocked.has(id)));
   const lockedCount = content.sessions.flatMap((s) => s.wordIds).length - unlocked.size;
+  const unlockedCount = distinctWordCount([...unlocked]);
 
   return (
     <div>
       <Eyebrow>Your vocabulary</Eyebrow>
       <h1 className="mt-2 font-serif text-4xl font-semibold tracking-tight">
-        {unlocked.size} word{unlocked.size === 1 ? '' : 's'} unlocked
+        {unlockedCount} word{unlockedCount === 1 ? '' : 's'} unlocked
       </h1>
       <p className="mt-3 text-muted">The map grows as you move through the book.</p>
 

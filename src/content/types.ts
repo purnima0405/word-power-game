@@ -39,6 +39,8 @@ export interface Session {
   kind: 'lesson' | 'review';
   /** For reviews: the session range being tested, e.g. [1, 17]. */
   covers?: [number, number];
+  /** For reviews: the book's own scoring scale, applied to the book's test questions. */
+  scale?: { outOf: number; bands: { min: number; text: string }[] };
   title: string;
   subtitle?: string;
   /** Short framing shown on the intro screen (from the book). */
@@ -86,6 +88,8 @@ export interface Word {
   /** For "ideas"-style sessions: the book's idea headline + paragraph, shown before the word. */
   idea?: { title: string; text: string };
   roots: string[];
+  /** When the book re-lists a word taught in an earlier session: that earlier word's id. */
+  revisitOf?: string;
   /** Word builder components, only where the book itself breaks the word down. */
   parts?: string[];
   relatedWords: string[];
@@ -152,7 +156,8 @@ export interface RecallExercise extends ExerciseBase {
 /** The book's "(a) … (b) … (c) …" questions. */
 export interface ChoiceExercise extends ExerciseBase {
   type: 'choice';
-  items: { question: string; options: string[]; answer: string; wordId?: string }[];
+  /** `answer` is the one shown; `alsoCorrect` lists any other option the key accepts. */
+  items: { question: string; options: string[]; answer: string; alsoCorrect?: string[]; wordId?: string }[];
 }
 
 /** "Can you recognize roots?" / "Review of etymology": root → meaning. */

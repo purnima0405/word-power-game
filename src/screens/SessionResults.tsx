@@ -33,7 +33,7 @@ export function SessionResults() {
         <p className="mt-2 text-muted">{session.title}</p>
       </div>
 
-      {isReview ? <ReviewSummary r={r} /> : <LessonSummary r={r} best={sp.bestMastery} />}
+      {isReview ? <ReviewSummary r={r} scale={session.scale} /> : <LessonSummary r={r} best={sp.bestMastery} />}
 
       {r.weakWordIds.length > 0 ? (
         <Card className="mt-4 animate-rise">
@@ -119,7 +119,9 @@ function LessonSummary({ r, best }: { r: SessionResult; best: number }) {
   );
 }
 
-function ReviewSummary({ r }: { r: SessionResult }) {
+function ReviewSummary({ r, scale }: { r: SessionResult; scale?: { outOf: number; bands: { min: number; text: string }[] } }) {
+  const bookScore = scale && r.book?.total ? Math.round((r.book.correct / r.book.total) * scale.outOf) : null;
+  const verdict = bookScore !== null ? [...scale!.bands].sort((a, b) => b.min - a.min).find((b) => bookScore >= b.min) : null;
   const rows: [string, Tally | undefined][] = [
     ['Meaning', r.meaning],
     ['Roots', r.roots],
@@ -149,6 +151,15 @@ function ReviewSummary({ r }: { r: SessionResult }) {
           <span className={cx('text-[15px] font-medium', levelColor(level.id))}>— {level.label}</span>
         </p>
       </div>
+      {verdict && (
+        <div className="mt-5 rounded-xl bg-paper p-4">
+          <p className="text-xs font-semibold uppercase tracking-[0.12em] text-muted">The book's verdict</p>
+          <p className="mt-1.5 font-serif text-lg leading-snug">"{verdict.text}"</p>
+          <p className="mt-1 text-xs text-muted">
+            Your score on the book's test: about {bookScore} out of {scale!.outOf}
+          </p>
+        </div>
+      )}
     </Card>
   );
 }

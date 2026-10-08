@@ -1,0 +1,623 @@
+# Session 5 — Chapter 4, Origins and Related Words
+# Transcribed from the user's copy of Word Power Made Easy (pp. 59–67).
+#
+# Word list = the book's two "Can you pronounce the words?" lists for this session.
+# gynecology and gynecological were already taught in Session 3; they are listed again
+# here, so they get their own ids.
+
+number: 5
+chapter: 4
+title: Origins and Related Words
+subtitle: "internus, paidos, agogos, derma, ophthalmos, oculus, opsis — and -ician"
+intro: >-
+  Internist, obstetrician, pediatrician, dermatologist, ophthalmologist — each is built
+  on roots that lead to teachers, demagogues, pachyderms, monocles, and opticians.
+
+words:
+  # ---- 1. inside you ------------------------------------------------------------
+  - word: intern
+    pronunciation: IN'-turn
+    partOfSpeech: noun
+    definition: A medical graduate serving an apprenticeship inside a hospital
+    explanation: >-
+      Do not confuse the internist with the intern (also spelled interne), who is a
+      medical graduate serving an apprenticeship inside a hospital.
+    roots: [internus]
+    keywords:
+      - [graduate*, apprentic*, trainee*, train*, resident*, junior, student*, beginner*, novice*]
+
+  # ---- 2. doctors for women -------------------------------------------------------
+  - word: gynecology
+    id: gynecology-ch4
+    pronunciation: gīn-ə-KOL'-ə-jee, jin-ə-KOL'-ə-jee, or jīn-ə-KOL'-ə-jee
+    partOfSpeech: noun
+    definition: The medical science of women; specialty dealing with women's diseases
+    explanation: >-
+      The word gynecologist is built on Greek gyne, woman, plus logos, science;
+      etymologically, gynecology is the science (in actual use, the medical science) of
+      women.
+    roots: [gyne, logos]
+    keywords:
+      - [stud*, medic*, specialt*, science, treat*, ailment*, disorder*, disease*, health]
+      - [wom*, female*, women's]
+
+  - word: gynecological
+    id: gynecological-ch4
+    pronunciation: gīn-ə-kə-LOJ'-ə-kəl, jin-ə-kə-LOJ'-ə-kəl, or jīn-ə-kə-LOJ'-ə-kəl
+    partOfSpeech: adjective
+    definition: Pertaining to the medical science of women
+    explanation: "Adjective: gynecological."
+    roots: [gyne, logos]
+    keywords:
+      - [stud*, medic*, specialt*, science, treat*, ailment*, disorder*, disease*, health, gynecology]
+      - [wom*, female*, women's, gynecology]
+
+  - word: obstetrics
+    pronunciation: ob-STET'-riks
+    partOfSpeech: noun
+    definition: The specialty dealing with the delivery of newborn infants; specialty of child delivery
+    explanation: >-
+      Obstetrician derives from Latin obstetrix, midwife, which in turn has its source in a
+      Latin verb meaning to stand — midwives stand in front of the woman in labor to aid in
+      the delivery of the infant. Obstetrics has only within the last 150 years become a
+      respectable specialty.
+    roots: [obstetrix]
+    keywords:
+      - [deliver*, childbirth, birth*, pregnan*, bab*, infant*, midwif*, labor, labour]
+
+  - word: obstetric
+    pronunciation: ob-STET'-rik
+    partOfSpeech: adjective
+    definition: Pertaining to the delivery of infants
+    explanation: "Adjective: obstetric or obstetrical."
+    roots: [obstetrix]
+    keywords:
+      - [deliver*, childbirth, birth*, pregnan*, bab*, infant*, midwif*, obstetrics]
+
+  - word: obstetrical
+    pronunciation: ob-STET'-rə-kəl
+    partOfSpeech: adjective
+    definition: Pertaining to the delivery of infants
+    explanation: "Adjective: obstetric or obstetrical."
+    roots: [obstetrix]
+    keywords:
+      - [deliver*, childbirth, birth*, pregnan*, bab*, infant*, midwif*, obstetrics]
+
+  # ---- 3. children ------------------------------------------------------------------
+  - word: pediatrics
+    pronunciation: pee-dee-AT'-riks
+    partOfSpeech: noun
+    definition: The specialty dealing with the treatment of children; treatment of childhood diseases
+    explanation: >-
+      Pediatrician is a combination of Greek paidos, child; iatreia, medical healing; and
+      -ician, expert. Pediatrics, then, is by etymology the medical healing of a child.
+    roots: [paidos, iatreia]
+    keywords:
+      - [child*, infant*, bab*, kid*, young*, youngster*]
+
+  - word: pediatric
+    pronunciation: pee-dee-AT'-rik
+    partOfSpeech: adjective
+    definition: Pertaining to the medical treatment of children
+    explanation: "Adjective: pediatric."
+    roots: [paidos, iatreia]
+    keywords:
+      - [child*, infant*, bab*, kid*, young*, youngster*, pediatrics]
+
+  - word: pedagogy
+    pronunciation: PED'-ə-gō-jee
+    partOfSpeech: noun
+    definition: The principles and methods of teaching
+    explanation: >-
+      Pedagogy, which combines paidos with agogos, leading, is, etymologically, the leading
+      of children. Hence, pedagogy, which by derivation means the leading of a child,
+      refers actually to the principles and methods of teaching.
+    roots: [paidos, agogos]
+    keywords:
+      - [teach*, educat*, instruct*, pedagog*]
+
+  - word: pedagogical
+    pronunciation: ped-ə-GOJ'-ə-kəl
+    partOfSpeech: adjective
+    definition: Pertaining to the principles and methods of teaching
+    explanation: "Adjective: pedagogical."
+    roots: [paidos, agogos]
+    keywords:
+      - [teach*, educat*, instruct*, pedagogy]
+
+  - word: pedagogue
+    pronunciation: PED'-ə-gog
+    partOfSpeech: noun
+    definition: A teacher; today, a narrow-minded, strait-laced, old-fashioned, dogmatic teacher
+    explanation: >-
+      A pedagogue is versed in pedagogy. But pedagogue has an unhappy history. From its
+      original, neutral meaning of teacher, it has deteriorated to the point where it
+      refers, today, to a narrow-minded, strait-laced, old-fashioned, dogmatic teacher. It
+      is a word of contempt and should be used with caution.
+    roots: [paidos, agogos]
+    keywords:
+      - [teach*, educator*, instructor*, schoolmaster*, tutor*]
+
+  - word: demagogue
+    pronunciation: DEM'-ə-gog
+    partOfSpeech: noun
+    definition: One who foments political discontent among the masses in an attempt to be voted into office
+    explanation: >-
+      By derivation a leader (agogos) of the people (demos), a demagogue today is actually
+      one who attempts, in essence, to mislead the people, a politician who foments
+      discontent among the masses, rousing them to fever pitch by wild oratory, in an
+      attempt to be voted into office.
+    roots: [agogos, demos]
+    keywords:
+      - [mislead*, foment*, stir*, rous*, incit*, agitat*, manipulat*, exploit*, populist*, rabble-rous*, discontent*, inflam*]
+
+  - word: demagoguery
+    pronunciation: dem-ə-GOG'-ə-ree
+    partOfSpeech: noun
+    definition: The practice of stirring up political dissatisfaction for purely personal gain
+    explanation: >-
+      Many "leaders" of the past and present, in countries around the world, have been
+      accused of demagoguery.
+    roots: [agogos, demos]
+    examples:
+      - Many "leaders" of the past and present, in countries around the world, have been accused of demagoguery.
+    keywords:
+      - [mislead*, foment*, stir*, rous*, incit*, agitat*, manipulat*, exploit*, populis*, rabble-rous*, discontent*, dissatisf*]
+
+  - word: demagogic
+    pronunciation: dem-ə-GOJ'-ik
+    partOfSpeech: adjective
+    definition: Pertaining to stirring up discontent among the masses for personal gain
+    explanation: "Adjective: demagogic."
+    roots: [agogos, demos]
+    keywords:
+      - [mislead*, foment*, stir*, rous*, incit*, agitat*, manipulat*, exploit*, populis*, rabble-rous*, discontent*, demagogue*]
+
+  # ---- 4. skin-deep -----------------------------------------------------------------
+  - word: dermatology
+    pronunciation: dur-mə-TOL'-ə-jee
+    partOfSpeech: noun
+    definition: The treatment of skin diseases
+    explanation: >-
+      The dermatologist, whose specialty is dermatology, is so named from Greek derma,
+      skin.
+    roots: [derma, logos]
+    keywords:
+      - [skin*]
+
+  - word: dermatological
+    pronunciation: dur'-mə-tə-LOJ'-ə-kəl
+    partOfSpeech: adjective
+    definition: Pertaining to the treatment of skin diseases
+    explanation: "Adjective: dermatological."
+    roots: [derma, logos]
+    keywords:
+      - [skin*]
+
+  - word: hypodermic
+    pronunciation: hī-pə-DURM'-ik
+    partOfSpeech: adjective
+    definition: Under the skin
+    explanation: >-
+      See the syllables derma in any English word and you will know there is some
+      reference to skin — for example, a hypodermic needle penetrates under (Greek, hypos)
+      the skin.
+    roots: [hypos, derma]
+    examples:
+      - A hypodermic needle penetrates under the skin.
+    keywords:
+      - [under, beneath, below, inject*, needle*]
+      - [skin*]
+
+  - word: epidermis
+    pronunciation: ep-ə-DUR'-mis
+    partOfSpeech: noun
+    definition: The outermost layer of skin
+    explanation: The epidermis is the outermost layer of skin.
+    roots: [derma]
+    keywords:
+      - [outer*, outside, top, surface, external]
+      - [skin*, layer*]
+
+  - word: taxidermist
+    pronunciation: TAKS'-ə-dur-mist
+    partOfSpeech: noun
+    definition: One who prepares, stuffs, and mounts the skins of animals
+    explanation: >-
+      A taxidermist, whose business is taxidermy, prepares, stuffs, and mounts the skins of
+      animals.
+    roots: [derma, -ist]
+    keywords:
+      - [stuff*, mount*, preserv*, prepar*]
+      - [animal*, skin*, dead]
+
+  - word: taxidermy
+    pronunciation: TAKS'-ə-dur-mee
+    partOfSpeech: noun
+    definition: The stuffing of skins of animals
+    roots: [derma, -y]
+    keywords:
+      - [stuff*, mount*, preserv*, prepar*]
+      - [animal*, skin*, dead]
+
+  - word: pachyderm
+    pronunciation: PAK'-ə-durm
+    partOfSpeech: noun
+    definition: An animal with an unusually thick skin, like an elephant, hippopotamus, or rhinoceros
+    explanation: >-
+      A pachyderm is an animal with an unusually thick skin, like an elephant,
+      hippopotamus, or rhinoceros.
+    roots: [derma]
+    keywords:
+      - [thick*, elephant*, hippo*, rhino*]
+
+  - word: dermatitis
+    pronunciation: dur-mə-TĪ'-tis
+    partOfSpeech: noun
+    definition: Any skin inflammation, irritation, or infection
+    explanation: >-
+      Dermatitis is the general name for any skin inflammation, irritation, or infection.
+    roots: [derma]
+    keywords:
+      - [inflam*, irritat*, infect*, rash*, swell*, swollen]
+      - [skin*]
+
+  # ---- 5. the eyes have it ----------------------------------------------------------
+  - word: ophthalmology
+    pronunciation: off-thal-MOL'-ə-jee
+    partOfSpeech: noun
+    definition: The medical specialty relating to diseases of the eye
+    explanation: >-
+      Ophthalmologist — note the ph preceding th — is from Greek ophthalmos, eye, plus
+      logos, science or study. The specialty is ophthalmology.
+    roots: [ophthalmos, logos]
+    keywords:
+      - [eye*, vision, sight, visual]
+
+  - word: ophthalmological
+    pronunciation: off'-thal-mə-LOJ'-ə-kəl
+    partOfSpeech: adjective
+    definition: Pertaining to the medical specialty of eye diseases
+    explanation: "The adjective is ophthalmological."
+    roots: [ophthalmos, logos]
+    keywords:
+      - [eye*, vision, sight, visual]
+
+  - word: oculist
+    pronunciation: OK'-yə-list
+    partOfSpeech: noun
+    definition: Another title for ophthalmologist
+    explanation: >-
+      An earlier title for this physician, still occasionally used, is oculist, from Latin
+      oculus, eye.
+    roots: [oculus, -ist]
+    keywords:
+      - [eye*, ophthalmolog*, vision, sight]
+
+  - word: ocular
+    pronunciation: OK'-yə-lər
+    partOfSpeech: adjective
+    definition: Pertaining to the eye
+    explanation: Ocular — an adjective that refers to the eye.
+    roots: [oculus]
+    keywords:
+      - [eye*, vision, sight, visual]
+
+  - word: monocle
+    pronunciation: MON'-ə-kəl
+    partOfSpeech: noun
+    definition: A lens for one eye; one-lens eyeglass
+    explanation: >-
+      Monocle — a lens for one (monos) eye, sported by characters in old movies as a symbol
+      of the British so-called upper class.
+    roots: [monos, oculus]
+    keywords:
+      - [one, single, singular]
+      - [eye*, lens*, glass*, eyeglass*, spectacle*]
+
+  - word: binoculars
+    pronunciation: bə-NOK'-yə-lərz
+    partOfSpeech: noun
+    definition: Field glasses that increase the range of two eyes
+    explanation: Binoculars — field glasses that increase the range of two (bi-) eyes.
+    roots: [bi-, oculus]
+    keywords:
+      - [field glass*, glass*, lens*, magnif*, telescop*, distance, far, range]
+
+  - word: to inoculate
+    id: inoculate
+    pronunciation: in-OK'-yə-layt'
+    partOfSpeech: verb
+    definition: To make an "eye," puncture, or hole in the skin through which serum is injected against a disease
+    explanation: >-
+      And, strangely enough, inoculate, a word commonly misspelled with two n's. When you
+      are inoculated against a disease, an "eye," puncture, or hole is made in your skin,
+      through which serum is injected.
+    roots: [oculus]
+    keywords:
+      - [inject*, vaccin*, immuni*, serum, shot, jab]
+
+  - word: optometrist
+    pronunciation: op-TOM'-ə-trist
+    partOfSpeech: noun
+    definition: One who measures vision
+    explanation: >-
+      Optometrists are not physicians, and do not perform surgery or administer drugs; they
+      measure vision, test for glaucoma, and prescribe and fit glasses. Optometrist combines
+      Greek opsis, optikos, sight or vision, with metron, measurement — the optometrist, by
+      etymology, is one who measures vision.
+    roots: [opsis-optikos, metron, -ist]
+    keywords:
+      - [measur*, test*, examin*, check*, prescrib*]
+      - [vision, sight, eye*, glasses]
+
+  - word: optometry
+    pronunciation: op-TOM'-ə-tree
+    partOfSpeech: noun
+    definition: The measurement of vision
+    explanation: The specialty is optometry.
+    roots: [opsis-optikos, metron, -y]
+    keywords:
+      - [measur*, test*, examin*, check*]
+      - [vision, sight, eye*]
+
+  - word: optometric
+    pronunciation: op-tə-MET'-rik
+    partOfSpeech: adjective
+    definition: Pertaining to the measurement of vision
+    explanation: "Adjectives: optometric or optometrical."
+    roots: [opsis-optikos, metron]
+    keywords:
+      - [measur*, test*, examin*, check*, optometry]
+      - [vision, sight, eye*, optometry]
+
+  - word: optometrical
+    pronunciation: op-tə-MET'-rə-kəl
+    partOfSpeech: adjective
+    definition: Pertaining to the measurement of vision
+    explanation: "Adjectives: optometric or optometrical."
+    roots: [opsis-optikos, metron]
+    keywords:
+      - [measur*, test*, examin*, check*, optometry]
+      - [vision, sight, eye*, optometry]
+
+  - word: optician
+    pronunciation: op-TISH'-ən
+    partOfSpeech: noun
+    definition: A lens grinder who fills prescriptions for glasses; one who sells optical equipment
+    explanation: >-
+      Opticians fill an optometrist's or ophthalmologist's prescription, grinding lenses
+      according to specifications; they do not examine patients. Optician is built on
+      opsis, optikos, plus -ician, expert.
+    roots: [opsis-optikos, -ician]
+    keywords:
+      - [lens*, glass*, spectacle*, eyeglass*, optical, prescription*]
+
+  - word: optics
+    pronunciation: OP'-tiks
+    partOfSpeech: noun
+    definition: The specialty of the optician
+    explanation: The specialty is optics.
+    roots: [opsis-optikos]
+    keywords:
+      - [lens*, glass*, vision, sight, light, optical]
+
+  - word: optical
+    pronunciation: OP'-tə-kəl
+    partOfSpeech: adjective
+    definition: Pertaining to optics, vision, or sight
+    explanation: "Adjective: optical."
+    roots: [opsis-optikos]
+    keywords:
+      - [vision, sight, eye*, lens*, glass*, optics, visual]
+
+roots:
+  # 1. inside you
+  - value: internus
+    meaning: inside
+    origin: Latin
+    note: Internist and internal derive from the same Latin root, internus, inside.
+    words: [internist]
+    distractors: [under, outside, both]
+  # 2. doctors for women
+  - value: gyne
+    meaning: woman
+    origin: Greek
+    note: The word gynecologist is built on Greek gyne, woman, plus logos, science.
+    words: [gynecologist-ch4]
+  - value: logos
+    meaning: science; study
+    origin: Greek
+    note: The word gynecologist is built on Greek gyne, woman, plus logos, science.
+    words: [gynecologist-ch4, ophthalmologist]
+  - value: obstetrix
+    meaning: midwife
+    origin: Latin
+    note: >-
+      Obstetrician derives from Latin obstetrix, midwife, which in turn has its source in a
+      Latin verb meaning to stand.
+    words: [obstetrician]
+  - value: -ician
+    meaning: expert
+    note: >-
+      The suffix -ician, as in obstetrician, physician, musician, magician, electrician,
+      etc., means expert.
+    words: [obstetrician, pediatrician]
+    distractors: [person who, adjective suffix, "practice, custom, etc."]
+  # 3. children
+  - value: paidos
+    meaning: child
+    origin: Greek
+    note: Pediatrician is a combination of Greek paidos, child; iatreia, medical healing; and -ician, expert.
+    words: [pediatrician]
+  - value: iatreia
+    meaning: medical healing
+    origin: Greek
+    note: Pediatrician is a combination of Greek paidos, child; iatreia, medical healing; and -ician, expert.
+    words: [pediatrician]
+  - value: pedis
+    meaning: foot
+    origin: Latin
+    note: >-
+      The ped- you see in words like pedestal, pedal, and pedestrian is from the Latin
+      pedis, foot, and despite the identical spelling in English has no relationship to
+      Greek paidos.
+    distractors: [child, skin, people]
+  - value: agogos
+    meaning: leading, leader
+    origin: Greek
+    note: Pedagogy, which combines paidos with agogos, leading, is, etymologically, the leading of children.
+  - value: demos
+    meaning: people
+    origin: Greek
+    note: By derivation a leader (agogos) of the people (demos).
+  # 4. skin-deep
+  - value: derma
+    meaning: skin
+    origin: Greek
+    note: >-
+      See the syllables derma in any English word and you will know there is some
+      reference to skin.
+    words: [dermatologist]
+  - value: hypos
+    meaning: under
+    origin: Greek
+    note: A hypodermic needle penetrates under (Greek, hypos) the skin.
+    distractors: [inside, outside, both]
+  # 5. the eyes have it
+  - value: ophthalmos
+    meaning: eye
+    origin: Greek
+    note: Ophthalmologist — note the ph preceding th — is from Greek ophthalmos, eye, plus logos, science or study.
+    words: [ophthalmologist]
+  - value: oculus
+    meaning: eye
+    origin: Latin
+    note: An earlier title for this physician, still occasionally used, is oculist, from Latin oculus, eye.
+  - value: monos
+    meaning: one
+    origin: Greek
+  - value: bi-
+    meaning: two
+    origin: Latin
+  - value: opsis, optikos
+    meaning: vision, sight
+    origin: Greek
+    note: Optometrist combines Greek opsis, optikos, sight or vision, with metron, measurement.
+  - value: metron
+    meaning: measurement
+    origin: Greek
+    note: Optometrist combines Greek opsis, optikos, sight or vision, with metron, measurement.
+
+flow:
+  - topic: "1. inside you"
+    roots: [internus]
+    words: [intern]
+  - topic: "2. doctors for women"
+    roots: [gyne, logos, obstetrix, -ician]
+    words: [gynecology-ch4, gynecological-ch4, obstetrics, obstetric, obstetrical]
+  - topic: "3. children"
+    roots: [paidos, iatreia, pedis, agogos, demos]
+    words: [pediatrics, pediatric, pedagogy, pedagogical, pedagogue, demagogue, demagoguery, demagogic]
+  - topic: "4. skin-deep"
+    roots: [derma, hypos]
+    words: [dermatology, dermatological, hypodermic, epidermis, taxidermist, taxidermy, pachyderm, dermatitis]
+  - topic: "5. the eyes have it"
+    roots: [ophthalmos, oculus, monos, bi-, opsis-optikos, metron]
+    words: [ophthalmology, ophthalmological, oculist, ocular, monocle, binoculars, inoculate, optometrist, optometry, optometric, optometrical, optician, optics, optical]
+  - exercise: etymology
+  - pronounce: [intern, gynecology-ch4, gynecological-ch4, obstetrics, obstetric, obstetrical, pediatrics, pediatric, pedagogy, pedagogical, pedagogue, demagogue, demagoguery, demagogic]
+    heading: Can you pronounce the words? (I)
+  - pronounce: [dermatology, dermatological, hypodermic, epidermis, taxidermist, taxidermy, pachyderm, dermatitis, ophthalmology, ophthalmological, oculist, ocular, monocle, binoculars, inoculate, optometrist, optometry, optometric, optometrical, optician, optics, optical]
+    heading: Can you pronounce the words? (II)
+  - exercise: work-1
+  - exercise: work-2
+  - exercise: understand
+  - exercise: recall
+
+exercises:
+  - id: etymology
+    type: roots
+    title: Review of etymology
+    items:
+      - [internus, inside]
+      - [gyne, woman]
+      - [obstetrix, midwife]
+      - [paidos, child]
+      - [pedis, foot]
+      - [agogos, "leading, leader"]
+      - [demos, people]
+      - [derma, skin]
+      - [hypos, under]
+      - [ophthalmos, eye]
+      - [oculus, eye]
+      - [monos, one]
+      - [bi-, two]
+      - [-ician, expert]
+      - ["opsis, optikos", "vision, sight"]
+      - [metron, measurement]
+
+  - id: work-1
+    type: match
+    title: Can you work with the words? (I)
+    pairs:
+      - [gynecology-ch4, specialty dealing with women's diseases]
+      - [obstetrics, specialty dealing with the delivery of newborn infants]
+      - [pediatrics, specialty dealing with the treatment of children]
+      - [pedagogy, principles of teaching]
+      - [demagoguery, stirring up discontent among the masses]
+      - [dermatology, treatment of skin diseases]
+      - [taxidermy, stuffing of skins of animals]
+
+  - id: work-2
+    type: match
+    title: Can you work with the words? (II)
+    pairs:
+      - [hypodermic, under the skin]
+      - [epidermis, outer layer of skin]
+      - [pachyderm, elephant]
+      - [dermatitis, inflammation of the skin]
+      - [ophthalmologist, eye doctor]
+      - [optometrist, one who measures vision]
+      - [optician, lens grinder]
+
+  - id: understand
+    type: yesno
+    title: Do you understand the words?
+    items:
+      - [obstetrics, Does a treatise on obstetrics deal with childbirth?, yes]
+      - [gynecology-ch4, Does gynecology deal with the female reproductive organs?, yes]
+      - [pediatrics, Is pediatrics concerned with the diseases of old age?, no]
+      - [pedagogy, Does pedagogy refer to teaching?, yes]
+      - [pedagogue, Is a pedagogue an expert teacher?, no]
+      - [demagogue, Is a demagogue interested in the welfare of the people?, no]
+      - [pachyderm, Is a lion a pachyderm?, no]
+      - [epidermis, Is the epidermis one of the layers of the skin?, yes]
+      - [dermatitis, Is dermatitis an inflammation of one of the limbs?, no]
+      - [taxidermist, Is a taxidermist a medical practitioner?, no]
+      - [ophthalmologist, Is an ophthalmologist a medical doctor?, yes]
+      - [optometrist, Is an optometrist a medical doctor?, no]
+      # OCR printed "presence"; the book's word is "prescribe".
+      - [optician, Does an optician prescribe glasses?, no]
+
+  - id: recall
+    type: recall
+    title: Can you recall the words?
+    items:
+      - [obstetrics, specialty of child delivery]
+      - [epidermis, outer layer of skin]
+      - [pedagogy, principles of teaching]
+      - [pachyderm, thick-skinned animal]
+      - [dermatitis, skin inflammation]
+      - [demagogue, one who foments political discontent]
+      - [optician, one who sells optical equipment]
+      - [[intern, interne], medical graduate serving his apprenticeship]
+      - [pediatrics, treatment of childhood diseases]
+      - [demagoguery, practice of stirring up political dissatisfaction for purely personal gain]
+      - [taxidermist, one who stuffs the skins of animals]
+      - [oculist, another title for ophthalmologist]
+      - [gynecology-ch4, treatment of female ailments]
+      - [ophthalmology, medical specialty relating to diseases of the eye]
+      - [monocle, one-lens eyeglass]
+      - [ocular, pertaining to the eye]
+      - [optometrist, one who measures vision]

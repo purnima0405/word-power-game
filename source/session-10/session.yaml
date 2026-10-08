@@ -1,0 +1,395 @@
+# Session 10 — Chapter 5, Origins and Related Words (continued)
+# Transcribed from the user's copy of Word Power Made Easy (pp. 100–108).
+# Teaser answers transcribed from Chapter 18 (pp. 506–507).
+#
+# Chapter 4 words that appear in this session's exercises (cardiograph, psychiatric,
+# psychiatry, geriatric, geriatrics, orthodontist as an option) are kept as plain text.
+
+number: 10
+chapter: 5
+title: Origins and Related Words
+subtitle: "graphein, to write · geras, geron, senex, old"
+intro: >-
+  The Greek verb graphein, to write, is the source of a great many English words.
+
+words:
+  # ---- 1. writing and writers -----------------------------------------------------
+  - word: graphology
+    pronunciation: grə-FOL'-ə-jee
+    partOfSpeech: noun
+    definition: Analysis of handwriting
+    explanation: >-
+      We know that the graphologist analyzes handwriting, the term combining graphein
+      with logos, science, study. The specialty is graphology.
+    roots: [graphein, logos]
+    keywords:
+      - [analy*, stud*, scien*, interpret*, examin*]
+      - [handwriting, writing, script, penmanship]
+
+  - word: graphological
+    pronunciation: graf'-ə-LOJ'-ə-kəl
+    partOfSpeech: adjective
+    definition: Pertaining to the analysis of handwriting
+    explanation: The adjective is graphological.
+    roots: [graphein, logos]
+    keywords:
+      - [handwriting, writing, script, penmanship, graphology]
+
+  - word: calligraphy
+    pronunciation: kə-LIG'-rə-fee
+    partOfSpeech: noun
+    definition: Beautiful handwriting; handwriting as an artistic expression
+    explanation: >-
+      Though chirography may be a lost art, calligraphy is enjoying a revival.
+      Calligraphy combines graphein with Greek kallos, beauty, and so, by etymology,
+      means beautiful writing.
+    roots: [kallos, graphein]
+    keywords:
+      - [beaut*, artist*, art, elegan*, fine, decorative, ornamental]
+      - [handwriting, writing, penmanship, lettering, script]
+
+  - word: calligrapher
+    pronunciation: kə-LIG'-rə-fər
+    partOfSpeech: noun
+    definition: One who practices artistic handwriting
+    explanation: >-
+      A calligrapher is called upon to design and write announcements, place cards,
+      etc., as a touch of elegance.
+    roots: [kallos, graphein, -er]
+    keywords:
+      - [beaut*, artist*, art, elegan*, fine, decorative, ornamental]
+      - [handwriting, writing, writes, writer, penmanship, lettering, script]
+
+  - word: calligraphic
+    pronunciation: kal'-ə-GRAF'-ik
+    partOfSpeech: adjective
+    definition: Pertaining to handwriting as an artistic expression
+    explanation: The adjective is calligraphic.
+    roots: [kallos, graphein, -ic]
+    keywords:
+      - [beaut*, artist*, art, elegan*, fine, decorative, ornamental, calligraphy]
+      - [handwriting, writing, penmanship, lettering, script, calligraphy]
+
+  - word: callipygian
+    pronunciation: kal'-ə-PIJ'-ee-ən
+    partOfSpeech: adjective
+    definition: Possessed of beautiful or shapely buttocks
+    explanation: >-
+      An entrancing word that also derives from kallos is callipygian, an adjective
+      describing a shapely or attractive rear end, or a person so endowed — the
+      combining root is pyge, buttocks.
+    roots: [kallos, pyge]
+    keywords:
+      - [beaut*, shapely, attractive, nice, good-looking, lovely, fine]
+      - [buttock*, rear*, behind, bottom, posterior, backside, butt*, derriere, seat]
+
+  - word: cacography
+    pronunciation: kə-KOG'-rə-fee
+    partOfSpeech: noun
+    definition: Ugly, bad, illegible handwriting
+    explanation: >-
+      If a word exists for artistic handwriting, there must be one for the opposite —
+      bad, scrawly, or illegible handwriting. And indeed there is — cacography,
+      combining graphein with Greek kakos, bad, harsh.
+    roots: [kakos, graphein]
+    keywords:
+      - [bad, ugly, illegible, scrawl*, poor, messy, sloppy, unreadable, harsh]
+      - [handwriting, writing, penmanship, script]
+
+  - word: cacographer
+    pronunciation: kə-KOG'-rə-fər
+    partOfSpeech: noun
+    definition: One who uses ugly, illegible handwriting
+    roots: [kakos, graphein, -er]
+    keywords:
+      - [bad, ugly, illegible, scrawl*, poor, messy, sloppy, unreadable]
+      - [handwriting, writing, writes, writer, penmanship, script]
+
+  - word: cacographic
+    pronunciation: kak'-ə-GRAF'-ik
+    partOfSpeech: adjective
+    definition: Pertaining to, or marked by, bad handwriting
+    roots: [kakos, graphein, -ic]
+    keywords:
+      - [bad, ugly, illegible, scrawl*, poor, messy, sloppy, unreadable]
+      - [handwriting, writing, penmanship, script]
+
+  # ---- 2. aging and the old ------------------------------------------------------
+  - word: gerontology
+    pronunciation: jair'-ən-TOL'-ə-jee
+    partOfSpeech: noun
+    definition: Science of the social, economic, etc. problems of the aged
+    explanation: >-
+      The Greek word geras, old age, has a derived form, geron, old man, the root in
+      gerontologist. The specialty is gerontology.
+    roots: [geron, logos]
+    keywords:
+      - [ag*, old, elder*, senior*, retire*]
+
+  - word: gerontological
+    pronunciation: jair'-ən-tə-LOJ'-ə-kəl
+    partOfSpeech: adjective
+    definition: Pertaining to the study of the non-medical problems of the aged
+    explanation: The adjective is gerontological.
+    roots: [geron, logos]
+    keywords:
+      - [ag*, old, elder*, senior*, retire*, gerontology]
+
+  - word: senile
+    pronunciation: SEE'-nīl
+    partOfSpeech: adjective
+    definition: Mentally and physically deteriorated from old age
+    explanation: >-
+      Senile — showing signs of the physical and/or mental deterioration that
+      generally marks very old age.
+    roots: [senex]
+    keywords:
+      - [deteriorat*, declin*, decrepit, feeble, weak*, frail, doddering, dementia, forgetful*, infirm*]
+      - [old, age*, aging, ageing, elder*]
+
+  - word: senility
+    pronunciation: sə-NIL'-ə-tee
+    partOfSpeech: noun
+    definition: Deteriorated old age
+    explanation: The noun is senility.
+    roots: [senex, -ity]
+    keywords:
+      - [deteriorat*, declin*, decrepit*, feeble*, weak*, frail*, dementia, infirm*]
+      - [old, age*, aging, ageing, elder*]
+
+  - word: senescent
+    pronunciation: sə-NES'-ənt
+    partOfSpeech: adjective
+    definition: Aging, growing old
+    explanation: >-
+      Senescent — aging, growing old. (Note the same suffix in this word as in
+      adolescent, growing into an adult, convalescent, growing healthy again, and
+      obsolescent, growing or becoming obsolete.)
+    roots: [senex, -escent]
+    keywords:
+      - [ag*, growing old, getting old, becoming old, older, old]
+
+  - word: senescence
+    pronunciation: sə-NES'-əns
+    partOfSpeech: noun
+    definition: Condition of aging or growing old
+    explanation: The noun is senescence.
+    roots: [senex, -escent]
+    keywords:
+      - [ag*, growing old, getting old, becoming old, older, old]
+
+roots:
+  # 1. writing and writers
+  - value: graphein
+    meaning: to write
+    origin: Greek
+    note: The Greek verb graphein, to write, is the source of a great many English words.
+    words: [graphologist, chirography, chirographer, chirographic]
+    distractors: [beauty, hand, old age]
+  - value: logos
+    meaning: science or study
+    origin: Greek
+    words: [graphologist, gerontologist]
+  - value: cheir
+    meaning: hand
+    origin: Greek
+    note: Chirographer is built on graphein plus cheir (chiro-), hand.
+    words: [chirographer]
+  - value: kallos
+    meaning: beauty
+    origin: Greek
+    note: Calligraphy combines graphein with Greek kallos, beauty, and so, by etymology, means beautiful writing.
+    distractors: [bad, harsh, buttocks, light]
+  - value: -er
+    meaning: one who
+    distractors: [adjective suffix, place where, growing, becoming]
+  - value: -ic
+    meaning: adjective suffix
+  - value: pyge
+    meaning: buttocks
+    origin: Greek
+    note: The combining root is pyge, buttocks.
+    distractors: [beauty, hand, heart]
+  - value: kakos
+    meaning: bad, harsh
+    origin: Greek
+    note: Cacography, combining graphein with Greek kakos, bad, harsh.
+    distractors: [beauty, light, life]
+  - value: kardia
+    meaning: heart
+    origin: Greek
+    note: Cardiograph (discussed in Chapter 4) — etymologically a "heart writer" (kardia, heart).
+  - value: photos
+    meaning: light
+    origin: Greek
+    note: Photograph — etymologically, "written by light" (Greek photos, light).
+  - value: tele-
+    meaning: distance
+    origin: Greek
+    note: Telegraph — etymologically a "distance writer" (Greek tele-, distance).
+    distractors: [light, life, sound]
+  - value: bios
+    meaning: life
+    origin: Greek
+    note: Biography — etymologically "life writing" (Greek bios, life).
+    distractors: [light, distance, heart]
+  # 2. aging and the old
+  - value: geras
+    meaning: old age
+    origin: Greek
+    note: The Greek word geras, old age, has a derived form, geron, old man, the root in gerontologist.
+  - value: geron
+    meaning: old man
+    origin: Greek
+    words: [gerontologist]
+  - value: senex
+    meaning: old
+    origin: Latin
+    note: The Latin word for old is senex, the base on which senile, senescent, senior, and senate are built.
+  - value: -escent
+    meaning: growing, becoming
+    note: Note the same suffix in this word as in adolescent, growing into an adult, convalescent, growing healthy again, and obsolescent, growing or becoming obsolete.
+    distractors: [one who, place where, old]
+
+flow:
+  # UNSUPPORTED: inline blanks asking the reader to construct the words for one who
+  # uses bad handwriting and for the adjective (cacographer, cacographic); no printed
+  # answers — the words are introduced below.
+  - topic: "1. writing and writers"
+    roots: [graphein, logos, cheir, kallos, -er, -ic, pyge, kakos, kardia, photos, tele-, bios]
+    words: [graphology, graphological, calligraphy, calligrapher, calligraphic, callipygian, cacography, cacographer, cacographic]
+  - topic: "2. aging and the old"
+    roots: [geras, geron, senex, -escent]
+    words: [gerontology, gerontological, senile, senility, senescent, senescence]
+  - exercise: etymology
+  - pronounce: [graphology, graphological, calligraphy, calligrapher, calligraphic, callipygian, cacography, cacographer, cacographic, gerontology, gerontological, senile, senility, senescent, senescence]
+  - exercise: work
+  - exercise: understand
+  - exercise: recall
+  - exercise: review-words
+  - exercise: review-roots
+  - exercise: teasers
+
+exercises:
+  - id: etymology
+    type: roots
+    title: Review of etymology
+    items:
+      - [graphein, to write]
+      - [cheir, hand]
+      - [kallos, beauty]
+      - [-er, one who]
+      - [-ic, adjective suffix]
+      - [pyge, buttocks]
+      - [kakos, "bad, harsh"]
+      - [kardia, heart]
+      - [photos, light]
+      - [tele-, distance]
+      - [bios, life]
+      - [geras, old age]
+      - [geron, old man]
+      - [senex, old]
+      - [-escent, "growing, becoming"]
+
+  # Printed key reads "7-e" (duplicate of 1-e); senescence matches clue c, the only
+  # clue left over — reconstructed as 7-c.
+  - id: work
+    type: match
+    title: Can you work with the words?
+    pairs:
+      - [graphology, analysis of handwriting]
+      - [calligraphy, beautiful handwriting; handwriting as an artistic expression]
+      - [callipygian, possessed of beautiful buttocks]
+      - [cacography, "ugly, bad, illegible handwriting"]
+      - [gerontology, "science of the social, economic, etc. problems of the aged"]
+      - [senility, deteriorated old age]
+      - [senescence, condition of aging or growing old]
+
+  - id: understand
+    type: yesno
+    labels: [True, False]
+    title: Do you understand the words?
+    items:
+      - [graphology, "Graphology analyzes the grammar, spelling, and sentence structure of written material.", false]
+      - [calligrapher, A calligrapher creates artistic forms out of alphabetical symbols., true]
+      - [callipygian, Tight slacks are best worn by those of callipygian anatomy., true]
+      - [cacographic, Cacographic writing is easy to read., false]
+      - [gerontology, Gerontology aims to help old people live more comfortably., true]
+      - [senile, Senile people are old but still vigorous and mentally alert., false]
+      - [senescence, "In a society dedicated to the worship of youth, senescence is not an attractive prospect.", true]
+
+  - id: recall
+    type: recall
+    title: Can you recall the words?
+    items:
+      - [gerontological, pertaining to the study of the non-medical problems of the aged (adj.)]
+      - [senescent, growing old (adj.)]
+      - [calligraphic, pertaining to handwriting as an artistic expression (adj.)]
+      - [cacographer, "one who uses ugly, illegible handwriting"]
+      - [senile, mentally and physically deteriorated from old age]
+      - [graphological, pertaining to the analysis of handwriting (adj.)]
+      - [callipygian, possessed of beautiful or shapely buttocks]
+
+  # Printed key for item 6 is garbled ("6~."); psychosomatic (a) is the only option
+  # that fits the clue — reconstructed as 6-a.
+  - id: review-words
+    type: choice
+    title: "Chapter review · A. Do you recognize the words?"
+    items:
+      - { question: "Practitioner trained in Freudian techniques", options: [psychologist, psychoanalyst, psychotherapist], answer: psychoanalyst }
+      - { question: "Foot doctor", options: [podiatrist, osteopath, chiropractor], answer: podiatrist }
+      - { question: "Handwriting analyst", options: [graphologist, chirographer, cacographer], answer: graphologist }
+      - { question: "Mentally or emotionally disturbed", options: [psychological, psychopathic, psychic], answer: psychopathic }
+      - { question: "Originating in the emotions", options: [psychic, psychogenic, psychoanalytic], answer: psychogenic }
+      - { question: "Describing bodily ailments tied up with the emotions", options: [psychosomatic, psychopathic, psychiatric], answer: psychosomatic }
+      - { question: "Gum specialist", options: [periodontist, pedodontist, endodontist], answer: periodontist }
+      - { question: "Specialist in tooth extraction", options: [orthodontist-ch5, exodontist, endodontist], answer: exodontist }
+      - { question: "Blood-pressure apparatus", options: [barometer, thermometer, sphygmomanometer], answer: sphygmomanometer }
+      - { question: "Prediction by palm reading", options: [chirography, chiropody, chiromancy], answer: chiromancy }
+      - { question: "Possessed of a shapely posterior", options: [calligraphic, callipygian, adolescent], answer: callipygian }
+      - { question: "Artistic handwriting", options: [calligraphy, chirography, graphology], answer: calligraphy }
+      - { question: "Growing old", options: [senile, geriatric, senescent], answer: senescent }
+      - { question: "Medical specialty dealing with the aged", options: [gerontology, geriatrics, chiropractic], answer: geriatrics }
+      # Key: "15-a and b" — both are accepted.
+      - { question: "Antisocial person who may commit criminal acts", options: [psychopath, sociopath, osteopath], answer: [psychopath, sociopath] }
+
+  - id: review-roots
+    type: roots
+    title: "Chapter review · B. Can you recognize roots?"
+    items:
+      - [psyche, mind, psychiatry]
+      - [iatreia, medical healing, podiatry]
+      - [soma, body, psychosomatic]
+      - [pathos, disease, osteopath]
+      - [orthos, "straight, correct", orthodontia]
+      - [paidos, child, pedodontist]
+      - [odontos, tooth, exodontist]
+      - ["pous, podos", foot, platypus]
+      - [cheir, hand, chiropodist]
+      - [okto, eight, octopus]
+      - [graphein, to write, graphology]
+      - [kallos, beauty, calligraphy]
+      - [pyge, buttocks, callipygian]
+      - [kakos, "bad, ugly", cacography]
+      - [photos, light, photography]
+      - [tele-, distance, telegraph]
+      - [bios, life, biography]
+      - [geras, old age, geriatrics]
+      - [geron, old man, gerontology]
+      - [senex, old, senate]
+
+  - id: teasers
+    type: teaser
+    title: Teaser questions for the amateur etymologist
+    items:
+      - - "octogenarian (Latin octoginta, related to Greek okto, eight) — how old?"
+        - >-
+          Eighty to eighty-nine years old. From Latin octoginta, eighty. People of other
+          ages are as follows: 50-59: quinquagenarian; 60-69: sexagenarian; 70-79:
+          septuagenarian; 90-99: nonagenarian; 100 and over: centenarian.
+      - - "harsh, unpleasant sound (kakos + phone, ending in y)"
+        - "Cacophony (kə-KOF'-ə-nee). Adjective: cacophonous (kə-KOF'-ə-nəs)."
+      - - "an ugly, unshapely rear end (modeled on callipygian)"
+        - "Cacopygian (kak'-ə-PIJ'-ee-ən)."
+      - - "tele- words: a field glass for seeing great distances; an instrument that transmits sound over a distance; viewing happenings a great distance away"
+        - "Telescope (tele- plus skopein, to view) or telebinoculars; telephone; television."

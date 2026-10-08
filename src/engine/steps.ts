@@ -185,7 +185,8 @@ function planReview(session: Session, seed: number, c: Content): SessionPlan {
   const [from, to] = session.covers!;
   const covered = c.sessions.filter((s) => s.number >= from && s.number <= to);
   const pool = covered.flatMap((s) => c.wordsOf(s));
-  const roots = covered.flatMap((s) => c.rootsOf(s));
+  // Every root the covered words are built on — including roots first taught earlier.
+  const roots = [...new Map(covered.flatMap((s) => c.rootsUsedBy(s)).map((r) => [r.id, r])).values()];
   const knownRoots = c.sessions.filter((s) => s.number <= to).flatMap((s) => c.rootsOf(s));
   const steps: Step[] = [{ key: 'intro', type: 'intro', phase: 'Review' }];
   const used = new Set<string>();

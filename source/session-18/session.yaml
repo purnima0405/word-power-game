@@ -1,0 +1,205 @@
+# Session 18 — Chapter 8, How to Check Your Progress: Comprehensive Test I
+# Transcribed from the user's copy of Word Power Made Easy (pp. 182–188).
+# A review: no new words. The book's six-part test comes first, then app-generated
+# questions over everything taught in Sessions 1–17.
+
+number: 18
+chapter: 8
+kind: review
+covers: [1, 17]
+title: Comprehensive Test I
+subtitle: Sessions 1–17
+intro: >-
+  Here is your chance both to review and to check your learning. (Bear in mind that
+  without careful and periodic review, a significant amount of learning is lost.)
+
+scale:
+  outOf: 120
+  bands:
+    - { min: 100, text: "Masterly work; you are ready to move right along." }
+    - { min: 80, text: "Good work; this review was useful to you." }
+    - { min: 65, text: "Average work; you're getting a good deal out of your study, but perhaps you should review thoroughly after each session." }
+    - { min: 50, text: "Barely acceptable; work harder." }
+    - { min: 35, text: "Poor; further review is suggested before you go on." }
+    - { min: 0, text: "You can do much better if you really try; continue with firmer resolve and more determination." }
+
+flow:
+  - exercise: etymology
+  - exercise: more-etymology
+  - exercise: same-or-opposite
+  - exercise: matching
+  - exercise: more-matching
+  - exercise: recall
+  - generate: meaning
+    count: 5
+  - generate: root
+    count: 4
+  - generate: family
+    count: 3
+  - generate: odd-one-out
+    count: 3
+  - generate: complete-family
+    count: 3
+  - generate: build
+    count: 3
+  - generate: context
+    count: 3
+  - generate: recall
+    count: 5
+  - generate: challenge
+    count: 10
+
+exercises:
+  - id: etymology
+    type: roots
+    title: "Comprehensive Test I · I. Etymology"
+    items:
+      - [ego, "I, self", egoism]
+      - [misein, to hate, misanthrope]
+      - [gamos, marriage, bigamy]
+      - [gyne, woman, gynecology]
+      - [derma, skin, dermatology]
+      - [orthos, "straight, correct", orthodontia]
+      - [psyche, "mind, soul, spirit", psychotic]
+      - [neuron, nerve, neurology]
+      - [logos, "science, study", biology]
+      - [bios, life, biopsy]
+      - ["opsis, optikos", "view, sight, vision", "autopsy, optical"]
+      - [algos, pain, neuralgia]
+      - [agogos, leading, demagogue]
+      - [pedis, foot, pedestrian]
+      - ["paidos (ped-)", child, pediatrician]
+      - [demos, people, democracy]
+      - [oculus, eye, oculist]
+      - [iatreia, medical healing, podiatrist]
+      - [metron, measurement, optometrist]
+      - [geras, old age, geriatrics]
+      - [soma, body, psychosomatic]
+      - [pathos, disease, osteopath]
+      - [odontos, tooth, exodontist]
+      - ["pous, podos", foot, "octopus, podium"]
+      - ["cheir (chiro-)", hand, chirography]
+
+  - id: more-etymology
+    type: roots
+    title: "Comprehensive Test I · II. More etymology"
+    items:
+      - [graphein, to write, graphology]
+      - [kallos, beauty, calligrapher]
+      - [pyge, buttock, callipygian]
+      - [kakos, "harsh, ugly, bad", cacophony]
+      - [senex, old, senescent]
+      - [anthropos, mankind, anthropology]
+      - [astron, star, astronomy]
+      - [nautes, sailor, astronaut]
+      - ["ge (geo-)", earth, geology]
+      - [zoion, animal, zodiac]
+      - [lingua, tongue, bilingual]
+      - [philein, to love, Philadelphia]
+      - [biblion, book, bibliophile]
+      - [autos, self, autonomous]
+      - [socius, companion, asocial]
+      - [notus, known, notorious]
+      - [summus, highest, consummate]
+      - [vetus, old, inveterate]
+      - [genesis, "birth (beginning, origin)", congenital]
+      - [chronos, time, chronic]
+      - [pathos, feeling, empathy]
+      - ["grex, gregis", "herd, flock", egregious]
+      - [sciens, knowing, prescient]
+      - [omnis, all, omniscient]
+      - [nomos, "law, order, arrangement", metronome]
+
+  - id: same-or-opposite
+    type: yesno
+    labels: [Same, Opposite]
+    title: "Comprehensive Test I · III. Same or opposite?"
+    instructions: Do these two words mean the same thing, or the opposite?
+    items:
+      - [egoistic, "egoistic — altruistic", opposite]
+      - [misanthropic, "misanthropic — philanthropic", opposite]
+      - [misogamous, "misogamous — polygamous", opposite]
+      - [dexterous, "dexterous — skillful", same]
+      - [sinister, "sinister — threatening", same]
+      - [optical, "optical — visual", same]
+      - [notorious, "notorious — infamous", same]
+      - [consummate, "consummate (adj.) — unskilled", opposite]
+      - [chronic, "chronic — acute", opposite]
+      - [glib, "glib — halting", opposite]
+      - [ophthalmologist, "ophthalmologist — oculist", same]
+      - [geriatric, "geriatric — pediatric", opposite]
+      - [endodontist, "endodontist — exodontist", opposite]
+      - [calligraphy, "calligraphy — cacography", opposite]
+      - [astronaut, "astronaut — cosmonaut", same]
+      - [biopsy, "biopsy — autopsy", opposite]
+      - [dichotomous, "dichotomous — cut in two", same]
+      - [congenital, "congenital — hereditary", opposite]
+      - [veteran, "veteran — \"old hand\"", same]
+      - [anachronous, "anachronous — timely", opposite]
+
+  - id: matching
+    type: match
+    title: "Comprehensive Test I · IV. Matching"
+    instructions: Match each description to the person.
+    pairs:
+      - [misogynist, dislikes women]
+      - [egomaniac, is pathologically self-interested]
+      - [anthropologist, studies the development of the human race]
+      - [entomologist, is an expert on insects]
+      - [bibliophile, collects books]
+      - [taxidermist, mounts and stuffs animal skins]
+      - [ophthalmologist, is an eye doctor]
+      - [philologist, is a student of linguistics]
+      - [psychotic, has "split off" from reality]
+      - [psychopath, commits antisocial acts without guilt or pangs of conscience]
+
+  - id: more-matching
+    type: match
+    title: "Comprehensive Test I · V. More matching"
+    instructions: Match each description to the specialist.
+    pairs:
+      - [obstetrician, delivers babies]
+      - [gynecologist, treats female ailments]
+      - [pediatrician, treats infants]
+      - [dermatologist, treats skin diseases]
+      - [orthopedist, treats skeletal deformities]
+      - [cardiologist, is a heart specialist]
+      - [psychiatrist, treats mental or emotional disturbances]
+      - [neurologist, treats disorders of the nervous system]
+      - [podiatrist, treats minor ailments of the feet]
+      - [periodontist, treats ailments of the gums]
+
+  - id: recall
+    type: recall
+    title: "Comprehensive Test I · VI. Recall a word"
+    items:
+      - [unconscionable, ruthless; without conscience]
+      - [glib, suspiciously fluent or smooth]
+      - [egregious, outstandingly bad; vicious]
+      - [incongruous, out of place]
+      - [genealogy, study of the family tree; specialty of tracing ancestry]
+      - [genetics, science of heredity]
+      - [chronological, in correct order of time]
+      - [gauche, socially awkward]
+      - [cardiogram, record of heart action]
+      - [ambidextrous, equally skillful with both the right and left hand]
+      - [gerontologist, social scientist who deals with the problems of aging]
+      - [telepathy, extrasensory perception]
+      - [pedodontia, branch of dentistry specializing in the care of children's teeth]
+      - [sphygmomanometer, blood-pressure apparatus]
+      - [senescent, growing old (adj.)]
+      - [chiromancer, palm reader]
+      - [aphrodisiac, that which arouses sexual desire]
+      - [epitome, representation of the whole]
+      - [pathological, diseased; pertaining to the study of disease (adj.)]
+      - [chronometry, measurement of time]
+      - [antipathy, hostility; strong dislike; aversion]
+      - [synchronize, "to occur, or cause to occur, at the same time or rate"]
+      - [nescient, ignorant]
+      - [prescience, knowledge of an occurrence beforehand]
+      - [gregarious, enjoying being with the herd; liking companionship]
+      - [empathize, to identify strongly with the feelings of another]
+      - [barometer, instrument to measure atmospheric pressure]
+      - [segregate, to separate from the herd]
+      - [callipygian, possessed of shapely buttocks]
+      - [cacography, "ugly, illegible handwriting"]

@@ -1,0 +1,547 @@
+# Session 16 — Chapter 7, Origins and Related Words (continued)
+# Transcribed from the user's copy of Word Power Made Easy (pp. 164–172).
+#
+# Word list = the book's two "Can you pronounce the words?" lists for this session.
+# Definitions use the book's own wording (matching clues, recall clues, explanations).
+# The book's etymology table pairs some prefixes with their respellings
+# ("ana-, a-", "syn-, sym-", "en-, em-"); each form is declared as its own root here.
+
+number: 16
+chapter: 7
+title: Origins and Related Words
+subtitle: "chronos and pathos — of time and of feeling"
+intro: >-
+  A chronic liar lies constantly; a pathological liar lies as if from a disease. Greek
+  chronos, time, and pathos, disease, suffering, feeling, lead to dozens of other words.
+
+words:
+  # ---- 1. of time and place ------------------------------------------------------
+  - word: chronicity
+    pronunciation: krə-NIS'-ə-tee
+    partOfSpeech: noun
+    definition: State of recurring again and again; condition of continual or repeated recurrence
+    explanation: >-
+      A chronic liar lies constantly, again and again and again; a chronic invalid is ill
+      time after time, frequently, repeatedly. The derivation of the word is Greek chronos,
+      time. The noun form is chronicity.
+    roots: [chronos, -ity]
+    keywords:
+      - [recur*, repeat*, again, over and over, continu*, constan*, persist*, chronic, long-term, long term, frequen*]
+
+  - word: anachronism
+    pronunciation: ə-NAK'-rə-niz-əm
+    partOfSpeech: noun
+    definition: Something, or someone, out of time
+    explanation: >-
+      An anachronism is someone or something out of time, out of date, belonging to a
+      different era, either earlier or later. (The prefix ana- like a-, is negative.)
+    roots: [chronos, ana-]
+    examples:
+      - "Read a novel in which a scene is supposedly taking place in the nineteenth century and see one of the characters turning on a TV set. An anachronism!"
+    keywords:
+      - [out of time, out of date, outdated, wrong time, wrong era, different era, different time, wrong period, wrong age, misplaced in time, behind the times, old-fashioned, old fashioned, obsolete]
+
+  - word: anachronous
+    pronunciation: ə-NAK'-rə-nəs
+    partOfSpeech: adjective
+    definition: Out of time
+    explanation: The adjective is anachronous or anachronistic.
+    roots: [chronos, ana-, -ous]
+    examples:
+      - Science fiction is deliberately anachronous.
+    keywords:
+      - [out of time, out of date, outdated, wrong time, wrong era, different era, different time, wrong period, behind the times, old-fashioned, old fashioned, obsolete]
+
+  - word: anachronistic
+    pronunciation: ə-nak'-rə-NIS'-tik
+    partOfSpeech: adjective
+    definition: Out of time
+    explanation: The adjective is anachronous or anachronistic.
+    roots: [chronos, ana-]
+    keywords:
+      - [out of time, out of date, outdated, wrong time, wrong era, different era, different time, wrong period, behind the times, old-fashioned, old fashioned, obsolete]
+
+  - word: incongruous
+    pronunciation: in-KONG'-grōō-əs
+    partOfSpeech: adjective
+    definition: Out of place
+    explanation: >-
+      An anachronism is out of time; something out of place is incongruous, a word
+      combining the negative prefix in-, the prefix con-, with or together, and a Latin
+      verb meaning to agree or correspond.
+    roots: [in-, con-, -ous]
+    examples:
+      - Thus, it is incongruous to wear a sweater and slacks to a formal wedding.
+    keywords:
+      - [out of place, misplaced, inappropriate*, unsuitabl*, unfitting, doesn't fit, does not fit, not fit*, out of keeping, inconsistent, jarring, odd, mismatch*, don't agree, not agree*, not correspond*]
+
+  - word: incongruity
+    pronunciation: in'-kəng-GRŌŌ'-ə-tee
+    partOfSpeech: noun
+    definition: Something, or state of being, out of place
+    explanation: The noun form of incongruous is incongruity.
+    roots: [in-, con-, -ity]
+    keywords:
+      - [out of place, misplaced, inappropriate*, unsuitab*, not fit*, doesn't fit, does not fit, out of keeping, inconsisten*, mismatch*, oddity]
+
+  - word: chronological
+    pronunciation: kron'-ə-LOJ'-ə-kəl
+    partOfSpeech: adjective
+    definition: In order of time; in correct time order
+    explanation: >-
+      Chronological, in correct time order, comes from chronos. To tell a story
+      chronologically is to relate the events in the time order of their occurrence.
+    roots: [chronos, logos]
+    keywords:
+      - [order, sequence*, sequential*, succession, consecutive*, arranged]
+      - [time, date*, occurr*, happened, when]
+
+  - word: chronology
+    pronunciation: krə-NOL'-ə-jee
+    partOfSpeech: noun
+    definition: The science of time order and the accurate dating of events; calendar of events in order of occurrence
+    explanation: >-
+      Chronology is the science of time order and the accurate dating of events (logos,
+      science) — or a list of events in the time order in which they have occurred or will occur.
+    roots: [chronos, logos]
+    keywords:
+      - [order, sequence*, dating, dates, list*, calendar, timeline, time line, record*, arrang*]
+      - [time*, event*, date*, occur*]
+
+  - word: chronologist
+    pronunciation: krə-NOL'-ə-jist
+    partOfSpeech: noun
+    definition: An expert in the science of time order and the accurate dating of events
+    explanation: The expert in this field is a chronologist.
+    roots: [chronos, logos, -ist]
+    keywords:
+      - [expert*, specialist*, scientist*, stud*, scholar*, research*]
+      - [time*, dating, dates, date, event*, order, sequence*, chronolog*]
+
+  - word: chronometer
+    pronunciation: krə-NOM'-ə-tər
+    partOfSpeech: noun
+    definition: Timepiece; device that measures time very accurately
+    explanation: >-
+      A chronometer, combining chronos with metron, measurement, is a highly accurate
+      timepiece, especially one used on ships.
+    roots: [chronos, metron]
+    keywords:
+      - [timepiece*, clock*, watch*, timer*, device, instrument*, measur*]
+      - [time, timepiece*, clock*, watch*, timer*, accura*, precis*]
+
+  - word: chronometry
+    pronunciation: krə-NOM'-ə-tree
+    partOfSpeech: noun
+    definition: Measurement of time
+    explanation: Chronometry is the measurement of time.
+    roots: [chronos, metron, -y]
+    keywords:
+      - [measur*, timing, timekeeping, gaug*, reckon*]
+      - [time, timing, timekeeping]
+
+  - word: chronometric
+    pronunciation: kron'-ə-MET'-rik
+    partOfSpeech: adjective
+    definition: Referring to the measurement of time
+    explanation: The adjective is chronometric.
+    roots: [chronos, metron]
+    keywords:
+      - [measur*, timing, timekeeping, gaug*]
+      - [time, timing, timekeeping]
+
+  - word: synchronize
+    pronunciation: SIN'-krə-nīz'
+    partOfSpeech: verb
+    definition: To occur, or cause to occur, at the same time or rate
+    explanation: >-
+      Add the prefix syn-, together, plus the verb suffix -ize, to chronos, and you have
+      constructed synchronize, etymologically to time together, or to move, happen, or
+      cause to happen, at the same time or rate.
+    roots: [syn-, chronos, -ize]
+    examples:
+      - If you and your friend synchronize your watches, you set them at the same time.
+    keywords:
+      - [same time, same rate, simultaneous*, together, in time, in step, unison, coordinat*, match*, align*, in sync, at once]
+
+  - word: synchronization
+    pronunciation: sin'-krə-nə-ZAY'-shən
+    partOfSpeech: noun
+    definition: Act of occurring, or of causing to occur, at the same time
+    explanation: The noun form of the verb synchronize is synchronization.
+    roots: [syn-, chronos]
+    keywords:
+      - [same time, same rate, simultaneous*, together, in time, in step, unison, coordinat*, match*, align*, in sync]
+
+  - word: synchronous
+    pronunciation: SIN'-krə-nəs
+    partOfSpeech: adjective
+    definition: Happening at the same time or rate
+    explanation: The adjective is synchronous.
+    roots: [syn-, chronos, -ous]
+    keywords:
+      - [same time, same rate, simultaneous*, together, in time, in step, unison, coincid*, concurrent*, in sync, at once]
+
+  # ---- 2. disease, suffering, feeling ----------------------------------------------
+  - word: pathology
+    pronunciation: pə-THOL'-ə-jee
+    partOfSpeech: noun
+    definition: Study of disease; disease
+    explanation: >-
+      Pathology is the science or study of disease — its nature, cause, cure, etc.
+      However, another meaning of the noun ignores logos, and pathology may be any morbid,
+      diseased, or abnormal physical condition or conditions; in short, simply disease.
+    roots: [pathos, logos]
+    examples:
+      - This case involves so many kinds of pathology that several different specialists are working on it.
+    keywords:
+      - [disease*, illness*, sickness*, morbid*, abnormal*, disorder*, ailment*, malad*]
+
+  - word: pathologist
+    pronunciation: pə-THOL'-ə-jist
+    partOfSpeech: noun
+    definition: One who examines tissue to diagnose disease
+    explanation: >-
+      A pathologist is an expert who examines tissue, often by autopsy or biopsy, to
+      diagnose disease and interpret the abnormalities in such tissue that may be caused by
+      specific diseases.
+    roots: [pathos, logos, -ist]
+    keywords:
+      - [disease*, diagnos*, tissue*, autops*, biops*, abnormal*, illness*, sickness*]
+
+  - word: sympathy
+    pronunciation: SIM'-pə-thee
+    partOfSpeech: noun
+    definition: A sharing or understanding of another's feeling
+    explanation: >-
+      If you feel or suffer with someone, you are sympathetic — sym- is a respelling
+      before the letter p of the Greek prefix syn-, with or together. The noun is sympathy,
+      the verb sympathize.
+    roots: [sym-, pathos, -y]
+    keywords:
+      - [shar*, understand*, feel* with, suffer* with, compassion*, pity, commiserat*, condolence*, concern]
+      - [feel*, emotion*, suffer*, sorrow*, pain*, compassion*, pity, commiserat*, condolence*, concern]
+
+  - word: sympathetic
+    pronunciation: sim-pə-THET'-ik
+    partOfSpeech: adjective
+    definition: Feeling or suffering with someone; showing an understanding of another's feelings
+    explanation: >-
+      If you feel or suffer with someone, you are sympathetic. Husbands, for example, so
+      the story goes, may have sympathetic labor pains when their wives are about to deliver.
+    roots: [sym-, pathos]
+    keywords:
+      - [shar*, understand*, feel* with, suffer* with, compassion*, pity*, caring, kind*, concern*]
+
+  - word: sympathize
+    pronunciation: SIM'-pə-thīz
+    partOfSpeech: verb
+    definition: To feel or suffer with someone
+    explanation: The noun is sympathy, the verb sympathize.
+    roots: [sym-, pathos, -ize]
+    keywords:
+      - [shar*, understand*, feel* with, suffer* with, feel for, compassion*, pity, commiserat*, console*, condole*]
+
+  - word: antipathy
+    pronunciation: an-TIP'-ə-thee
+    partOfSpeech: noun
+    definition: Hostility; strong dislike
+    explanation: >-
+      The prefix anti-, you will recall, means against. If you experience antipathy to
+      people or things, you feel against them — you feel strong dislike or hostility.
+    roots: [anti-, pathos, -y]
+    keywords:
+      - [hostil*, dislik*, aversion, hatred, hate, enmity, animosity, against, antagonis*, loathing, repugnance, distaste]
+
+  - word: antipathetic
+    pronunciation: an'-tə-pə-THET'-ik
+    partOfSpeech: adjective
+    definition: Feeling strong dislike or hostility
+    explanation: >-
+      The adjective is antipathetic, as in "an antipathetic reaction to an authority figure."
+    roots: [anti-, pathos]
+    examples:
+      - an antipathetic reaction to an authority figure
+    keywords:
+      - [hostil*, dislik*, aversion, averse, hat*, against, antagonis*, opposed, loath*, distaste*]
+
+  - word: apathy
+    pronunciation: AP'-ə-thee
+    partOfSpeech: noun
+    definition: Lack of feeling; non-responsiveness
+    explanation: >-
+      But you may have no feeling at all — just indifference, lack of any interest,
+      emotion, or response, complete listlessness, especially when some reaction is normal
+      or expected. The noun is apathy, as in voter apathy, student apathy, etc.
+    roots: [a-, pathos, -y]
+    examples:
+      - voter apathy
+    keywords:
+      - [lack*, no, without, absence, indifferen*, listless*, unconcern*, uninterest*, disinterest*, non-respons*, nonrespons*, unrespons*]
+      - [feel*, emotion*, interest*, respons*, react*, concern*, care, caring, indifferen*, listless*, unconcern*, uninterest*, disinterest*, non-respons*, nonrespons*, unrespons*]
+
+  - word: apathetic
+    pronunciation: ap-ə-THET'-ik
+    partOfSpeech: adjective
+    definition: Indifferent; without feeling, interest, emotion, or response
+    explanation: >-
+      Then you are apathetic; a-, as you know, is a negative prefix.
+    roots: [a-, pathos]
+    keywords:
+      - [indifferen*, listless*, unconcern*, uninterest*, disinterest*, unrespons*, non-respons*, unmoved, passive, no feeling, without feeling, not care, don't care, lack* feeling, lack* interest, no interest, no emotion]
+
+  - word: empathy
+    pronunciation: EM'-pə-thee
+    partOfSpeech: noun
+    definition: Identification with the feelings of another
+    explanation: >-
+      You may be so sensitive or perceptive that you not only share the feelings of
+      another, but you also identify with those feelings, in fact experience them yourself
+      as if momentarily you were that other person. What you have, then, is empathy.
+    roots: [em-, pathos, -y]
+    keywords:
+      - [identif*, shar*, experienc*, feel* with, put yourself, in their shoes, in someone's shoes, understand*]
+      - [feel*, emotion*, another, others, someone, other person, shoes]
+
+  - word: empathize
+    pronunciation: EM'-pə-thīz'
+    partOfSpeech: verb
+    definition: Share another's feelings so strongly as to experience those feelings oneself
+    explanation: What you have, then, is empathy; you empathize.
+    roots: [em-, pathos, -ize]
+    keywords:
+      - [identif*, shar*, experienc*, feel* with, put yourself, in their shoes, in someone's shoes, understand*]
+      - [feel*, emotion*, another, others, someone, other person, shoes]
+
+  - word: empathetic
+    pronunciation: em-pə-THET'-ik
+    partOfSpeech: adjective
+    definition: Identifying with the feelings of another
+    explanation: You are empathetic, or, to use an alternate adjective, empathic.
+    roots: [em-, pathos]
+    keywords:
+      - [identif*, shar*, experienc*, feel* with, put yourself, in their shoes, in someone's shoes, understand*]
+      - [feel*, emotion*, another, others, someone, other person, shoes]
+
+  - word: empathic
+    pronunciation: em-PATH'-ik
+    partOfSpeech: adjective
+    definition: Identifying with the feelings of another
+    explanation: >-
+      You are empathetic, or, to use an alternate adjective, empathic. Em- is a respelling
+      before the letter p of the Greek prefix en-, in.
+    roots: [em-, pathos]
+    keywords:
+      - [identif*, shar*, experienc*, feel* with, put yourself, in their shoes, in someone's shoes, understand*]
+      - [feel*, emotion*, another, others, someone, other person, shoes]
+
+  - word: pathetic
+    pronunciation: pə-THET'-ik
+    partOfSpeech: adjective
+    definition: Suffering; arousing sympathy or pity; evoking sorrow or pity
+    explanation: >-
+      Someone is pathetic who is obviously suffering — such a person may arouse sympathy or
+      pity (or perhaps antipathy?) in you. A pathetic story is about suffering and, again,
+      is likely to arouse sadness, sorrow, or pity.
+    roots: [pathos]
+    keywords:
+      - [suffer*, pity, pitiful, pitiable, piteous, sorrow*, sympathy, sad*, miserable, wretched, heartbreak*, moving, touching]
+
+  - word: telepathy
+    pronunciation: tə-LEP'-ə-thee
+    partOfSpeech: noun
+    definition: ESP; communication from a distance; thought transference
+    explanation: >-
+      Telepathy is built by combining pathos, feeling, with the prefix tele-, distance,
+      the same prefix we found in telephone, telegraph, telescope.
+    roots: [tele-, pathos, -y]
+    keywords:
+      - [esp, extrasensory, mind read*, mind-read*, read* mind*, thought transfer*, psychic*, sixth sense, communicat*, distance, without senses, mental]
+
+  - word: telepathic
+    pronunciation: tel'-ə-PATH'-ik
+    partOfSpeech: adjective
+    definition: Relating to extrasensory perception; skillful at thought transference without sensory communication
+    explanation: >-
+      Telepathic communication occurs when people can feel each other's thoughts from a
+      distance, when they have ESP.
+    roots: [tele-, pathos]
+    keywords:
+      - [esp, extrasensory, mind read*, mind-read*, read* mind*, thought transfer*, psychic*, sixth sense, distance, without senses, mental]
+
+roots:
+  # 1. of time and place
+  - value: chronos
+    meaning: time
+    origin: Greek
+    note: The derivation of the word is Greek chronos, time.
+    words: [chronic]
+    distractors: [birth, feeling, measurement]
+  - value: ana-
+    meaning: negative prefix
+    origin: Greek
+    note: The prefix ana- like a-, is negative.
+    distractors: [with, together, against, distance]
+  - value: metron
+    meaning: measurement
+    origin: Greek
+    note: A chronometer combines chronos with metron, measurement.
+    distractors: [time, feeling, distance]
+  - value: syn-
+    meaning: with, together
+    origin: Greek
+    note: Add the prefix syn-, together, plus the verb suffix -ize, to chronos, and you have constructed synchronize.
+    distractors: [against, in, distance]
+  - value: -ize
+    meaning: verb suffix
+    note: Add the prefix syn-, together, plus the verb suffix -ize, to chronos, and you have constructed synchronize.
+    distractors: [noun suffix, adjective suffix, person who]
+  # 2. disease, suffering, feeling
+  - value: pathos
+    meaning: disease, suffering, feeling
+    origin: Greek
+    note: >-
+      Pathological is diseased — this meaning of the word ignores the root logos.
+      Pathos occurs in some English words with the additional meaning of feeling.
+    words: [pathological]
+    distractors: [time, birth, measurement]
+  - value: sym-
+    meaning: with, together
+    origin: Greek
+    note: Sym- is a respelling before the letter p of the Greek prefix syn-, with or together.
+    distractors: [against, in, distance]
+  - value: anti-
+    meaning: against
+    origin: Greek
+    note: The prefix anti-, you will recall, means against.
+    distractors: [with, together, in, distance]
+  - value: a-
+    meaning: negative prefix
+    origin: Greek
+    note: A-, as you know, is a negative prefix.
+    distractors: [with, together, against, distance]
+  - value: en-
+    meaning: in
+    origin: Greek
+    note: Em- is a respelling before the letter p of the Greek prefix en-, in.
+    distractors: [against, with, together, distance]
+  - value: em-
+    meaning: in
+    origin: Greek
+    note: Em- is a respelling before the letter p of the Greek prefix en-, in.
+    distractors: [against, with, together, distance]
+  - value: tele-
+    meaning: distance
+    origin: Greek
+    note: The prefix tele-, distance, is the same prefix we found in telephone, telegraph, telescope.
+    distractors: [against, time, feeling]
+
+flow:
+  - topic: "1. of time and place"
+    roots: [chronos, ana-, metron, syn-, -ize]
+    words: [chronicity, anachronism, anachronous, anachronistic, incongruous, incongruity, chronological, chronology, chronologist, chronometer, chronometry, chronometric, synchronize, synchronization, synchronous]
+  - topic: "2. disease, suffering, feeling"
+    roots: [pathos, sym-, anti-, a-, en-, em-, tele-]
+    words: [pathology, pathologist, sympathy, sympathetic, sympathize, antipathy, antipathetic, apathy, apathetic, empathy, empathize, empathetic, empathic, pathetic, telepathy, telepathic]
+  - exercise: etymology
+  - pronounce: [chronicity, anachronism, anachronous, anachronistic, incongruous, incongruity, chronological, chronology, chronologist, chronometer, chronometry, chronometric, synchronize, synchronization, synchronous]
+    heading: Can you pronounce the words? (I)
+  - pronounce: [pathology, pathologist, sympathy, sympathetic, sympathize, antipathy, antipathetic, apathy, apathetic, empathy, empathize, empathetic, empathic, pathetic, telepathy, telepathic]
+    heading: Can you pronounce the words? (II)
+  - exercise: work-1
+  - exercise: work-2
+  - exercise: understand
+  - exercise: recall
+
+exercises:
+  - id: etymology
+    type: roots
+    title: Review of etymology
+    items:
+      - [chronos, time]
+      - ["ana-, a-", negative prefix]
+      - [con-, "with, together"]
+      - [in-, negative prefix]
+      - [logos, "science, study"]
+      - [metron, measurement]
+      - ["syn-, sym-", "with, together"]
+      - [-ize, verb suffix]
+      - [pathos, "disease, suffering, feeling"]
+      - [anti-, against]
+      - ["en-, em-", in]
+      - [tele-, distance]
+
+  # The printed key's fourth entry is damaged in the scan ("~."); the only remaining
+  # clue, "calendar of events in order of occurrence", fits chronology, so 4-e.
+  - id: work-1
+    type: match
+    title: Can you work with the words? (I)
+    pairs:
+      - [chronicity, condition of continual or repeated recurrence]
+      - [anachronism, "something, or someone, out of time"]
+      - [incongruity, "something, or state of being, out of place"]
+      - [chronology, calendar of events in order of occurrence]
+      - [chronometer, "timepiece; device that measures time very accurately"]
+      - [chronometry, measurement of time]
+      - [synchronization, "act of occurring, or of causing to occur, at the same time"]
+      - [pathology, "disease; study of disease"]
+      - [sympathy, "a sharing or understanding of another's feeling"]
+      - [telepathy, "ESP; communication from a distance"]
+
+  - id: work-2
+    type: match
+    title: Can you work with the words? (II)
+    pairs:
+      - [pathologist, one who examines tissue to diagnose disease]
+      - [antipathy, "hostility; strong dislike"]
+      - [apathy, "lack of feeling; non-responsiveness"]
+      - [empathy, "identification with another's feelings"]
+      - [synchronize, "happen, or cause to happen, at the same time or rate"]
+      - [empathize, "share another's feelings so strongly as to experience those feelings oneself"]
+      - [anachronous, out of time]
+      - [incongruous, out of place]
+      - [synchronous, occurring at the same time or rate]
+      - [pathetic, "suffering; arousing sympathy or pity"]
+      - [telepathic, relating to extrasensory perception]
+
+  - id: understand
+    type: yesno
+    title: Do you understand the words?
+    items:
+      - [chronological, "Are these dates in chronological order? 1492, 1941, 1586", no]
+      - [pathology, Is pathology the study of healthy tissue?, no]
+      - [telepathic, Is telepathic communication carried on by telephone?, no]
+      - [sympathetic, "Does a sympathetic response show an understanding of another's feelings?", yes]
+      - [antipathetic, "Is one antipathetic to things, ideas, or people one finds agreeable?", no]
+      - [apathetic, Do apathetic people react strongly?, no]
+      - [empathic, Does an empathic response show identification with the feelings of another?, yes]
+      - [incongruous, Is a swimsuit incongruous attire at a formal ceremony?, yes]
+      - [anachronistic, Is an anachronistic attitude up to date?, no]
+      - [synchronous, Are synchronous movements out of time with one another?, no]
+
+  # Items 3 and 4 share one clue ("out of time (two forms)"); the key gives
+  # "3, 4-anachronous, anachronistic", so each blank accepts either form.
+  - id: recall
+    type: recall
+    title: Can you recall the words?
+    items:
+      - [chronological, in order of time]
+      - [incongruous, out of place]
+      - [[anachronous, anachronistic], out of time (two forms)]
+      - [[anachronistic, anachronous], out of time (two forms)]
+      - [incongruity, "something, or state of being, out of place"]
+      - [apathy, lack of feeling]
+      - [chronometer, measurer of time]
+      - [pathology, study of disease]
+      - [antipathy, feeling of hostility or dislike]
+      - [synchronize, "to occur, or cause to occur, at the same time or rate"]
+      - [pathetic, evoking sorrow or pity]
+      - [anachronism, something out of time]
+      - [chronicity, state of recurring again and again]
+      - [telepathy, extrasensory perception]
+      - [pathologist, one who examines tissue to diagnose disease]
+      - [empathy, identification with the feelings of another]
+      - [synchronous, happening at the same time or rate (adj.)]
+      - [telepathic, skillful at thought transference without sensory communication]
+      - [chronology, calendar of events in time sequence]
+      - [chronometric, referring to the measurement of time (adj.)]

@@ -197,7 +197,13 @@
       "philanthropic",
       "misanthropist",
       "misanthropy",
-      "misanthropic"
+      "misanthropic",
+      "anthropologist-ch6",
+      "anthropology-ch6",
+      "anthropological-ch6",
+      "philanthropy-ch6",
+      "philanthropist-ch6",
+      "philanthropic-ch6"
     ],
     "distractors": []
   },
@@ -217,7 +223,10 @@
       "polygynous",
       "misogyny",
       "misogynous",
-      "misogynistic"
+      "misogynistic",
+      "gynecologist-ch4",
+      "gynecology-ch4",
+      "gynecological-ch4"
     ],
     "distractors": []
   },
@@ -253,7 +262,8 @@
     "wordIds": [
       "monogamist",
       "monogamy",
-      "monogamous"
+      "monogamous",
+      "monocle"
     ],
     "distractors": []
   },
@@ -266,7 +276,8 @@
     "wordIds": [
       "bigamist",
       "bigamy",
-      "bigamous"
+      "bigamous",
+      "binoculars"
     ],
     "distractors": []
   },
@@ -298,7 +309,9 @@
     "wordIds": [
       "polyandrist",
       "polyandry",
-      "polyandrous"
+      "polyandrous",
+      "philander",
+      "philanderer"
     ],
     "distractors": []
   },
@@ -322,7 +335,22 @@
       "polygamist",
       "polygynist",
       "polyandrist",
-      "misanthropist"
+      "misanthropist",
+      "taxidermist",
+      "oculist",
+      "optometrist",
+      "orthodontist",
+      "psychotherapist",
+      "pedodontist",
+      "periodontist",
+      "endodontist",
+      "exodontist",
+      "chiropodist",
+      "philanthropist-ch6",
+      "geneticist",
+      "genealogist",
+      "chronologist",
+      "pathologist"
     ],
     "distractors": [
       "quality or condition",
@@ -347,7 +375,16 @@
       "polyandry",
       "misanthropy",
       "misogyny",
-      "misogamy"
+      "misogamy",
+      "taxidermy",
+      "optometry",
+      "philanthropy-ch6",
+      "chronometry",
+      "sympathy",
+      "antipathy",
+      "apathy",
+      "empathy",
+      "telepathy"
     ],
     "distractors": [
       "person who",
@@ -370,7 +407,14 @@
       "polygynous",
       "polyandrous",
       "misogynous",
-      "misogamous"
+      "misogamous",
+      "disastrous",
+      "autonomous",
+      "dichotomous",
+      "anachronous",
+      "incongruous",
+      "synchronous",
+      "gregarious"
     ],
     "distractors": [
       "person who",
@@ -386,7 +430,13 @@
     "sessionId": "s03",
     "wordIds": [
       "ambidexterity",
-      "dexterity"
+      "dexterity",
+      "senility",
+      "eccentricity",
+      "incorrigibility",
+      "chronicity",
+      "incongruity",
+      "unconscionability"
     ],
     "distractors": [
       "person who",
@@ -433,5 +483,1963 @@
       "egomaniacal"
     ],
     "distractors": []
+  },
+  {
+    "id": "internus",
+    "value": "internus",
+    "meaning": "inside",
+    "origin": "Latin",
+    "note": "Internist and internal derive from the same Latin root, internus, inside.",
+    "sessionId": "s05",
+    "wordIds": [
+      "internist",
+      "intern"
+    ],
+    "distractors": [
+      "under",
+      "outside",
+      "both"
+    ]
+  },
+  {
+    "id": "logos",
+    "value": "logos",
+    "meaning": "science; study",
+    "origin": "Greek",
+    "note": "The word gynecologist is built on Greek gyne, woman, plus logos, science.",
+    "sessionId": "s05",
+    "wordIds": [
+      "gynecologist-ch4",
+      "ophthalmologist",
+      "gynecology-ch4",
+      "gynecological-ch4",
+      "dermatology",
+      "dermatological",
+      "ophthalmology",
+      "ophthalmological",
+      "cardiologist",
+      "neurologist",
+      "cardiology",
+      "cardiological",
+      "neurology",
+      "neurological",
+      "psychologist",
+      "graphologist",
+      "gerontologist",
+      "anthropology",
+      "gynecology",
+      "psychology",
+      "psychological",
+      "graphology",
+      "graphological",
+      "gerontology",
+      "gerontological",
+      "anthropologist-ch6",
+      "geologist",
+      "biologist",
+      "zoologist",
+      "entomologist",
+      "philologist",
+      "sociologist",
+      "anthropologist",
+      "gynecologist",
+      "anthropology-ch6",
+      "anthropological-ch6",
+      "astrology",
+      "astrological",
+      "geology",
+      "geological",
+      "biology",
+      "biological",
+      "zoology",
+      "zoological",
+      "entomology",
+      "entomological",
+      "sociology",
+      "sociological",
+      "genealogy",
+      "genealogist",
+      "genealogical",
+      "chronological",
+      "chronology",
+      "chronologist",
+      "pathology",
+      "pathologist"
+    ],
+    "distractors": [
+      "star",
+      "earth",
+      "life",
+      "birth",
+      "time",
+      "feeling"
+    ]
+  },
+  {
+    "id": "obstetrix",
+    "value": "obstetrix",
+    "meaning": "midwife",
+    "origin": "Latin",
+    "note": "Obstetrician derives from Latin obstetrix, midwife, which in turn has its source in a Latin verb meaning to stand.",
+    "sessionId": "s05",
+    "wordIds": [
+      "obstetrician",
+      "obstetrics",
+      "obstetric",
+      "obstetrical"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "suffix-ician",
+    "value": "-ician",
+    "meaning": "expert",
+    "note": "The suffix -ician, as in obstetrician, physician, musician, magician, electrician, etc., means expert.",
+    "sessionId": "s05",
+    "wordIds": [
+      "obstetrician",
+      "pediatrician",
+      "optician",
+      "geriatrician"
+    ],
+    "distractors": [
+      "person who",
+      "adjective suffix",
+      "practice, custom, etc."
+    ]
+  },
+  {
+    "id": "paidos",
+    "value": "paidos",
+    "meaning": "child",
+    "origin": "Greek",
+    "note": "Pediatrician is a combination of Greek paidos, child; iatreia, medical healing; and -ician, expert.",
+    "sessionId": "s05",
+    "wordIds": [
+      "pediatrician",
+      "pediatrics",
+      "pediatric",
+      "pedagogy",
+      "pedagogical",
+      "pedagogue",
+      "orthopedist",
+      "orthopedics",
+      "orthopedic",
+      "pedodontist",
+      "pedodontia",
+      "pedodontic"
+    ],
+    "distractors": [
+      "tooth",
+      "foot",
+      "hand"
+    ]
+  },
+  {
+    "id": "iatreia",
+    "value": "iatreia",
+    "meaning": "medical healing",
+    "origin": "Greek",
+    "note": "Pediatrician is a combination of Greek paidos, child; iatreia, medical healing; and -ician, expert.",
+    "sessionId": "s05",
+    "wordIds": [
+      "pediatrician",
+      "pediatrics",
+      "pediatric",
+      "psychiatrist",
+      "psychiatry",
+      "psychiatric",
+      "geriatrics",
+      "geriatrician",
+      "geriatric",
+      "podiatrist",
+      "podiatry",
+      "podiatric"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "pedis",
+    "value": "pedis",
+    "meaning": "foot",
+    "origin": "Latin",
+    "note": "The ped- you see in words like pedestal, pedal, and pedestrian is from the Latin pedis, foot, and despite the identical spelling in English has no relationship to Greek paidos.",
+    "sessionId": "s05",
+    "wordIds": [],
+    "distractors": [
+      "child",
+      "skin",
+      "people"
+    ]
+  },
+  {
+    "id": "agogos",
+    "value": "agogos",
+    "meaning": "leading, leader",
+    "origin": "Greek",
+    "note": "Pedagogy, which combines paidos with agogos, leading, is, etymologically, the leading of children.",
+    "sessionId": "s05",
+    "wordIds": [
+      "pedagogy",
+      "pedagogical",
+      "pedagogue",
+      "demagogue",
+      "demagoguery",
+      "demagogic"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "demos",
+    "value": "demos",
+    "meaning": "people",
+    "origin": "Greek",
+    "note": "By derivation a leader (agogos) of the people (demos).",
+    "sessionId": "s05",
+    "wordIds": [
+      "demagogue",
+      "demagoguery",
+      "demagogic"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "derma",
+    "value": "derma",
+    "meaning": "skin",
+    "origin": "Greek",
+    "note": "See the syllables derma in any English word and you will know there is some reference to skin.",
+    "sessionId": "s05",
+    "wordIds": [
+      "dermatologist",
+      "dermatology",
+      "dermatological",
+      "hypodermic",
+      "epidermis",
+      "taxidermist",
+      "taxidermy",
+      "pachyderm",
+      "dermatitis"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "hypos",
+    "value": "hypos",
+    "meaning": "under",
+    "origin": "Greek",
+    "note": "A hypodermic needle penetrates under (Greek, hypos) the skin.",
+    "sessionId": "s05",
+    "wordIds": [
+      "hypodermic"
+    ],
+    "distractors": [
+      "inside",
+      "outside",
+      "both"
+    ]
+  },
+  {
+    "id": "ophthalmos",
+    "value": "ophthalmos",
+    "meaning": "eye",
+    "origin": "Greek",
+    "note": "Ophthalmologist — note the ph preceding th — is from Greek ophthalmos, eye, plus logos, science or study.",
+    "sessionId": "s05",
+    "wordIds": [
+      "ophthalmologist",
+      "ophthalmology",
+      "ophthalmological"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "oculus",
+    "value": "oculus",
+    "meaning": "eye",
+    "origin": "Latin",
+    "note": "An earlier title for this physician, still occasionally used, is oculist, from Latin oculus, eye.",
+    "sessionId": "s05",
+    "wordIds": [
+      "oculist",
+      "ocular",
+      "monocle",
+      "binoculars",
+      "inoculate"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "opsis-optikos",
+    "value": "opsis, optikos",
+    "meaning": "vision, sight",
+    "origin": "Greek",
+    "note": "Optometrist combines Greek opsis, optikos, sight or vision, with metron, measurement.",
+    "sessionId": "s05",
+    "wordIds": [
+      "optometrist",
+      "optometry",
+      "optometric",
+      "optometrical",
+      "optician",
+      "optics",
+      "optical",
+      "optometrist-ch5",
+      "optician-ch5",
+      "biopsy",
+      "autopsy"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "metron",
+    "value": "metron",
+    "meaning": "measurement",
+    "origin": "Greek",
+    "note": "Optometrist combines Greek opsis, optikos, sight or vision, with metron, measurement.",
+    "sessionId": "s05",
+    "wordIds": [
+      "optometrist",
+      "optometry",
+      "optometric",
+      "optometrical",
+      "optometrist-ch5",
+      "thermometer",
+      "barometer",
+      "barometric",
+      "sphygmomanometer",
+      "metronome",
+      "geometry",
+      "geometrician",
+      "geometric",
+      "chronometer",
+      "chronometry",
+      "chronometric"
+    ],
+    "distractors": [
+      "heat",
+      "weight",
+      "pulse",
+      "time",
+      "feeling",
+      "distance"
+    ]
+  },
+  {
+    "id": "orthos",
+    "value": "orthos",
+    "meaning": "straight, correct",
+    "origin": "Greek",
+    "note": "The orthopedist is so called from the Greek roots orthos, straight or correct, and paidos, child.",
+    "sessionId": "s06",
+    "wordIds": [
+      "orthopedist",
+      "orthopedics",
+      "orthopedic",
+      "orthodontia",
+      "orthodontist",
+      "orthodontic",
+      "orthodontist-ch5"
+    ],
+    "distractors": [
+      "tooth",
+      "heart",
+      "old age"
+    ]
+  },
+  {
+    "id": "odontos",
+    "value": "odontos",
+    "meaning": "tooth",
+    "origin": "Greek",
+    "note": "Orthodontia, the straightening of teeth, is built on orthos plus odontos, tooth.",
+    "sessionId": "s06",
+    "wordIds": [
+      "orthodontia",
+      "orthodontist",
+      "orthodontic",
+      "orthodontist-ch5",
+      "pedodontist",
+      "pedodontia",
+      "pedodontic",
+      "periodontist",
+      "periodontia",
+      "periodontic",
+      "endodontist",
+      "endodontia",
+      "endodontic",
+      "exodontist",
+      "exodontia",
+      "exodontic"
+    ],
+    "distractors": [
+      "child",
+      "foot",
+      "bone"
+    ]
+  },
+  {
+    "id": "kardia",
+    "value": "kardia",
+    "meaning": "heart",
+    "origin": "Greek",
+    "note": "Cardiologist combines Greek kardia, heart, and logos, science.",
+    "sessionId": "s06",
+    "wordIds": [
+      "cardiologist",
+      "cardiology",
+      "cardiological",
+      "cardiac",
+      "cardiogram",
+      "cardiograph"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "neuron",
+    "value": "neuron",
+    "meaning": "nerve",
+    "origin": "Greek",
+    "note": "Neurologist derives from Greek neuron, nerve, plus logos, science.",
+    "sessionId": "s06",
+    "wordIds": [
+      "neurologist",
+      "neurology",
+      "neurological",
+      "neuralgia",
+      "neuritis",
+      "neurosis",
+      "neurotic"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "algos",
+    "value": "algos",
+    "meaning": "pain",
+    "origin": "Greek",
+    "note": "Neuralgia is acute pain along the nerves and their branches; the word comes from neuron plus algos, pain.",
+    "sessionId": "s06",
+    "wordIds": [
+      "neuralgia"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "suffix-osis",
+    "value": "-osis",
+    "meaning": "abnormal or diseased condition",
+    "note": "Neurosis combines neuron with -osis, a suffix meaning abnormal or diseased condition.",
+    "sessionId": "s06",
+    "wordIds": [
+      "neurosis",
+      "neurotic",
+      "psychosis",
+      "psychotic"
+    ],
+    "distractors": [
+      "inflammation",
+      "expert",
+      "person who"
+    ]
+  },
+  {
+    "id": "suffix-itis",
+    "value": "-itis",
+    "meaning": "inflammation",
+    "note": "Neuritis is inflammation of the nerves.",
+    "sessionId": "s06",
+    "wordIds": [
+      "dermatitis",
+      "neuritis"
+    ],
+    "distractors": [
+      "abnormal or diseased condition",
+      "expert",
+      "person who"
+    ]
+  },
+  {
+    "id": "psyche",
+    "value": "psyche",
+    "meaning": "spirit, soul, mind",
+    "origin": "Greek",
+    "note": "A psychosis, a word built on Greek psyche, spirit, soul, or mind, plus -osis.",
+    "sessionId": "s06",
+    "wordIds": [
+      "psychiatrist",
+      "psychosis",
+      "psychotic",
+      "psychiatry",
+      "psychiatric",
+      "psychologist",
+      "psychoanalyst",
+      "psychology",
+      "psychological",
+      "psyche",
+      "psychic",
+      "psychopathic",
+      "psychopathy",
+      "psychopath",
+      "psychosomatic",
+      "psychoanalysis",
+      "psychoanalytic",
+      "psychogenic",
+      "psychotherapy",
+      "psychotherapist",
+      "psychotherapeutic"
+    ],
+    "distractors": [
+      "body",
+      "birth",
+      "suffering"
+    ]
+  },
+  {
+    "id": "geras",
+    "value": "geras",
+    "meaning": "old age",
+    "origin": "Greek",
+    "note": "This word combines iatreia with Greek geras, old age.",
+    "sessionId": "s06",
+    "wordIds": [
+      "geriatrics",
+      "geriatrician",
+      "geriatric"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "pathos",
+    "value": "pathos",
+    "meaning": "suffering, disease",
+    "origin": "Greek",
+    "note": "Psyche combines with the Greek pathos, suffering or disease, to form psychopathic.",
+    "sessionId": "s08",
+    "wordIds": [
+      "osteopath",
+      "psychopathic",
+      "psychopathy",
+      "psychopath",
+      "osteopathy",
+      "osteopathic",
+      "pathological",
+      "pathology",
+      "pathologist",
+      "sympathy",
+      "sympathetic",
+      "sympathize",
+      "antipathy",
+      "antipathetic",
+      "apathy",
+      "apathetic",
+      "empathy",
+      "empathize",
+      "empathetic",
+      "empathic",
+      "pathetic",
+      "telepathy",
+      "telepathic"
+    ],
+    "distractors": [
+      "time",
+      "birth",
+      "measurement"
+    ]
+  },
+  {
+    "id": "soma",
+    "value": "soma",
+    "meaning": "body",
+    "origin": "Greek",
+    "note": "The root psyche combines with Greek soma, body, to form psychosomatic.",
+    "sessionId": "s08",
+    "wordIds": [
+      "psychosomatic"
+    ],
+    "distractors": [
+      "mind",
+      "birth",
+      "sleep"
+    ]
+  },
+  {
+    "id": "genesis",
+    "value": "genesis",
+    "meaning": "birth, origin",
+    "origin": "Greek",
+    "note": "Psychogenic is built on psyche plus Greek genesis, birth or origin.",
+    "sessionId": "s08",
+    "wordIds": [
+      "psychogenic",
+      "congenital",
+      "genetics",
+      "geneticist",
+      "genetic",
+      "gene",
+      "genealogy",
+      "genealogist",
+      "genealogical",
+      "genital",
+      "genesis"
+    ],
+    "distractors": [
+      "old",
+      "known",
+      "highest"
+    ]
+  },
+  {
+    "id": "suffix-ic",
+    "value": "-ic",
+    "meaning": "adjective suffix",
+    "note": "The suffix -ic is listed in the Review of Etymology as an adjective suffix.",
+    "sessionId": "s08",
+    "wordIds": [
+      "egocentric",
+      "philanthropic",
+      "misanthropic",
+      "misogynistic",
+      "psychic",
+      "psychopathic",
+      "psychosomatic",
+      "psychoanalytic",
+      "psychogenic",
+      "psychotherapeutic",
+      "pedodontic",
+      "periodontic",
+      "endodontic",
+      "exodontic",
+      "barometric",
+      "osteopathic",
+      "podiatric",
+      "chirographic",
+      "chiromantic",
+      "calligraphic",
+      "cacographic"
+    ],
+    "distractors": [
+      "person who",
+      "practice, custom, etc.",
+      "body"
+    ]
+  },
+  {
+    "id": "peri-prefix",
+    "value": "peri-",
+    "meaning": "around, surrounding",
+    "origin": "Greek",
+    "note": "The term combines odontos with the prefix peri-, around, surrounding.",
+    "sessionId": "s09",
+    "wordIds": [
+      "periodontist",
+      "periodontia",
+      "periodontic"
+    ],
+    "distractors": [
+      "out",
+      "inner",
+      "three"
+    ]
+  },
+  {
+    "id": "endo-prefix",
+    "value": "endo-",
+    "meaning": "inner, within",
+    "origin": "Greek",
+    "note": "The prefix in this term is endo-, from Greek endon, inner, within.",
+    "sessionId": "s09",
+    "wordIds": [
+      "endodontist",
+      "endodontia",
+      "endodontic"
+    ],
+    "distractors": [
+      "out",
+      "around",
+      "three"
+    ]
+  },
+  {
+    "id": "ex-prefix",
+    "value": "ex-",
+    "meaning": "out",
+    "note": "The prefix ex-, out, combines with odontos to form exodontist.",
+    "sessionId": "s09",
+    "wordIds": [
+      "exodontist",
+      "exodontia",
+      "exodontic"
+    ],
+    "distractors": [
+      "inner",
+      "around",
+      "three"
+    ]
+  },
+  {
+    "id": "therme",
+    "value": "therme",
+    "meaning": "heat",
+    "origin": "Greek",
+    "sessionId": "s09",
+    "wordIds": [
+      "thermometer"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "baros",
+    "value": "baros",
+    "meaning": "weight",
+    "origin": "Greek",
+    "sessionId": "s09",
+    "wordIds": [
+      "barometer",
+      "barometric"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "sphygmos",
+    "value": "sphygmos",
+    "meaning": "pulse",
+    "origin": "Greek",
+    "sessionId": "s09",
+    "wordIds": [
+      "sphygmomanometer"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "osteon",
+    "value": "osteon",
+    "meaning": "bone",
+    "origin": "Greek",
+    "note": "Osteopath combines Greek osteon, bone, with pathos, suffering, disease.",
+    "sessionId": "s09",
+    "wordIds": [
+      "osteopath",
+      "osteopathy",
+      "osteopathic"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "pous-podos",
+    "value": "pous, podos",
+    "meaning": "foot",
+    "origin": "Greek",
+    "note": "The podiatrist (Greek pous, podos, foot, plus iatreia, medical healing) practices podiatry.",
+    "sessionId": "s09",
+    "wordIds": [
+      "podiatrist",
+      "podiatry",
+      "podiatric",
+      "octopus",
+      "platypus",
+      "podium",
+      "tripod",
+      "chiropodist",
+      "chiropody"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "okto",
+    "value": "okto",
+    "meaning": "eight",
+    "origin": "Greek",
+    "sessionId": "s09",
+    "wordIds": [
+      "octopus"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "platys",
+    "value": "platys",
+    "meaning": "broad, flat",
+    "origin": "Greek",
+    "sessionId": "s09",
+    "wordIds": [
+      "platypus"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "suffix-ium",
+    "value": "-ium",
+    "meaning": "place where",
+    "note": "The suffix -ium often signifies \"place where,\" as in gymnasium, stadium, auditorium, etc.",
+    "sessionId": "s09",
+    "wordIds": [
+      "podium"
+    ],
+    "distractors": [
+      "one who",
+      "adjective suffix",
+      "three"
+    ]
+  },
+  {
+    "id": "tri-prefix",
+    "value": "tri-",
+    "meaning": "three",
+    "sessionId": "s09",
+    "wordIds": [
+      "tripod"
+    ],
+    "distractors": [
+      "eight",
+      "two",
+      "many"
+    ]
+  },
+  {
+    "id": "cheir",
+    "value": "cheir",
+    "meaning": "hand",
+    "origin": "Greek",
+    "note": "Chiropody combines podos with Greek cheir, hand, spelled chiro- in English words.",
+    "sessionId": "s09",
+    "wordIds": [
+      "chiropractor",
+      "chiropodist",
+      "chiropody",
+      "chiropractic",
+      "chirography",
+      "chirographer",
+      "chirographic",
+      "chiromancy",
+      "chiromancer",
+      "chiromantic"
+    ],
+    "distractors": [
+      "foot",
+      "tooth",
+      "bone"
+    ]
+  },
+  {
+    "id": "suffix-mancy",
+    "value": "-mancy",
+    "meaning": "prediction",
+    "origin": "Greek",
+    "note": "The suffix -mancy comes from a Greek word meaning foretelling or prediction.",
+    "sessionId": "s09",
+    "wordIds": [
+      "chiromancy",
+      "chiromancer",
+      "chiromantic"
+    ],
+    "distractors": [
+      "place where",
+      "measurement",
+      "hand"
+    ]
+  },
+  {
+    "id": "graphein",
+    "value": "graphein",
+    "meaning": "to write",
+    "origin": "Greek",
+    "note": "The Greek verb graphein, to write, is the source of a great many English words.",
+    "sessionId": "s10",
+    "wordIds": [
+      "graphologist",
+      "chirography",
+      "chirographer",
+      "chirographic",
+      "graphology",
+      "graphological",
+      "calligraphy",
+      "calligrapher",
+      "calligraphic",
+      "cacography",
+      "cacographer",
+      "cacographic",
+      "geography",
+      "geographer",
+      "geographical",
+      "biography",
+      "biographer",
+      "biographical",
+      "autobiography",
+      "autobiographer",
+      "autobiographical"
+    ],
+    "distractors": [
+      "beauty",
+      "hand",
+      "old age"
+    ]
+  },
+  {
+    "id": "kallos",
+    "value": "kallos",
+    "meaning": "beauty",
+    "origin": "Greek",
+    "note": "Calligraphy combines graphein with Greek kallos, beauty, and so, by etymology, means beautiful writing.",
+    "sessionId": "s10",
+    "wordIds": [
+      "calligraphy",
+      "calligrapher",
+      "calligraphic",
+      "callipygian"
+    ],
+    "distractors": [
+      "bad",
+      "harsh",
+      "buttocks",
+      "light"
+    ]
+  },
+  {
+    "id": "suffix-er",
+    "value": "-er",
+    "meaning": "one who",
+    "sessionId": "s10",
+    "wordIds": [
+      "calligrapher",
+      "cacographer"
+    ],
+    "distractors": [
+      "adjective suffix",
+      "place where",
+      "growing",
+      "becoming"
+    ]
+  },
+  {
+    "id": "pyge",
+    "value": "pyge",
+    "meaning": "buttocks",
+    "origin": "Greek",
+    "note": "The combining root is pyge, buttocks.",
+    "sessionId": "s10",
+    "wordIds": [
+      "callipygian"
+    ],
+    "distractors": [
+      "beauty",
+      "hand",
+      "heart"
+    ]
+  },
+  {
+    "id": "kakos",
+    "value": "kakos",
+    "meaning": "bad, harsh",
+    "origin": "Greek",
+    "note": "Cacography, combining graphein with Greek kakos, bad, harsh.",
+    "sessionId": "s10",
+    "wordIds": [
+      "cacography",
+      "cacographer",
+      "cacographic"
+    ],
+    "distractors": [
+      "beauty",
+      "light",
+      "life"
+    ]
+  },
+  {
+    "id": "photos",
+    "value": "photos",
+    "meaning": "light",
+    "origin": "Greek",
+    "note": "Photograph — etymologically, \"written by light\" (Greek photos, light).",
+    "sessionId": "s10",
+    "wordIds": [],
+    "distractors": []
+  },
+  {
+    "id": "tele-prefix",
+    "value": "tele-",
+    "meaning": "distance",
+    "origin": "Greek",
+    "note": "Telegraph — etymologically a \"distance writer\" (Greek tele-, distance).",
+    "sessionId": "s10",
+    "wordIds": [
+      "telepathy",
+      "telepathic"
+    ],
+    "distractors": [
+      "light",
+      "life",
+      "sound",
+      "against",
+      "time",
+      "feeling"
+    ]
+  },
+  {
+    "id": "bios",
+    "value": "bios",
+    "meaning": "life",
+    "origin": "Greek",
+    "note": "Biography — etymologically \"life writing\" (Greek bios, life).",
+    "sessionId": "s10",
+    "wordIds": [
+      "biologist",
+      "biology",
+      "biological",
+      "biography",
+      "biographer",
+      "biographical",
+      "autobiography",
+      "autobiographer",
+      "autobiographical",
+      "biopsy"
+    ],
+    "distractors": [
+      "light",
+      "distance",
+      "heart"
+    ]
+  },
+  {
+    "id": "geron",
+    "value": "geron",
+    "meaning": "old man",
+    "origin": "Greek",
+    "sessionId": "s10",
+    "wordIds": [
+      "gerontologist",
+      "gerontology",
+      "gerontological"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "senex",
+    "value": "senex",
+    "meaning": "old",
+    "origin": "Latin",
+    "note": "The Latin word for old is senex, the base on which senile, senescent, senior, and senate are built.",
+    "sessionId": "s10",
+    "wordIds": [
+      "senile",
+      "senility",
+      "senescent",
+      "senescence"
+    ],
+    "distractors": [
+      "known",
+      "highest",
+      "birth"
+    ]
+  },
+  {
+    "id": "suffix-escent",
+    "value": "-escent",
+    "meaning": "growing, becoming",
+    "note": "Note the same suffix in this word as in adolescent, growing into an adult, convalescent, growing healthy again, and obsolescent, growing or becoming obsolete.",
+    "sessionId": "s10",
+    "wordIds": [
+      "senescent",
+      "senescence"
+    ],
+    "distractors": [
+      "one who",
+      "place where",
+      "old"
+    ]
+  },
+  {
+    "id": "astron",
+    "value": "astron",
+    "meaning": "star",
+    "origin": "Greek",
+    "note": "Astronomer is built on Greek astron, star, and nomos, arrangement, law, or order.",
+    "sessionId": "s12",
+    "wordIds": [
+      "astronomer",
+      "astronomy",
+      "astronomical",
+      "astrology",
+      "astrological",
+      "astronaut",
+      "aster",
+      "asterisk",
+      "disaster",
+      "disastrous"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "nomos",
+    "value": "nomos",
+    "meaning": "arrangement, law, or order",
+    "origin": "Greek",
+    "note": "Astronomer is built on Greek astron, star, and nomos, arrangement, law, or order.",
+    "sessionId": "s12",
+    "wordIds": [
+      "astronomer",
+      "astronomy",
+      "astronomical",
+      "autonomy",
+      "autonomous",
+      "metronome"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "nautes",
+    "value": "nautes",
+    "meaning": "sailor",
+    "origin": "Greek",
+    "note": "By etymology, an astronaut is a sailor among the stars (Greek nautes, sailor).",
+    "sessionId": "s12",
+    "wordIds": [
+      "astronaut",
+      "cosmonaut",
+      "nautical"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "kosmos",
+    "value": "kosmos",
+    "meaning": "universe",
+    "origin": "Greek",
+    "note": "This person is termed with somewhat less exaggeration a cosmonaut by the Russians (Greek kosmos, universe).",
+    "sessionId": "s12",
+    "wordIds": [
+      "cosmonaut"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "naus",
+    "value": "naus",
+    "meaning": "ship",
+    "origin": "Greek",
+    "note": "Nautes in turn is from Greek naus, ship — a root used in nausea (etymologically, ship-sickness or seasickness!).",
+    "sessionId": "s12",
+    "wordIds": [
+      "nautical"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "dis-prefix",
+    "value": "dis-",
+    "meaning": "against",
+    "note": "Dis-, a prefix of many meanings, in this word signifies against.",
+    "sessionId": "s12",
+    "wordIds": [
+      "disaster",
+      "disastrous"
+    ],
+    "distractors": [
+      "self",
+      "star",
+      "two"
+    ]
+  },
+  {
+    "id": "autos",
+    "value": "autos",
+    "meaning": "self",
+    "origin": "Greek",
+    "note": "Autonomy combines nomos, law, with autos, self.",
+    "sessionId": "s12",
+    "wordIds": [
+      "autonomy",
+      "autonomous",
+      "autobiography",
+      "autobiographer",
+      "autobiographical",
+      "autopsy"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "ge-geo",
+    "value": "ge (geo-)",
+    "meaning": "earth",
+    "origin": "Greek",
+    "note": "Geologist derives from Greek ge (geo-), earth.",
+    "sessionId": "s12",
+    "wordIds": [
+      "geologist",
+      "geology",
+      "geological",
+      "geometry",
+      "geometrician",
+      "geometric",
+      "geography",
+      "geographer",
+      "geographical"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "botane",
+    "value": "botane",
+    "meaning": "plant",
+    "origin": "Greek",
+    "note": "Botanist is from Greek botane, plant.",
+    "sessionId": "s12",
+    "wordIds": [
+      "botanist",
+      "botany",
+      "botanical"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "zoion",
+    "value": "zoion",
+    "meaning": "animal",
+    "origin": "Greek",
+    "note": "Zoologist is from Greek zoion, animal.",
+    "sessionId": "s12",
+    "wordIds": [
+      "zoologist",
+      "zoology",
+      "zoological",
+      "zodiac",
+      "zodiacal"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "en-prefix",
+    "value": "en-",
+    "meaning": "in",
+    "origin": "Greek",
+    "note": "Entomology, from Greek en-, in, plus tome, a cutting.",
+    "sessionId": "s13",
+    "wordIds": [
+      "entomology",
+      "entomological"
+    ],
+    "distractors": [
+      "out",
+      "up",
+      "against",
+      "with",
+      "together",
+      "distance"
+    ]
+  },
+  {
+    "id": "tome",
+    "value": "tome",
+    "meaning": "a cutting",
+    "origin": "Greek",
+    "note": "Entomology, from Greek en-, in, plus tome, a cutting.",
+    "sessionId": "s13",
+    "wordIds": [
+      "entomologist",
+      "entomology",
+      "entomological",
+      "atom",
+      "atomic",
+      "anatomy",
+      "anatomical",
+      "tome",
+      "dichotomy",
+      "dichotomize",
+      "dichotomous",
+      "epitome",
+      "epitomize"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "in-prefix",
+    "value": "in-",
+    "meaning": "in",
+    "origin": "Latin",
+    "note": "The word insect makes the same point — it is built on Latin in-, in, plus sectus, a form of the verb meaning to cut.",
+    "sessionId": "s13",
+    "wordIds": [
+      "incorrigible",
+      "incorrigibility",
+      "incongruous",
+      "incongruity"
+    ],
+    "distractors": [
+      "out",
+      "up",
+      "against",
+      "with",
+      "together",
+      "before"
+    ]
+  },
+  {
+    "id": "sectus",
+    "value": "sectus",
+    "meaning": "cut",
+    "origin": "Latin",
+    "note": "The word insect is built on Latin in-, in, plus sectus, a form of the verb meaning to cut.",
+    "sessionId": "s13",
+    "wordIds": [],
+    "distractors": []
+  },
+  {
+    "id": "ec-prefix",
+    "value": "ec-",
+    "meaning": "out",
+    "origin": "Greek",
+    "note": "The prefix ec-, from Greek ek-, means out. (The Latin prefix, you will recall, is ex-.)",
+    "sessionId": "s13",
+    "wordIds": [
+      "eccentric",
+      "eccentricity"
+    ],
+    "distractors": [
+      "in",
+      "up",
+      "against"
+    ]
+  },
+  {
+    "id": "kentron",
+    "value": "kentron",
+    "meaning": "center",
+    "origin": "Greek",
+    "note": "Greek kentron, center (the Latin root, as we have discovered, is centrum).",
+    "sessionId": "s13",
+    "wordIds": [
+      "eccentric",
+      "eccentricity"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "a-prefix",
+    "value": "a-",
+    "meaning": "not, negative",
+    "origin": "Greek",
+    "note": "The Greek prefix a- makes a root negative.",
+    "sessionId": "s13",
+    "wordIds": [
+      "atom",
+      "atomic",
+      "asocial",
+      "apathy",
+      "apathetic"
+    ],
+    "distractors": [
+      "up",
+      "in two",
+      "on",
+      "upon",
+      "with",
+      "together",
+      "against",
+      "distance"
+    ]
+  },
+  {
+    "id": "ana-prefix",
+    "value": "ana-",
+    "meaning": "up",
+    "origin": "Greek",
+    "note": "The Greek prefix ana- has a number of meanings, one of which is up.",
+    "sessionId": "s13",
+    "wordIds": [
+      "anatomy",
+      "anatomical",
+      "anachronism",
+      "anachronous",
+      "anachronistic"
+    ],
+    "distractors": [
+      "in two",
+      "on, upon",
+      "against",
+      "with",
+      "together",
+      "distance"
+    ]
+  },
+  {
+    "id": "dicho-prefix",
+    "value": "dicho-",
+    "meaning": "in two",
+    "origin": "Greek",
+    "note": "The Greek prefix dicho-, in two, combines with tome to construct dichotomy.",
+    "sessionId": "s13",
+    "wordIds": [
+      "dichotomy",
+      "dichotomize",
+      "dichotomous"
+    ],
+    "distractors": [
+      "up",
+      "on, upon",
+      "against"
+    ]
+  },
+  {
+    "id": "epi-prefix",
+    "value": "epi-",
+    "meaning": "on, upon",
+    "origin": "Greek",
+    "note": "Epitome — from epi-, on, upon, plus tome.",
+    "sessionId": "s13",
+    "wordIds": [
+      "epitome",
+      "epitomize"
+    ],
+    "distractors": [
+      "up",
+      "in two",
+      "against"
+    ]
+  },
+  {
+    "id": "logos-word",
+    "value": "logos",
+    "meaning": "word, speech",
+    "origin": "Greek",
+    "note": "Logos, we know, means science or study; it may also mean word or speech, as it does in philology.",
+    "sessionId": "s13",
+    "wordIds": [
+      "philologist",
+      "philology",
+      "philological"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "lingua",
+    "value": "lingua",
+    "meaning": "tongue",
+    "origin": "Latin",
+    "note": "Linguistics, the science of language, a term derived from Latin lingua, tongue.",
+    "sessionId": "s13",
+    "wordIds": [
+      "linguistics"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "philein",
+    "value": "philein",
+    "meaning": "to love",
+    "origin": "Greek",
+    "note": "Philology, etymologically the love of words (from Greek philein, to love, plus logos).",
+    "sessionId": "s13",
+    "wordIds": [
+      "philologist",
+      "philanthropist",
+      "philanthropy",
+      "philanthropic",
+      "philology",
+      "philological",
+      "philanthropy-ch6",
+      "philanthropist-ch6",
+      "philanthropic-ch6",
+      "philander",
+      "philanderer",
+      "philter",
+      "bibliophile",
+      "anglophile"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "sophos",
+    "value": "sophos",
+    "meaning": "wise",
+    "origin": "Greek",
+    "note": "By etymology, philosophy is the love of wisdom (Greek sophos, wise).",
+    "sessionId": "s13",
+    "wordIds": [],
+    "distractors": []
+  },
+  {
+    "id": "adelphos",
+    "value": "adelphos",
+    "meaning": "brother",
+    "origin": "Greek",
+    "note": "Philadelphia is the City of Brotherly Love (Greek adelphos, brother).",
+    "sessionId": "s13",
+    "wordIds": [],
+    "distractors": []
+  },
+  {
+    "id": "biblion",
+    "value": "biblion",
+    "meaning": "book",
+    "origin": "Greek",
+    "note": "The combining root is Greek biblion, book.",
+    "sessionId": "s13",
+    "wordIds": [
+      "bibliophile"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "anglus",
+    "value": "Anglus",
+    "meaning": "English",
+    "origin": "Latin",
+    "note": "The combining root is Latin Anglus, English.",
+    "sessionId": "s13",
+    "wordIds": [
+      "anglophile"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "socius",
+    "value": "socius",
+    "meaning": "companion",
+    "origin": "Latin",
+    "note": "Sociology is built on Latin socius, companion, plus logos, science, study.",
+    "sessionId": "s13",
+    "wordIds": [
+      "sociologist",
+      "sociology",
+      "sociological",
+      "asocial"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "anti-prefix",
+    "value": "anti-",
+    "meaning": "against",
+    "note": "The antisocial person actively dislikes people (anti-, against).",
+    "sessionId": "s13",
+    "wordIds": [
+      "antipathy",
+      "antipathetic"
+    ],
+    "distractors": [
+      "not",
+      "negative",
+      "up",
+      "in two",
+      "with",
+      "together",
+      "in",
+      "distance"
+    ]
+  },
+  {
+    "id": "notus",
+    "value": "notus",
+    "meaning": "known",
+    "origin": "Latin",
+    "note": "The derivation is from Latin notus, known, from which we also get noted.",
+    "sessionId": "s15",
+    "wordIds": [
+      "notorious",
+      "notoriety"
+    ],
+    "distractors": [
+      "highest",
+      "old",
+      "birth"
+    ]
+  },
+  {
+    "id": "summus",
+    "value": "summus",
+    "meaning": "highest",
+    "origin": "Latin",
+    "note": "The top of a mountain is called the summit, a word derived from Latin summus, highest, which also gives us the mathematical term sum.",
+    "sessionId": "s15",
+    "wordIds": [
+      "consummate",
+      "consummate-verb",
+      "consummacy",
+      "consummation"
+    ],
+    "distractors": [
+      "known",
+      "old",
+      "birth"
+    ]
+  },
+  {
+    "id": "corrigo",
+    "value": "corrigo",
+    "meaning": "to correct, set straight",
+    "origin": "Latin",
+    "note": "The word derives from Latin corrigo, to correct or set straight, plus the negative prefix in-.",
+    "sessionId": "s15",
+    "wordIds": [
+      "incorrigible",
+      "incorrigibility"
+    ],
+    "distractors": [
+      "to know",
+      "to turn",
+      "to hate"
+    ]
+  },
+  {
+    "id": "vetus",
+    "value": "vetus",
+    "meaning": "old",
+    "origin": "Latin",
+    "note": "Inveterate, from Latin vetus, old, generally indicates disapproval.",
+    "sessionId": "s15",
+    "wordIds": [
+      "inveterate",
+      "inveteracy",
+      "veteran"
+    ],
+    "distractors": [
+      "known",
+      "highest",
+      "birth"
+    ]
+  },
+  {
+    "id": "con-prefix",
+    "value": "con-",
+    "meaning": "with, together",
+    "origin": "Latin",
+    "note": "Congenital is constructed by combining the prefix con-, with or together, and the root genesis, birth.",
+    "sessionId": "s15",
+    "wordIds": [
+      "congenital",
+      "incongruous",
+      "incongruity",
+      "unconscionable",
+      "unconscionability",
+      "congregate",
+      "congregation"
+    ],
+    "distractors": [
+      "against",
+      "apart",
+      "before"
+    ]
+  },
+  {
+    "id": "chronos",
+    "value": "chronos",
+    "meaning": "time",
+    "origin": "Greek",
+    "note": "The derivation of the word is Greek chronos, time.",
+    "sessionId": "s16",
+    "wordIds": [
+      "chronic",
+      "chronicity",
+      "anachronism",
+      "anachronous",
+      "anachronistic",
+      "chronological",
+      "chronology",
+      "chronologist",
+      "chronometer",
+      "chronometry",
+      "chronometric",
+      "synchronize",
+      "synchronization",
+      "synchronous"
+    ],
+    "distractors": [
+      "birth",
+      "feeling",
+      "measurement"
+    ]
+  },
+  {
+    "id": "syn-prefix",
+    "value": "syn-",
+    "meaning": "with, together",
+    "origin": "Greek",
+    "note": "Add the prefix syn-, together, plus the verb suffix -ize, to chronos, and you have constructed synchronize.",
+    "sessionId": "s16",
+    "wordIds": [
+      "synchronize",
+      "synchronization",
+      "synchronous"
+    ],
+    "distractors": [
+      "against",
+      "in",
+      "distance"
+    ]
+  },
+  {
+    "id": "suffix-ize",
+    "value": "-ize",
+    "meaning": "verb suffix",
+    "note": "Add the prefix syn-, together, plus the verb suffix -ize, to chronos, and you have constructed synchronize.",
+    "sessionId": "s16",
+    "wordIds": [
+      "synchronize",
+      "sympathize",
+      "empathize"
+    ],
+    "distractors": [
+      "noun suffix",
+      "adjective suffix",
+      "person who"
+    ]
+  },
+  {
+    "id": "sym-prefix",
+    "value": "sym-",
+    "meaning": "with, together",
+    "origin": "Greek",
+    "note": "Sym- is a respelling before the letter p of the Greek prefix syn-, with or together.",
+    "sessionId": "s16",
+    "wordIds": [
+      "sympathy",
+      "sympathetic",
+      "sympathize"
+    ],
+    "distractors": [
+      "against",
+      "in",
+      "distance"
+    ]
+  },
+  {
+    "id": "em-prefix",
+    "value": "em-",
+    "meaning": "in",
+    "origin": "Greek",
+    "note": "Em- is a respelling before the letter p of the Greek prefix en-, in.",
+    "sessionId": "s16",
+    "wordIds": [
+      "empathy",
+      "empathize",
+      "empathetic",
+      "empathic"
+    ],
+    "distractors": [
+      "against",
+      "with",
+      "together",
+      "distance"
+    ]
+  },
+  {
+    "id": "scio",
+    "value": "scio",
+    "meaning": "to know",
+    "origin": "Latin",
+    "note": "Unconscionable and conscience are related in derivation — the first word from Latin scio, to know.",
+    "sessionId": "s17",
+    "wordIds": [
+      "unconscionable",
+      "unconscionability"
+    ],
+    "distractors": [
+      "all",
+      "herd",
+      "before"
+    ]
+  },
+  {
+    "id": "sciens",
+    "value": "sciens",
+    "meaning": "knowing",
+    "origin": "Latin",
+    "note": "Conscience comes from Latin sciens, knowing. Science, from sciens, is systematized knowledge.",
+    "sessionId": "s17",
+    "wordIds": [
+      "omniscient",
+      "omniscience",
+      "prescient",
+      "prescience",
+      "nescient",
+      "nescience"
+    ],
+    "distractors": [
+      "all",
+      "herd",
+      "before"
+    ]
+  },
+  {
+    "id": "un-prefix",
+    "value": "un-",
+    "meaning": "negative prefix",
+    "note": "If you are unconscionable, your conscience is not (un-) working, or you have no conscience.",
+    "sessionId": "s17",
+    "wordIds": [
+      "unconscionable",
+      "unconscionability"
+    ],
+    "distractors": [
+      "with",
+      "together",
+      "before",
+      "apart"
+    ]
+  },
+  {
+    "id": "omnis",
+    "value": "omnis",
+    "meaning": "all",
+    "origin": "Latin",
+    "note": "Add Latin omnis, all, to sciens, to construct omniscient.",
+    "sessionId": "s17",
+    "wordIds": [
+      "omniscient",
+      "omniscience"
+    ],
+    "distractors": [
+      "knowing",
+      "herd",
+      "apart"
+    ]
+  },
+  {
+    "id": "pre-prefix",
+    "value": "pre-",
+    "meaning": "before",
+    "origin": "Latin",
+    "note": "Add the prefix pre-, before, to sciens, to construct prescient.",
+    "sessionId": "s17",
+    "wordIds": [
+      "prescient",
+      "prescience"
+    ],
+    "distractors": [
+      "apart",
+      "all",
+      "against"
+    ]
+  },
+  {
+    "id": "ne-prefix",
+    "value": "ne-",
+    "meaning": "negative prefix",
+    "origin": "Latin",
+    "note": "Add the negative prefix ne- to sciens to produce nescient, not knowing, or ignorant.",
+    "sessionId": "s17",
+    "wordIds": [
+      "nescient",
+      "nescience"
+    ],
+    "distractors": [
+      "before",
+      "apart",
+      "all"
+    ]
+  },
+  {
+    "id": "grex-gregis",
+    "value": "grex, gregis",
+    "meaning": "herd, flock",
+    "origin": "Latin",
+    "note": "Egregious is from Latin grex, gregis, herd or flock.",
+    "sessionId": "s17",
+    "wordIds": [
+      "egregious",
+      "egregiousness",
+      "gregarious",
+      "gregariousness",
+      "congregate",
+      "congregation",
+      "segregate",
+      "segregation",
+      "aggregate-verb",
+      "aggregate-noun",
+      "aggregation"
+    ],
+    "distractors": [
+      "to know",
+      "all",
+      "time"
+    ]
+  },
+  {
+    "id": "e-prefix",
+    "value": "e-",
+    "meaning": "out",
+    "origin": "Latin",
+    "note": "e-, a shortened form of the prefix ex-, out",
+    "sessionId": "s17",
+    "wordIds": [
+      "egregious",
+      "egregiousness"
+    ],
+    "distractors": [
+      "in",
+      "apart",
+      "before"
+    ]
+  },
+  {
+    "id": "suffix-ness",
+    "value": "-ness",
+    "meaning": "noun suffix",
+    "note": "The suffix -ness, as you know, can be added to an adjective to construct a noun form.",
+    "sessionId": "s17",
+    "wordIds": [
+      "glibness",
+      "egregiousness",
+      "gregariousness"
+    ],
+    "distractors": [
+      "verb suffix",
+      "adjective suffix",
+      "person who"
+    ]
+  },
+  {
+    "id": "se-prefix",
+    "value": "se-",
+    "meaning": "apart",
+    "origin": "Latin",
+    "note": "Add the prefix se-, apart, to build the verb segregate.",
+    "sessionId": "s17",
+    "wordIds": [
+      "segregate",
+      "segregation"
+    ],
+    "distractors": [
+      "to",
+      "toward",
+      "before",
+      "out"
+    ]
+  },
+  {
+    "id": "ad-prefix",
+    "value": "ad-",
+    "meaning": "to, toward",
+    "origin": "Latin",
+    "note": "The prefix ad-, to, toward (ad- changes to ag- before a root starting with g-).",
+    "sessionId": "s17",
+    "wordIds": [
+      "aggregate-verb",
+      "aggregate-noun",
+      "aggregation"
+    ],
+    "distractors": [
+      "apart",
+      "out",
+      "before"
+    ]
+  },
+  {
+    "id": "suffix-ion",
+    "value": "-ion",
+    "meaning": "noun suffix added to verbs",
+    "note": "Verbs ending in -ate invariably tack on the noun suffix -ion to form nouns: create — creation; evaluate — evaluation.",
+    "sessionId": "s17",
+    "wordIds": [
+      "consummation",
+      "congregation",
+      "segregation",
+      "aggregation"
+    ],
+    "distractors": [
+      "verb suffix",
+      "adjective suffix",
+      "person who"
+    ]
   }
 ]

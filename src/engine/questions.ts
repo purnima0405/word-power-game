@@ -25,6 +25,8 @@ export type Question =
       focus?: string;
       options: Option[];
       answerId: string;
+      /** Other options that also count as correct (the book's key sometimes accepts two). */
+      alsoCorrectIds?: string[];
       reveal: { title: string; body: string };
       rootId?: string;
       /** Extra context shown above the options, e.g. the rest of a word family. */
@@ -280,7 +282,8 @@ export function exerciseQuestions(ex: Exercise, rng: Rng, c: Content = content, 
           focus: it.question,
           options: it.options.map((o) => ({ id: o, label: o })),
           answerId: it.answer,
-          reveal: { title: it.answer, body: word?.definition ?? '' },
+          alsoCorrectIds: it.alsoCorrect,
+          reveal: { title: [it.answer, ...(it.alsoCorrect ?? [])].join(' or '), body: word?.definition ?? '' },
         } satisfies Question;
       });
     case 'roots': {

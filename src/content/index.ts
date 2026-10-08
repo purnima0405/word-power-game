@@ -89,5 +89,9 @@ export const content = new Content({
   exercises: exercisesJson as Exercise[],
 });
 
+/** Distinct vocabulary: a word the book re-lists later counts once. */
+export const distinctWordCount = (ids: string[], c: Content = content) =>
+  new Set(ids.map((id) => c.word(id).revisitOf ?? id)).size;
+
 /** "to alter" → "alter"; used wherever we compare typed words. */
 export const headword = (w: Word) => w.word.replace(/^to\s+/i, '');

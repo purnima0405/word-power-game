@@ -1111,5 +1111,6175 @@
         "answer": "A misandrist, combining misein, to hate, with andros, man (male), hates men. Noun: misandry. Adjective: misandrous."
       }
     ]
+  },
+  {
+    "id": "s04-work",
+    "sessionId": "s04",
+    "title": "Can you work with the words?",
+    "instructions": "Match each doctor to the field.",
+    "type": "match",
+    "pairs": [
+      {
+        "wordId": "psychiatrist",
+        "word": "psychiatrist",
+        "clue": "mental or emotional disturbances"
+      },
+      {
+        "wordId": "neurologist",
+        "word": "neurologist",
+        "clue": "nervous system"
+      },
+      {
+        "wordId": "dermatologist",
+        "word": "dermatologist",
+        "clue": "skin"
+      },
+      {
+        "wordId": "internist",
+        "word": "internist",
+        "clue": "diagnosis; internal organs"
+      },
+      {
+        "wordId": "pediatrician",
+        "word": "pediatrician",
+        "clue": "infants"
+      },
+      {
+        "wordId": "gynecologist-ch4",
+        "word": "gynecologist",
+        "clue": "female reproductive organs"
+      },
+      {
+        "wordId": "ophthalmologist",
+        "word": "ophthalmologist",
+        "clue": "eyes"
+      },
+      {
+        "wordId": "cardiologist",
+        "word": "cardiologist",
+        "clue": "heart"
+      },
+      {
+        "wordId": "obstetrician",
+        "word": "obstetrician",
+        "clue": "pregnancy, childbirth"
+      },
+      {
+        "wordId": "orthopedist",
+        "word": "orthopedist",
+        "clue": "skeletal system"
+      }
+    ]
+  },
+  {
+    "id": "s04-understand",
+    "sessionId": "s04",
+    "title": "Do you understand the words?",
+    "type": "yesno",
+    "items": [
+      {
+        "wordId": "internist",
+        "question": "Is an internist an expert in diagnosis?",
+        "answer": true
+      },
+      {
+        "wordId": "gynecologist-ch4",
+        "question": "Is a gynecologist familiar with the female reproductive organs?",
+        "answer": true
+      },
+      {
+        "wordId": "obstetrician",
+        "question": "Does an obstetrician specialize in diseases of childhood?",
+        "answer": false
+      },
+      {
+        "wordId": "pediatrician",
+        "question": "Does a pediatrician deliver babies?",
+        "answer": false
+      },
+      {
+        "wordId": "dermatologist",
+        "question": "If you had a skin disease, would you visit a dermatologist?",
+        "answer": true
+      },
+      {
+        "wordId": "orthopedist",
+        "question": "If you had trouble with your vision would you visit an orthopedist?",
+        "answer": false
+      },
+      {
+        "wordId": "ophthalmologist",
+        "question": "Is an ophthalmologist an eye specialist?",
+        "answer": true
+      },
+      {
+        "wordId": "cardiologist",
+        "question": "Does a cardiologist treat bone fractures?",
+        "answer": false
+      },
+      {
+        "wordId": "neurologist",
+        "question": "Is a neurologist a nerve specialist?",
+        "answer": true
+      },
+      {
+        "wordId": "psychiatrist",
+        "question": "If you were nervous, tense, overly anxious, constantly fearful for no apparent reasons, would a psychiatrist be the specialist to see?",
+        "answer": true
+      }
+    ]
+  },
+  {
+    "id": "s04-recall",
+    "sessionId": "s04",
+    "title": "Can you recall the words?",
+    "instructions": "Write the name of the specialist you might visit or be referred to.",
+    "type": "recall",
+    "items": [
+      {
+        "clue": "for a suspected brain disorder",
+        "answers": [
+          "neurologist"
+        ],
+        "wordId": "neurologist"
+      },
+      {
+        "clue": "for a thorough internal checkup",
+        "answers": [
+          "internist"
+        ],
+        "wordId": "internist"
+      },
+      {
+        "clue": "if you have a skin disease",
+        "answers": [
+          "dermatologist"
+        ],
+        "wordId": "dermatologist"
+      },
+      {
+        "clue": "if you have a heart problem",
+        "answers": [
+          "cardiologist"
+        ],
+        "wordId": "cardiologist"
+      },
+      {
+        "clue": "if you are tense, fearful, insecure",
+        "answers": [
+          "psychiatrist"
+        ],
+        "wordId": "psychiatrist"
+      },
+      {
+        "clue": "if you are pregnant",
+        "answers": [
+          "obstetrician"
+        ],
+        "wordId": "obstetrician"
+      },
+      {
+        "clue": "for some disorder of the female reproductive organs",
+        "answers": [
+          "gynecologist"
+        ],
+        "wordId": "gynecologist-ch4"
+      },
+      {
+        "clue": "for a checkup for your two-month-old child",
+        "answers": [
+          "pediatrician"
+        ],
+        "wordId": "pediatrician"
+      },
+      {
+        "clue": "for faulty vision",
+        "answers": [
+          "ophthalmologist"
+        ],
+        "wordId": "ophthalmologist"
+      },
+      {
+        "clue": "for curvature of the spine",
+        "answers": [
+          "orthopedist"
+        ],
+        "wordId": "orthopedist"
+      }
+    ]
+  },
+  {
+    "id": "s05-etymology",
+    "sessionId": "s05",
+    "title": "Review of etymology",
+    "type": "roots",
+    "items": [
+      {
+        "root": "internus",
+        "meaning": "inside",
+        "rootId": "internus"
+      },
+      {
+        "root": "gyne",
+        "meaning": "woman",
+        "rootId": "gyne"
+      },
+      {
+        "root": "obstetrix",
+        "meaning": "midwife",
+        "rootId": "obstetrix"
+      },
+      {
+        "root": "paidos",
+        "meaning": "child",
+        "rootId": "paidos"
+      },
+      {
+        "root": "pedis",
+        "meaning": "foot",
+        "rootId": "pedis"
+      },
+      {
+        "root": "agogos",
+        "meaning": "leading, leader",
+        "rootId": "agogos"
+      },
+      {
+        "root": "demos",
+        "meaning": "people",
+        "rootId": "demos"
+      },
+      {
+        "root": "derma",
+        "meaning": "skin",
+        "rootId": "derma"
+      },
+      {
+        "root": "hypos",
+        "meaning": "under",
+        "rootId": "hypos"
+      },
+      {
+        "root": "ophthalmos",
+        "meaning": "eye",
+        "rootId": "ophthalmos"
+      },
+      {
+        "root": "oculus",
+        "meaning": "eye",
+        "rootId": "oculus"
+      },
+      {
+        "root": "monos",
+        "meaning": "one",
+        "rootId": "monos"
+      },
+      {
+        "root": "bi-",
+        "meaning": "two",
+        "rootId": "bi-prefix"
+      },
+      {
+        "root": "-ician",
+        "meaning": "expert",
+        "rootId": "suffix-ician"
+      },
+      {
+        "root": "opsis, optikos",
+        "meaning": "vision, sight",
+        "rootId": "opsis-optikos"
+      },
+      {
+        "root": "metron",
+        "meaning": "measurement",
+        "rootId": "metron"
+      }
+    ]
+  },
+  {
+    "id": "s05-work-1",
+    "sessionId": "s05",
+    "title": "Can you work with the words? (I)",
+    "type": "match",
+    "pairs": [
+      {
+        "wordId": "gynecology-ch4",
+        "word": "gynecology",
+        "clue": "specialty dealing with women's diseases"
+      },
+      {
+        "wordId": "obstetrics",
+        "word": "obstetrics",
+        "clue": "specialty dealing with the delivery of newborn infants"
+      },
+      {
+        "wordId": "pediatrics",
+        "word": "pediatrics",
+        "clue": "specialty dealing with the treatment of children"
+      },
+      {
+        "wordId": "pedagogy",
+        "word": "pedagogy",
+        "clue": "principles of teaching"
+      },
+      {
+        "wordId": "demagoguery",
+        "word": "demagoguery",
+        "clue": "stirring up discontent among the masses"
+      },
+      {
+        "wordId": "dermatology",
+        "word": "dermatology",
+        "clue": "treatment of skin diseases"
+      },
+      {
+        "wordId": "taxidermy",
+        "word": "taxidermy",
+        "clue": "stuffing of skins of animals"
+      }
+    ]
+  },
+  {
+    "id": "s05-work-2",
+    "sessionId": "s05",
+    "title": "Can you work with the words? (II)",
+    "type": "match",
+    "pairs": [
+      {
+        "wordId": "hypodermic",
+        "word": "hypodermic",
+        "clue": "under the skin"
+      },
+      {
+        "wordId": "epidermis",
+        "word": "epidermis",
+        "clue": "outer layer of skin"
+      },
+      {
+        "wordId": "pachyderm",
+        "word": "pachyderm",
+        "clue": "elephant"
+      },
+      {
+        "wordId": "dermatitis",
+        "word": "dermatitis",
+        "clue": "inflammation of the skin"
+      },
+      {
+        "wordId": "ophthalmologist",
+        "word": "ophthalmologist",
+        "clue": "eye doctor"
+      },
+      {
+        "wordId": "optometrist",
+        "word": "optometrist",
+        "clue": "one who measures vision"
+      },
+      {
+        "wordId": "optician",
+        "word": "optician",
+        "clue": "lens grinder"
+      }
+    ]
+  },
+  {
+    "id": "s05-understand",
+    "sessionId": "s05",
+    "title": "Do you understand the words?",
+    "type": "yesno",
+    "items": [
+      {
+        "wordId": "obstetrics",
+        "question": "Does a treatise on obstetrics deal with childbirth?",
+        "answer": true
+      },
+      {
+        "wordId": "gynecology-ch4",
+        "question": "Does gynecology deal with the female reproductive organs?",
+        "answer": true
+      },
+      {
+        "wordId": "pediatrics",
+        "question": "Is pediatrics concerned with the diseases of old age?",
+        "answer": false
+      },
+      {
+        "wordId": "pedagogy",
+        "question": "Does pedagogy refer to teaching?",
+        "answer": true
+      },
+      {
+        "wordId": "pedagogue",
+        "question": "Is a pedagogue an expert teacher?",
+        "answer": false
+      },
+      {
+        "wordId": "demagogue",
+        "question": "Is a demagogue interested in the welfare of the people?",
+        "answer": false
+      },
+      {
+        "wordId": "pachyderm",
+        "question": "Is a lion a pachyderm?",
+        "answer": false
+      },
+      {
+        "wordId": "epidermis",
+        "question": "Is the epidermis one of the layers of the skin?",
+        "answer": true
+      },
+      {
+        "wordId": "dermatitis",
+        "question": "Is dermatitis an inflammation of one of the limbs?",
+        "answer": false
+      },
+      {
+        "wordId": "taxidermist",
+        "question": "Is a taxidermist a medical practitioner?",
+        "answer": false
+      },
+      {
+        "wordId": "ophthalmologist",
+        "question": "Is an ophthalmologist a medical doctor?",
+        "answer": true
+      },
+      {
+        "wordId": "optometrist",
+        "question": "Is an optometrist a medical doctor?",
+        "answer": false
+      },
+      {
+        "wordId": "optician",
+        "question": "Does an optician prescribe glasses?",
+        "answer": false
+      }
+    ]
+  },
+  {
+    "id": "s05-recall",
+    "sessionId": "s05",
+    "title": "Can you recall the words?",
+    "type": "recall",
+    "items": [
+      {
+        "clue": "specialty of child delivery",
+        "answers": [
+          "obstetrics"
+        ],
+        "wordId": "obstetrics"
+      },
+      {
+        "clue": "outer layer of skin",
+        "answers": [
+          "epidermis"
+        ],
+        "wordId": "epidermis"
+      },
+      {
+        "clue": "principles of teaching",
+        "answers": [
+          "pedagogy"
+        ],
+        "wordId": "pedagogy"
+      },
+      {
+        "clue": "thick-skinned animal",
+        "answers": [
+          "pachyderm"
+        ],
+        "wordId": "pachyderm"
+      },
+      {
+        "clue": "skin inflammation",
+        "answers": [
+          "dermatitis"
+        ],
+        "wordId": "dermatitis"
+      },
+      {
+        "clue": "one who foments political discontent",
+        "answers": [
+          "demagogue"
+        ],
+        "wordId": "demagogue"
+      },
+      {
+        "clue": "one who sells optical equipment",
+        "answers": [
+          "optician"
+        ],
+        "wordId": "optician"
+      },
+      {
+        "clue": "medical graduate serving his apprenticeship",
+        "answers": [
+          "intern",
+          "interne"
+        ],
+        "wordId": "intern"
+      },
+      {
+        "clue": "treatment of childhood diseases",
+        "answers": [
+          "pediatrics"
+        ],
+        "wordId": "pediatrics"
+      },
+      {
+        "clue": "practice of stirring up political dissatisfaction for purely personal gain",
+        "answers": [
+          "demagoguery"
+        ],
+        "wordId": "demagoguery"
+      },
+      {
+        "clue": "one who stuffs the skins of animals",
+        "answers": [
+          "taxidermist"
+        ],
+        "wordId": "taxidermist"
+      },
+      {
+        "clue": "another title for ophthalmologist",
+        "answers": [
+          "oculist"
+        ],
+        "wordId": "oculist"
+      },
+      {
+        "clue": "treatment of female ailments",
+        "answers": [
+          "gynecology"
+        ],
+        "wordId": "gynecology-ch4"
+      },
+      {
+        "clue": "medical specialty relating to diseases of the eye",
+        "answers": [
+          "ophthalmology"
+        ],
+        "wordId": "ophthalmology"
+      },
+      {
+        "clue": "one-lens eyeglass",
+        "answers": [
+          "monocle"
+        ],
+        "wordId": "monocle"
+      },
+      {
+        "clue": "pertaining to the eye",
+        "answers": [
+          "ocular"
+        ],
+        "wordId": "ocular"
+      },
+      {
+        "clue": "one who measures vision",
+        "answers": [
+          "optometrist"
+        ],
+        "wordId": "optometrist"
+      }
+    ]
+  },
+  {
+    "id": "s06-etymology",
+    "sessionId": "s06",
+    "title": "Review of etymology",
+    "type": "roots",
+    "items": [
+      {
+        "root": "orthos",
+        "meaning": "straight, correct",
+        "rootId": "orthos"
+      },
+      {
+        "root": "paidos",
+        "meaning": "child",
+        "rootId": "paidos"
+      },
+      {
+        "root": "odontos",
+        "meaning": "tooth",
+        "rootId": "odontos"
+      },
+      {
+        "root": "kardia",
+        "meaning": "heart",
+        "rootId": "kardia"
+      },
+      {
+        "root": "logos",
+        "meaning": "science; study",
+        "rootId": "logos"
+      },
+      {
+        "root": "neuron",
+        "meaning": "nerve",
+        "rootId": "neuron"
+      },
+      {
+        "root": "algos",
+        "meaning": "pain",
+        "rootId": "algos"
+      },
+      {
+        "root": "-osis",
+        "meaning": "abnormal or diseased condition",
+        "rootId": "suffix-osis"
+      },
+      {
+        "root": "-itis",
+        "meaning": "inflammation",
+        "rootId": "suffix-itis"
+      },
+      {
+        "root": "psyche",
+        "meaning": "spirit, soul, mind",
+        "rootId": "psyche"
+      },
+      {
+        "root": "iatreia",
+        "meaning": "medical healing",
+        "rootId": "iatreia"
+      },
+      {
+        "root": "geras",
+        "meaning": "old age",
+        "rootId": "geras"
+      }
+    ]
+  },
+  {
+    "id": "s06-work-1",
+    "sessionId": "s06",
+    "title": "Can you work with the words? (I)",
+    "type": "match",
+    "pairs": [
+      {
+        "wordId": "orthopedics",
+        "word": "orthopedics",
+        "clue": "treatment of skeletal deformities"
+      },
+      {
+        "wordId": "orthodontia",
+        "word": "orthodontia",
+        "clue": "straightening of teeth"
+      },
+      {
+        "wordId": "neuralgia",
+        "word": "neuralgia",
+        "clue": "nerve pain"
+      },
+      {
+        "wordId": "neuritis",
+        "word": "neuritis",
+        "clue": "inflammation of the nerves"
+      },
+      {
+        "wordId": "geriatrics",
+        "word": "geriatrics",
+        "clue": "specialty dealing with medical problems of the elderly"
+      }
+    ]
+  },
+  {
+    "id": "s06-work-2",
+    "sessionId": "s06",
+    "title": "Can you work with the words? (II)",
+    "type": "match",
+    "pairs": [
+      {
+        "wordId": "cardiogram",
+        "word": "cardiogram",
+        "clue": "record of heart beats"
+      },
+      {
+        "wordId": "cardiograph",
+        "word": "cardiograph",
+        "clue": "instrument for recording heartbeats"
+      },
+      {
+        "wordId": "neurosis",
+        "word": "neurosis",
+        "clue": "emotional disturbance"
+      },
+      {
+        "wordId": "psychosis",
+        "word": "psychosis",
+        "clue": "mental unbalance"
+      },
+      {
+        "wordId": "psychiatry",
+        "word": "psychiatry",
+        "clue": "treatment of personality disorders"
+      }
+    ]
+  },
+  {
+    "id": "s06-understand",
+    "sessionId": "s06",
+    "title": "Do you understand the words?",
+    "type": "yesno",
+    "labels": [
+      true,
+      false
+    ],
+    "items": [
+      {
+        "wordId": "gynecologist-ch4",
+        "question": "A gynecologist's patients are mostly men.",
+        "answer": false
+      },
+      {
+        "wordId": "ophthalmology",
+        "question": "Ophthalmology is the study of eye diseases.",
+        "answer": true
+      },
+      {
+        "wordId": "orthopedics",
+        "question": "Orthopedics is the specialty dealing with the bones and joints.",
+        "answer": true
+      },
+      {
+        "wordId": "cardiac",
+        "question": "A cardiac patient has a heart ailment.",
+        "answer": true
+      },
+      {
+        "wordId": "orthodontia",
+        "question": "A person with a bad \"bite\" may profit from orthodontia.",
+        "answer": true
+      },
+      {
+        "wordId": "neuralgia",
+        "question": "Neuralgia is a disease of the bones.",
+        "answer": false
+      },
+      {
+        "wordId": "neurosis",
+        "question": "A neurosis is the same as a psychosis.",
+        "answer": false
+      },
+      {
+        "wordId": "neuritis",
+        "question": "Neuritis is inflammation of the nerves.",
+        "answer": true
+      },
+      {
+        "wordId": "psychiatry",
+        "question": "Psychiatry is a medical specialty that deals with mental, emotional, and personality disturbances.",
+        "answer": true
+      },
+      {
+        "wordId": "cardiograph",
+        "question": "A cardiograph is a device for recording heartbeats.",
+        "answer": true
+      },
+      {
+        "wordId": "psychiatric",
+        "question": "Psychiatric treatment is designed to relieve tensions, fears, and insecurities.",
+        "answer": true
+      },
+      {
+        "wordId": "pediatrics",
+        "question": "A doctor who specializes in pediatrics has very old patients.",
+        "answer": false
+      },
+      {
+        "wordId": "geriatrician",
+        "question": "A geriatrician has very young patients.",
+        "answer": false
+      }
+    ]
+  },
+  {
+    "id": "s06-recall",
+    "sessionId": "s06",
+    "title": "Can you recall the words?",
+    "type": "recall",
+    "items": [
+      {
+        "clue": "specialist who straightens teeth",
+        "answers": [
+          "orthodontist"
+        ],
+        "wordId": "orthodontist"
+      },
+      {
+        "clue": "nerve pain",
+        "answers": [
+          "neuralgia"
+        ],
+        "wordId": "neuralgia"
+      },
+      {
+        "clue": "medical specialty dealing with bones and joints",
+        "answers": [
+          "orthopedics"
+        ],
+        "wordId": "orthopedics"
+      },
+      {
+        "clue": "medical specialty dealing with emotional disturbances and mental illness",
+        "answers": [
+          "psychiatry"
+        ],
+        "wordId": "psychiatry"
+      },
+      {
+        "clue": "inflammation of the nerves",
+        "answers": [
+          "neuritis"
+        ],
+        "wordId": "neuritis"
+      },
+      {
+        "clue": "emotional or personality disorder",
+        "answers": [
+          "neurosis"
+        ],
+        "wordId": "neurosis"
+      },
+      {
+        "clue": "mentally unbalanced",
+        "answers": [
+          "psychotic"
+        ],
+        "wordId": "psychotic"
+      },
+      {
+        "clue": "pertaining to the heart",
+        "answers": [
+          "cardiac"
+        ],
+        "wordId": "cardiac"
+      },
+      {
+        "clue": "specialty dealing with medical problems of the elderly",
+        "answers": [
+          "geriatrics"
+        ],
+        "wordId": "geriatrics"
+      },
+      {
+        "clue": "instrument that records heart action",
+        "answers": [
+          "cardiograph"
+        ],
+        "wordId": "cardiograph"
+      },
+      {
+        "clue": "record produced by such an instrument",
+        "answers": [
+          "cardiogram"
+        ],
+        "wordId": "cardiogram"
+      }
+    ]
+  },
+  {
+    "id": "s06-review-words",
+    "sessionId": "s06",
+    "title": "Chapter review · A. Do you recognize the words?",
+    "type": "choice",
+    "items": [
+      {
+        "question": "Specialist in female ailments",
+        "options": [
+          "obstetrician",
+          "gynecologist",
+          "dermatologist"
+        ],
+        "answer": "gynecologist",
+        "wordId": "gynecologist-ch4"
+      },
+      {
+        "question": "Specialist in children's diseases",
+        "options": [
+          "orthopedist",
+          "pediatrician",
+          "internist"
+        ],
+        "answer": "pediatrician",
+        "wordId": "pediatrician"
+      },
+      {
+        "question": "Specialist in eye diseases",
+        "options": [
+          "cardiologist",
+          "ophthalmologist",
+          "optician"
+        ],
+        "answer": "ophthalmologist",
+        "wordId": "ophthalmologist"
+      },
+      {
+        "question": "Specialist in emotional disorders",
+        "options": [
+          "neurologist",
+          "demagogue",
+          "psychiatrist"
+        ],
+        "answer": "psychiatrist",
+        "wordId": "psychiatrist"
+      },
+      {
+        "question": "Pertaining to medical treatment of the elderly",
+        "options": [
+          "neurological",
+          "obstetric",
+          "geriatric"
+        ],
+        "answer": "geriatric",
+        "wordId": "geriatric"
+      },
+      {
+        "question": "Straightening of teeth",
+        "options": [
+          "orthodontia",
+          "orthopedic",
+          "optometry"
+        ],
+        "answer": "orthodontia",
+        "wordId": "orthodontia"
+      },
+      {
+        "question": "Personality disorder",
+        "options": [
+          "neuritis",
+          "neuralgia",
+          "neurosis"
+        ],
+        "answer": "neurosis",
+        "wordId": "neurosis"
+      },
+      {
+        "question": "Mentally unbalanced",
+        "options": [
+          "neurotic",
+          "psychotic",
+          "cardiac"
+        ],
+        "answer": "psychotic",
+        "wordId": "psychotic"
+      },
+      {
+        "question": "Principles of teaching",
+        "options": [
+          "demagoguery",
+          "pedagogy",
+          "psychosis"
+        ],
+        "answer": "pedagogy",
+        "wordId": "pedagogy"
+      }
+    ]
+  },
+  {
+    "id": "s06-review-roots",
+    "sessionId": "s06",
+    "title": "Chapter review · B. Can you recognize roots?",
+    "type": "roots",
+    "items": [
+      {
+        "root": "internus",
+        "meaning": "inside",
+        "example": "internist",
+        "rootId": "internus"
+      },
+      {
+        "root": "paidos",
+        "meaning": "child",
+        "example": "pediatrician",
+        "rootId": "paidos"
+      },
+      {
+        "root": "pedis",
+        "meaning": "foot",
+        "example": "pedestrian",
+        "rootId": "pedis"
+      },
+      {
+        "root": "agogos",
+        "meaning": "leading",
+        "example": "pedagogue",
+        "rootId": "agogos"
+      },
+      {
+        "root": "demos",
+        "meaning": "people",
+        "example": "demagogue",
+        "rootId": "demos"
+      },
+      {
+        "root": "derma",
+        "meaning": "skin",
+        "example": "dermatologist",
+        "rootId": "derma"
+      },
+      {
+        "root": "hypos",
+        "meaning": "under",
+        "example": "hypodermic",
+        "rootId": "hypos"
+      },
+      {
+        "root": "ophthalmos",
+        "meaning": "eye",
+        "example": "ophthalmologist",
+        "rootId": "ophthalmos"
+      },
+      {
+        "root": "oculus",
+        "meaning": "eye",
+        "example": "monocle",
+        "rootId": "oculus"
+      },
+      {
+        "root": "opsis, optikos",
+        "meaning": "view, vision, sight",
+        "example": "optician",
+        "rootId": "opsis-optikos"
+      },
+      {
+        "root": "metron",
+        "meaning": "measurement",
+        "example": "optometrist",
+        "rootId": "metron"
+      },
+      {
+        "root": "orthos",
+        "meaning": "straight, correct",
+        "example": "orthopedist",
+        "rootId": "orthos"
+      },
+      {
+        "root": "odontos",
+        "meaning": "tooth",
+        "example": "orthodontist",
+        "rootId": "odontos"
+      },
+      {
+        "root": "kardia",
+        "meaning": "heart",
+        "example": "cardiologist",
+        "rootId": "kardia"
+      },
+      {
+        "root": "logos",
+        "meaning": "science, study",
+        "example": "anthropologist",
+        "rootId": "logos"
+      },
+      {
+        "root": "neuron",
+        "meaning": "nerve",
+        "example": "neurologist",
+        "rootId": "neuron"
+      },
+      {
+        "root": "algos",
+        "meaning": "pain",
+        "example": "neuralgia",
+        "rootId": "algos"
+      },
+      {
+        "root": "psyche",
+        "meaning": "mind",
+        "example": "psychiatrist",
+        "rootId": "psyche"
+      },
+      {
+        "root": "iatreia",
+        "meaning": "medical healing",
+        "example": "psychiatry",
+        "rootId": "iatreia"
+      },
+      {
+        "root": "geras",
+        "meaning": "old age",
+        "example": "geriatrics",
+        "rootId": "geras"
+      }
+    ]
+  },
+  {
+    "id": "s06-teasers",
+    "sessionId": "s06",
+    "title": "Teaser questions for the amateur etymologist",
+    "type": "teaser",
+    "items": [
+      {
+        "term": "pedodontia",
+        "answer": "Pedodontia is the specialty of child dentistry — paidos, child, plus odontos, tooth. Specialist: pedodontist. Adjective: pedodontic."
+      },
+      {
+        "term": "cardialgia",
+        "answer": "Cardialgia, heart pain — kardia, heart, plus algos, pain."
+      },
+      {
+        "term": "odontalgia",
+        "answer": "Odontalgia, toothache."
+      },
+      {
+        "term": "nostos + algos → homesickness",
+        "answer": "Nostalgia. Adjective: nostalgic."
+      }
+    ]
+  },
+  {
+    "id": "s07-work",
+    "sessionId": "s07",
+    "title": "Can you work with the words?",
+    "instructions": "Match each practitioner with his or her interest.",
+    "type": "match",
+    "pairs": [
+      {
+        "wordId": "psychologist",
+        "word": "psychologist",
+        "clue": "behavior"
+      },
+      {
+        "wordId": "psychoanalyst",
+        "word": "psychoanalyst",
+        "clue": "\"the unconscious\""
+      },
+      {
+        "wordId": "orthodontist-ch5",
+        "word": "orthodontist",
+        "clue": "teeth"
+      },
+      {
+        "wordId": "optometrist-ch5",
+        "word": "optometrist",
+        "clue": "vision"
+      },
+      {
+        "wordId": "optician-ch5",
+        "word": "optician",
+        "clue": "lenses and optical instruments"
+      },
+      {
+        "wordId": "osteopath",
+        "word": "osteopath",
+        "clue": "bones and blood vessels"
+      },
+      {
+        "wordId": "chiropractor",
+        "word": "chiropractor",
+        "clue": "joints of the spine"
+      },
+      {
+        "wordId": "podiatrist",
+        "word": "podiatrist",
+        "clue": "feet"
+      },
+      {
+        "wordId": "graphologist",
+        "word": "graphologist",
+        "clue": "handwriting"
+      },
+      {
+        "wordId": "gerontologist",
+        "word": "gerontologist",
+        "clue": "problems of aging"
+      }
+    ]
+  },
+  {
+    "id": "s07-understand",
+    "sessionId": "s07",
+    "title": "Do you understand the words?",
+    "type": "yesno",
+    "labels": [
+      true,
+      false
+    ],
+    "items": [
+      {
+        "wordId": "psychologist",
+        "question": "A psychologist must also be a physician.",
+        "answer": false
+      },
+      {
+        "wordId": "psychoanalyst",
+        "question": "A psychoanalyst follows Freudian techniques.",
+        "answer": true
+      },
+      {
+        "wordId": "orthodontist-ch5",
+        "question": "An orthodontist specializes in straightening teeth.",
+        "answer": true
+      },
+      {
+        "wordId": "optometrist-ch5",
+        "question": "An optometrist prescribes and fits glasses.",
+        "answer": true
+      },
+      {
+        "wordId": "optician-ch5",
+        "question": "An optician may prescribe glasses.",
+        "answer": false
+      },
+      {
+        "wordId": "osteopath",
+        "question": "An osteopath may use massage and other manipulative techniques.",
+        "answer": true
+      },
+      {
+        "wordId": "chiropractor",
+        "question": "A chiropractor has a medical degree.",
+        "answer": false
+      },
+      {
+        "wordId": "podiatrist",
+        "question": "A podiatrist may perform major surgery.",
+        "answer": false
+      },
+      {
+        "wordId": "graphologist",
+        "question": "A graphologist analyzes character from handwriting.",
+        "answer": true
+      },
+      {
+        "wordId": "gerontologist",
+        "question": "A gerontologist is interested in the non-medical problems of adolescence.",
+        "answer": false
+      }
+    ]
+  },
+  {
+    "id": "s07-recall",
+    "sessionId": "s07",
+    "title": "Can you recall the words?",
+    "type": "recall",
+    "items": [
+      {
+        "clue": "delves into the unconscious",
+        "answers": [
+          "psychoanalyst"
+        ],
+        "wordId": "psychoanalyst"
+      },
+      {
+        "clue": "uses either massage and manipulation or other standard medical procedures to treat illness",
+        "answers": [
+          "osteopath"
+        ],
+        "wordId": "osteopath"
+      },
+      {
+        "clue": "takes care of minor ailments of the feet",
+        "answers": [
+          "podiatrist"
+        ],
+        "wordId": "podiatrist"
+      },
+      {
+        "clue": "straightens teeth",
+        "answers": [
+          "orthodontist"
+        ],
+        "wordId": "orthodontist-ch5"
+      },
+      {
+        "clue": "analyzes handwriting",
+        "answers": [
+          "graphologist"
+        ],
+        "wordId": "graphologist"
+      },
+      {
+        "clue": "grinds lenses and sells optical goods",
+        "answers": [
+          "optician"
+        ],
+        "wordId": "optician-ch5"
+      },
+      {
+        "clue": "deals with the non-medical problems of aging",
+        "answers": [
+          "gerontologist"
+        ],
+        "wordId": "gerontologist"
+      },
+      {
+        "clue": "manipulates articulations connected to the spinal column",
+        "answers": [
+          "chiropractor"
+        ],
+        "wordId": "chiropractor"
+      },
+      {
+        "clue": "studies and explains human behavior",
+        "answers": [
+          "psychologist"
+        ],
+        "wordId": "psychologist"
+      },
+      {
+        "clue": "measures vision and prescribes glasses",
+        "answers": [
+          "optometrist"
+        ],
+        "wordId": "optometrist-ch5"
+      }
+    ]
+  },
+  {
+    "id": "s08-etymology",
+    "sessionId": "s08",
+    "title": "Review of etymology",
+    "type": "roots",
+    "items": [
+      {
+        "root": "psyche",
+        "meaning": "spirit, soul, mind",
+        "rootId": "psyche"
+      },
+      {
+        "root": "iatreia",
+        "meaning": "medical healing",
+        "rootId": "iatreia"
+      },
+      {
+        "root": "-ic",
+        "meaning": "adjective suffix",
+        "rootId": "suffix-ic"
+      },
+      {
+        "root": "soma",
+        "meaning": "body",
+        "rootId": "soma"
+      },
+      {
+        "root": "genesis",
+        "meaning": "birth, origin",
+        "rootId": "genesis"
+      },
+      {
+        "root": "pathos",
+        "meaning": "suffering, disease",
+        "rootId": "pathos"
+      }
+    ]
+  },
+  {
+    "id": "s08-work",
+    "sessionId": "s08",
+    "title": "Can you work with the words?",
+    "type": "match",
+    "pairs": [
+      {
+        "wordId": "psychology",
+        "word": "psychology",
+        "clue": "study of the human mind and behavior"
+      },
+      {
+        "wordId": "psyche",
+        "word": "psyche",
+        "clue": "one's inner or mental life, or self-image"
+      },
+      {
+        "wordId": "psychic",
+        "word": "psychic",
+        "clue": "pertaining to the mind; extrasensory"
+      },
+      {
+        "wordId": "psychopathy",
+        "word": "psychopathy",
+        "clue": "mental or emotional disturbance"
+      },
+      {
+        "wordId": "psychosomatic",
+        "word": "psychosomatic",
+        "clue": "describing the interaction of mind and body"
+      },
+      {
+        "wordId": "psychoanalysis",
+        "word": "psychoanalysis",
+        "clue": "psychological treatment based on Freudian techniques"
+      },
+      {
+        "wordId": "psychogenic",
+        "word": "psychogenic",
+        "clue": "originating in the mind or emotions"
+      },
+      {
+        "wordId": "psychotherapy",
+        "word": "psychotherapy",
+        "clue": "general term for psychological treatment"
+      },
+      {
+        "wordId": "psychopath",
+        "word": "psychopath",
+        "clue": "person lacking in social conscience or inner censor"
+      }
+    ]
+  },
+  {
+    "id": "s08-understand",
+    "sessionId": "s08",
+    "title": "Do you understand the words?",
+    "type": "yesno",
+    "labels": [
+      true,
+      false
+    ],
+    "items": [
+      {
+        "wordId": "psychological",
+        "question": "Psychological treatment aims at sharpening the intellect.",
+        "answer": false
+      },
+      {
+        "wordId": "psychic",
+        "question": "Psychic phenomena can be explained on rational or physical grounds.",
+        "answer": false
+      },
+      {
+        "wordId": "psychopathic",
+        "question": "Psychopathic personalities are normal and healthy.",
+        "answer": false
+      },
+      {
+        "wordId": "psychosomatic",
+        "question": "A psychosomatic symptom is caused by organic disease.",
+        "answer": false
+      },
+      {
+        "wordId": "psychoanalysis",
+        "question": "Every therapist uses psychoanalysis.",
+        "answer": false
+      },
+      {
+        "wordId": "psychogenic",
+        "question": "A psychogenic illness originates in the mind or emotions.",
+        "answer": true
+      },
+      {
+        "wordId": "psychotherapist",
+        "question": "A psychotherapist must have a medical degree.",
+        "answer": false
+      },
+      {
+        "wordId": "psychoanalytic",
+        "question": "Psychoanalytically oriented therapy uses Freudian techniques.",
+        "answer": true
+      },
+      {
+        "wordId": "psychopath",
+        "question": "A psychopath is often a criminal.",
+        "answer": true
+      }
+    ]
+  },
+  {
+    "id": "s08-recall",
+    "sessionId": "s08",
+    "title": "Can you recall the words?",
+    "type": "recall",
+    "items": [
+      {
+        "clue": "one's inner or mental life, or self-image",
+        "answers": [
+          "psyche"
+        ],
+        "wordId": "psyche"
+      },
+      {
+        "clue": "the adjective that denotes the interactions, especially in illness, between mind and body",
+        "answers": [
+          "psychosomatic"
+        ],
+        "wordId": "psychosomatic"
+      },
+      {
+        "clue": "mentally or emotionally disturbed",
+        "answers": [
+          "psychopathic"
+        ],
+        "wordId": "psychopathic"
+      },
+      {
+        "clue": "study of behavior",
+        "answers": [
+          "psychology"
+        ],
+        "wordId": "psychology"
+      },
+      {
+        "clue": "extrasensory",
+        "answers": [
+          "psychic"
+        ],
+        "wordId": "psychic"
+      },
+      {
+        "clue": "treatment by Freudian techniques",
+        "answers": [
+          "psychoanalysis"
+        ],
+        "wordId": "psychoanalysis"
+      },
+      {
+        "clue": "pertaining to the study of behavior (adj.)",
+        "answers": [
+          "psychological"
+        ],
+        "wordId": "psychological"
+      },
+      {
+        "clue": "of mental or emotional origin",
+        "answers": [
+          "psychogenic"
+        ],
+        "wordId": "psychogenic"
+      },
+      {
+        "clue": "general term for treatment of emotional disorders",
+        "answers": [
+          "psychotherapy"
+        ],
+        "wordId": "psychotherapy"
+      },
+      {
+        "clue": "antisocial person",
+        "answers": [
+          "psychopath"
+        ],
+        "wordId": "psychopath"
+      }
+    ]
+  },
+  {
+    "id": "s09-etymology",
+    "sessionId": "s09",
+    "title": "Review of etymology",
+    "type": "roots",
+    "items": [
+      {
+        "root": "orthos",
+        "meaning": "straight, correct",
+        "rootId": "orthos"
+      },
+      {
+        "root": "odontos",
+        "meaning": "tooth",
+        "rootId": "odontos"
+      },
+      {
+        "root": "paidos",
+        "meaning": "child",
+        "rootId": "paidos"
+      },
+      {
+        "root": "-ic",
+        "meaning": "adjective suffix",
+        "rootId": "suffix-ic"
+      },
+      {
+        "root": "peri-",
+        "meaning": "around, surrounding",
+        "rootId": "peri-prefix"
+      },
+      {
+        "root": "endo-",
+        "meaning": "inner, within",
+        "rootId": "endo-prefix"
+      },
+      {
+        "root": "ex-",
+        "meaning": "out",
+        "rootId": "ex-prefix"
+      },
+      {
+        "root": "opsis, optikos",
+        "meaning": "vision",
+        "rootId": "opsis-optikos"
+      },
+      {
+        "root": "metron",
+        "meaning": "measurement",
+        "rootId": "metron"
+      },
+      {
+        "root": "therme",
+        "meaning": "heat",
+        "rootId": "therme"
+      },
+      {
+        "root": "baros",
+        "meaning": "weight",
+        "rootId": "baros"
+      },
+      {
+        "root": "sphygmos",
+        "meaning": "pulse",
+        "rootId": "sphygmos"
+      },
+      {
+        "root": "osteon",
+        "meaning": "bone",
+        "rootId": "osteon"
+      },
+      {
+        "root": "pathos",
+        "meaning": "suffering, disease",
+        "rootId": "pathos"
+      },
+      {
+        "root": "pous, podos",
+        "meaning": "foot",
+        "rootId": "pous-podos"
+      },
+      {
+        "root": "okto",
+        "meaning": "eight",
+        "rootId": "okto"
+      },
+      {
+        "root": "platys",
+        "meaning": "broad, flat",
+        "rootId": "platys"
+      },
+      {
+        "root": "-ium",
+        "meaning": "place where",
+        "rootId": "suffix-ium"
+      },
+      {
+        "root": "tri-",
+        "meaning": "three",
+        "rootId": "tri-prefix"
+      },
+      {
+        "root": "cheir",
+        "meaning": "hand",
+        "rootId": "cheir"
+      },
+      {
+        "root": "-mancy",
+        "meaning": "prediction",
+        "rootId": "suffix-mancy"
+      },
+      {
+        "root": "iatreia",
+        "meaning": "medical healing",
+        "rootId": "iatreia"
+      }
+    ]
+  },
+  {
+    "id": "s09-work-1",
+    "sessionId": "s09",
+    "title": "Can you work with the words? (I)",
+    "type": "match",
+    "pairs": [
+      {
+        "wordId": "orthodontia",
+        "word": "orthodontia",
+        "clue": "specialty of tooth straightening"
+      },
+      {
+        "wordId": "pedodontia",
+        "word": "pedodontia",
+        "clue": "specialty of child dentistry"
+      },
+      {
+        "wordId": "periodontia",
+        "word": "periodontia",
+        "clue": "specialty of the gums"
+      },
+      {
+        "wordId": "endodontia",
+        "word": "endodontia",
+        "clue": "dental specialty involving the pulp and root canal"
+      },
+      {
+        "wordId": "exodontia",
+        "word": "exodontia",
+        "clue": "specialty of tooth extraction"
+      },
+      {
+        "wordId": "barometer",
+        "word": "barometer",
+        "clue": "instrument that measures atmospheric pressure"
+      },
+      {
+        "wordId": "sphygmomanometer",
+        "word": "sphygmomanometer",
+        "clue": "blood-pressure apparatus"
+      },
+      {
+        "wordId": "osteopathy",
+        "word": "osteopathy",
+        "clue": "specialty arising from the theory that pressure of the bones on nerves and blood vessels may cause disease"
+      },
+      {
+        "wordId": "podiatry",
+        "word": "podiatry",
+        "clue": "treatment of minor ailments of the foot"
+      },
+      {
+        "wordId": "thermometer",
+        "word": "thermometer",
+        "clue": "instrument to measure heat"
+      }
+    ]
+  },
+  {
+    "id": "s09-work-2",
+    "sessionId": "s09",
+    "title": "Can you work with the words? (II)",
+    "type": "match",
+    "pairs": [
+      {
+        "wordId": "octopus",
+        "word": "octopus",
+        "clue": "eight-armed sea creature"
+      },
+      {
+        "wordId": "platypus",
+        "word": "platypus",
+        "clue": "egg-laying mammal with webbed feet"
+      },
+      {
+        "wordId": "podium",
+        "word": "podium",
+        "clue": "speaker's platform"
+      },
+      {
+        "wordId": "chiropody",
+        "word": "chiropody",
+        "clue": "treatment of minor ailments of the foot"
+      },
+      {
+        "wordId": "chiropractic",
+        "word": "chiropractic",
+        "clue": "maintenance of integrity of the nervous system by manipulation and massage"
+      },
+      {
+        "wordId": "chirography",
+        "word": "chirography",
+        "clue": "handwriting"
+      },
+      {
+        "wordId": "chiromancy",
+        "word": "chiromancy",
+        "clue": "palm reading"
+      }
+    ]
+  },
+  {
+    "id": "s09-understand",
+    "sessionId": "s09",
+    "title": "Do you understand the words?",
+    "type": "yesno",
+    "labels": [
+      true,
+      false
+    ],
+    "items": [
+      {
+        "wordId": "orthodontia",
+        "question": "Orthodontia is a branch of dentistry.",
+        "answer": true
+      },
+      {
+        "wordId": "sphygmomanometer",
+        "question": "Doctors use sphygmomanometers to check blood pressure.",
+        "answer": true
+      },
+      {
+        "wordId": "osteopathic",
+        "question": "Osteopathic physicians may use standard medical procedures.",
+        "answer": true
+      },
+      {
+        "wordId": "chiropractic",
+        "question": "Chiropractic deals with handwriting.",
+        "answer": false
+      },
+      {
+        "wordId": "chiropody",
+        "question": "Chiropody and podiatry are synonymous terms.",
+        "answer": true
+      },
+      {
+        "wordId": "podium",
+        "question": "A podium is a place from which a lecture might be delivered.",
+        "answer": true
+      },
+      {
+        "wordId": "pedodontist",
+        "question": "A pedodontist is a foot doctor.",
+        "answer": false
+      },
+      {
+        "wordId": "periodontist",
+        "question": "A periodontist is a gum specialist.",
+        "answer": true
+      },
+      {
+        "wordId": "endodontist",
+        "question": "An endodontist does root-canal therapy.",
+        "answer": true
+      },
+      {
+        "wordId": "exodontist",
+        "question": "An exodontist extracts teeth.",
+        "answer": true
+      },
+      {
+        "wordId": "barometer",
+        "question": "A barometer measures heat.",
+        "answer": false
+      },
+      {
+        "wordId": "octopus",
+        "question": "An octopus has eight arms.",
+        "answer": true
+      },
+      {
+        "wordId": "platypus",
+        "question": "A platypus is a land mammal.",
+        "answer": false
+      },
+      {
+        "wordId": "tripod",
+        "question": "A tripod has four legs.",
+        "answer": false
+      },
+      {
+        "wordId": "chirographer",
+        "question": "A chirographer is an expert at penmanship.",
+        "answer": true
+      },
+      {
+        "wordId": "chiromancer",
+        "question": "A chiromancer reads palms.",
+        "answer": true
+      }
+    ]
+  },
+  {
+    "id": "s09-recall-1",
+    "sessionId": "s09",
+    "title": "Do you recall the words? (I)",
+    "type": "recall",
+    "items": [
+      {
+        "clue": "pertaining to child dentistry (adj.)",
+        "answers": [
+          "pedodontic"
+        ],
+        "wordId": "pedodontic"
+      },
+      {
+        "clue": "pertaining to treatment of the foot (adj.)",
+        "answers": [
+          "podiatric"
+        ],
+        "wordId": "podiatric"
+      },
+      {
+        "clue": "blood-pressure apparatus",
+        "answers": [
+          "sphygmomanometer"
+        ],
+        "wordId": "sphygmomanometer"
+      },
+      {
+        "clue": "three-legged stand",
+        "answers": [
+          "tripod"
+        ],
+        "wordId": "tripod"
+      },
+      {
+        "clue": "pertaining to the treatment of diseases by manipulation to relieve pressure of the bones on nerves and blood vessels (adj.)",
+        "answers": [
+          "osteopathic"
+        ],
+        "wordId": "osteopathic"
+      },
+      {
+        "clue": "pertaining to handwriting (adj.)",
+        "answers": [
+          "chirographic"
+        ],
+        "wordId": "chirographic"
+      },
+      {
+        "clue": "gum specialist",
+        "answers": [
+          "periodontist"
+        ],
+        "wordId": "periodontist"
+      },
+      {
+        "clue": "treatment of ailments of the foot",
+        "answers": [
+          "podiatry",
+          "chiropody"
+        ],
+        "wordId": "podiatry"
+      },
+      {
+        "clue": "stand for a speaker",
+        "answers": [
+          "podium"
+        ],
+        "wordId": "podium"
+      },
+      {
+        "clue": "dentist specializing in treating the pulp of the tooth or in doing root-canal therapy",
+        "answers": [
+          "endodontist"
+        ],
+        "wordId": "endodontist"
+      }
+    ]
+  },
+  {
+    "id": "s09-recall-2",
+    "sessionId": "s09",
+    "title": "Can you recall the words? (II)",
+    "type": "recall",
+    "items": [
+      {
+        "clue": "pertaining to the specialty of tooth extraction (adj.)",
+        "answers": [
+          "exodontic"
+        ],
+        "wordId": "exodontic"
+      },
+      {
+        "clue": "pertaining to the measurement of atmospheric pressure (adj.)",
+        "answers": [
+          "barometric"
+        ],
+        "wordId": "barometric"
+      },
+      {
+        "clue": "palm reading (noun)",
+        "answers": [
+          "chiromancy"
+        ],
+        "wordId": "chiromancy"
+      },
+      {
+        "clue": "handwriting",
+        "answers": [
+          "chirography"
+        ],
+        "wordId": "chirography"
+      },
+      {
+        "clue": "the practice of manipulating bodily articulations to relieve ailments",
+        "answers": [
+          "chiropractic"
+        ],
+        "wordId": "chiropractic"
+      },
+      {
+        "clue": "egg-laying mammal",
+        "answers": [
+          "platypus"
+        ],
+        "wordId": "platypus"
+      },
+      {
+        "clue": "eight-armed sea creature",
+        "answers": [
+          "octopus"
+        ],
+        "wordId": "octopus"
+      },
+      {
+        "clue": "instrument to measure heat",
+        "answers": [
+          "thermometer"
+        ],
+        "wordId": "thermometer"
+      }
+    ]
+  },
+  {
+    "id": "s10-etymology",
+    "sessionId": "s10",
+    "title": "Review of etymology",
+    "type": "roots",
+    "items": [
+      {
+        "root": "graphein",
+        "meaning": "to write",
+        "rootId": "graphein"
+      },
+      {
+        "root": "cheir",
+        "meaning": "hand",
+        "rootId": "cheir"
+      },
+      {
+        "root": "kallos",
+        "meaning": "beauty",
+        "rootId": "kallos"
+      },
+      {
+        "root": "-er",
+        "meaning": "one who",
+        "rootId": "suffix-er"
+      },
+      {
+        "root": "-ic",
+        "meaning": "adjective suffix",
+        "rootId": "suffix-ic"
+      },
+      {
+        "root": "pyge",
+        "meaning": "buttocks",
+        "rootId": "pyge"
+      },
+      {
+        "root": "kakos",
+        "meaning": "bad, harsh",
+        "rootId": "kakos"
+      },
+      {
+        "root": "kardia",
+        "meaning": "heart",
+        "rootId": "kardia"
+      },
+      {
+        "root": "photos",
+        "meaning": "light",
+        "rootId": "photos"
+      },
+      {
+        "root": "tele-",
+        "meaning": "distance",
+        "rootId": "tele-prefix"
+      },
+      {
+        "root": "bios",
+        "meaning": "life",
+        "rootId": "bios"
+      },
+      {
+        "root": "geras",
+        "meaning": "old age",
+        "rootId": "geras"
+      },
+      {
+        "root": "geron",
+        "meaning": "old man",
+        "rootId": "geron"
+      },
+      {
+        "root": "senex",
+        "meaning": "old",
+        "rootId": "senex"
+      },
+      {
+        "root": "-escent",
+        "meaning": "growing, becoming",
+        "rootId": "suffix-escent"
+      }
+    ]
+  },
+  {
+    "id": "s10-work",
+    "sessionId": "s10",
+    "title": "Can you work with the words?",
+    "type": "match",
+    "pairs": [
+      {
+        "wordId": "graphology",
+        "word": "graphology",
+        "clue": "analysis of handwriting"
+      },
+      {
+        "wordId": "calligraphy",
+        "word": "calligraphy",
+        "clue": "beautiful handwriting; handwriting as an artistic expression"
+      },
+      {
+        "wordId": "callipygian",
+        "word": "callipygian",
+        "clue": "possessed of beautiful buttocks"
+      },
+      {
+        "wordId": "cacography",
+        "word": "cacography",
+        "clue": "ugly, bad, illegible handwriting"
+      },
+      {
+        "wordId": "gerontology",
+        "word": "gerontology",
+        "clue": "science of the social, economic, etc. problems of the aged"
+      },
+      {
+        "wordId": "senility",
+        "word": "senility",
+        "clue": "deteriorated old age"
+      },
+      {
+        "wordId": "senescence",
+        "word": "senescence",
+        "clue": "condition of aging or growing old"
+      }
+    ]
+  },
+  {
+    "id": "s10-understand",
+    "sessionId": "s10",
+    "title": "Do you understand the words?",
+    "type": "yesno",
+    "labels": [
+      true,
+      false
+    ],
+    "items": [
+      {
+        "wordId": "graphology",
+        "question": "Graphology analyzes the grammar, spelling, and sentence structure of written material.",
+        "answer": false
+      },
+      {
+        "wordId": "calligrapher",
+        "question": "A calligrapher creates artistic forms out of alphabetical symbols.",
+        "answer": true
+      },
+      {
+        "wordId": "callipygian",
+        "question": "Tight slacks are best worn by those of callipygian anatomy.",
+        "answer": true
+      },
+      {
+        "wordId": "cacographic",
+        "question": "Cacographic writing is easy to read.",
+        "answer": false
+      },
+      {
+        "wordId": "gerontology",
+        "question": "Gerontology aims to help old people live more comfortably.",
+        "answer": true
+      },
+      {
+        "wordId": "senile",
+        "question": "Senile people are old but still vigorous and mentally alert.",
+        "answer": false
+      },
+      {
+        "wordId": "senescence",
+        "question": "In a society dedicated to the worship of youth, senescence is not an attractive prospect.",
+        "answer": true
+      }
+    ]
+  },
+  {
+    "id": "s10-recall",
+    "sessionId": "s10",
+    "title": "Can you recall the words?",
+    "type": "recall",
+    "items": [
+      {
+        "clue": "pertaining to the study of the non-medical problems of the aged (adj.)",
+        "answers": [
+          "gerontological"
+        ],
+        "wordId": "gerontological"
+      },
+      {
+        "clue": "growing old (adj.)",
+        "answers": [
+          "senescent"
+        ],
+        "wordId": "senescent"
+      },
+      {
+        "clue": "pertaining to handwriting as an artistic expression (adj.)",
+        "answers": [
+          "calligraphic"
+        ],
+        "wordId": "calligraphic"
+      },
+      {
+        "clue": "one who uses ugly, illegible handwriting",
+        "answers": [
+          "cacographer"
+        ],
+        "wordId": "cacographer"
+      },
+      {
+        "clue": "mentally and physically deteriorated from old age",
+        "answers": [
+          "senile"
+        ],
+        "wordId": "senile"
+      },
+      {
+        "clue": "pertaining to the analysis of handwriting (adj.)",
+        "answers": [
+          "graphological"
+        ],
+        "wordId": "graphological"
+      },
+      {
+        "clue": "possessed of beautiful or shapely buttocks",
+        "answers": [
+          "callipygian"
+        ],
+        "wordId": "callipygian"
+      }
+    ]
+  },
+  {
+    "id": "s10-review-words",
+    "sessionId": "s10",
+    "title": "Chapter review · A. Do you recognize the words?",
+    "type": "choice",
+    "items": [
+      {
+        "question": "Practitioner trained in Freudian techniques",
+        "options": [
+          "psychologist",
+          "psychoanalyst",
+          "psychotherapist"
+        ],
+        "answer": "psychoanalyst",
+        "wordId": "psychoanalyst"
+      },
+      {
+        "question": "Foot doctor",
+        "options": [
+          "podiatrist",
+          "osteopath",
+          "chiropractor"
+        ],
+        "answer": "podiatrist",
+        "wordId": "podiatrist"
+      },
+      {
+        "question": "Handwriting analyst",
+        "options": [
+          "graphologist",
+          "chirographer",
+          "cacographer"
+        ],
+        "answer": "graphologist",
+        "wordId": "graphologist"
+      },
+      {
+        "question": "Mentally or emotionally disturbed",
+        "options": [
+          "psychological",
+          "psychopathic",
+          "psychic"
+        ],
+        "answer": "psychopathic",
+        "wordId": "psychopathic"
+      },
+      {
+        "question": "Originating in the emotions",
+        "options": [
+          "psychic",
+          "psychogenic",
+          "psychoanalytic"
+        ],
+        "answer": "psychogenic",
+        "wordId": "psychogenic"
+      },
+      {
+        "question": "Describing bodily ailments tied up with the emotions",
+        "options": [
+          "psychosomatic",
+          "psychopathic",
+          "psychiatric"
+        ],
+        "answer": "psychosomatic",
+        "wordId": "psychosomatic"
+      },
+      {
+        "question": "Gum specialist",
+        "options": [
+          "periodontist",
+          "pedodontist",
+          "endodontist"
+        ],
+        "answer": "periodontist",
+        "wordId": "periodontist"
+      },
+      {
+        "question": "Specialist in tooth extraction",
+        "options": [
+          "orthodontist-ch5",
+          "exodontist",
+          "endodontist"
+        ],
+        "answer": "exodontist",
+        "wordId": "exodontist"
+      },
+      {
+        "question": "Blood-pressure apparatus",
+        "options": [
+          "barometer",
+          "thermometer",
+          "sphygmomanometer"
+        ],
+        "answer": "sphygmomanometer",
+        "wordId": "sphygmomanometer"
+      },
+      {
+        "question": "Prediction by palm reading",
+        "options": [
+          "chirography",
+          "chiropody",
+          "chiromancy"
+        ],
+        "answer": "chiromancy",
+        "wordId": "chiromancy"
+      },
+      {
+        "question": "Possessed of a shapely posterior",
+        "options": [
+          "calligraphic",
+          "callipygian",
+          "adolescent"
+        ],
+        "answer": "callipygian",
+        "wordId": "callipygian"
+      },
+      {
+        "question": "Artistic handwriting",
+        "options": [
+          "calligraphy",
+          "chirography",
+          "graphology"
+        ],
+        "answer": "calligraphy",
+        "wordId": "calligraphy"
+      },
+      {
+        "question": "Growing old",
+        "options": [
+          "senile",
+          "geriatric",
+          "senescent"
+        ],
+        "answer": "senescent",
+        "wordId": "senescent"
+      },
+      {
+        "question": "Medical specialty dealing with the aged",
+        "options": [
+          "gerontology",
+          "geriatrics",
+          "chiropractic"
+        ],
+        "answer": "geriatrics",
+        "wordId": "geriatrics"
+      },
+      {
+        "question": "Antisocial person who may commit criminal acts",
+        "options": [
+          "psychopath",
+          "sociopath",
+          "osteopath"
+        ],
+        "answer": "psychopath",
+        "alsoCorrect": [
+          "sociopath"
+        ],
+        "wordId": "psychopath"
+      }
+    ]
+  },
+  {
+    "id": "s10-review-roots",
+    "sessionId": "s10",
+    "title": "Chapter review · B. Can you recognize roots?",
+    "type": "roots",
+    "items": [
+      {
+        "root": "psyche",
+        "meaning": "mind",
+        "example": "psychiatry",
+        "rootId": "psyche"
+      },
+      {
+        "root": "iatreia",
+        "meaning": "medical healing",
+        "example": "podiatry",
+        "rootId": "iatreia"
+      },
+      {
+        "root": "soma",
+        "meaning": "body",
+        "example": "psychosomatic",
+        "rootId": "soma"
+      },
+      {
+        "root": "pathos",
+        "meaning": "disease",
+        "example": "osteopath",
+        "rootId": "pathos"
+      },
+      {
+        "root": "orthos",
+        "meaning": "straight, correct",
+        "example": "orthodontia",
+        "rootId": "orthos"
+      },
+      {
+        "root": "paidos",
+        "meaning": "child",
+        "example": "pedodontist",
+        "rootId": "paidos"
+      },
+      {
+        "root": "odontos",
+        "meaning": "tooth",
+        "example": "exodontist",
+        "rootId": "odontos"
+      },
+      {
+        "root": "pous, podos",
+        "meaning": "foot",
+        "example": "platypus",
+        "rootId": "pous-podos"
+      },
+      {
+        "root": "cheir",
+        "meaning": "hand",
+        "example": "chiropodist",
+        "rootId": "cheir"
+      },
+      {
+        "root": "okto",
+        "meaning": "eight",
+        "example": "octopus",
+        "rootId": "okto"
+      },
+      {
+        "root": "graphein",
+        "meaning": "to write",
+        "example": "graphology",
+        "rootId": "graphein"
+      },
+      {
+        "root": "kallos",
+        "meaning": "beauty",
+        "example": "calligraphy",
+        "rootId": "kallos"
+      },
+      {
+        "root": "pyge",
+        "meaning": "buttocks",
+        "example": "callipygian",
+        "rootId": "pyge"
+      },
+      {
+        "root": "kakos",
+        "meaning": "bad, ugly",
+        "example": "cacography",
+        "rootId": "kakos"
+      },
+      {
+        "root": "photos",
+        "meaning": "light",
+        "example": "photography",
+        "rootId": "photos"
+      },
+      {
+        "root": "tele-",
+        "meaning": "distance",
+        "example": "telegraph",
+        "rootId": "tele-prefix"
+      },
+      {
+        "root": "bios",
+        "meaning": "life",
+        "example": "biography",
+        "rootId": "bios"
+      },
+      {
+        "root": "geras",
+        "meaning": "old age",
+        "example": "geriatrics",
+        "rootId": "geras"
+      },
+      {
+        "root": "geron",
+        "meaning": "old man",
+        "example": "gerontology",
+        "rootId": "geron"
+      },
+      {
+        "root": "senex",
+        "meaning": "old",
+        "example": "senate",
+        "rootId": "senex"
+      }
+    ]
+  },
+  {
+    "id": "s10-teasers",
+    "sessionId": "s10",
+    "title": "Teaser questions for the amateur etymologist",
+    "type": "teaser",
+    "items": [
+      {
+        "term": "octogenarian (Latin octoginta, related to Greek okto, eight) — how old?",
+        "answer": "Eighty to eighty-nine years old. From Latin octoginta, eighty. People of other ages are as follows: 50-59: quinquagenarian; 60-69: sexagenarian; 70-79: septuagenarian; 90-99: nonagenarian; 100 and over: centenarian."
+      },
+      {
+        "term": "harsh, unpleasant sound (kakos + phone, ending in y)",
+        "answer": "Cacophony (kə-KOF'-ə-nee). Adjective: cacophonous (kə-KOF'-ə-nəs)."
+      },
+      {
+        "term": "an ugly, unshapely rear end (modeled on callipygian)",
+        "answer": "Cacopygian (kak'-ə-PIJ'-ee-ən)."
+      },
+      {
+        "term": "tele- words: a field glass for seeing great distances; an instrument that transmits sound over a distance; viewing happenings a great distance away",
+        "answer": "Telescope (tele- plus skopein, to view) or telebinoculars; telephone; television."
+      }
+    ]
+  },
+  {
+    "id": "s11-work",
+    "sessionId": "s11",
+    "title": "Can you work with the words?",
+    "instructions": "Match each scientist with his or her professional field.",
+    "type": "match",
+    "pairs": [
+      {
+        "wordId": "anthropologist-ch6",
+        "word": "anthropologist",
+        "clue": "development of the human race"
+      },
+      {
+        "wordId": "astronomer",
+        "word": "astronomer",
+        "clue": "celestial phenomena"
+      },
+      {
+        "wordId": "geologist",
+        "word": "geologist",
+        "clue": "the earth"
+      },
+      {
+        "wordId": "biologist",
+        "word": "biologist",
+        "clue": "all forms of living matter"
+      },
+      {
+        "wordId": "botanist",
+        "word": "botanist",
+        "clue": "plant life"
+      },
+      {
+        "wordId": "zoologist",
+        "word": "zoologist",
+        "clue": "animal life"
+      },
+      {
+        "wordId": "entomologist",
+        "word": "entomologist",
+        "clue": "insect forms"
+      },
+      {
+        "wordId": "philologist",
+        "word": "philologist",
+        "clue": "language"
+      },
+      {
+        "wordId": "semanticist",
+        "word": "semanticist",
+        "clue": "meanings and psychological effects of words"
+      },
+      {
+        "wordId": "sociologist",
+        "word": "sociologist",
+        "clue": "community and family life"
+      }
+    ]
+  },
+  {
+    "id": "s11-recall",
+    "sessionId": "s11",
+    "title": "Can you recall the words?",
+    "instructions": "Write the name of the scientist who studies each field.",
+    "type": "recall",
+    "items": [
+      {
+        "clue": "insects",
+        "answers": [
+          "entomologist"
+        ],
+        "wordId": "entomologist"
+      },
+      {
+        "clue": "language",
+        "answers": [
+          "philologist"
+        ],
+        "wordId": "philologist"
+      },
+      {
+        "clue": "social conditions",
+        "answers": [
+          "sociologist"
+        ],
+        "wordId": "sociologist"
+      },
+      {
+        "clue": "history of development of mankind",
+        "answers": [
+          "anthropologist"
+        ],
+        "wordId": "anthropologist-ch6"
+      },
+      {
+        "clue": "meanings of words",
+        "answers": [
+          "semanticist"
+        ],
+        "wordId": "semanticist"
+      },
+      {
+        "clue": "plants",
+        "answers": [
+          "botanist"
+        ],
+        "wordId": "botanist"
+      },
+      {
+        "clue": "the earth",
+        "answers": [
+          "geologist"
+        ],
+        "wordId": "geologist"
+      },
+      {
+        "clue": "the heavenly bodies",
+        "answers": [
+          "astronomer"
+        ],
+        "wordId": "astronomer"
+      },
+      {
+        "clue": "all living things",
+        "answers": [
+          "biologist"
+        ],
+        "wordId": "biologist"
+      },
+      {
+        "clue": "animals",
+        "answers": [
+          "zoologist"
+        ],
+        "wordId": "zoologist"
+      }
+    ]
+  },
+  {
+    "id": "s12-etymology",
+    "sessionId": "s12",
+    "title": "Review of etymology",
+    "type": "roots",
+    "items": [
+      {
+        "root": "anthropos",
+        "meaning": "mankind",
+        "rootId": "anthropos"
+      },
+      {
+        "root": "logos",
+        "meaning": "science, study",
+        "rootId": "logos"
+      },
+      {
+        "root": "astron",
+        "meaning": "star",
+        "rootId": "astron"
+      },
+      {
+        "root": "nautes",
+        "meaning": "sailor",
+        "rootId": "nautes"
+      },
+      {
+        "root": "naus",
+        "meaning": "ship",
+        "rootId": "naus"
+      },
+      {
+        "root": "dis-",
+        "meaning": "against",
+        "rootId": "dis-prefix"
+      },
+      {
+        "root": "nomos",
+        "meaning": "arrangement, law, order",
+        "rootId": "nomos"
+      },
+      {
+        "root": "autos",
+        "meaning": "self",
+        "rootId": "autos"
+      },
+      {
+        "root": "metron",
+        "meaning": "measurement",
+        "rootId": "metron"
+      },
+      {
+        "root": "ge (geo-)",
+        "meaning": "earth",
+        "rootId": "ge-geo"
+      },
+      {
+        "root": "graphein",
+        "meaning": "to write",
+        "rootId": "graphein"
+      },
+      {
+        "root": "bios",
+        "meaning": "life",
+        "rootId": "bios"
+      },
+      {
+        "root": "opsis, optikos",
+        "meaning": "view, vision, sight",
+        "rootId": "opsis-optikos"
+      },
+      {
+        "root": "botane",
+        "meaning": "plant",
+        "rootId": "botane"
+      },
+      {
+        "root": "zoion",
+        "meaning": "animal",
+        "rootId": "zoion"
+      }
+    ]
+  },
+  {
+    "id": "s12-work-1",
+    "sessionId": "s12",
+    "title": "Can you work with the words? (I)",
+    "type": "match",
+    "pairs": [
+      {
+        "wordId": "anthropology-ch6",
+        "word": "anthropology",
+        "clue": "science of human development"
+      },
+      {
+        "wordId": "astronomy",
+        "word": "astronomy",
+        "clue": "science of the heavens"
+      },
+      {
+        "wordId": "astrology",
+        "word": "astrology",
+        "clue": "theory of the influence of planets and stars on human events"
+      },
+      {
+        "wordId": "geology",
+        "word": "geology",
+        "clue": "science of the composition of the earth"
+      },
+      {
+        "wordId": "biology",
+        "word": "biology",
+        "clue": "science of all living matter"
+      },
+      {
+        "wordId": "geometry",
+        "word": "geometry",
+        "clue": "mathematical science of figures, shapes, etc."
+      },
+      {
+        "wordId": "botany",
+        "word": "botany",
+        "clue": "science of plants"
+      },
+      {
+        "wordId": "zoology",
+        "word": "zoology",
+        "clue": "science of animal life"
+      },
+      {
+        "wordId": "geography",
+        "word": "geography",
+        "clue": "science of earth-mapping"
+      }
+    ]
+  },
+  {
+    "id": "s12-work-2",
+    "sessionId": "s12",
+    "title": "Can you work with the words? (II)",
+    "type": "match",
+    "pairs": [
+      {
+        "wordId": "autopsy",
+        "word": "autopsy",
+        "clue": "dissection and examination of a corpse to determine the cause of death"
+      },
+      {
+        "wordId": "biopsy",
+        "word": "biopsy",
+        "clue": "examination of living tissue"
+      },
+      {
+        "wordId": "biography",
+        "word": "biography",
+        "clue": "story of someone's life"
+      },
+      {
+        "wordId": "autobiography",
+        "word": "autobiography",
+        "clue": "story of one's own life"
+      },
+      {
+        "wordId": "zodiac",
+        "word": "zodiac",
+        "clue": "diagram of paths of sun, moon, and planets"
+      },
+      {
+        "wordId": "astronaut",
+        "word": "astronaut",
+        "clue": "\"sailor among the stars\""
+      },
+      {
+        "wordId": "cosmonaut",
+        "word": "cosmonaut",
+        "clue": "\"sailor of the universe\""
+      },
+      {
+        "wordId": "aster",
+        "word": "aster",
+        "clue": "star-shaped flower"
+      },
+      {
+        "wordId": "disaster",
+        "word": "disaster",
+        "clue": "great misfortune"
+      },
+      {
+        "wordId": "autonomy",
+        "word": "autonomy",
+        "clue": "self-rule"
+      },
+      {
+        "wordId": "metronome",
+        "word": "metronome",
+        "clue": "instrument to measure musical time"
+      }
+    ]
+  },
+  {
+    "id": "s12-understand",
+    "sessionId": "s12",
+    "title": "Do you understand the words?",
+    "type": "yesno",
+    "items": [
+      {
+        "wordId": "anthropological-ch6",
+        "question": "Are anthropological studies concerned with plant life?",
+        "answer": false
+      },
+      {
+        "wordId": "astronomical",
+        "question": "Are astronomical numbers extremely small?",
+        "answer": false
+      },
+      {
+        "wordId": "astrology",
+        "question": "Is an astrologer interested in the time and date of your birth?",
+        "answer": true
+      },
+      {
+        "wordId": "nautical",
+        "question": "Are nautical maneuvers carried on at sea?",
+        "answer": true
+      },
+      {
+        "wordId": "disastrous",
+        "question": "Does a disastrous earthquake take a huge toll of life and property?",
+        "answer": true
+      },
+      {
+        "wordId": "geological",
+        "question": "Do geological investigations sometimes determine where oil is to be found?",
+        "answer": true
+      },
+      {
+        "wordId": "geometrician",
+        "question": "Does a geometrician work with mathematics?",
+        "answer": true
+      },
+      {
+        "wordId": "geographical",
+        "question": "Do geographical shifts in population sometimes affect the economy of an area?",
+        "answer": true
+      },
+      {
+        "wordId": "biographical",
+        "question": "Does a biographical novel deal with the life of a real person?",
+        "answer": true
+      },
+      {
+        "wordId": "botany",
+        "question": "Is botany a biological science?",
+        "answer": true
+      },
+      {
+        "wordId": "autonomous",
+        "question": "Is the United States politically autonomous?",
+        "answer": true
+      },
+      {
+        "wordId": "biopsy",
+        "question": "Is a biopsy performed on a dead body?",
+        "answer": false
+      },
+      {
+        "wordId": "metronome",
+        "question": "Is a metronome used in the study of mathematics?",
+        "answer": false
+      },
+      {
+        "wordId": "autopsy",
+        "question": "Is an autopsy performed to correct a surgical problem?",
+        "answer": false
+      },
+      {
+        "wordId": "autobiography",
+        "question": "Does an author write an autobiography about someone else's life?",
+        "answer": false
+      }
+    ]
+  },
+  {
+    "id": "s12-recall-1",
+    "sessionId": "s12",
+    "title": "Can you recall the words? (I)",
+    "type": "recall",
+    "items": [
+      {
+        "clue": "pertaining to the science of animals (adj.)",
+        "answers": [
+          "zoological"
+        ],
+        "wordId": "zoological"
+      },
+      {
+        "clue": "pertaining to the science of plants (adj.)",
+        "answers": [
+          "botanical"
+        ],
+        "wordId": "botanical"
+      },
+      {
+        "clue": "dissection of a corpse to determine the cause of death",
+        "answers": [
+          "autopsy"
+        ],
+        "wordId": "autopsy"
+      },
+      {
+        "clue": "story of one's life, self-written",
+        "answers": [
+          "autobiography"
+        ],
+        "wordId": "autobiography"
+      },
+      {
+        "clue": "pertaining to the science of all living matter (adj.)",
+        "answers": [
+          "biological"
+        ],
+        "wordId": "biological"
+      },
+      {
+        "clue": "science of the measurement of figures",
+        "answers": [
+          "geometry"
+        ],
+        "wordId": "geometry"
+      },
+      {
+        "clue": "pertaining to the science of the earth's composition (adj.)",
+        "answers": [
+          "geological"
+        ],
+        "wordId": "geological"
+      },
+      {
+        "clue": "branch of physics dealing with the composition of celestial bodies",
+        "answers": [
+          "astrophysics"
+        ]
+      },
+      {
+        "clue": "star-shaped flower",
+        "answers": [
+          "aster"
+        ],
+        "wordId": "aster"
+      },
+      {
+        "clue": "very high in number; pertaining to the science of the heavens (adj.)",
+        "answers": [
+          "astronomical"
+        ],
+        "wordId": "astronomical"
+      },
+      {
+        "clue": "science of heavenly bodies",
+        "answers": [
+          "astronomy"
+        ],
+        "wordId": "astronomy"
+      },
+      {
+        "clue": "science of the development of mankind",
+        "answers": [
+          "anthropology"
+        ],
+        "wordId": "anthropology-ch6"
+      },
+      {
+        "clue": "person who believes human events are influenced by the paths of the sun, moon, and planets",
+        "answers": [
+          "astrologer"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "s12-recall-2",
+    "sessionId": "s12",
+    "title": "Can you recall the words? (II)",
+    "type": "recall",
+    "items": [
+      {
+        "clue": "microscopic examination of living tissue",
+        "answers": [
+          "biopsy"
+        ],
+        "wordId": "biopsy"
+      },
+      {
+        "clue": "self-government",
+        "answers": [
+          "autonomy"
+        ],
+        "wordId": "autonomy"
+      },
+      {
+        "clue": "time measurer for music",
+        "answers": [
+          "metronome"
+        ],
+        "wordId": "metronome"
+      },
+      {
+        "clue": "voyager among the stars",
+        "answers": [
+          "astronaut"
+        ],
+        "wordId": "astronaut"
+      },
+      {
+        "clue": "traveler through the universe",
+        "answers": [
+          "cosmonaut"
+        ],
+        "wordId": "cosmonaut"
+      },
+      {
+        "clue": "great misfortune",
+        "answers": [
+          "disaster"
+        ],
+        "wordId": "disaster"
+      },
+      {
+        "clue": "mapping of the earth (noun)",
+        "answers": [
+          "geography"
+        ],
+        "wordId": "geography"
+      },
+      {
+        "clue": "self-governing (adj.)",
+        "answers": [
+          "autonomous"
+        ],
+        "wordId": "autonomous"
+      },
+      {
+        "clue": "diagram used in astrology",
+        "answers": [
+          "zodiac"
+        ],
+        "wordId": "zodiac"
+      },
+      {
+        "clue": "pertaining to such a diagram (adj.)",
+        "answers": [
+          "zodiacal"
+        ],
+        "wordId": "zodiacal"
+      },
+      {
+        "clue": "pertaining to ships, sailing, etc.",
+        "answers": [
+          "nautical"
+        ],
+        "wordId": "nautical"
+      },
+      {
+        "clue": "star-shaped symbol",
+        "answers": [
+          "asterisk"
+        ],
+        "wordId": "asterisk"
+      },
+      {
+        "clue": "story of a person's life",
+        "answers": [
+          "biography"
+        ],
+        "wordId": "biography"
+      }
+    ]
+  },
+  {
+    "id": "s13-etymology",
+    "sessionId": "s13",
+    "title": "Review of etymology",
+    "type": "roots",
+    "items": [
+      {
+        "root": "en-",
+        "meaning": "in",
+        "rootId": "en-prefix"
+      },
+      {
+        "root": "tome",
+        "meaning": "a cutting",
+        "rootId": "tome"
+      },
+      {
+        "root": "in-",
+        "meaning": "in",
+        "rootId": "in-prefix"
+      },
+      {
+        "root": "sectus",
+        "meaning": "cut",
+        "rootId": "sectus"
+      },
+      {
+        "root": "kentron",
+        "meaning": "center (Latin centrum)",
+        "rootId": "kentron"
+      },
+      {
+        "root": "a-",
+        "meaning": "not, negative",
+        "rootId": "a-prefix"
+      },
+      {
+        "root": "ana-",
+        "meaning": "up",
+        "rootId": "ana-prefix"
+      },
+      {
+        "root": "dicho-",
+        "meaning": "in two",
+        "rootId": "dicho-prefix"
+      },
+      {
+        "root": "epi-",
+        "meaning": "on, upon",
+        "rootId": "epi-prefix"
+      },
+      {
+        "root": "logos",
+        "meaning": "word, speech",
+        "rootId": "logos"
+      },
+      {
+        "root": "lingua",
+        "meaning": "tongue",
+        "rootId": "lingua"
+      },
+      {
+        "root": "philein",
+        "meaning": "to love",
+        "rootId": "philein"
+      },
+      {
+        "root": "sophos",
+        "meaning": "wise",
+        "rootId": "sophos"
+      },
+      {
+        "root": "adelphos",
+        "meaning": "brother",
+        "rootId": "adelphos"
+      },
+      {
+        "root": "biblion",
+        "meaning": "book",
+        "rootId": "biblion"
+      },
+      {
+        "root": "Anglus",
+        "meaning": "English",
+        "rootId": "anglus"
+      },
+      {
+        "root": "socius",
+        "meaning": "companion",
+        "rootId": "socius"
+      },
+      {
+        "root": "anti-",
+        "meaning": "against",
+        "rootId": "anti-prefix"
+      }
+    ]
+  },
+  {
+    "id": "s13-work-1",
+    "sessionId": "s13",
+    "title": "Can you work with the words? (I)",
+    "type": "match",
+    "pairs": [
+      {
+        "wordId": "entomology",
+        "word": "entomology",
+        "clue": "science dealing with insects"
+      },
+      {
+        "wordId": "eccentricity",
+        "word": "eccentricity",
+        "clue": "strangeness; oddness; unconventionality"
+      },
+      {
+        "wordId": "anatomy",
+        "word": "anatomy",
+        "clue": "physical structure"
+      },
+      {
+        "wordId": "dichotomy",
+        "word": "dichotomy",
+        "clue": "condition or state of being split into two parts"
+      },
+      {
+        "wordId": "epitome",
+        "word": "epitome",
+        "clue": "summary; representation of the whole"
+      },
+      {
+        "wordId": "philology",
+        "word": "philology",
+        "clue": "linguistics"
+      },
+      {
+        "wordId": "semantics",
+        "word": "semantics",
+        "clue": "science of the meanings and effects of words"
+      },
+      {
+        "wordId": "sociology",
+        "word": "sociology",
+        "clue": "science of social structures and customs"
+      },
+      {
+        "wordId": "aphrodisiac",
+        "word": "aphrodisiac",
+        "clue": "that which causes sexual arousal"
+      },
+      {
+        "wordId": "philanthropy-ch6",
+        "word": "philanthropy",
+        "clue": "charitable works"
+      }
+    ]
+  },
+  {
+    "id": "s13-work-2",
+    "sessionId": "s13",
+    "title": "Can you work with the words? (II)",
+    "type": "match",
+    "pairs": [
+      {
+        "wordId": "dichotomize",
+        "word": "to dichotomize",
+        "clue": "to split in two"
+      },
+      {
+        "wordId": "epitomize",
+        "word": "to epitomize",
+        "clue": "to summarize"
+      },
+      {
+        "wordId": "philander",
+        "word": "to philander",
+        "clue": "to engage in extramarital sex"
+      },
+      {
+        "wordId": "philter",
+        "word": "philter",
+        "clue": "love potion; aphrodisiac"
+      },
+      {
+        "wordId": "bibliophile",
+        "word": "bibliophile",
+        "clue": "book collector"
+      },
+      {
+        "wordId": "anglophile",
+        "word": "Anglophile",
+        "clue": "one fond of British people, customs, etc."
+      },
+      {
+        "wordId": "asocial",
+        "word": "asocial",
+        "clue": "withdrawn from contact with people"
+      },
+      {
+        "wordId": "tome",
+        "word": "tome",
+        "clue": "dull, heavy book"
+      },
+      {
+        "wordId": "philological",
+        "word": "philological",
+        "clue": "pertaining to the study of language"
+      },
+      {
+        "wordId": "sociological",
+        "word": "sociological",
+        "clue": "pertaining to the science of group cultures, conventions, etc."
+      }
+    ]
+  },
+  {
+    "id": "s13-understand",
+    "sessionId": "s13",
+    "title": "Do you understand the words?",
+    "type": "yesno",
+    "items": [
+      {
+        "wordId": "philanderer",
+        "question": "Is a philanderer likely to be faithful to a spouse?",
+        "answer": false
+      },
+      {
+        "wordId": "dichotomous",
+        "question": "Did Dr. Jekyll-Mr. Hyde lead a dichotomous existence?",
+        "answer": true
+      },
+      {
+        "wordId": "epitome",
+        "question": "Is an egoist the epitome of selfishness?",
+        "answer": true
+      },
+      {
+        "wordId": "philanthropist-ch6",
+        "question": "Is a philanthropist antisocial?",
+        "answer": false
+      },
+      {
+        "wordId": "aphrodisiac",
+        "question": "Is an aphrodisiac intended to reduce sexual interest?",
+        "answer": false
+      },
+      {
+        "wordId": "bibliophile",
+        "question": "Is a bibliophile's chief aim the enjoyment of literature?",
+        "answer": false
+      },
+      {
+        "wordId": "philologist",
+        "question": "Does a philologist understand etymology?",
+        "answer": true
+      },
+      {
+        "wordId": "semanticist",
+        "question": "Is a semanticist interested in more than the dictionary meanings of words?",
+        "answer": true
+      },
+      {
+        "wordId": "asocial",
+        "question": "Is an asocial person interested in improving social conditions?",
+        "answer": false
+      },
+      {
+        "wordId": "tome",
+        "question": "Is a light novel considered a tome?",
+        "answer": false
+      }
+    ]
+  },
+  {
+    "id": "s13-recall",
+    "sessionId": "s13",
+    "title": "Can you recall the words?",
+    "type": "recall",
+    "items": [
+      {
+        "clue": "pertaining to the study of social customs (adj.)",
+        "answers": [
+          "sociological"
+        ],
+        "wordId": "sociological"
+      },
+      {
+        "clue": "pertaining to the psychological effects of words (adj.)",
+        "answers": [
+          "semantic",
+          "semantical"
+        ],
+        "wordId": "semantic"
+      },
+      {
+        "clue": "lover and collector of books",
+        "answers": [
+          "bibliophile"
+        ],
+        "wordId": "bibliophile"
+      },
+      {
+        "clue": "make love promiscuously",
+        "answers": [
+          "philander"
+        ],
+        "wordId": "philander"
+      },
+      {
+        "clue": "pertaining to the science of linguistics (adj.)",
+        "answers": [
+          "philological"
+        ],
+        "wordId": "philological"
+      },
+      {
+        "clue": "pertaining to the study of insects (adj.)",
+        "answers": [
+          "entomological"
+        ],
+        "wordId": "entomological"
+      },
+      {
+        "clue": "one who admires British customs",
+        "answers": [
+          "Anglophile"
+        ],
+        "wordId": "anglophile"
+      },
+      {
+        "clue": "smallest particle, so-called",
+        "answers": [
+          "atom"
+        ],
+        "wordId": "atom"
+      },
+      {
+        "clue": "pertaining to the structure of a body (adj.)",
+        "answers": [
+          "anatomical"
+        ],
+        "wordId": "anatomical"
+      },
+      {
+        "clue": "a dull, heavy book",
+        "answers": [
+          "tome"
+        ],
+        "wordId": "tome"
+      },
+      {
+        "clue": "split in two (adj.)",
+        "answers": [
+          "dichotomous"
+        ],
+        "wordId": "dichotomous"
+      },
+      {
+        "clue": "to split in two",
+        "answers": [
+          "dichotomize"
+        ],
+        "wordId": "dichotomize"
+      },
+      {
+        "clue": "a condensation, summary, or representation of the whole",
+        "answers": [
+          "epitome"
+        ],
+        "wordId": "epitome"
+      },
+      {
+        "clue": "to stand for the whole; to summarize",
+        "answers": [
+          "epitomize"
+        ],
+        "wordId": "epitomize"
+      },
+      {
+        "clue": "pertaining to charitable activities (adj.)",
+        "answers": [
+          "philanthropic"
+        ],
+        "wordId": "philanthropic-ch6"
+      },
+      {
+        "clue": "out of the norm; odd",
+        "answers": [
+          "eccentric"
+        ],
+        "wordId": "eccentric"
+      },
+      {
+        "clue": "one who \"plays around\"",
+        "answers": [
+          "philanderer"
+        ],
+        "wordId": "philanderer"
+      },
+      {
+        "clue": "arousing sexual desire (adj.)",
+        "answers": [
+          "aphrodisiac",
+          "aphrodisiacal"
+        ],
+        "wordId": "aphrodisiac"
+      },
+      {
+        "clue": "science of the manner in which groups function",
+        "answers": [
+          "sociology"
+        ],
+        "wordId": "sociology"
+      },
+      {
+        "clue": "self-isolated from contact with people",
+        "answers": [
+          "asocial"
+        ],
+        "wordId": "asocial"
+      }
+    ]
+  },
+  {
+    "id": "s13-review-words",
+    "sessionId": "s13",
+    "title": "Chapter review · A. Do you recognize the words?",
+    "type": "choice",
+    "items": [
+      {
+        "question": "Student of the stars and other heavenly phenomena",
+        "options": [
+          "geologist",
+          "astronomer",
+          "anthropologist"
+        ],
+        "answer": "astronomer",
+        "wordId": "astronomer"
+      },
+      {
+        "question": "Student of plant life",
+        "options": [
+          "botanist",
+          "zoologist",
+          "biologist"
+        ],
+        "answer": "botanist",
+        "wordId": "botanist"
+      },
+      {
+        "question": "Student of insect life",
+        "options": [
+          "sociologist",
+          "entomologist",
+          "etymologist"
+        ],
+        "answer": "entomologist",
+        "wordId": "entomologist"
+      },
+      {
+        "question": "Student of the meaning and psychology of words",
+        "options": [
+          "philologist",
+          "semanticist",
+          "etymologist"
+        ],
+        "answer": "semanticist",
+        "wordId": "semanticist"
+      },
+      {
+        "question": "Analysis of living tissue",
+        "options": [
+          "autopsy",
+          "biopsy",
+          "autonomy"
+        ],
+        "answer": "biopsy",
+        "wordId": "biopsy"
+      },
+      {
+        "question": "That which arouses sexual desire",
+        "options": [
+          "zodiac",
+          "bibliophile",
+          "aphrodisiac"
+        ],
+        "answer": "aphrodisiac",
+        "wordId": "aphrodisiac"
+      },
+      {
+        "question": "Self-governing",
+        "options": [
+          "autobiographical",
+          "autonomous",
+          "dichotomous"
+        ],
+        "answer": "autonomous",
+        "wordId": "autonomous"
+      },
+      {
+        "question": "Part that represents the whole",
+        "options": [
+          "epitome",
+          "dichotomy",
+          "metronome"
+        ],
+        "answer": "epitome",
+        "wordId": "epitome"
+      },
+      {
+        "question": "One who physically travels in space",
+        "options": [
+          "astronomer",
+          "astrologer",
+          "astronaut"
+        ],
+        "answer": "astronaut",
+        "wordId": "astronaut"
+      },
+      {
+        "question": "One who has extramarital affairs",
+        "options": [
+          "cosmonaut",
+          "philanderer",
+          "philanthropist"
+        ],
+        "answer": "philanderer",
+        "wordId": "philanderer"
+      }
+    ]
+  },
+  {
+    "id": "s13-review-roots",
+    "sessionId": "s13",
+    "title": "Chapter review · B. Can you recognize roots?",
+    "type": "roots",
+    "items": [
+      {
+        "root": "anthropos",
+        "meaning": "mankind",
+        "example": "anthropology",
+        "rootId": "anthropos"
+      },
+      {
+        "root": "logos",
+        "meaning": "word, speech",
+        "example": "philology",
+        "rootId": "logos"
+      },
+      {
+        "root": "astron",
+        "meaning": "star",
+        "example": "astronomy",
+        "rootId": "astron"
+      },
+      {
+        "root": "nautes",
+        "meaning": "sailor",
+        "example": "astronaut",
+        "rootId": "nautes"
+      },
+      {
+        "root": "nomos",
+        "meaning": "law, order, arrangement",
+        "example": "metronome",
+        "rootId": "nomos"
+      },
+      {
+        "root": "autos",
+        "meaning": "self",
+        "example": "autonomy",
+        "rootId": "autos"
+      },
+      {
+        "root": "ge (geo-)",
+        "meaning": "earth",
+        "example": "geology",
+        "rootId": "ge-geo"
+      },
+      {
+        "root": "graphein",
+        "meaning": "to write",
+        "example": "biography",
+        "rootId": "graphein"
+      },
+      {
+        "root": "opsis, optikos",
+        "meaning": "view, vision, sight",
+        "example": "autopsy",
+        "rootId": "opsis-optikos"
+      },
+      {
+        "root": "zoion",
+        "meaning": "animal",
+        "example": "zodiac",
+        "rootId": "zoion"
+      },
+      {
+        "root": "tome",
+        "meaning": "a cutting",
+        "example": "entomology",
+        "rootId": "tome"
+      },
+      {
+        "root": "sectus",
+        "meaning": "cut",
+        "example": "insect",
+        "rootId": "sectus"
+      },
+      {
+        "root": "lingua",
+        "meaning": "tongue",
+        "example": "linguistics",
+        "rootId": "lingua"
+      },
+      {
+        "root": "philein",
+        "meaning": "to love",
+        "example": "philanthropy",
+        "rootId": "philein"
+      },
+      {
+        "root": "sophos",
+        "meaning": "wise",
+        "example": "philosophy",
+        "rootId": "sophos"
+      },
+      {
+        "root": "biblion",
+        "meaning": "book",
+        "example": "bibliophile",
+        "rootId": "biblion"
+      },
+      {
+        "root": "Anglus",
+        "meaning": "English",
+        "example": "Anglophile",
+        "rootId": "anglus"
+      },
+      {
+        "root": "socius",
+        "meaning": "companion",
+        "example": "sociology",
+        "rootId": "socius"
+      },
+      {
+        "root": "logos",
+        "meaning": "science, study",
+        "example": "biology",
+        "rootId": "logos"
+      },
+      {
+        "root": "bios",
+        "meaning": "life",
+        "example": "biopsy",
+        "rootId": "bios"
+      }
+    ]
+  },
+  {
+    "id": "s13-teasers",
+    "sessionId": "s13",
+    "title": "Teaser questions for the amateur etymologist",
+    "type": "teaser",
+    "items": [
+      {
+        "term": "sophos + moron: a second-year student in high school or college",
+        "answer": "Sophomore; from sophos plus moros, foolish, the word etymologically designates one who is half wise and half foolish. The adjective sophomoric describes people, attitudes, statements, writings, etc. that are highly opinionated, self-assured, and coming off as if wise, but which in reality are immature, inexperienced, foolish, etc."
+      },
+      {
+        "term": "sophos: worldly-wise",
+        "answer": "Sophisticated. The verb is sophisticate, the noun sophistication. One who is worldly-wise is a sophisticate. Sophisticated has in recent years taken on the added meaning of highly developed, mature, or complicated; appealing to a mature intellect; or aware and knowledgeable."
+      },
+      {
+        "term": "bibliomaniac",
+        "answer": "One who is obsessed with books, especially with collecting books."
+      },
+      {
+        "term": "monolingual, bilingual, trilingual",
+        "answer": "(a) speaking one language, (b) speaking two languages, (c) speaking three languages."
+      },
+      {
+        "term": "multilingual",
+        "answer": "Multilingual (multus, many, plus lingua) — speaking many languages."
+      },
+      {
+        "term": "linguist",
+        "answer": "A linguist is one who is fluent in many languages, or else an expert in linguistics (or both)."
+      },
+      {
+        "term": "multus",
+        "answer": "Multus, as indicated, means many, as in multitude, multiply, multiple, multicolored, multifarious, multilateral, etc., etc."
+      },
+      {
+        "term": "Francophile, Russophile, Hispanophile, Germanophile, Nipponophile, Sinophile",
+        "answer": "(a) France, (b) Russia, (c) Spain, (d) Germany, (e) Japan, (f) China."
+      },
+      {
+        "term": "one who loves (a) males, (b) women, (c) children, (d) animals, (e) plants",
+        "answer": "(a) androphile, (b) gynephile (or philogynist), (c) pedophile, (d) zoophile, (e) botanophile."
+      }
+    ]
+  },
+  {
+    "id": "s14-work",
+    "sessionId": "s14",
+    "title": "Can you work with the words?",
+    "type": "match",
+    "pairs": [
+      {
+        "wordId": "notorious",
+        "word": "notorious",
+        "clue": "unfavorably known"
+      },
+      {
+        "wordId": "consummate",
+        "word": "consummate",
+        "clue": "finished, perfect, artistic"
+      },
+      {
+        "wordId": "incorrigible",
+        "word": "incorrigible",
+        "clue": "beyond reform"
+      },
+      {
+        "wordId": "inveterate",
+        "word": "inveterate",
+        "clue": "from long-standing habit"
+      },
+      {
+        "wordId": "congenital",
+        "word": "congenital",
+        "clue": "from birth"
+      },
+      {
+        "wordId": "chronic",
+        "word": "chronic",
+        "clue": "continuing over a long period of time; recurring"
+      },
+      {
+        "wordId": "pathological",
+        "word": "pathological",
+        "clue": "diseased"
+      },
+      {
+        "wordId": "unconscionable",
+        "word": "unconscionable",
+        "clue": "without conscience or scruples"
+      },
+      {
+        "wordId": "glib",
+        "word": "glib",
+        "clue": "suspiciously smooth"
+      },
+      {
+        "wordId": "egregious",
+        "word": "egregious",
+        "clue": "outstandingly bad or vicious"
+      }
+    ]
+  },
+  {
+    "id": "s14-understand",
+    "sessionId": "s14",
+    "title": "Do you understand the words?",
+    "type": "yesno",
+    "items": [
+      {
+        "wordId": "notorious",
+        "question": "Do people become notorious for good acts?",
+        "answer": false
+      },
+      {
+        "wordId": "consummate",
+        "question": "Is Beethoven considered a consummate musical genius?",
+        "answer": true
+      },
+      {
+        "wordId": "incorrigible",
+        "question": "If a criminal is truly incorrigible, is there any point in attempting rehabilitation?",
+        "answer": false
+      },
+      {
+        "wordId": "inveterate",
+        "question": "Does an inveterate smoker smoke only occasionally?",
+        "answer": false
+      },
+      {
+        "wordId": "congenital",
+        "question": "Is a congenital deformity one that occurs late in life?",
+        "answer": false
+      },
+      {
+        "wordId": "chronic",
+        "question": "Is a chronic invalid ill much of the time?",
+        "answer": true
+      },
+      {
+        "wordId": "pathological",
+        "question": "Is a pathological condition normal and healthy?",
+        "answer": false
+      },
+      {
+        "wordId": "unconscionable",
+        "question": "If a person commits an unconscionable act of cruelty, is there any regret, remorse, or guilt?",
+        "answer": false
+      },
+      {
+        "wordId": "glib",
+        "question": "Is a glib talker awkward and hesitant in speech?",
+        "answer": false
+      },
+      {
+        "wordId": "egregious",
+        "question": "Is an egregious error very bad?",
+        "answer": true
+      }
+    ]
+  },
+  {
+    "id": "s14-recall",
+    "sessionId": "s14",
+    "title": "Can you recall the words?",
+    "type": "recall",
+    "items": [
+      {
+        "clue": "outstandingly vicious; so bad as to be in a class by itself",
+        "answers": [
+          "egregious"
+        ],
+        "wordId": "egregious"
+      },
+      {
+        "clue": "starting at birth",
+        "answers": [
+          "congenital"
+        ],
+        "wordId": "congenital"
+      },
+      {
+        "clue": "happening over and over again; continuing for a long time",
+        "answers": [
+          "chronic"
+        ],
+        "wordId": "chronic"
+      },
+      {
+        "clue": "widely and unfavorably known (as for antisocial acts, character weaknesses, immoral or unethical behavior, etc.)",
+        "answers": [
+          "notorious"
+        ],
+        "wordId": "notorious"
+      },
+      {
+        "clue": "beyond correction",
+        "answers": [
+          "incorrigible"
+        ],
+        "wordId": "incorrigible"
+      },
+      {
+        "clue": "smooth and persuasive; unusually, almost suspiciously, fluent",
+        "answers": [
+          "glib"
+        ],
+        "wordId": "glib"
+      },
+      {
+        "clue": "long addicted to a habit",
+        "answers": [
+          "inveterate"
+        ],
+        "wordId": "inveterate"
+      },
+      {
+        "clue": "perfect in the practice of an art; extremely skillful",
+        "answers": [
+          "consummate"
+        ],
+        "wordId": "consummate"
+      },
+      {
+        "clue": "unscrupulous; entirely without conscience",
+        "answers": [
+          "unconscionable"
+        ],
+        "wordId": "unconscionable"
+      },
+      {
+        "clue": "diseased",
+        "answers": [
+          "pathological"
+        ],
+        "wordId": "pathological"
+      }
+    ]
+  },
+  {
+    "id": "s14-use",
+    "sessionId": "s14",
+    "title": "Can you use the words?",
+    "instructions": "Write the word that best fits each blank.",
+    "type": "recall",
+    "items": [
+      {
+        "clue": "This person has gambled, day in and day out, for as long as anyone can remember — gambling has become a deep-rooted habit. (An ___ gambler)",
+        "answers": [
+          "inveterate"
+        ],
+        "wordId": "inveterate"
+      },
+      {
+        "clue": "Born with a clubfoot. (A ___ deformity)",
+        "answers": [
+          "congenital"
+        ],
+        "wordId": "congenital"
+      },
+      {
+        "clue": "Someone known the world over for criminal acts. (A ___ criminal)",
+        "answers": [
+          "notorious"
+        ],
+        "wordId": "notorious"
+      },
+      {
+        "clue": "An invading army kills, maims, and tortures without mercy, compunction, or regret. (___ acts of cruelty)",
+        "answers": [
+          "unconscionable"
+        ],
+        "wordId": "unconscionable"
+      },
+      {
+        "clue": "The suspect answers the detective's questions easily, fluently, almost too smoothly. (___ responses)",
+        "answers": [
+          "glib"
+        ],
+        "wordId": "glib"
+      },
+      {
+        "clue": "A person reaches the acme of perfection as an actress or actor. (A ___ performer)",
+        "answers": [
+          "consummate"
+        ],
+        "wordId": "consummate"
+      },
+      {
+        "clue": "No one can change someone's absurdly romantic attitude toward life. (An ___ romantic)",
+        "answers": [
+          "incorrigible"
+        ],
+        "wordId": "incorrigible"
+      },
+      {
+        "clue": "A mistake so bad that it defies description. (An ___ blunder)",
+        "answers": [
+          "egregious"
+        ],
+        "wordId": "egregious"
+      },
+      {
+        "clue": "Drunk almost all the time, again and again and again — periods of sobriety are few and very, very far between. (A ___ alcoholic)",
+        "answers": [
+          "chronic"
+        ],
+        "wordId": "chronic"
+      },
+      {
+        "clue": "Doctors find a persistent, dangerous infection in the bladder. (A ___ condition)",
+        "answers": [
+          "pathological"
+        ],
+        "wordId": "pathological"
+      }
+    ]
+  },
+  {
+    "id": "s15-etymology",
+    "sessionId": "s15",
+    "title": "Review of etymology",
+    "type": "roots",
+    "items": [
+      {
+        "root": "notus",
+        "meaning": "known",
+        "rootId": "notus"
+      },
+      {
+        "root": "summus",
+        "meaning": "highest",
+        "rootId": "summus"
+      },
+      {
+        "root": "corrigo",
+        "meaning": "to correct, set straight",
+        "rootId": "corrigo"
+      },
+      {
+        "root": "vetus",
+        "meaning": "old",
+        "rootId": "vetus"
+      },
+      {
+        "root": "senex",
+        "meaning": "old",
+        "rootId": "senex"
+      },
+      {
+        "root": "genesis",
+        "meaning": "birth, origin",
+        "rootId": "genesis"
+      },
+      {
+        "root": "logos",
+        "meaning": "science, study",
+        "rootId": "logos"
+      },
+      {
+        "root": "in-",
+        "meaning": "negative prefix",
+        "rootId": "in-prefix"
+      }
+    ]
+  },
+  {
+    "id": "s15-work",
+    "sessionId": "s15",
+    "title": "Can you work with the words?",
+    "type": "match",
+    "pairs": [
+      {
+        "wordId": "notoriety",
+        "word": "notoriety",
+        "clue": "ill fame"
+      },
+      {
+        "wordId": "consummate-verb",
+        "word": "to consummate",
+        "clue": "bring to completion; top off"
+      },
+      {
+        "wordId": "consummacy",
+        "word": "consummacy",
+        "clue": "state of artistic height"
+      },
+      {
+        "wordId": "incorrigibility",
+        "word": "incorrigibility",
+        "clue": "state of being beyond reform or correction"
+      },
+      {
+        "wordId": "inveteracy",
+        "word": "inveteracy",
+        "clue": "state of being long established in a habit"
+      },
+      {
+        "wordId": "genetics",
+        "word": "genetics",
+        "clue": "science of heredity"
+      },
+      {
+        "wordId": "genealogy",
+        "word": "genealogy",
+        "clue": "study of ancestry"
+      },
+      {
+        "wordId": "genital",
+        "word": "genital",
+        "clue": "referring to reproduction, or to the reproductive or sexual organs"
+      },
+      {
+        "wordId": "genesis",
+        "word": "genesis",
+        "clue": "beginning, origin"
+      },
+      {
+        "wordId": "hereditary",
+        "word": "hereditary",
+        "clue": "referring to characteristics passed on to offspring by parents"
+      },
+      {
+        "wordId": "gene",
+        "word": "gene",
+        "clue": "particle that transmits hereditary characteristics"
+      }
+    ]
+  },
+  {
+    "id": "s15-understand",
+    "sessionId": "s15",
+    "title": "Do you understand the words?",
+    "type": "yesno",
+    "items": [
+      {
+        "wordId": "notoriety",
+        "question": "Does notoriety usually come to perpetrators of mass murders?",
+        "answer": true
+      },
+      {
+        "wordId": "consummate",
+        "question": "Is the product of a consummately skillful counterfeiter likely to be taken as genuine?",
+        "answer": true
+      },
+      {
+        "wordId": "incorrigibility",
+        "question": "Is incorrigibility in a criminal a sign that rehabilitation is possible?",
+        "answer": false
+      },
+      {
+        "wordId": "geneticist",
+        "question": "Is a geneticist interested in your parents' characteristics?",
+        "answer": true
+      },
+      {
+        "wordId": "inveteracy",
+        "question": "Does inveteracy suggest that a habit is new?",
+        "answer": false
+      },
+      {
+        "wordId": "consummate-verb",
+        "question": "When you consummate a deal, do you back out of it?",
+        "answer": false
+      },
+      {
+        "wordId": "veteran",
+        "question": "Is a veteran actress long experienced at her art?",
+        "answer": true
+      },
+      {
+        "wordId": "gene",
+        "question": "Do genes determine heredity?",
+        "answer": true
+      },
+      {
+        "wordId": "genealogist",
+        "question": "Is a genealogist interested in your family origins?",
+        "answer": true
+      },
+      {
+        "wordId": "genital",
+        "question": "Are the genital organs used in reproduction?",
+        "answer": true
+      },
+      {
+        "wordId": "genesis",
+        "question": "Is the genesis of something the final point?",
+        "answer": false
+      },
+      {
+        "wordId": "hereditary",
+        "question": "Are hereditary characteristics derived from parents?",
+        "answer": true
+      }
+    ]
+  },
+  {
+    "id": "s15-recall",
+    "sessionId": "s15",
+    "title": "Can you recall the words?",
+    "type": "recall",
+    "items": [
+      {
+        "clue": "sexual; reproductive",
+        "answers": [
+          "genital"
+        ],
+        "wordId": "genital"
+      },
+      {
+        "clue": "to complete",
+        "answers": [
+          "consummate"
+        ],
+        "wordId": "consummate-verb"
+      },
+      {
+        "clue": "wide and unfavorable reputation",
+        "answers": [
+          "notoriety"
+        ],
+        "wordId": "notoriety"
+      },
+      {
+        "clue": "particle in the chromosome of a cell that transmits a characteristic from parent to offspring",
+        "answers": [
+          "gene"
+        ],
+        "wordId": "gene"
+      },
+      {
+        "clue": "completion",
+        "answers": [
+          "consummation"
+        ],
+        "wordId": "consummation"
+      },
+      {
+        "clue": "inability to be reformed",
+        "answers": [
+          "incorrigibility"
+        ],
+        "wordId": "incorrigibility"
+      },
+      {
+        "clue": "the science that deals with the transmission of characteristics from parents to children",
+        "answers": [
+          "genetics"
+        ],
+        "wordId": "genetics"
+      },
+      {
+        "clue": "referring to a quality or characteristic that is inherited (adj.)",
+        "answers": [
+          "hereditary"
+        ],
+        "wordId": "hereditary"
+      },
+      {
+        "clue": "beginning or origin",
+        "answers": [
+          "genesis"
+        ],
+        "wordId": "genesis"
+      },
+      {
+        "clue": "student of family roots or origins",
+        "answers": [
+          "genealogist"
+        ],
+        "wordId": "genealogist"
+      },
+      {
+        "clue": "height of skill or artistry",
+        "answers": [
+          "consummacy",
+          "consummateness"
+        ],
+        "wordId": "consummacy"
+      },
+      {
+        "clue": "transmitted by heredity",
+        "answers": [
+          "genetic"
+        ],
+        "wordId": "genetic"
+      },
+      {
+        "clue": "quality of a habit that has been established over many years",
+        "answers": [
+          "inveteracy",
+          "inveterateness"
+        ],
+        "wordId": "inveteracy"
+      },
+      {
+        "clue": "a person long experienced at a profession, art, or business",
+        "answers": [
+          "veteran"
+        ],
+        "wordId": "veteran"
+      },
+      {
+        "clue": "pertaining to a study of family origins (adj.)",
+        "answers": [
+          "genealogical"
+        ],
+        "wordId": "genealogical"
+      }
+    ]
+  },
+  {
+    "id": "s16-etymology",
+    "sessionId": "s16",
+    "title": "Review of etymology",
+    "type": "roots",
+    "items": [
+      {
+        "root": "chronos",
+        "meaning": "time",
+        "rootId": "chronos"
+      },
+      {
+        "root": "ana-, a-",
+        "meaning": "negative prefix"
+      },
+      {
+        "root": "con-",
+        "meaning": "with, together",
+        "rootId": "con-prefix"
+      },
+      {
+        "root": "in-",
+        "meaning": "negative prefix",
+        "rootId": "in-prefix"
+      },
+      {
+        "root": "logos",
+        "meaning": "science, study",
+        "rootId": "logos"
+      },
+      {
+        "root": "metron",
+        "meaning": "measurement",
+        "rootId": "metron"
+      },
+      {
+        "root": "syn-, sym-",
+        "meaning": "with, together"
+      },
+      {
+        "root": "-ize",
+        "meaning": "verb suffix",
+        "rootId": "suffix-ize"
+      },
+      {
+        "root": "pathos",
+        "meaning": "disease, suffering, feeling",
+        "rootId": "pathos"
+      },
+      {
+        "root": "anti-",
+        "meaning": "against",
+        "rootId": "anti-prefix"
+      },
+      {
+        "root": "en-, em-",
+        "meaning": "in"
+      },
+      {
+        "root": "tele-",
+        "meaning": "distance",
+        "rootId": "tele-prefix"
+      }
+    ]
+  },
+  {
+    "id": "s16-work-1",
+    "sessionId": "s16",
+    "title": "Can you work with the words? (I)",
+    "type": "match",
+    "pairs": [
+      {
+        "wordId": "chronicity",
+        "word": "chronicity",
+        "clue": "condition of continual or repeated recurrence"
+      },
+      {
+        "wordId": "anachronism",
+        "word": "anachronism",
+        "clue": "something, or someone, out of time"
+      },
+      {
+        "wordId": "incongruity",
+        "word": "incongruity",
+        "clue": "something, or state of being, out of place"
+      },
+      {
+        "wordId": "chronology",
+        "word": "chronology",
+        "clue": "calendar of events in order of occurrence"
+      },
+      {
+        "wordId": "chronometer",
+        "word": "chronometer",
+        "clue": "timepiece; device that measures time very accurately"
+      },
+      {
+        "wordId": "chronometry",
+        "word": "chronometry",
+        "clue": "measurement of time"
+      },
+      {
+        "wordId": "synchronization",
+        "word": "synchronization",
+        "clue": "act of occurring, or of causing to occur, at the same time"
+      },
+      {
+        "wordId": "pathology",
+        "word": "pathology",
+        "clue": "disease; study of disease"
+      },
+      {
+        "wordId": "sympathy",
+        "word": "sympathy",
+        "clue": "a sharing or understanding of another's feeling"
+      },
+      {
+        "wordId": "telepathy",
+        "word": "telepathy",
+        "clue": "ESP; communication from a distance"
+      }
+    ]
+  },
+  {
+    "id": "s16-work-2",
+    "sessionId": "s16",
+    "title": "Can you work with the words? (II)",
+    "type": "match",
+    "pairs": [
+      {
+        "wordId": "pathologist",
+        "word": "pathologist",
+        "clue": "one who examines tissue to diagnose disease"
+      },
+      {
+        "wordId": "antipathy",
+        "word": "antipathy",
+        "clue": "hostility; strong dislike"
+      },
+      {
+        "wordId": "apathy",
+        "word": "apathy",
+        "clue": "lack of feeling; non-responsiveness"
+      },
+      {
+        "wordId": "empathy",
+        "word": "empathy",
+        "clue": "identification with another's feelings"
+      },
+      {
+        "wordId": "synchronize",
+        "word": "synchronize",
+        "clue": "happen, or cause to happen, at the same time or rate"
+      },
+      {
+        "wordId": "empathize",
+        "word": "empathize",
+        "clue": "share another's feelings so strongly as to experience those feelings oneself"
+      },
+      {
+        "wordId": "anachronous",
+        "word": "anachronous",
+        "clue": "out of time"
+      },
+      {
+        "wordId": "incongruous",
+        "word": "incongruous",
+        "clue": "out of place"
+      },
+      {
+        "wordId": "synchronous",
+        "word": "synchronous",
+        "clue": "occurring at the same time or rate"
+      },
+      {
+        "wordId": "pathetic",
+        "word": "pathetic",
+        "clue": "suffering; arousing sympathy or pity"
+      },
+      {
+        "wordId": "telepathic",
+        "word": "telepathic",
+        "clue": "relating to extrasensory perception"
+      }
+    ]
+  },
+  {
+    "id": "s16-understand",
+    "sessionId": "s16",
+    "title": "Do you understand the words?",
+    "type": "yesno",
+    "items": [
+      {
+        "wordId": "chronological",
+        "question": "Are these dates in chronological order? 1492, 1941, 1586",
+        "answer": false
+      },
+      {
+        "wordId": "pathology",
+        "question": "Is pathology the study of healthy tissue?",
+        "answer": false
+      },
+      {
+        "wordId": "telepathic",
+        "question": "Is telepathic communication carried on by telephone?",
+        "answer": false
+      },
+      {
+        "wordId": "sympathetic",
+        "question": "Does a sympathetic response show an understanding of another's feelings?",
+        "answer": true
+      },
+      {
+        "wordId": "antipathetic",
+        "question": "Is one antipathetic to things, ideas, or people one finds agreeable?",
+        "answer": false
+      },
+      {
+        "wordId": "apathetic",
+        "question": "Do apathetic people react strongly?",
+        "answer": false
+      },
+      {
+        "wordId": "empathic",
+        "question": "Does an empathic response show identification with the feelings of another?",
+        "answer": true
+      },
+      {
+        "wordId": "incongruous",
+        "question": "Is a swimsuit incongruous attire at a formal ceremony?",
+        "answer": true
+      },
+      {
+        "wordId": "anachronistic",
+        "question": "Is an anachronistic attitude up to date?",
+        "answer": false
+      },
+      {
+        "wordId": "synchronous",
+        "question": "Are synchronous movements out of time with one another?",
+        "answer": false
+      }
+    ]
+  },
+  {
+    "id": "s16-recall",
+    "sessionId": "s16",
+    "title": "Can you recall the words?",
+    "type": "recall",
+    "items": [
+      {
+        "clue": "in order of time",
+        "answers": [
+          "chronological"
+        ],
+        "wordId": "chronological"
+      },
+      {
+        "clue": "out of place",
+        "answers": [
+          "incongruous"
+        ],
+        "wordId": "incongruous"
+      },
+      {
+        "clue": "out of time (two forms)",
+        "answers": [
+          "anachronous",
+          "anachronistic"
+        ],
+        "wordId": "anachronous"
+      },
+      {
+        "clue": "out of time (two forms)",
+        "answers": [
+          "anachronistic",
+          "anachronous"
+        ],
+        "wordId": "anachronistic"
+      },
+      {
+        "clue": "something, or state of being, out of place",
+        "answers": [
+          "incongruity"
+        ],
+        "wordId": "incongruity"
+      },
+      {
+        "clue": "lack of feeling",
+        "answers": [
+          "apathy"
+        ],
+        "wordId": "apathy"
+      },
+      {
+        "clue": "measurer of time",
+        "answers": [
+          "chronometer"
+        ],
+        "wordId": "chronometer"
+      },
+      {
+        "clue": "study of disease",
+        "answers": [
+          "pathology"
+        ],
+        "wordId": "pathology"
+      },
+      {
+        "clue": "feeling of hostility or dislike",
+        "answers": [
+          "antipathy"
+        ],
+        "wordId": "antipathy"
+      },
+      {
+        "clue": "to occur, or cause to occur, at the same time or rate",
+        "answers": [
+          "synchronize"
+        ],
+        "wordId": "synchronize"
+      },
+      {
+        "clue": "evoking sorrow or pity",
+        "answers": [
+          "pathetic"
+        ],
+        "wordId": "pathetic"
+      },
+      {
+        "clue": "something out of time",
+        "answers": [
+          "anachronism"
+        ],
+        "wordId": "anachronism"
+      },
+      {
+        "clue": "state of recurring again and again",
+        "answers": [
+          "chronicity"
+        ],
+        "wordId": "chronicity"
+      },
+      {
+        "clue": "extrasensory perception",
+        "answers": [
+          "telepathy"
+        ],
+        "wordId": "telepathy"
+      },
+      {
+        "clue": "one who examines tissue to diagnose disease",
+        "answers": [
+          "pathologist"
+        ],
+        "wordId": "pathologist"
+      },
+      {
+        "clue": "identification with the feelings of another",
+        "answers": [
+          "empathy"
+        ],
+        "wordId": "empathy"
+      },
+      {
+        "clue": "happening at the same time or rate (adj.)",
+        "answers": [
+          "synchronous"
+        ],
+        "wordId": "synchronous"
+      },
+      {
+        "clue": "skillful at thought transference without sensory communication",
+        "answers": [
+          "telepathic"
+        ],
+        "wordId": "telepathic"
+      },
+      {
+        "clue": "calendar of events in time sequence",
+        "answers": [
+          "chronology"
+        ],
+        "wordId": "chronology"
+      },
+      {
+        "clue": "referring to the measurement of time (adj.)",
+        "answers": [
+          "chronometric"
+        ],
+        "wordId": "chronometric"
+      }
+    ]
+  },
+  {
+    "id": "s17-etymology",
+    "sessionId": "s17",
+    "title": "Review of etymology",
+    "type": "roots",
+    "items": [
+      {
+        "root": "grex, gregis",
+        "meaning": "herd, flock",
+        "rootId": "grex-gregis"
+      },
+      {
+        "root": "e-, ex-",
+        "meaning": "out"
+      },
+      {
+        "root": "-ness",
+        "meaning": "noun suffix",
+        "rootId": "suffix-ness"
+      },
+      {
+        "root": "con-",
+        "meaning": "with, together",
+        "rootId": "con-prefix"
+      },
+      {
+        "root": "ad-, ag-",
+        "meaning": "to, toward"
+      },
+      {
+        "root": "un-",
+        "meaning": "negative prefix",
+        "rootId": "un-prefix"
+      },
+      {
+        "root": "scio",
+        "meaning": "to know",
+        "rootId": "scio"
+      },
+      {
+        "root": "sciens",
+        "meaning": "knowing",
+        "rootId": "sciens"
+      },
+      {
+        "root": "omnis",
+        "meaning": "all",
+        "rootId": "omnis"
+      },
+      {
+        "root": "pre-",
+        "meaning": "before",
+        "rootId": "pre-prefix"
+      },
+      {
+        "root": "ne-",
+        "meaning": "negative prefix",
+        "rootId": "ne-prefix"
+      },
+      {
+        "root": "se-",
+        "meaning": "apart",
+        "rootId": "se-prefix"
+      },
+      {
+        "root": "-ion",
+        "meaning": "noun suffix added to verbs",
+        "rootId": "suffix-ion"
+      }
+    ]
+  },
+  {
+    "id": "s17-work",
+    "sessionId": "s17",
+    "title": "Can you work with the words?",
+    "type": "match",
+    "pairs": [
+      {
+        "wordId": "unconscionability",
+        "word": "unconscionability",
+        "clue": "lack of conscience"
+      },
+      {
+        "wordId": "omniscience",
+        "word": "omniscience",
+        "clue": "infinite knowledge"
+      },
+      {
+        "wordId": "prescience",
+        "word": "prescience",
+        "clue": "foreknowledge"
+      },
+      {
+        "wordId": "nescience",
+        "word": "nescience",
+        "clue": "ignorance"
+      },
+      {
+        "wordId": "glibness",
+        "word": "glibness",
+        "clue": "suspiciously smooth fluency"
+      },
+      {
+        "wordId": "egregiousness",
+        "word": "egregiousness",
+        "clue": "outstanding badness or viciousness"
+      },
+      {
+        "wordId": "gregariousness",
+        "word": "gregariousness",
+        "clue": "friendliness; enjoyment of mixing with people"
+      },
+      {
+        "wordId": "congregation",
+        "word": "congregation",
+        "clue": "religious group; a massing together"
+      },
+      {
+        "wordId": "segregation",
+        "word": "segregation",
+        "clue": "exclusion from the herd; a setting apart"
+      },
+      {
+        "wordId": "aggregate-noun",
+        "word": "aggregate",
+        "clue": "total; mass; whole"
+      }
+    ]
+  },
+  {
+    "id": "s17-understand",
+    "sessionId": "s17",
+    "title": "Do you understand the words?",
+    "type": "yesno",
+    "items": [
+      {
+        "wordId": "unconscionability",
+        "question": "Is unconscionability one of the signs of the psychopath?",
+        "answer": true
+      },
+      {
+        "wordId": "omniscient",
+        "question": "Can anyone be truly omniscient?",
+        "answer": false
+      },
+      {
+        "wordId": "prescient",
+        "question": "Does a prescient fear indicate some knowledge of the future?",
+        "answer": true
+      },
+      {
+        "wordId": "nescience",
+        "question": "Is nescience a result of learning?",
+        "answer": false
+      },
+      {
+        "wordId": "glibness",
+        "question": "Does glibness make someone sound sincere and trustworthy?",
+        "answer": false
+      },
+      {
+        "wordId": "egregiousness",
+        "question": "Is egregiousness an admirable quality?",
+        "answer": false
+      },
+      {
+        "wordId": "gregarious",
+        "question": "Do gregarious people enjoy parties?",
+        "answer": true
+      },
+      {
+        "wordId": "congregate",
+        "question": "Do spectators congregate at sports events?",
+        "answer": true
+      },
+      {
+        "wordId": "segregate",
+        "question": "Do we often segregate hardened criminals from the rest of society?",
+        "answer": true
+      },
+      {
+        "wordId": "aggregation",
+        "question": "Is an aggregation of problems a whole mass of problems?",
+        "answer": true
+      }
+    ]
+  },
+  {
+    "id": "s17-recall",
+    "sessionId": "s17",
+    "title": "Can you recall the words?",
+    "type": "recall",
+    "items": [
+      {
+        "clue": "enjoying groups and companionship",
+        "answers": [
+          "gregarious"
+        ],
+        "wordId": "gregarious"
+      },
+      {
+        "clue": "ignorant",
+        "answers": [
+          "nescient"
+        ],
+        "wordId": "nescient"
+      },
+      {
+        "clue": "state of not being held back from antisocial behavior by one's conscience",
+        "answers": [
+          "unconscionability",
+          "unconscionableness"
+        ],
+        "wordId": "unconscionability"
+      },
+      {
+        "clue": "having knowledge of an event before it occurs (adj.)",
+        "answers": [
+          "prescient"
+        ],
+        "wordId": "prescient"
+      },
+      {
+        "clue": "a religious \"flock\"",
+        "answers": [
+          "congregation"
+        ],
+        "wordId": "congregation"
+      },
+      {
+        "clue": "a total, whole, or mass",
+        "answers": [
+          "aggregate",
+          "aggregation"
+        ],
+        "wordId": "aggregate-noun"
+      },
+      {
+        "clue": "to separate from the rest",
+        "answers": [
+          "segregate"
+        ],
+        "wordId": "segregate"
+      },
+      {
+        "clue": "suspiciously smooth fluency",
+        "answers": [
+          "glibness"
+        ],
+        "wordId": "glibness"
+      },
+      {
+        "clue": "all-knowing (adj.)",
+        "answers": [
+          "omniscient"
+        ],
+        "wordId": "omniscient"
+      },
+      {
+        "clue": "to come together into a group or mass",
+        "answers": [
+          "congregate"
+        ],
+        "wordId": "congregate"
+      }
+    ]
+  },
+  {
+    "id": "s17-review-words",
+    "sessionId": "s17",
+    "title": "Chapter review · A. Do you recognize the words?",
+    "type": "choice",
+    "items": [
+      {
+        "question": "Highly skilled",
+        "options": [
+          "consummate",
+          "inveterate",
+          "notorious"
+        ],
+        "answer": "consummate",
+        "wordId": "consummate"
+      },
+      {
+        "question": "Beyond reform",
+        "options": [
+          "inveterate",
+          "incorrigible",
+          "glib"
+        ],
+        "answer": "incorrigible",
+        "wordId": "incorrigible"
+      },
+      {
+        "question": "Dating from birth",
+        "options": [
+          "inveterate",
+          "congenital",
+          "psychopathic"
+        ],
+        "answer": "congenital",
+        "wordId": "congenital"
+      },
+      {
+        "question": "Outstandingly bad",
+        "options": [
+          "egregious",
+          "unconscionable",
+          "chronic"
+        ],
+        "answer": "egregious",
+        "wordId": "egregious"
+      },
+      {
+        "question": "Science of heredity",
+        "options": [
+          "pathology",
+          "genetics",
+          "orthopedics"
+        ],
+        "answer": "genetics",
+        "wordId": "genetics"
+      },
+      {
+        "question": "Out of time",
+        "options": [
+          "incongruous",
+          "anachronous",
+          "synchronous"
+        ],
+        "answer": "anachronous",
+        "wordId": "anachronous"
+      },
+      {
+        "question": "Study of disease",
+        "options": [
+          "pathology",
+          "telepathy",
+          "antipathy"
+        ],
+        "answer": "pathology",
+        "wordId": "pathology"
+      },
+      {
+        "question": "Fond of company, friends, group activities, etc.",
+        "options": [
+          "apathetic",
+          "gregarious",
+          "chronological"
+        ],
+        "answer": "gregarious",
+        "wordId": "gregarious"
+      },
+      {
+        "question": "Indifferent",
+        "options": [
+          "antipathetic",
+          "pathetic",
+          "apathetic"
+        ],
+        "answer": "apathetic",
+        "wordId": "apathetic"
+      },
+      {
+        "question": "Long accustomed in habit",
+        "options": [
+          "incorrigible",
+          "notorious",
+          "inveterate"
+        ],
+        "answer": "inveterate",
+        "wordId": "inveterate"
+      },
+      {
+        "question": "Study of family ancestry",
+        "options": [
+          "genealogy",
+          "genetics",
+          "genesis"
+        ],
+        "answer": "genealogy",
+        "wordId": "genealogy"
+      },
+      {
+        "question": "To complete, finish, top off",
+        "options": [
+          "synchronize",
+          "consummate",
+          "empathize"
+        ],
+        "answer": "consummate",
+        "wordId": "consummate-verb"
+      },
+      {
+        "question": "Accurate timepiece",
+        "options": [
+          "anachronism",
+          "chronology",
+          "chronometer"
+        ],
+        "answer": "chronometer",
+        "wordId": "chronometer"
+      },
+      {
+        "question": "Identification with the feelings of another",
+        "options": [
+          "sympathy",
+          "apathy",
+          "empathy"
+        ],
+        "answer": "empathy",
+        "wordId": "empathy"
+      },
+      {
+        "question": "Thought transference; extrasensory perception",
+        "options": [
+          "telepathy",
+          "empathy",
+          "omniscience"
+        ],
+        "answer": "telepathy",
+        "wordId": "telepathy"
+      },
+      {
+        "question": "Ignorance",
+        "options": [
+          "omniscience",
+          "prescience",
+          "nescience"
+        ],
+        "answer": "nescience",
+        "wordId": "nescience"
+      },
+      {
+        "question": "To gather into a group",
+        "options": [
+          "congregate",
+          "segregate",
+          "synchronize"
+        ],
+        "answer": "congregate",
+        "wordId": "congregate"
+      }
+    ]
+  },
+  {
+    "id": "s17-review-roots",
+    "sessionId": "s17",
+    "title": "Chapter review · B. Can you recognize roots?",
+    "type": "roots",
+    "items": [
+      {
+        "root": "notus",
+        "meaning": "known",
+        "example": "notorious",
+        "rootId": "notus"
+      },
+      {
+        "root": "summus",
+        "meaning": "highest",
+        "example": "summit",
+        "rootId": "summus"
+      },
+      {
+        "root": "corrigo",
+        "meaning": "to correct, set straight",
+        "example": "incorrigible",
+        "rootId": "corrigo"
+      },
+      {
+        "root": "vetus",
+        "meaning": "old",
+        "example": "veteran",
+        "rootId": "vetus"
+      },
+      {
+        "root": "senex",
+        "meaning": "old",
+        "example": "senile",
+        "rootId": "senex"
+      },
+      {
+        "root": "genesis",
+        "meaning": "birth",
+        "example": "congenital",
+        "rootId": "genesis"
+      },
+      {
+        "root": "logos",
+        "meaning": "science, study",
+        "example": "genealogy",
+        "rootId": "logos"
+      },
+      {
+        "root": "chronos",
+        "meaning": "time",
+        "example": "chronic",
+        "rootId": "chronos"
+      },
+      {
+        "root": "metron",
+        "meaning": "measurement",
+        "example": "chronometer",
+        "rootId": "metron"
+      },
+      {
+        "root": "pathos",
+        "meaning": "disease, suffering, feeling",
+        "example": "pathology, pathetic, empathy",
+        "rootId": "pathos"
+      },
+      {
+        "root": "grex, gregis",
+        "meaning": "herd, flock",
+        "example": "gregarious",
+        "rootId": "grex-gregis"
+      },
+      {
+        "root": "scio",
+        "meaning": "to know",
+        "example": "unconscionable",
+        "rootId": "scio"
+      },
+      {
+        "root": "sciens",
+        "meaning": "knowing",
+        "example": "prescience",
+        "rootId": "sciens"
+      },
+      {
+        "root": "omnis",
+        "meaning": "all",
+        "example": "omniscient",
+        "rootId": "omnis"
+      }
+    ]
+  },
+  {
+    "id": "s17-teasers",
+    "sessionId": "s17",
+    "title": "Teaser questions for the amateur etymologist",
+    "instructions": "Recognizing the roots on which they are constructed, could you figure out the meanings?",
+    "type": "teaser",
+    "items": [
+      {
+        "term": "notable",
+        "answer": "A notable is someone well-known."
+      },
+      {
+        "term": "notify",
+        "answer": "To notify is, etymologically, to make known — notus + -fy, a derivation of facio, to make."
+      },
+      {
+        "term": "notice",
+        "answer": "Notice, as a noun, is what makes something known; to notice, as a verb, is to observe (something or someone) so that it, he, or she becomes known to the observer."
+      },
+      {
+        "term": "-fy",
+        "answer": "-Fy, as a verb suffix, means to make. So simplify is to make simple; clarify, to make clear; liquefy, to make liquid."
+      },
+      {
+        "term": "chronograph",
+        "answer": "Chronograph (KRON'-ə-graf') is an instrument that measures and records short intervals of time."
+      },
+      {
+        "term": "generate",
+        "answer": "To generate is to give birth to, figuratively, or to create or produce, as a turbine generates power, a person's presence generates fear, etc."
+      },
+      {
+        "term": "regenerate",
+        "answer": "To regenerate is to give birth to again, or to be born again. Some creatures can regenerate new limbs or parts if these are lost or cut off."
+      },
+      {
+        "term": "re-",
+        "answer": "Re- means, of course, again; or, in some words, as recede, regress, etc., back."
+      },
+      {
+        "term": "omnipotent",
+        "answer": "Omnipotent (om-NIP'-ə-tənt) — all-powerful; omnis plus potens, potentis, powerful. Noun: omnipotence."
+      },
+      {
+        "term": "omnipresent",
+        "answer": "Omnipresent (om'-nə-PREZ'-ənt) — present all over, or everywhere. Noun: omnipresence."
+      },
+      {
+        "term": "anaphrodisiac",
+        "answer": "Anaphrodisiac (an-af'-rə-DIZ'-ee-ak') — both a noun and an adjective."
+      }
+    ]
+  },
+  {
+    "id": "s18-etymology",
+    "sessionId": "s18",
+    "title": "Comprehensive Test I · I. Etymology",
+    "type": "roots",
+    "items": [
+      {
+        "root": "ego",
+        "meaning": "I, self",
+        "example": "egoism",
+        "rootId": "ego"
+      },
+      {
+        "root": "misein",
+        "meaning": "to hate",
+        "example": "misanthrope",
+        "rootId": "misein"
+      },
+      {
+        "root": "gamos",
+        "meaning": "marriage",
+        "example": "bigamy",
+        "rootId": "gamos"
+      },
+      {
+        "root": "gyne",
+        "meaning": "woman",
+        "example": "gynecology",
+        "rootId": "gyne"
+      },
+      {
+        "root": "derma",
+        "meaning": "skin",
+        "example": "dermatology",
+        "rootId": "derma"
+      },
+      {
+        "root": "orthos",
+        "meaning": "straight, correct",
+        "example": "orthodontia",
+        "rootId": "orthos"
+      },
+      {
+        "root": "psyche",
+        "meaning": "mind, soul, spirit",
+        "example": "psychotic",
+        "rootId": "psyche"
+      },
+      {
+        "root": "neuron",
+        "meaning": "nerve",
+        "example": "neurology",
+        "rootId": "neuron"
+      },
+      {
+        "root": "logos",
+        "meaning": "science, study",
+        "example": "biology",
+        "rootId": "logos"
+      },
+      {
+        "root": "bios",
+        "meaning": "life",
+        "example": "biopsy",
+        "rootId": "bios"
+      },
+      {
+        "root": "opsis, optikos",
+        "meaning": "view, sight, vision",
+        "example": "autopsy, optical",
+        "rootId": "opsis-optikos"
+      },
+      {
+        "root": "algos",
+        "meaning": "pain",
+        "example": "neuralgia",
+        "rootId": "algos"
+      },
+      {
+        "root": "agogos",
+        "meaning": "leading",
+        "example": "demagogue",
+        "rootId": "agogos"
+      },
+      {
+        "root": "pedis",
+        "meaning": "foot",
+        "example": "pedestrian",
+        "rootId": "pedis"
+      },
+      {
+        "root": "paidos (ped-)",
+        "meaning": "child",
+        "example": "pediatrician"
+      },
+      {
+        "root": "demos",
+        "meaning": "people",
+        "example": "democracy",
+        "rootId": "demos"
+      },
+      {
+        "root": "oculus",
+        "meaning": "eye",
+        "example": "oculist",
+        "rootId": "oculus"
+      },
+      {
+        "root": "iatreia",
+        "meaning": "medical healing",
+        "example": "podiatrist",
+        "rootId": "iatreia"
+      },
+      {
+        "root": "metron",
+        "meaning": "measurement",
+        "example": "optometrist",
+        "rootId": "metron"
+      },
+      {
+        "root": "geras",
+        "meaning": "old age",
+        "example": "geriatrics",
+        "rootId": "geras"
+      },
+      {
+        "root": "soma",
+        "meaning": "body",
+        "example": "psychosomatic",
+        "rootId": "soma"
+      },
+      {
+        "root": "pathos",
+        "meaning": "disease",
+        "example": "osteopath",
+        "rootId": "pathos"
+      },
+      {
+        "root": "odontos",
+        "meaning": "tooth",
+        "example": "exodontist",
+        "rootId": "odontos"
+      },
+      {
+        "root": "pous, podos",
+        "meaning": "foot",
+        "example": "octopus, podium",
+        "rootId": "pous-podos"
+      },
+      {
+        "root": "cheir (chiro-)",
+        "meaning": "hand",
+        "example": "chirography"
+      }
+    ]
+  },
+  {
+    "id": "s18-more-etymology",
+    "sessionId": "s18",
+    "title": "Comprehensive Test I · II. More etymology",
+    "type": "roots",
+    "items": [
+      {
+        "root": "graphein",
+        "meaning": "to write",
+        "example": "graphology",
+        "rootId": "graphein"
+      },
+      {
+        "root": "kallos",
+        "meaning": "beauty",
+        "example": "calligrapher",
+        "rootId": "kallos"
+      },
+      {
+        "root": "pyge",
+        "meaning": "buttock",
+        "example": "callipygian",
+        "rootId": "pyge"
+      },
+      {
+        "root": "kakos",
+        "meaning": "harsh, ugly, bad",
+        "example": "cacophony",
+        "rootId": "kakos"
+      },
+      {
+        "root": "senex",
+        "meaning": "old",
+        "example": "senescent",
+        "rootId": "senex"
+      },
+      {
+        "root": "anthropos",
+        "meaning": "mankind",
+        "example": "anthropology",
+        "rootId": "anthropos"
+      },
+      {
+        "root": "astron",
+        "meaning": "star",
+        "example": "astronomy",
+        "rootId": "astron"
+      },
+      {
+        "root": "nautes",
+        "meaning": "sailor",
+        "example": "astronaut",
+        "rootId": "nautes"
+      },
+      {
+        "root": "ge (geo-)",
+        "meaning": "earth",
+        "example": "geology",
+        "rootId": "ge-geo"
+      },
+      {
+        "root": "zoion",
+        "meaning": "animal",
+        "example": "zodiac",
+        "rootId": "zoion"
+      },
+      {
+        "root": "lingua",
+        "meaning": "tongue",
+        "example": "bilingual",
+        "rootId": "lingua"
+      },
+      {
+        "root": "philein",
+        "meaning": "to love",
+        "example": "Philadelphia",
+        "rootId": "philein"
+      },
+      {
+        "root": "biblion",
+        "meaning": "book",
+        "example": "bibliophile",
+        "rootId": "biblion"
+      },
+      {
+        "root": "autos",
+        "meaning": "self",
+        "example": "autonomous",
+        "rootId": "autos"
+      },
+      {
+        "root": "socius",
+        "meaning": "companion",
+        "example": "asocial",
+        "rootId": "socius"
+      },
+      {
+        "root": "notus",
+        "meaning": "known",
+        "example": "notorious",
+        "rootId": "notus"
+      },
+      {
+        "root": "summus",
+        "meaning": "highest",
+        "example": "consummate",
+        "rootId": "summus"
+      },
+      {
+        "root": "vetus",
+        "meaning": "old",
+        "example": "inveterate",
+        "rootId": "vetus"
+      },
+      {
+        "root": "genesis",
+        "meaning": "birth (beginning, origin)",
+        "example": "congenital",
+        "rootId": "genesis"
+      },
+      {
+        "root": "chronos",
+        "meaning": "time",
+        "example": "chronic",
+        "rootId": "chronos"
+      },
+      {
+        "root": "pathos",
+        "meaning": "feeling",
+        "example": "empathy",
+        "rootId": "pathos"
+      },
+      {
+        "root": "grex, gregis",
+        "meaning": "herd, flock",
+        "example": "egregious",
+        "rootId": "grex-gregis"
+      },
+      {
+        "root": "sciens",
+        "meaning": "knowing",
+        "example": "prescient",
+        "rootId": "sciens"
+      },
+      {
+        "root": "omnis",
+        "meaning": "all",
+        "example": "omniscient",
+        "rootId": "omnis"
+      },
+      {
+        "root": "nomos",
+        "meaning": "law, order, arrangement",
+        "example": "metronome",
+        "rootId": "nomos"
+      }
+    ]
+  },
+  {
+    "id": "s18-same-or-opposite",
+    "sessionId": "s18",
+    "title": "Comprehensive Test I · III. Same or opposite?",
+    "instructions": "Do these two words mean the same thing, or the opposite?",
+    "type": "yesno",
+    "labels": [
+      "Same",
+      "Opposite"
+    ],
+    "items": [
+      {
+        "question": "egoistic — altruistic",
+        "answer": false
+      },
+      {
+        "wordId": "misanthropic",
+        "question": "misanthropic — philanthropic",
+        "answer": false
+      },
+      {
+        "wordId": "misogamous",
+        "question": "misogamous — polygamous",
+        "answer": false
+      },
+      {
+        "wordId": "dexterous",
+        "question": "dexterous — skillful",
+        "answer": true
+      },
+      {
+        "wordId": "sinister",
+        "question": "sinister — threatening",
+        "answer": true
+      },
+      {
+        "wordId": "optical",
+        "question": "optical — visual",
+        "answer": true
+      },
+      {
+        "wordId": "notorious",
+        "question": "notorious — infamous",
+        "answer": true
+      },
+      {
+        "wordId": "consummate",
+        "question": "consummate (adj.) — unskilled",
+        "answer": false
+      },
+      {
+        "wordId": "chronic",
+        "question": "chronic — acute",
+        "answer": false
+      },
+      {
+        "wordId": "glib",
+        "question": "glib — halting",
+        "answer": false
+      },
+      {
+        "wordId": "ophthalmologist",
+        "question": "ophthalmologist — oculist",
+        "answer": true
+      },
+      {
+        "wordId": "geriatric",
+        "question": "geriatric — pediatric",
+        "answer": false
+      },
+      {
+        "wordId": "endodontist",
+        "question": "endodontist — exodontist",
+        "answer": false
+      },
+      {
+        "wordId": "calligraphy",
+        "question": "calligraphy — cacography",
+        "answer": false
+      },
+      {
+        "wordId": "astronaut",
+        "question": "astronaut — cosmonaut",
+        "answer": true
+      },
+      {
+        "wordId": "biopsy",
+        "question": "biopsy — autopsy",
+        "answer": false
+      },
+      {
+        "wordId": "dichotomous",
+        "question": "dichotomous — cut in two",
+        "answer": true
+      },
+      {
+        "wordId": "congenital",
+        "question": "congenital — hereditary",
+        "answer": false
+      },
+      {
+        "wordId": "veteran",
+        "question": "veteran — \"old hand\"",
+        "answer": true
+      },
+      {
+        "wordId": "anachronous",
+        "question": "anachronous — timely",
+        "answer": false
+      }
+    ]
+  },
+  {
+    "id": "s18-matching",
+    "sessionId": "s18",
+    "title": "Comprehensive Test I · IV. Matching",
+    "instructions": "Match each description to the person.",
+    "type": "match",
+    "pairs": [
+      {
+        "wordId": "misogynist",
+        "word": "misogynist",
+        "clue": "dislikes women"
+      },
+      {
+        "wordId": "egomaniac",
+        "word": "egomaniac",
+        "clue": "is pathologically self-interested"
+      },
+      {
+        "wordId": "anthropologist",
+        "word": "anthropologist",
+        "clue": "studies the development of the human race"
+      },
+      {
+        "wordId": "entomologist",
+        "word": "entomologist",
+        "clue": "is an expert on insects"
+      },
+      {
+        "wordId": "bibliophile",
+        "word": "bibliophile",
+        "clue": "collects books"
+      },
+      {
+        "wordId": "taxidermist",
+        "word": "taxidermist",
+        "clue": "mounts and stuffs animal skins"
+      },
+      {
+        "wordId": "ophthalmologist",
+        "word": "ophthalmologist",
+        "clue": "is an eye doctor"
+      },
+      {
+        "wordId": "philologist",
+        "word": "philologist",
+        "clue": "is a student of linguistics"
+      },
+      {
+        "wordId": "psychotic",
+        "word": "psychotic",
+        "clue": "has \"split off\" from reality"
+      },
+      {
+        "wordId": "psychopath",
+        "word": "psychopath",
+        "clue": "commits antisocial acts without guilt or pangs of conscience"
+      }
+    ]
+  },
+  {
+    "id": "s18-more-matching",
+    "sessionId": "s18",
+    "title": "Comprehensive Test I · V. More matching",
+    "instructions": "Match each description to the specialist.",
+    "type": "match",
+    "pairs": [
+      {
+        "wordId": "obstetrician",
+        "word": "obstetrician",
+        "clue": "delivers babies"
+      },
+      {
+        "wordId": "gynecologist",
+        "word": "gynecologist",
+        "clue": "treats female ailments"
+      },
+      {
+        "wordId": "pediatrician",
+        "word": "pediatrician",
+        "clue": "treats infants"
+      },
+      {
+        "wordId": "dermatologist",
+        "word": "dermatologist",
+        "clue": "treats skin diseases"
+      },
+      {
+        "wordId": "orthopedist",
+        "word": "orthopedist",
+        "clue": "treats skeletal deformities"
+      },
+      {
+        "wordId": "cardiologist",
+        "word": "cardiologist",
+        "clue": "is a heart specialist"
+      },
+      {
+        "wordId": "psychiatrist",
+        "word": "psychiatrist",
+        "clue": "treats mental or emotional disturbances"
+      },
+      {
+        "wordId": "neurologist",
+        "word": "neurologist",
+        "clue": "treats disorders of the nervous system"
+      },
+      {
+        "wordId": "podiatrist",
+        "word": "podiatrist",
+        "clue": "treats minor ailments of the feet"
+      },
+      {
+        "wordId": "periodontist",
+        "word": "periodontist",
+        "clue": "treats ailments of the gums"
+      }
+    ]
+  },
+  {
+    "id": "s18-recall",
+    "sessionId": "s18",
+    "title": "Comprehensive Test I · VI. Recall a word",
+    "type": "recall",
+    "items": [
+      {
+        "clue": "ruthless; without conscience",
+        "answers": [
+          "unconscionable"
+        ],
+        "wordId": "unconscionable"
+      },
+      {
+        "clue": "suspiciously fluent or smooth",
+        "answers": [
+          "glib"
+        ],
+        "wordId": "glib"
+      },
+      {
+        "clue": "outstandingly bad; vicious",
+        "answers": [
+          "egregious"
+        ],
+        "wordId": "egregious"
+      },
+      {
+        "clue": "out of place",
+        "answers": [
+          "incongruous"
+        ],
+        "wordId": "incongruous"
+      },
+      {
+        "clue": "study of the family tree; specialty of tracing ancestry",
+        "answers": [
+          "genealogy"
+        ],
+        "wordId": "genealogy"
+      },
+      {
+        "clue": "science of heredity",
+        "answers": [
+          "genetics"
+        ],
+        "wordId": "genetics"
+      },
+      {
+        "clue": "in correct order of time",
+        "answers": [
+          "chronological"
+        ],
+        "wordId": "chronological"
+      },
+      {
+        "clue": "socially awkward",
+        "answers": [
+          "gauche"
+        ],
+        "wordId": "gauche"
+      },
+      {
+        "clue": "record of heart action",
+        "answers": [
+          "cardiogram"
+        ],
+        "wordId": "cardiogram"
+      },
+      {
+        "clue": "equally skillful with both the right and left hand",
+        "answers": [
+          "ambidextrous"
+        ],
+        "wordId": "ambidextrous"
+      },
+      {
+        "clue": "social scientist who deals with the problems of aging",
+        "answers": [
+          "gerontologist"
+        ],
+        "wordId": "gerontologist"
+      },
+      {
+        "clue": "extrasensory perception",
+        "answers": [
+          "telepathy"
+        ],
+        "wordId": "telepathy"
+      },
+      {
+        "clue": "branch of dentistry specializing in the care of children's teeth",
+        "answers": [
+          "pedodontia"
+        ],
+        "wordId": "pedodontia"
+      },
+      {
+        "clue": "blood-pressure apparatus",
+        "answers": [
+          "sphygmomanometer"
+        ],
+        "wordId": "sphygmomanometer"
+      },
+      {
+        "clue": "growing old (adj.)",
+        "answers": [
+          "senescent"
+        ],
+        "wordId": "senescent"
+      },
+      {
+        "clue": "palm reader",
+        "answers": [
+          "chiromancer"
+        ],
+        "wordId": "chiromancer"
+      },
+      {
+        "clue": "that which arouses sexual desire",
+        "answers": [
+          "aphrodisiac"
+        ],
+        "wordId": "aphrodisiac"
+      },
+      {
+        "clue": "representation of the whole",
+        "answers": [
+          "epitome"
+        ],
+        "wordId": "epitome"
+      },
+      {
+        "clue": "diseased; pertaining to the study of disease (adj.)",
+        "answers": [
+          "pathological"
+        ],
+        "wordId": "pathological"
+      },
+      {
+        "clue": "measurement of time",
+        "answers": [
+          "chronometry"
+        ],
+        "wordId": "chronometry"
+      },
+      {
+        "clue": "hostility; strong dislike; aversion",
+        "answers": [
+          "antipathy"
+        ],
+        "wordId": "antipathy"
+      },
+      {
+        "clue": "to occur, or cause to occur, at the same time or rate",
+        "answers": [
+          "synchronize"
+        ],
+        "wordId": "synchronize"
+      },
+      {
+        "clue": "ignorant",
+        "answers": [
+          "nescient"
+        ],
+        "wordId": "nescient"
+      },
+      {
+        "clue": "knowledge of an occurrence beforehand",
+        "answers": [
+          "prescience"
+        ],
+        "wordId": "prescience"
+      },
+      {
+        "clue": "enjoying being with the herd; liking companionship",
+        "answers": [
+          "gregarious"
+        ],
+        "wordId": "gregarious"
+      },
+      {
+        "clue": "to identify strongly with the feelings of another",
+        "answers": [
+          "empathize"
+        ],
+        "wordId": "empathize"
+      },
+      {
+        "clue": "instrument to measure atmospheric pressure",
+        "answers": [
+          "barometer"
+        ],
+        "wordId": "barometer"
+      },
+      {
+        "clue": "to separate from the herd",
+        "answers": [
+          "segregate"
+        ],
+        "wordId": "segregate"
+      },
+      {
+        "clue": "possessed of shapely buttocks",
+        "answers": [
+          "callipygian"
+        ],
+        "wordId": "callipygian"
+      },
+      {
+        "clue": "ugly, illegible handwriting",
+        "answers": [
+          "cacography"
+        ],
+        "wordId": "cacography"
+      }
+    ]
   }
 ]

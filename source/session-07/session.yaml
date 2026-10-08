@@ -1,0 +1,213 @@
+# Session 7 — Chapter 5, How to Talk About Various Practitioners
+# Transcribed from the user's copy of Word Power Made Easy (pp. 81–87).
+#
+# optometrist, optician and orthodontist are also listed for pronunciation in
+# Chapter 4 (Sessions 5–6), so they carry explicit ids here.
+
+number: 7
+chapter: 5
+title: Various Practitioners
+subtitle: Ten ideas, ten words
+intro: >-
+  We explore in this chapter the ideas behind people's occupations — and the words
+  that translate these ideas into verbal symbols.
+teaser:
+  prompt: What practitioner…
+  items:
+    - is a student of human behavior?
+    - follows the techniques devised by Sigmund Freud?
+    - straightens teeth?
+    - measures vision?
+    - grinds lenses?
+    - treats minor ailments of the feet?
+    - analyzes handwriting?
+    - deals with the problems of aging?
+    - uses manipulation and massage as curative techniques?
+
+words:
+  - word: psychologist
+    pronunciation: sī-KOL'-ə-jist
+    partOfSpeech: noun
+    definition: One who studies and explains human behavior
+    idea:
+      title: behavior
+      text: >-
+        By education and training, this practitioner is an expert in the dark mysteries
+        of human behavior — what makes people act as they do, why they have certain
+        feelings, how their personalities were formed — in short, what makes them tick.
+    keywords:
+      - [behavior*, behaviour*, mind*, mental, personalit*, psycholog*, feeling*, what makes people tick, why people act]
+
+  - word: psychoanalyst
+    pronunciation: sī'-kō-AN'-ə-list
+    partOfSpeech: noun
+    definition: One who delves into the unconscious, following the techniques devised by Sigmund Freud
+    idea:
+      title: worries, fears, conflicts
+      text: >-
+        This practitioner is a physician, psychiatrist, or psychologist who has been
+        specially trained in the techniques devised by Sigmund Freud, encouraging you to
+        delve into that part of your mind called "the unconscious."
+    keywords:
+      - [freud*, unconscious*, subconscious*, psychoanaly*, analy*, delv*, probing, past experience*]
+
+  - word: orthodontist
+    id: orthodontist-ch5
+    pronunciation: awr'-thə-DON'-tist
+    partOfSpeech: noun
+    definition: A dentist who straightens teeth
+    idea:
+      title: teeth
+      text: >-
+        This practitioner is a dentist who has taken postgraduate work in the
+        straightening of teeth.
+    keywords:
+      - [straighten*, straight, correct*, brace*, align*]
+      - [teeth, tooth, dental, dentist*]
+
+  - word: optometrist
+    id: optometrist-ch5
+    pronunciation: op-TOM'-ə-trist
+    partOfSpeech: noun
+    definition: One who measures vision and prescribes glasses
+    idea:
+      title: eyes
+      text: >-
+        This practitioner measures your vision and prescribes the type of glasses that
+        will give you a new and more accurate view of the world.
+    keywords:
+      - [vision, eye*, sight, glasses, spectacles, lens*, eyesight]
+
+  - word: optician
+    id: optician-ch5
+    pronunciation: op-TISH'-ən
+    partOfSpeech: noun
+    definition: One who grinds lenses and sells optical goods
+    idea:
+      title: glasses
+      text: >-
+        This practitioner grinds lenses according to the specifications prescribed by
+        your optometrist or ophthalmologist, and may also deal in other kinds of optical
+        goods.
+    keywords:
+      - [lens*, glasses, spectacles, optical, eyewear]
+
+  - word: osteopath
+    pronunciation: OS'-tee-ə-path'
+    partOfSpeech: noun
+    definition: One who uses either massage and manipulation or other standard medical procedures to treat illness
+    idea:
+      title: bones and blood vessels
+      text: >-
+        This practitioner is a member of the profession that originated in 1874, when
+        Andrew T. Still devised a drugless technique of curing diseases by massage and
+        other manipulative procedures, a technique based on the theory that illness may
+        be caused by the undue pressure of displaced bones on nerves and blood vessels.
+    keywords:
+      - [bone*, massag*, manipulat*, skelet*, pressure]
+
+  - word: chiropractor
+    pronunciation: KĪ'-rə-prak'-tər
+    partOfSpeech: noun
+    definition: One who manipulates articulations connected to the spinal column
+    idea:
+      title: joints and articulations
+      text: >-
+        Treatment consists of manipulating most of the articulations of the body,
+        especially those connected to the spinal column.
+    keywords:
+      - [spin*, joint*, articulation*, back, vertebra*, manipulat*, adjust*, nervous system]
+
+  - word: podiatrist
+    pronunciation: pə-DĪ'-ə-trist
+    partOfSpeech: noun
+    definition: One who takes care of minor ailments of the feet
+    idea:
+      title: feet
+      text: >-
+        This practitioner treats minor foot ailments — corns, calluses, bunions, fallen
+        arches, etc., and may perform minor surgery.
+    keywords:
+      - [foot, feet, corn*, callus*, bunion*, toe*]
+
+  - word: graphologist
+    pronunciation: graf-OL'-ə-jist
+    partOfSpeech: noun
+    definition: One who analyzes handwriting
+    idea:
+      title: writing
+      text: >-
+        This practitioner analyzes handwriting to determine character, personality, or
+        aptitudes, and is often called upon to verify the authenticity of signatures,
+        written documents, etc.
+    keywords:
+      - [handwriting, writing, signature*, penmanship, script, written]
+
+  - word: gerontologist
+    pronunciation: jair'-ən-TOL'-ə-jist
+    partOfSpeech: noun
+    definition: One who deals with the non-medical problems of aging
+    idea:
+      title: getting old
+      text: >-
+        This social scientist deals with the financial, economic, sexual, social,
+        retirement, and other non-medical problems of the elderly.
+    keywords:
+      - [ag*, old, elder*, senior*, retire*, older people]
+
+roots: []
+
+flow:
+  - ideas: [psychologist, psychoanalyst, orthodontist-ch5, optometrist-ch5, optician-ch5, osteopath, chiropractor, podiatrist, graphologist, gerontologist]
+  - pronounce: [psychologist, psychoanalyst, orthodontist-ch5, optometrist-ch5, optician-ch5, osteopath, chiropractor, podiatrist, graphologist, gerontologist]
+  - exercise: work
+  - exercise: understand
+  - exercise: recall
+
+exercises:
+  - id: work
+    type: match
+    title: Can you work with the words?
+    instructions: Match each practitioner with his or her interest.
+    pairs:
+      - [psychologist, behavior]
+      - [psychoanalyst, '"the unconscious"']
+      - [orthodontist-ch5, teeth]
+      - [optometrist-ch5, vision]
+      - [optician-ch5, lenses and optical instruments]
+      - [osteopath, bones and blood vessels]
+      - [chiropractor, joints of the spine]
+      - [podiatrist, feet]
+      - [graphologist, handwriting]
+      - [gerontologist, problems of aging]
+
+  - id: understand
+    type: yesno
+    labels: [True, False]
+    title: Do you understand the words?
+    items:
+      - [psychologist, A psychologist must also be a physician., false]
+      - [psychoanalyst, A psychoanalyst follows Freudian techniques., true]
+      - [orthodontist-ch5, An orthodontist specializes in straightening teeth., true]
+      - [optometrist-ch5, An optometrist prescribes and fits glasses., true]
+      - [optician-ch5, An optician may prescribe glasses., false]
+      - [osteopath, An osteopath may use massage and other manipulative techniques., true]
+      - [chiropractor, A chiropractor has a medical degree., false]
+      - [podiatrist, A podiatrist may perform major surgery., false]
+      - [graphologist, A graphologist analyzes character from handwriting., true]
+      - [gerontologist, A gerontologist is interested in the non-medical problems of adolescence., false]
+
+  - id: recall
+    type: recall
+    title: Can you recall the words?
+    items:
+      - [psychoanalyst, delves into the unconscious]
+      - [osteopath, uses either massage and manipulation or other standard medical procedures to treat illness]
+      - [podiatrist, takes care of minor ailments of the feet]
+      - [orthodontist-ch5, straightens teeth]
+      - [graphologist, analyzes handwriting]
+      - [optician-ch5, grinds lenses and sells optical goods]
+      - [gerontologist, deals with the non-medical problems of aging]
+      - [chiropractor, manipulates articulations connected to the spinal column]
+      - [psychologist, studies and explains human behavior]
+      - [optometrist-ch5, measures vision and prescribes glasses]

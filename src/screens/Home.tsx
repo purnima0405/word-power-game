@@ -1,6 +1,6 @@
 import { useMemo } from 'react';
 import { Link } from 'react-router-dom';
-import { content } from '../content';
+import { content, distinctWordCount } from '../content';
 import { Arrow, ButtonLink, Card, Eyebrow, ProgressBar } from '../components/ui';
 import { planSession } from '../engine/steps';
 import { SKILL_LABELS, skillProfile, weakSkills } from '../engine/skills';
@@ -27,7 +27,7 @@ export function Home() {
   const weak = weakWordIds(progress).length;
   const focus = weakSkills(skillProfile(progress))[0];
   const completed = completedSessionNumbers(progress);
-  const unlocked = unlockedWordIds(progress).length;
+  const unlocked = distinctWordCount(unlockedWordIds(progress));
   const overall = overallProgress(progress);
 
   return (

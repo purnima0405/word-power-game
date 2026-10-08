@@ -461,5 +461,2337 @@
       "s03-review-roots",
       "s03-teasers"
     ]
+  },
+  {
+    "id": "s04",
+    "number": 4,
+    "chapter": 4,
+    "kind": "lesson",
+    "title": "Doctors",
+    "subtitle": "Ten medical specialists",
+    "intro": "In this chapter we discuss ten medical specialists — what they do, how they do it, what they are called.",
+    "teaser": {
+      "prompt": "What is the title of the doctor who specializes in…",
+      "items": [
+        "internal medicine?",
+        "female ailments?",
+        "pregnancy and childbirth?",
+        "the treatment and care of infants and young children?",
+        "skin disorders?",
+        "diseases of the eye?",
+        "heart problems?",
+        "the brain and nervous system?",
+        "mental and emotional disturbances?"
+      ]
+    },
+    "sections": [
+      {
+        "kind": "ideas",
+        "wordIds": [
+          "internist",
+          "gynecologist-ch4",
+          "obstetrician",
+          "pediatrician",
+          "dermatologist",
+          "ophthalmologist",
+          "orthopedist",
+          "cardiologist",
+          "neurologist",
+          "psychiatrist"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "wordIds": [
+          "internist",
+          "gynecologist-ch4",
+          "obstetrician",
+          "pediatrician",
+          "dermatologist",
+          "ophthalmologist",
+          "orthopedist",
+          "cardiologist",
+          "neurologist",
+          "psychiatrist"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s04-work"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s04-understand"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s04-recall"
+      }
+    ],
+    "wordIds": [
+      "internist",
+      "gynecologist-ch4",
+      "obstetrician",
+      "pediatrician",
+      "dermatologist",
+      "ophthalmologist",
+      "orthopedist",
+      "cardiologist",
+      "neurologist",
+      "psychiatrist"
+    ],
+    "rootIds": [],
+    "exerciseIds": [
+      "s04-work",
+      "s04-understand",
+      "s04-recall"
+    ]
+  },
+  {
+    "id": "s05",
+    "number": 5,
+    "chapter": 4,
+    "kind": "lesson",
+    "title": "Origins and Related Words",
+    "subtitle": "internus, paidos, agogos, derma, ophthalmos, oculus, opsis — and -ician",
+    "intro": "Internist, obstetrician, pediatrician, dermatologist, ophthalmologist — each is built on roots that lead to teachers, demagogues, pachyderms, monocles, and opticians.",
+    "sections": [
+      {
+        "kind": "topic",
+        "heading": "1. inside you",
+        "rootIds": [
+          "internus"
+        ],
+        "wordIds": [
+          "intern"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "2. doctors for women",
+        "rootIds": [
+          "gyne",
+          "logos",
+          "obstetrix",
+          "suffix-ician"
+        ],
+        "wordIds": [
+          "gynecology-ch4",
+          "gynecological-ch4",
+          "obstetrics",
+          "obstetric",
+          "obstetrical"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "3. children",
+        "rootIds": [
+          "paidos",
+          "iatreia",
+          "pedis",
+          "agogos",
+          "demos"
+        ],
+        "wordIds": [
+          "pediatrics",
+          "pediatric",
+          "pedagogy",
+          "pedagogical",
+          "pedagogue",
+          "demagogue",
+          "demagoguery",
+          "demagogic"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "4. skin-deep",
+        "rootIds": [
+          "derma",
+          "hypos"
+        ],
+        "wordIds": [
+          "dermatology",
+          "dermatological",
+          "hypodermic",
+          "epidermis",
+          "taxidermist",
+          "taxidermy",
+          "pachyderm",
+          "dermatitis"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "5. the eyes have it",
+        "rootIds": [
+          "ophthalmos",
+          "oculus",
+          "monos",
+          "bi-prefix",
+          "opsis-optikos",
+          "metron"
+        ],
+        "wordIds": [
+          "ophthalmology",
+          "ophthalmological",
+          "oculist",
+          "ocular",
+          "monocle",
+          "binoculars",
+          "inoculate",
+          "optometrist",
+          "optometry",
+          "optometric",
+          "optometrical",
+          "optician",
+          "optics",
+          "optical"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s05-etymology"
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (I)",
+        "wordIds": [
+          "intern",
+          "gynecology-ch4",
+          "gynecological-ch4",
+          "obstetrics",
+          "obstetric",
+          "obstetrical",
+          "pediatrics",
+          "pediatric",
+          "pedagogy",
+          "pedagogical",
+          "pedagogue",
+          "demagogue",
+          "demagoguery",
+          "demagogic"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (II)",
+        "wordIds": [
+          "dermatology",
+          "dermatological",
+          "hypodermic",
+          "epidermis",
+          "taxidermist",
+          "taxidermy",
+          "pachyderm",
+          "dermatitis",
+          "ophthalmology",
+          "ophthalmological",
+          "oculist",
+          "ocular",
+          "monocle",
+          "binoculars",
+          "inoculate",
+          "optometrist",
+          "optometry",
+          "optometric",
+          "optometrical",
+          "optician",
+          "optics",
+          "optical"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s05-work-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s05-work-2"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s05-understand"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s05-recall"
+      }
+    ],
+    "wordIds": [
+      "intern",
+      "gynecology-ch4",
+      "gynecological-ch4",
+      "obstetrics",
+      "obstetric",
+      "obstetrical",
+      "pediatrics",
+      "pediatric",
+      "pedagogy",
+      "pedagogical",
+      "pedagogue",
+      "demagogue",
+      "demagoguery",
+      "demagogic",
+      "dermatology",
+      "dermatological",
+      "hypodermic",
+      "epidermis",
+      "taxidermist",
+      "taxidermy",
+      "pachyderm",
+      "dermatitis",
+      "ophthalmology",
+      "ophthalmological",
+      "oculist",
+      "ocular",
+      "monocle",
+      "binoculars",
+      "inoculate",
+      "optometrist",
+      "optometry",
+      "optometric",
+      "optometrical",
+      "optician",
+      "optics",
+      "optical"
+    ],
+    "rootIds": [
+      "internus",
+      "logos",
+      "obstetrix",
+      "suffix-ician",
+      "paidos",
+      "iatreia",
+      "pedis",
+      "agogos",
+      "demos",
+      "derma",
+      "hypos",
+      "ophthalmos",
+      "oculus",
+      "opsis-optikos",
+      "metron"
+    ],
+    "exerciseIds": [
+      "s05-etymology",
+      "s05-work-1",
+      "s05-work-2",
+      "s05-understand",
+      "s05-recall"
+    ]
+  },
+  {
+    "id": "s06",
+    "number": 6,
+    "chapter": 4,
+    "kind": "lesson",
+    "title": "Origins and Related Words",
+    "subtitle": "orthos, odontos, kardia, neuron, algos, psyche, geras — and -osis",
+    "intro": "Orthopedist, cardiologist, neurologist, psychiatrist — the straighteners, the heart, the nervous system, and the mind.",
+    "sections": [
+      {
+        "kind": "topic",
+        "heading": "1. the straighteners",
+        "rootIds": [
+          "orthos",
+          "paidos",
+          "odontos"
+        ],
+        "wordIds": [
+          "orthopedics",
+          "orthopedic",
+          "orthodontia",
+          "orthodontist",
+          "orthodontic"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "2. the heart",
+        "rootIds": [
+          "kardia",
+          "logos"
+        ],
+        "wordIds": [
+          "cardiology",
+          "cardiological",
+          "cardiac",
+          "cardiogram",
+          "cardiograph"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "3. the nervous system",
+        "rootIds": [
+          "neuron",
+          "algos",
+          "suffix-osis",
+          "suffix-itis"
+        ],
+        "wordIds": [
+          "neurology",
+          "neurological",
+          "neuralgia",
+          "neuritis",
+          "neurosis",
+          "neurotic"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "4. the mind",
+        "rootIds": [
+          "psyche",
+          "iatreia",
+          "geras"
+        ],
+        "wordIds": [
+          "psychosis",
+          "psychotic",
+          "psychiatry",
+          "psychiatric",
+          "geriatrics",
+          "geriatrician",
+          "geriatric"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s06-etymology"
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (I)",
+        "wordIds": [
+          "orthopedics",
+          "orthopedic",
+          "orthodontia",
+          "orthodontist",
+          "orthodontic",
+          "cardiology",
+          "cardiological",
+          "cardiac",
+          "cardiogram",
+          "cardiograph"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (II)",
+        "wordIds": [
+          "neurology",
+          "neurological",
+          "neuralgia",
+          "neuritis",
+          "neurosis",
+          "neurotic",
+          "psychosis",
+          "psychotic",
+          "psychiatry",
+          "psychiatric",
+          "geriatrics",
+          "geriatrician",
+          "geriatric"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s06-work-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s06-work-2"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s06-understand"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s06-recall"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s06-review-words"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s06-review-roots"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s06-teasers"
+      }
+    ],
+    "wordIds": [
+      "orthopedics",
+      "orthopedic",
+      "orthodontia",
+      "orthodontist",
+      "orthodontic",
+      "cardiology",
+      "cardiological",
+      "cardiac",
+      "cardiogram",
+      "cardiograph",
+      "neurology",
+      "neurological",
+      "neuralgia",
+      "neuritis",
+      "neurosis",
+      "neurotic",
+      "psychosis",
+      "psychotic",
+      "psychiatry",
+      "psychiatric",
+      "geriatrics",
+      "geriatrician",
+      "geriatric"
+    ],
+    "rootIds": [
+      "orthos",
+      "odontos",
+      "kardia",
+      "neuron",
+      "algos",
+      "suffix-osis",
+      "suffix-itis",
+      "psyche",
+      "geras"
+    ],
+    "exerciseIds": [
+      "s06-etymology",
+      "s06-work-1",
+      "s06-work-2",
+      "s06-understand",
+      "s06-recall",
+      "s06-review-words",
+      "s06-review-roots",
+      "s06-teasers"
+    ]
+  },
+  {
+    "id": "s07",
+    "number": 7,
+    "chapter": 5,
+    "kind": "lesson",
+    "title": "Various Practitioners",
+    "subtitle": "Ten ideas, ten words",
+    "intro": "We explore in this chapter the ideas behind people's occupations — and the words that translate these ideas into verbal symbols.",
+    "teaser": {
+      "prompt": "What practitioner…",
+      "items": [
+        "is a student of human behavior?",
+        "follows the techniques devised by Sigmund Freud?",
+        "straightens teeth?",
+        "measures vision?",
+        "grinds lenses?",
+        "treats minor ailments of the feet?",
+        "analyzes handwriting?",
+        "deals with the problems of aging?",
+        "uses manipulation and massage as curative techniques?"
+      ]
+    },
+    "sections": [
+      {
+        "kind": "ideas",
+        "wordIds": [
+          "psychologist",
+          "psychoanalyst",
+          "orthodontist-ch5",
+          "optometrist-ch5",
+          "optician-ch5",
+          "osteopath",
+          "chiropractor",
+          "podiatrist",
+          "graphologist",
+          "gerontologist"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "wordIds": [
+          "psychologist",
+          "psychoanalyst",
+          "orthodontist-ch5",
+          "optometrist-ch5",
+          "optician-ch5",
+          "osteopath",
+          "chiropractor",
+          "podiatrist",
+          "graphologist",
+          "gerontologist"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s07-work"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s07-understand"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s07-recall"
+      }
+    ],
+    "wordIds": [
+      "psychologist",
+      "psychoanalyst",
+      "orthodontist-ch5",
+      "optometrist-ch5",
+      "optician-ch5",
+      "osteopath",
+      "chiropractor",
+      "podiatrist",
+      "graphologist",
+      "gerontologist"
+    ],
+    "rootIds": [],
+    "exerciseIds": [
+      "s07-work",
+      "s07-understand",
+      "s07-recall"
+    ]
+  },
+  {
+    "id": "s08",
+    "number": 8,
+    "chapter": 5,
+    "kind": "lesson",
+    "title": "Origins and Related Words",
+    "subtitle": "psyche, the mind",
+    "intro": "Psychologist is built upon the same Greek root as psychiatrist — psyche, spirit, soul, or mind.",
+    "sections": [
+      {
+        "kind": "topic",
+        "heading": "1. the mental life",
+        "rootIds": [
+          "psyche",
+          "iatreia",
+          "logos",
+          "suffix-ic",
+          "pathos",
+          "soma",
+          "genesis"
+        ],
+        "wordIds": [
+          "psychology",
+          "psychological",
+          "psyche",
+          "psychic",
+          "psychopathic",
+          "psychopathy",
+          "psychopath",
+          "psychosomatic",
+          "psychoanalysis",
+          "psychogenic",
+          "psychoanalytic",
+          "psychotherapy",
+          "psychotherapist",
+          "psychotherapeutic"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s08-etymology"
+      },
+      {
+        "kind": "pronounce",
+        "wordIds": [
+          "psychology",
+          "psychological",
+          "psyche",
+          "psychic",
+          "psychopathic",
+          "psychopathy",
+          "psychopath",
+          "psychosomatic",
+          "psychoanalysis",
+          "psychoanalytic",
+          "psychogenic",
+          "psychotherapy",
+          "psychotherapist",
+          "psychotherapeutic"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s08-work"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s08-understand"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s08-recall"
+      }
+    ],
+    "wordIds": [
+      "psychology",
+      "psychological",
+      "psyche",
+      "psychic",
+      "psychopathic",
+      "psychopathy",
+      "psychopath",
+      "psychosomatic",
+      "psychoanalysis",
+      "psychoanalytic",
+      "psychogenic",
+      "psychotherapy",
+      "psychotherapist",
+      "psychotherapeutic"
+    ],
+    "rootIds": [
+      "pathos",
+      "soma",
+      "genesis",
+      "suffix-ic"
+    ],
+    "exerciseIds": [
+      "s08-etymology",
+      "s08-work",
+      "s08-understand",
+      "s08-recall"
+    ]
+  },
+  {
+    "id": "s09",
+    "number": 9,
+    "chapter": 5,
+    "kind": "lesson",
+    "title": "Origins and Related Words",
+    "subtitle": "odontos, metron, pous, cheir",
+    "intro": "Orthodontist is built on orthos, straight, correct, plus odontos, tooth — and the roots behind our practitioners lead to teeth, measurement, bones, feet, and hands.",
+    "sections": [
+      {
+        "kind": "topic",
+        "heading": "1. the whole tooth",
+        "rootIds": [
+          "orthos",
+          "odontos",
+          "paidos",
+          "peri-prefix",
+          "endo-prefix",
+          "ex-prefix"
+        ],
+        "wordIds": [
+          "pedodontist",
+          "pedodontia",
+          "pedodontic",
+          "periodontist",
+          "periodontia",
+          "periodontic",
+          "endodontist",
+          "endodontia",
+          "endodontic",
+          "exodontist",
+          "exodontia",
+          "exodontic"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "2. measurement",
+        "rootIds": [
+          "opsis-optikos",
+          "metron",
+          "therme",
+          "baros",
+          "sphygmos"
+        ],
+        "wordIds": [
+          "thermometer",
+          "barometer",
+          "barometric",
+          "sphygmomanometer"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "3. bones, feet, and hands",
+        "rootIds": [
+          "osteon",
+          "pathos",
+          "pous-podos",
+          "iatreia",
+          "okto",
+          "platys",
+          "suffix-ium",
+          "tri-prefix",
+          "cheir",
+          "suffix-mancy"
+        ],
+        "wordIds": [
+          "osteopathy",
+          "osteopathic",
+          "podiatry",
+          "podiatric",
+          "octopus",
+          "platypus",
+          "podium",
+          "tripod",
+          "chiropodist",
+          "chiropody",
+          "chiropractic",
+          "chirography",
+          "chirographer",
+          "chirographic",
+          "chiromancy",
+          "chiromancer",
+          "chiromantic"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s09-etymology"
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (I)",
+        "wordIds": [
+          "pedodontist",
+          "pedodontia",
+          "pedodontic",
+          "periodontist",
+          "periodontia",
+          "periodontic",
+          "endodontist",
+          "endodontia",
+          "endodontic",
+          "exodontist",
+          "exodontia",
+          "exodontic",
+          "thermometer",
+          "barometer",
+          "barometric",
+          "sphygmomanometer"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (II)",
+        "wordIds": [
+          "osteopathy",
+          "osteopathic",
+          "podiatry",
+          "podiatric",
+          "octopus",
+          "platypus",
+          "podium",
+          "tripod",
+          "chiropodist",
+          "chiropody",
+          "chiropractic",
+          "chirography",
+          "chirographer",
+          "chirographic",
+          "chiromancy",
+          "chiromancer",
+          "chiromantic"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s09-work-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s09-work-2"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s09-understand"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s09-recall-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s09-recall-2"
+      }
+    ],
+    "wordIds": [
+      "pedodontist",
+      "pedodontia",
+      "pedodontic",
+      "periodontist",
+      "periodontia",
+      "periodontic",
+      "endodontist",
+      "endodontia",
+      "endodontic",
+      "exodontist",
+      "exodontia",
+      "exodontic",
+      "thermometer",
+      "barometer",
+      "barometric",
+      "sphygmomanometer",
+      "osteopathy",
+      "osteopathic",
+      "podiatry",
+      "podiatric",
+      "octopus",
+      "platypus",
+      "podium",
+      "tripod",
+      "chiropodist",
+      "chiropody",
+      "chiropractic",
+      "chirography",
+      "chirographer",
+      "chirographic",
+      "chiromancy",
+      "chiromancer",
+      "chiromantic"
+    ],
+    "rootIds": [
+      "peri-prefix",
+      "endo-prefix",
+      "ex-prefix",
+      "therme",
+      "baros",
+      "sphygmos",
+      "osteon",
+      "pous-podos",
+      "okto",
+      "platys",
+      "suffix-ium",
+      "tri-prefix",
+      "cheir",
+      "suffix-mancy"
+    ],
+    "exerciseIds": [
+      "s09-etymology",
+      "s09-work-1",
+      "s09-work-2",
+      "s09-understand",
+      "s09-recall-1",
+      "s09-recall-2"
+    ]
+  },
+  {
+    "id": "s10",
+    "number": 10,
+    "chapter": 5,
+    "kind": "lesson",
+    "title": "Origins and Related Words",
+    "subtitle": "graphein, to write · geras, geron, senex, old",
+    "intro": "The Greek verb graphein, to write, is the source of a great many English words.",
+    "sections": [
+      {
+        "kind": "topic",
+        "heading": "1. writing and writers",
+        "rootIds": [
+          "graphein",
+          "logos",
+          "cheir",
+          "kallos",
+          "suffix-er",
+          "suffix-ic",
+          "pyge",
+          "kakos",
+          "kardia",
+          "photos",
+          "tele-prefix",
+          "bios"
+        ],
+        "wordIds": [
+          "graphology",
+          "graphological",
+          "calligraphy",
+          "calligrapher",
+          "calligraphic",
+          "callipygian",
+          "cacography",
+          "cacographer",
+          "cacographic"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "2. aging and the old",
+        "rootIds": [
+          "geras",
+          "geron",
+          "senex",
+          "suffix-escent"
+        ],
+        "wordIds": [
+          "gerontology",
+          "gerontological",
+          "senile",
+          "senility",
+          "senescent",
+          "senescence"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s10-etymology"
+      },
+      {
+        "kind": "pronounce",
+        "wordIds": [
+          "graphology",
+          "graphological",
+          "calligraphy",
+          "calligrapher",
+          "calligraphic",
+          "callipygian",
+          "cacography",
+          "cacographer",
+          "cacographic",
+          "gerontology",
+          "gerontological",
+          "senile",
+          "senility",
+          "senescent",
+          "senescence"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s10-work"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s10-understand"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s10-recall"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s10-review-words"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s10-review-roots"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s10-teasers"
+      }
+    ],
+    "wordIds": [
+      "graphology",
+      "graphological",
+      "calligraphy",
+      "calligrapher",
+      "calligraphic",
+      "callipygian",
+      "cacography",
+      "cacographer",
+      "cacographic",
+      "gerontology",
+      "gerontological",
+      "senile",
+      "senility",
+      "senescent",
+      "senescence"
+    ],
+    "rootIds": [
+      "graphein",
+      "kallos",
+      "suffix-er",
+      "pyge",
+      "kakos",
+      "photos",
+      "tele-prefix",
+      "bios",
+      "geron",
+      "senex",
+      "suffix-escent"
+    ],
+    "exerciseIds": [
+      "s10-etymology",
+      "s10-work",
+      "s10-understand",
+      "s10-recall",
+      "s10-review-words",
+      "s10-review-roots",
+      "s10-teasers"
+    ]
+  },
+  {
+    "id": "s11",
+    "number": 11,
+    "chapter": 6,
+    "kind": "lesson",
+    "title": "Science and Scientists",
+    "subtitle": "Ten explorers of knowledge",
+    "intro": "A true scientist lives up to the etymological meaning of his title \"one who knows.\" Who are some of the more important explorers of knowledge — and by what terms are they known?",
+    "teaser": {
+      "prompt": "What scientist:",
+      "items": [
+        "is interested in the development of the human race?",
+        "is a student of the heavens?",
+        "explores the physical qualities of the earth?",
+        "studies all living matter?",
+        "is a student of plant life?",
+        "is a student of animal life?",
+        "is professionally involved in insects?",
+        "is a student of language?",
+        "is a student of the psychological effects of words?",
+        "studies the culture, structure, and customs of different societies?"
+      ]
+    },
+    "sections": [
+      {
+        "kind": "ideas",
+        "wordIds": [
+          "anthropologist-ch6",
+          "astronomer",
+          "geologist",
+          "biologist",
+          "botanist",
+          "zoologist",
+          "entomologist",
+          "philologist",
+          "semanticist",
+          "sociologist"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words?",
+        "wordIds": [
+          "anthropologist-ch6",
+          "astronomer",
+          "geologist",
+          "biologist",
+          "botanist",
+          "zoologist",
+          "entomologist",
+          "philologist",
+          "semanticist",
+          "sociologist"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s11-work"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s11-recall"
+      }
+    ],
+    "wordIds": [
+      "anthropologist-ch6",
+      "astronomer",
+      "geologist",
+      "biologist",
+      "botanist",
+      "zoologist",
+      "entomologist",
+      "philologist",
+      "semanticist",
+      "sociologist"
+    ],
+    "rootIds": [],
+    "exerciseIds": [
+      "s11-work",
+      "s11-recall"
+    ]
+  },
+  {
+    "id": "s12",
+    "number": 12,
+    "chapter": 6,
+    "kind": "lesson",
+    "title": "Origins and Related Words",
+    "subtitle": "astron, nomos, ge, bios, botane, zoion — stars, earth, and life",
+    "intro": "Anthropologist, astronomer, geologist, biologist, botanist, zoologist — each opens the door to a family of related words.",
+    "sections": [
+      {
+        "kind": "topic",
+        "heading": "1. people and the stars",
+        "rootIds": [
+          "anthropos",
+          "logos",
+          "astron",
+          "nomos",
+          "nautes",
+          "kosmos",
+          "naus",
+          "dis-prefix",
+          "autos",
+          "metron"
+        ],
+        "wordIds": [
+          "anthropology-ch6",
+          "anthropological-ch6",
+          "astronomy",
+          "astronomical",
+          "astrology",
+          "astrological",
+          "astronaut",
+          "cosmonaut",
+          "nautical",
+          "aster",
+          "asterisk",
+          "disaster",
+          "disastrous",
+          "autonomy",
+          "autonomous",
+          "metronome"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "2. the earth and its life",
+        "rootIds": [
+          "ge-geo",
+          "graphein",
+          "bios",
+          "opsis-optikos",
+          "botane",
+          "zoion"
+        ],
+        "wordIds": [
+          "geology",
+          "geological",
+          "geometry",
+          "geometrician",
+          "geometric",
+          "geography",
+          "geographer",
+          "geographical",
+          "biology",
+          "biological",
+          "biography",
+          "biographer",
+          "biographical",
+          "autobiography",
+          "autobiographer",
+          "autobiographical",
+          "biopsy",
+          "autopsy",
+          "botany",
+          "botanical",
+          "zoology",
+          "zoological",
+          "zodiac",
+          "zodiacal"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s12-etymology"
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (I)",
+        "wordIds": [
+          "anthropology-ch6",
+          "anthropological-ch6",
+          "astronomy",
+          "astronomical",
+          "astrology",
+          "astrological",
+          "astronaut",
+          "cosmonaut",
+          "nautical",
+          "aster",
+          "asterisk",
+          "disaster",
+          "disastrous"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (II)",
+        "wordIds": [
+          "geology",
+          "geological",
+          "geometry",
+          "geometrician",
+          "geometric",
+          "geography",
+          "geographer",
+          "geographical",
+          "biology",
+          "biological",
+          "biography",
+          "biographer",
+          "biographical"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (III)",
+        "wordIds": [
+          "autonomy",
+          "autonomous",
+          "metronome",
+          "autobiography",
+          "autobiographer",
+          "autobiographical",
+          "biopsy",
+          "autopsy",
+          "botany",
+          "botanical",
+          "zoology",
+          "zoological",
+          "zodiac",
+          "zodiacal"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s12-work-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s12-work-2"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s12-understand"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s12-recall-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s12-recall-2"
+      }
+    ],
+    "wordIds": [
+      "anthropology-ch6",
+      "anthropological-ch6",
+      "astronomy",
+      "astronomical",
+      "astrology",
+      "astrological",
+      "astronaut",
+      "cosmonaut",
+      "nautical",
+      "aster",
+      "asterisk",
+      "disaster",
+      "disastrous",
+      "autonomy",
+      "autonomous",
+      "metronome",
+      "geology",
+      "geological",
+      "geometry",
+      "geometrician",
+      "geometric",
+      "geography",
+      "geographer",
+      "geographical",
+      "biology",
+      "biological",
+      "biography",
+      "biographer",
+      "biographical",
+      "autobiography",
+      "autobiographer",
+      "autobiographical",
+      "biopsy",
+      "autopsy",
+      "botany",
+      "botanical",
+      "zoology",
+      "zoological",
+      "zodiac",
+      "zodiacal"
+    ],
+    "rootIds": [
+      "astron",
+      "nomos",
+      "nautes",
+      "kosmos",
+      "naus",
+      "dis-prefix",
+      "autos",
+      "ge-geo",
+      "botane",
+      "zoion"
+    ],
+    "exerciseIds": [
+      "s12-etymology",
+      "s12-work-1",
+      "s12-work-2",
+      "s12-understand",
+      "s12-recall-1",
+      "s12-recall-2"
+    ]
+  },
+  {
+    "id": "s13",
+    "number": 13,
+    "chapter": 6,
+    "kind": "lesson",
+    "title": "Origins and Related Words",
+    "subtitle": "tome, philein, logos, socius — cutting, loving, and living together",
+    "intro": "Entomologist, philologist, semanticist, sociologist — the roots behind these scientists lead to eccentric, epitome, philanderer, bibliophile, and asocial.",
+    "sections": [
+      {
+        "kind": "topic",
+        "heading": "1. cutting in and out",
+        "rootIds": [
+          "en-prefix",
+          "tome",
+          "in-prefix",
+          "sectus",
+          "ec-prefix",
+          "kentron"
+        ],
+        "wordIds": [
+          "entomology",
+          "entomological",
+          "eccentric",
+          "eccentricity"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "2. more cuts",
+        "rootIds": [
+          "a-prefix",
+          "ana-prefix",
+          "dicho-prefix",
+          "epi-prefix"
+        ],
+        "wordIds": [
+          "atom",
+          "atomic",
+          "anatomy",
+          "anatomical",
+          "tome",
+          "dichotomy",
+          "dichotomize",
+          "dichotomous",
+          "epitome",
+          "epitomize"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "3. love and words",
+        "rootIds": [
+          "logos-word",
+          "philein",
+          "lingua"
+        ],
+        "wordIds": [
+          "philology",
+          "philological",
+          "linguistics"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "4. more love",
+        "rootIds": [
+          "andros",
+          "sophos",
+          "adelphos",
+          "biblion",
+          "anglus"
+        ],
+        "wordIds": [
+          "philanthropy-ch6",
+          "philanthropist-ch6",
+          "philanthropic-ch6",
+          "philander",
+          "philanderer",
+          "philter",
+          "aphrodisiac",
+          "aphrodisiacal",
+          "bibliophile",
+          "anglophile"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "5. words and how they affect people",
+        "rootIds": [],
+        "wordIds": [
+          "semantics",
+          "semantic",
+          "semantical"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "6. how people live",
+        "rootIds": [
+          "socius",
+          "anti-prefix"
+        ],
+        "wordIds": [
+          "sociology",
+          "sociological",
+          "asocial"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s13-etymology"
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (I)",
+        "wordIds": [
+          "entomology",
+          "entomological",
+          "eccentric",
+          "eccentricity",
+          "atom",
+          "atomic",
+          "anatomy",
+          "anatomical",
+          "tome",
+          "dichotomy",
+          "dichotomous",
+          "dichotomize"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (II)",
+        "wordIds": [
+          "epitome",
+          "epitomize",
+          "philology",
+          "philological",
+          "linguistics",
+          "philanthropy-ch6",
+          "philanthropist-ch6",
+          "philanthropic-ch6",
+          "philander",
+          "philanderer"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (III)",
+        "wordIds": [
+          "philter",
+          "aphrodisiac",
+          "aphrodisiacal",
+          "bibliophile",
+          "anglophile",
+          "semantics",
+          "semantic",
+          "semantical",
+          "sociology",
+          "sociological",
+          "asocial"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s13-work-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s13-work-2"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s13-understand"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s13-recall"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s13-review-words"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s13-review-roots"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s13-teasers"
+      }
+    ],
+    "wordIds": [
+      "entomology",
+      "entomological",
+      "eccentric",
+      "eccentricity",
+      "atom",
+      "atomic",
+      "anatomy",
+      "anatomical",
+      "tome",
+      "dichotomy",
+      "dichotomize",
+      "dichotomous",
+      "epitome",
+      "epitomize",
+      "philology",
+      "philological",
+      "linguistics",
+      "philanthropy-ch6",
+      "philanthropist-ch6",
+      "philanthropic-ch6",
+      "philander",
+      "philanderer",
+      "philter",
+      "aphrodisiac",
+      "aphrodisiacal",
+      "bibliophile",
+      "anglophile",
+      "semantics",
+      "semantic",
+      "semantical",
+      "sociology",
+      "sociological",
+      "asocial"
+    ],
+    "rootIds": [
+      "en-prefix",
+      "tome",
+      "in-prefix",
+      "sectus",
+      "ec-prefix",
+      "kentron",
+      "a-prefix",
+      "ana-prefix",
+      "dicho-prefix",
+      "epi-prefix",
+      "logos-word",
+      "lingua",
+      "philein",
+      "sophos",
+      "adelphos",
+      "biblion",
+      "anglus",
+      "socius",
+      "anti-prefix"
+    ],
+    "exerciseIds": [
+      "s13-etymology",
+      "s13-work-1",
+      "s13-work-2",
+      "s13-understand",
+      "s13-recall",
+      "s13-review-words",
+      "s13-review-roots",
+      "s13-teasers"
+    ]
+  },
+  {
+    "id": "s14",
+    "number": 14,
+    "chapter": 7,
+    "kind": "lesson",
+    "title": "Liars and Lying",
+    "subtitle": "Ten kinds of liar, ten words",
+    "intro": "If lying is a prevalent and all-too-human phenomenon, there would of course be a number of interesting words to describe different types of liars. The question is, what kind of liar are you?",
+    "teaser": {
+      "prompt": "What kind of liar are you if you:",
+      "items": [
+        "have developed a reputation for falsehood?",
+        "are particularly skillful?",
+        "cannot be reformed?",
+        "have become habituated to your vice?",
+        "started to lie from the moment of your birth?",
+        "always lie?",
+        "cannot distinguish fact from fancy?",
+        "suffer no pangs of conscience?",
+        "are suspiciously smooth and fluent in your lying?",
+        "tell vicious lies?"
+      ]
+    },
+    "sections": [
+      {
+        "kind": "ideas",
+        "wordIds": [
+          "notorious",
+          "consummate",
+          "incorrigible",
+          "inveterate",
+          "congenital",
+          "chronic",
+          "pathological",
+          "unconscionable",
+          "glib",
+          "egregious"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words?",
+        "wordIds": [
+          "notorious",
+          "consummate",
+          "incorrigible",
+          "inveterate",
+          "congenital",
+          "chronic",
+          "pathological",
+          "unconscionable",
+          "glib",
+          "egregious"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s14-work"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s14-understand"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s14-recall"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s14-use"
+      }
+    ],
+    "wordIds": [
+      "notorious",
+      "consummate",
+      "incorrigible",
+      "inveterate",
+      "congenital",
+      "chronic",
+      "pathological",
+      "unconscionable",
+      "glib",
+      "egregious"
+    ],
+    "rootIds": [],
+    "exerciseIds": [
+      "s14-work",
+      "s14-understand",
+      "s14-recall",
+      "s14-use"
+    ]
+  },
+  {
+    "id": "s15",
+    "number": 15,
+    "chapter": 7,
+    "kind": "lesson",
+    "title": "Origins and Related Words",
+    "subtitle": "notus, summus, corrigo, vetus, genesis",
+    "intro": "Notorious, consummate, incorrigible, inveterate, congenital — each is built on a root that opens the door to other words.",
+    "sections": [
+      {
+        "kind": "topic",
+        "heading": "1. well-known",
+        "rootIds": [
+          "notus"
+        ],
+        "wordIds": [
+          "notoriety"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "2. plenty of room at the top",
+        "rootIds": [
+          "summus"
+        ],
+        "wordIds": [
+          "consummate-verb",
+          "consummacy",
+          "consummation"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "3. no help",
+        "rootIds": [
+          "corrigo",
+          "in-prefix"
+        ],
+        "wordIds": [
+          "incorrigibility"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "4. veterans",
+        "rootIds": [
+          "vetus",
+          "senex"
+        ],
+        "wordIds": [
+          "inveteracy",
+          "veteran"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "5. birth",
+        "rootIds": [
+          "genesis",
+          "logos",
+          "con-prefix"
+        ],
+        "wordIds": [
+          "genetics",
+          "geneticist",
+          "genetic",
+          "gene",
+          "genealogy",
+          "genealogist",
+          "genealogical",
+          "genital",
+          "genesis",
+          "hereditary"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s15-etymology"
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words?",
+        "wordIds": [
+          "notoriety",
+          "consummate-verb",
+          "consummacy",
+          "consummation",
+          "incorrigibility",
+          "inveteracy",
+          "veteran",
+          "genetics",
+          "geneticist",
+          "genetic",
+          "gene",
+          "genealogy",
+          "genealogist",
+          "genealogical",
+          "genital",
+          "genesis",
+          "hereditary"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s15-work"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s15-understand"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s15-recall"
+      }
+    ],
+    "wordIds": [
+      "notoriety",
+      "consummate-verb",
+      "consummacy",
+      "consummation",
+      "incorrigibility",
+      "inveteracy",
+      "veteran",
+      "genetics",
+      "geneticist",
+      "genetic",
+      "gene",
+      "genealogy",
+      "genealogist",
+      "genealogical",
+      "genital",
+      "genesis",
+      "hereditary"
+    ],
+    "rootIds": [
+      "notus",
+      "summus",
+      "corrigo",
+      "vetus",
+      "con-prefix"
+    ],
+    "exerciseIds": [
+      "s15-etymology",
+      "s15-work",
+      "s15-understand",
+      "s15-recall"
+    ]
+  },
+  {
+    "id": "s16",
+    "number": 16,
+    "chapter": 7,
+    "kind": "lesson",
+    "title": "Origins and Related Words",
+    "subtitle": "chronos and pathos — of time and of feeling",
+    "intro": "A chronic liar lies constantly; a pathological liar lies as if from a disease. Greek chronos, time, and pathos, disease, suffering, feeling, lead to dozens of other words.",
+    "sections": [
+      {
+        "kind": "topic",
+        "heading": "1. of time and place",
+        "rootIds": [
+          "chronos",
+          "ana-prefix",
+          "metron",
+          "syn-prefix",
+          "suffix-ize"
+        ],
+        "wordIds": [
+          "chronicity",
+          "anachronism",
+          "anachronous",
+          "anachronistic",
+          "incongruous",
+          "incongruity",
+          "chronological",
+          "chronology",
+          "chronologist",
+          "chronometer",
+          "chronometry",
+          "chronometric",
+          "synchronize",
+          "synchronization",
+          "synchronous"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "2. disease, suffering, feeling",
+        "rootIds": [
+          "pathos",
+          "sym-prefix",
+          "anti-prefix",
+          "a-prefix",
+          "en-prefix",
+          "em-prefix",
+          "tele-prefix"
+        ],
+        "wordIds": [
+          "pathology",
+          "pathologist",
+          "sympathy",
+          "sympathetic",
+          "sympathize",
+          "antipathy",
+          "antipathetic",
+          "apathy",
+          "apathetic",
+          "empathy",
+          "empathize",
+          "empathetic",
+          "empathic",
+          "pathetic",
+          "telepathy",
+          "telepathic"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s16-etymology"
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (I)",
+        "wordIds": [
+          "chronicity",
+          "anachronism",
+          "anachronous",
+          "anachronistic",
+          "incongruous",
+          "incongruity",
+          "chronological",
+          "chronology",
+          "chronologist",
+          "chronometer",
+          "chronometry",
+          "chronometric",
+          "synchronize",
+          "synchronization",
+          "synchronous"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (II)",
+        "wordIds": [
+          "pathology",
+          "pathologist",
+          "sympathy",
+          "sympathetic",
+          "sympathize",
+          "antipathy",
+          "antipathetic",
+          "apathy",
+          "apathetic",
+          "empathy",
+          "empathize",
+          "empathetic",
+          "empathic",
+          "pathetic",
+          "telepathy",
+          "telepathic"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s16-work-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s16-work-2"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s16-understand"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s16-recall"
+      }
+    ],
+    "wordIds": [
+      "chronicity",
+      "anachronism",
+      "anachronous",
+      "anachronistic",
+      "incongruous",
+      "incongruity",
+      "chronological",
+      "chronology",
+      "chronologist",
+      "chronometer",
+      "chronometry",
+      "chronometric",
+      "synchronize",
+      "synchronization",
+      "synchronous",
+      "pathology",
+      "pathologist",
+      "sympathy",
+      "sympathetic",
+      "sympathize",
+      "antipathy",
+      "antipathetic",
+      "apathy",
+      "apathetic",
+      "empathy",
+      "empathize",
+      "empathetic",
+      "empathic",
+      "pathetic",
+      "telepathy",
+      "telepathic"
+    ],
+    "rootIds": [
+      "chronos",
+      "syn-prefix",
+      "suffix-ize",
+      "sym-prefix",
+      "em-prefix"
+    ],
+    "exerciseIds": [
+      "s16-etymology",
+      "s16-work-1",
+      "s16-work-2",
+      "s16-understand",
+      "s16-recall"
+    ]
+  },
+  {
+    "id": "s17",
+    "number": 17,
+    "chapter": 7,
+    "kind": "lesson",
+    "title": "Origins and Related Words",
+    "subtitle": "scio, sciens, grex — knowing, and the herd",
+    "intro": "Unconscionable, glib, egregious — knowing, slipperiness, and the herd lead to omniscient, prescient, gregarious, congregate, segregate, and aggregate.",
+    "sections": [
+      {
+        "kind": "topic",
+        "heading": "1. knowing",
+        "rootIds": [
+          "scio",
+          "sciens",
+          "un-prefix",
+          "omnis",
+          "pre-prefix",
+          "ne-prefix"
+        ],
+        "wordIds": [
+          "unconscionability",
+          "omniscient",
+          "omniscience",
+          "prescient",
+          "prescience",
+          "nescient",
+          "nescience"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "2. fool some of the people . . .",
+        "rootIds": [],
+        "wordIds": [
+          "glibness"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "3. herds and flocks",
+        "rootIds": [
+          "grex-gregis",
+          "e-prefix",
+          "suffix-ness",
+          "se-prefix",
+          "ad-prefix",
+          "suffix-ion"
+        ],
+        "wordIds": [
+          "egregiousness",
+          "gregarious",
+          "gregariousness",
+          "congregate",
+          "congregation",
+          "segregate",
+          "segregation",
+          "aggregate-verb",
+          "aggregate-noun",
+          "aggregation"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s17-etymology"
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words?",
+        "wordIds": [
+          "unconscionability",
+          "omniscient",
+          "omniscience",
+          "prescient",
+          "prescience",
+          "nescient",
+          "nescience",
+          "glibness",
+          "egregiousness",
+          "gregarious",
+          "gregariousness",
+          "congregate",
+          "congregation",
+          "segregate",
+          "segregation",
+          "aggregate-verb",
+          "aggregate-noun",
+          "aggregation"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s17-work"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s17-understand"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s17-recall"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s17-review-words"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s17-review-roots"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s17-teasers"
+      }
+    ],
+    "wordIds": [
+      "unconscionability",
+      "omniscient",
+      "omniscience",
+      "prescient",
+      "prescience",
+      "nescient",
+      "nescience",
+      "glibness",
+      "egregiousness",
+      "gregarious",
+      "gregariousness",
+      "congregate",
+      "congregation",
+      "segregate",
+      "segregation",
+      "aggregate-verb",
+      "aggregate-noun",
+      "aggregation"
+    ],
+    "rootIds": [
+      "scio",
+      "sciens",
+      "un-prefix",
+      "omnis",
+      "pre-prefix",
+      "ne-prefix",
+      "grex-gregis",
+      "e-prefix",
+      "suffix-ness",
+      "se-prefix",
+      "ad-prefix",
+      "suffix-ion"
+    ],
+    "exerciseIds": [
+      "s17-etymology",
+      "s17-work",
+      "s17-understand",
+      "s17-recall",
+      "s17-review-words",
+      "s17-review-roots",
+      "s17-teasers"
+    ]
+  },
+  {
+    "id": "s18",
+    "number": 18,
+    "chapter": 8,
+    "kind": "review",
+    "covers": [
+      1,
+      17
+    ],
+    "scale": {
+      "outOf": 120,
+      "bands": [
+        {
+          "min": 100,
+          "text": "Masterly work; you are ready to move right along."
+        },
+        {
+          "min": 80,
+          "text": "Good work; this review was useful to you."
+        },
+        {
+          "min": 65,
+          "text": "Average work; you're getting a good deal out of your study, but perhaps you should review thoroughly after each session."
+        },
+        {
+          "min": 50,
+          "text": "Barely acceptable; work harder."
+        },
+        {
+          "min": 35,
+          "text": "Poor; further review is suggested before you go on."
+        },
+        {
+          "min": 0,
+          "text": "You can do much better if you really try; continue with firmer resolve and more determination."
+        }
+      ]
+    },
+    "title": "Comprehensive Test I",
+    "subtitle": "Sessions 1–17",
+    "intro": "Here is your chance both to review and to check your learning. (Bear in mind that without careful and periodic review, a significant amount of learning is lost.)",
+    "sections": [
+      {
+        "kind": "exercise",
+        "exerciseId": "s18-etymology"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s18-more-etymology"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s18-same-or-opposite"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s18-matching"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s18-more-matching"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s18-recall"
+      },
+      {
+        "kind": "generate",
+        "mode": "meaning",
+        "count": 5
+      },
+      {
+        "kind": "generate",
+        "mode": "root",
+        "count": 4
+      },
+      {
+        "kind": "generate",
+        "mode": "family",
+        "count": 3
+      },
+      {
+        "kind": "generate",
+        "mode": "odd-one-out",
+        "count": 3
+      },
+      {
+        "kind": "generate",
+        "mode": "complete-family",
+        "count": 3
+      },
+      {
+        "kind": "generate",
+        "mode": "build",
+        "count": 3
+      },
+      {
+        "kind": "generate",
+        "mode": "context",
+        "count": 3
+      },
+      {
+        "kind": "generate",
+        "mode": "recall",
+        "count": 5
+      },
+      {
+        "kind": "generate",
+        "mode": "challenge",
+        "count": 10
+      }
+    ],
+    "wordIds": [],
+    "rootIds": [],
+    "exerciseIds": [
+      "s18-etymology",
+      "s18-more-etymology",
+      "s18-same-or-opposite",
+      "s18-matching",
+      "s18-more-matching",
+      "s18-recall"
+    ]
   }
 ]

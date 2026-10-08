@@ -1,0 +1,363 @@
+# Session 15 — Chapter 7, Origins and Related Words
+# Transcribed from the user's copy of Word Power Made Easy (pp. 157–164).
+#
+# Word list = the book's "Can you pronounce the words?" list for this session.
+# Definitions use the book's own wording (matching clues, recall clues, explanations).
+
+number: 15
+chapter: 7
+title: Origins and Related Words
+subtitle: "notus, summus, corrigo, vetus, genesis"
+intro: >-
+  Notorious, consummate, incorrigible, inveterate, congenital — each is built on a
+  root that opens the door to other words.
+
+words:
+  # ---- 1. well-known ------------------------------------------------------------
+  - word: notoriety
+    pronunciation: nō'-tə-RĪ'-ə-tee
+    partOfSpeech: noun
+    definition: Wide and unfavorable reputation; ill fame
+    explanation: >-
+      "Widely but unfavorably known" is the common definition for notorious. The noun is
+      notoriety. The derivation is from Latin notus, known, from which we also get noted.
+    roots: [notus]
+    keywords:
+      - [reputation, fame, famous, known, infamy, infamous, renown, notorious*]
+      - [bad*, unfavorabl*, ill, evil, negative*, wrong*, disreput*, infamy, infamous, notorious*]
+
+  # ---- 2. plenty of room at the top -----------------------------------------------
+  - word: to consummate
+    id: consummate-verb
+    pronunciation: KON'-sə-mayt'
+    partOfSpeech: verb
+    definition: To complete; to bring to completion; top off
+    explanation: >-
+      To consummate a marriage, a business deal, or a contract is, etymologically, to bring
+      it to the highest point; that is, to put the final touches to it, to bring it to
+      completion. [Note how differently consummate (kən-SUM'-ət), the adjective, is
+      pronounced from the verb to consummate (KON'-sə-mayt').]
+    roots: [summus]
+    keywords:
+      - [complet*, finish*, conclud*, conclusion, top off, final touch*, seal*, close, closing, fulfil*, end]
+
+  - word: consummacy
+    pronunciation: kən-SUM'-ə-see
+    partOfSpeech: noun
+    definition: Height of skill or artistry; state of artistic height
+    explanation: >-
+      Many adjectives, however, have alternate noun forms, and the adjective consummate is
+      one of them. To make a noun out of consummate, add either -ness or -acy;
+      consummateness or consummacy.
+    roots: [summus]
+    keywords:
+      - [skill*, artist*, perfect*, master*, expert*, height, peak, summit, zenith, excellen*]
+
+  - word: consummation
+    pronunciation: kon'-sə-MAY'-shən
+    partOfSpeech: noun
+    definition: Completion
+    explanation: >-
+      Verbs ending in -ate invariably tack on the noun suffix -ion to form nouns:
+      create — creation; evaluate — evaluation; etc.
+    roots: [summus]
+    keywords:
+      - [complet*, finish*, conclu*, fulfil*, final*, end, ending, closing, culminat*]
+
+  # ---- 3. no help -----------------------------------------------------------------
+  - word: incorrigibility
+    pronunciation: in-kawr'-ə-jə-BIL'-ə-tee
+    partOfSpeech: noun
+    definition: Inability to be reformed; state of being beyond reform or correction
+    explanation: >-
+      The word derives from Latin corrigo, to correct or set straight, plus the negative
+      prefix in-. The noun is incorrigibility or, alternatively, incorrigibleness.
+    roots: [corrigo, in-, -ity]
+    keywords:
+      - [inability, unable, cannot, can't, beyond, impossib*, not, no, never, hopeless*]
+      - [reform*, correct*, chang*, rehabilit*, redeem*, redemption, improv*, cured, fixed]
+
+  # ---- 4. veterans ------------------------------------------------------------------
+  - word: inveteracy
+    pronunciation: in-VET'-ə-rə-see
+    partOfSpeech: noun
+    definition: Quality of a habit that has been established over many years; state of being long established in a habit
+    explanation: >-
+      Inveterate, from Latin vetus, old, generally indicates disapproval. The noun is
+      inveteracy or inveterateness.
+    roots: [vetus]
+    keywords:
+      - [habit*, accustomed, addict*, ingrained, entrenched, deep-rooted, deep rooted, set in]
+      - [long*, old, years, deep*, establish*, firmly, ingrained, entrenched]
+
+  - word: veteran
+    pronunciation: VET'-ə-rən
+    partOfSpeech: noun
+    definition: A person long experienced at a profession, art, or business
+    explanation: >-
+      A veteran, as of the Armed Forces, grew older serving the country; otherwise a
+      veteran is an old hand at the game (and therefore skillful). The word is both a noun
+      and an adjective.
+    roots: [vetus]
+    keywords:
+      - [experienc*, old hand, long, years, seasoned, skill*, practiced, expert*, served, service, old-timer, old timer, armed forces, soldier*]
+
+  # ---- 5. birth -----------------------------------------------------------------------
+  - word: genetics
+    pronunciation: jə-NET'-iks
+    partOfSpeech: noun
+    definition: The science that deals with the transmission of characteristics from parents to children; science of heredity
+    explanation: >-
+      Genetics is the science that treats of the transmission of hereditary
+      characteristics from parents to offspring.
+    roots: [genesis]
+    keywords:
+      - [scien*, study, studying, field]
+      - [hered*, inherit*, gene, genes, parent*, offspring, ancest*, transmi*, passed on, passing on]
+
+  - word: geneticist
+    pronunciation: jə-NET'-ə-sist
+    partOfSpeech: noun
+    definition: The scientist specializing in genetics
+    explanation: The scientist specializing in the field is a geneticist.
+    roots: [genesis, -ist]
+    keywords:
+      - [scientist*, expert*, specialist*, stud*, research*, biologist*]
+      - [hered*, inherit*, gene, genes, genetic*, parent*, offspring]
+
+  - word: genetic
+    pronunciation: jə-NET'-ik
+    partOfSpeech: adjective
+    definition: Transmitted by heredity
+    explanation: The adjective is genetic.
+    roots: [genesis]
+    keywords:
+      - [hered*, inherit*, gene, genes, parent*, offspring, ancest*, passed down, passed on, transmit*]
+
+  - word: gene
+    pronunciation: JEEN
+    partOfSpeech: noun
+    definition: Particle in the chromosome of a cell that transmits a characteristic from parent to offspring
+    explanation: >-
+      The particle in the chromosome of the germ cell containing a hereditary
+      characteristic is a gene.
+    roots: [genesis]
+    keywords:
+      - [particle*, unit*, part*, piece*, chromosome*, cell*, dna]
+      - [hered*, inherit*, characteristic*, trait*, parent*, offspring, transmit*, passed on, passes on]
+
+  - word: genealogy
+    pronunciation: jee'-nee-AL'-ə-jee
+    partOfSpeech: noun
+    definition: The study of family trees or ancestral origins
+    explanation: Genealogy is the study of family trees or ancestral origins (logos, study).
+    roots: [genesis, logos]
+    keywords:
+      - [stud*, scien*, research*, trac*, record*, history]
+      - [famil*, ancest*, lineage, descent, family tree*, origin*, roots, forebear*, pedigree]
+
+  - word: genealogist
+    pronunciation: jee'-nee-AL'-ə-jist
+    partOfSpeech: noun
+    definition: Student of family roots or origins
+    explanation: The practitioner is a genealogist.
+    roots: [genesis, logos, -ist]
+    keywords:
+      - [stud*, scien*, expert*, research*, specialist*, trac*, practitioner*]
+      - [famil*, ancest*, lineage, descent, family tree*, origin*, roots, pedigree]
+
+  - word: genealogical
+    pronunciation: jee'-nee-ə-LOJ'-ə-kəl
+    partOfSpeech: adjective
+    definition: Pertaining to a study of family origins
+    roots: [genesis, logos]
+    keywords:
+      - [famil*, ancest*, lineage, descent, family tree*, origin*, roots, pedigree, genealogy]
+
+  - word: genital
+    pronunciation: JEN'-ə-təl
+    partOfSpeech: adjective
+    definition: Sexual; reproductive
+    explanation: >-
+      The genital, or sexual, organs are involved in the process of conception and birth.
+    roots: [genesis]
+    keywords:
+      - [sex*, reproduct*, conception, procreat*, birth]
+
+  - word: genesis
+    pronunciation: JEN'-ə-sis
+    partOfSpeech: noun
+    definition: Beginning or origin
+    explanation: >-
+      The genesis of anything — a plan, idea, thought, career, etc. — is its beginning,
+      birth, or origin, and Genesis, the first book of the Old Testament, describes the
+      creation, or birth, of the universe.
+    roots: [genesis]
+    keywords:
+      - [begin*, origin*, birth, start*, creation, source, inception, root*, dawn]
+
+  - word: hereditary
+    pronunciation: hə-RED'-ə-tair'-ee
+    partOfSpeech: adjective
+    definition: Referring to a quality or characteristic that is inherited
+    explanation: >-
+      Hereditary characteristics, on the other hand, are acquired at the moment of
+      conception. Thus, eye color, nose shape, hair texture, and other such qualities are
+      hereditary; they are determined by the genes in the germ cells of the mother and father.
+    keywords:
+      - [inherit*, parent*, gene, genes, genetic*, passed down, passed on, handed down, ancest*, conception, offspring]
+
+roots:
+  # 1. well-known
+  - value: notus
+    meaning: known
+    origin: Latin
+    note: The derivation is from Latin notus, known, from which we also get noted.
+    words: [notorious]
+    distractors: [highest, old, birth]
+  # 2. plenty of room at the top
+  - value: summus
+    meaning: highest
+    origin: Latin
+    note: >-
+      The top of a mountain is called the summit, a word derived from Latin summus,
+      highest, which also gives us the mathematical term sum.
+    words: [consummate]
+    distractors: [known, old, birth]
+  # 3. no help
+  - value: corrigo
+    meaning: to correct, set straight
+    origin: Latin
+    note: The word derives from Latin corrigo, to correct or set straight, plus the negative prefix in-.
+    words: [incorrigible]
+    distractors: [to know, to turn, to hate]
+  - value: in-
+    meaning: negative prefix
+    origin: Latin
+    note: >-
+      This prefix, depending on the root it precedes, may be negative, may intensify the
+      root, as in invaluable, or may mean in.
+    words: [incorrigible]
+    distractors: [with, together, before, against]
+  # 4. veterans
+  - value: vetus
+    meaning: old
+    origin: Latin
+    note: Inveterate, from Latin vetus, old, generally indicates disapproval.
+    words: [inveterate]
+    distractors: [known, highest, birth]
+  - value: senex
+    meaning: old
+    origin: Latin
+    note: Latin senex, source of senile and senescent, also, you will recall, means old.
+    distractors: [known, highest, birth]
+  # 5. birth
+  - value: genesis
+    meaning: birth, origin
+    origin: Greek
+    note: Greek genesis, birth or origin, is the source of a great many English words.
+    words: [congenital]
+    distractors: [old, known, highest]
+  - value: logos
+    meaning: science, study
+    origin: Greek
+    note: Genealogy is the study of family trees or ancestral origins (logos, study).
+    distractors: [birth, time, feeling]
+  - value: con-
+    meaning: with, together
+    origin: Latin
+    note: Congenital is constructed by combining the prefix con-, with or together, and the root genesis, birth.
+    words: [congenital]
+    distractors: [against, apart, before]
+
+flow:
+  - topic: "1. well-known"
+    roots: [notus]
+    words: [notoriety]
+  - topic: "2. plenty of room at the top"
+    roots: [summus]
+    words: [consummate-verb, consummacy, consummation]
+  - topic: "3. no help"
+    roots: [corrigo, in-]
+    words: [incorrigibility]
+  - topic: "4. veterans"
+    roots: [vetus, senex]
+    words: [inveteracy, veteran]
+  - topic: "5. birth"
+    roots: [genesis, logos, con-]
+    words: [genetics, geneticist, genetic, gene, genealogy, genealogist, genealogical, genital, genesis, hereditary]
+  - exercise: etymology
+  - pronounce: [notoriety, consummate-verb, consummacy, consummation, incorrigibility, inveteracy, veteran, genetics, geneticist, genetic, gene, genealogy, genealogist, genealogical, genital, genesis, hereditary]
+    heading: Can you pronounce the words?
+  - exercise: work
+  - exercise: understand
+  - exercise: recall
+
+exercises:
+  - id: etymology
+    type: roots
+    title: Review of etymology
+    items:
+      - [notus, known]
+      - [summus, highest]
+      - [corrigo, "to correct, set straight"]
+      - [vetus, old]
+      - [senex, old]
+      - [genesis, "birth, origin"]
+      - [logos, "science, study"]
+      - [in-, negative prefix]
+
+  # The printed key's sixth entry is damaged in the scan ("~."); "science of heredity"
+  # is the only remaining clue and fits genetics, so 6-d.
+  - id: work
+    type: match
+    title: Can you work with the words?
+    pairs:
+      - [notoriety, ill fame]
+      - [consummate-verb, "bring to completion; top off"]
+      - [consummacy, state of artistic height]
+      - [incorrigibility, state of being beyond reform or correction]
+      - [inveteracy, state of being long established in a habit]
+      - [genetics, science of heredity]
+      - [genealogy, study of ancestry]
+      - [genital, "referring to reproduction, or to the reproductive or sexual organs"]
+      - [genesis, "beginning, origin"]
+      - [hereditary, referring to characteristics passed on to offspring by parents]
+      - [gene, particle that transmits hereditary characteristics]
+
+  - id: understand
+    type: yesno
+    title: Do you understand the words?
+    items:
+      - [notoriety, Does notoriety usually come to perpetrators of mass murders?, yes]
+      - [consummate, Is the product of a consummately skillful counterfeiter likely to be taken as genuine?, yes]
+      - [incorrigibility, Is incorrigibility in a criminal a sign that rehabilitation is possible?, no]
+      - [geneticist, "Is a geneticist interested in your parents' characteristics?", yes]
+      - [inveteracy, Does inveteracy suggest that a habit is new?, no]
+      - [consummate-verb, "When you consummate a deal, do you back out of it?", no]
+      - [veteran, Is a veteran actress long experienced at her art?, yes]
+      - [gene, Do genes determine heredity?, yes]
+      - [genealogist, Is a genealogist interested in your family origins?, yes]
+      - [genital, Are the genital organs used in reproduction?, yes]
+      - [genesis, Is the genesis of something the final point?, no]
+      - [hereditary, Are hereditary characteristics derived from parents?, yes]
+
+  - id: recall
+    type: recall
+    title: Can you recall the words?
+    items:
+      - [genital, "sexual; reproductive"]
+      - [consummate-verb, to complete]
+      - [notoriety, wide and unfavorable reputation]
+      - [gene, particle in the chromosome of a cell that transmits a characteristic from parent to offspring]
+      - [consummation, completion]
+      - [incorrigibility, inability to be reformed]
+      - [genetics, the science that deals with the transmission of characteristics from parents to children]
+      - [hereditary, referring to a quality or characteristic that is inherited (adj.)]
+      - [genesis, beginning or origin]
+      - [genealogist, student of family roots or origins]
+      - [[consummacy, consummateness], height of skill or artistry]
+      - [genetic, transmitted by heredity]
+      - [[inveteracy, inveterateness], quality of a habit that has been established over many years]
+      - [veteran, "a person long experienced at a profession, art, or business"]
+      - [genealogical, pertaining to a study of family origins (adj.)]

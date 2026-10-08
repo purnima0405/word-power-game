@@ -29,7 +29,9 @@ const partial = process.argv.includes('--partial');
 // --sessions 4-6: with --partial, validate only Sessions 1–3 plus this range (lets chapters be checked independently).
 const rangeArg = process.argv.includes('--sessions') ? process.argv[process.argv.indexOf('--sessions') + 1] : null;
 const [rangeFrom, rangeTo] = rangeArg ? rangeArg.split('-').map(Number) : [0, Infinity];
-const inRange = (n: number) => !rangeArg || n <= 3 || (n >= rangeFrom && n <= (rangeTo ?? rangeFrom));
+// --through 18: ingest (and write) only Sessions 1–18, e.g. while later chapters are still being imported.
+const through = process.argv.includes('--through') ? Number(process.argv[process.argv.indexOf('--through') + 1]) : Infinity;
+const inRange = (n: number) => n <= through && (!rangeArg || n <= 3 || (n >= rangeFrom && n <= (rangeTo ?? rangeFrom)));
 
 const rawBook = parse(readFileSync(join(sourceDir, 'book.yaml'), 'utf8')) as RawBook;
 

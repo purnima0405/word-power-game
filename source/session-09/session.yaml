@@ -1,0 +1,577 @@
+# Session 9 — Chapter 5, Origins and Related Words (continued)
+# Transcribed from the user's copy of Word Power Made Easy (pp. 93–100).
+#
+# orthodontia (Chapter 4) appears in this session's exercises as plain text only.
+
+number: 9
+chapter: 5
+title: Origins and Related Words
+subtitle: "odontos, metron, pous, cheir"
+intro: >-
+  Orthodontist is built on orthos, straight, correct, plus odontos, tooth — and the
+  roots behind our practitioners lead to teeth, measurement, bones, feet, and hands.
+
+words:
+  # ---- 1. the whole tooth ------------------------------------------------------
+  - word: pedodontist
+    pronunciation: pee'-dō-DON'-tist
+    partOfSpeech: noun
+    definition: A dentist who specializes in the care of children's teeth
+    explanation: >-
+      A pedodontist specializes in the care of children's teeth — the title is
+      constructed from paidos, child, plus odontos.
+    roots: [paidos, odontos, -ist]
+    keywords:
+      - [child*, kid*, young*, pediatric]
+      - [teeth, tooth, dentist*, dental]
+
+  - word: pedodontia
+    pronunciation: pee'-dō-DON'-shə
+    partOfSpeech: noun
+    definition: Specialty of child dentistry
+    explanation: "The specialty: pedodontia."
+    roots: [paidos, odontos]
+    keywords:
+      - [child*, kid*, young*, pediatric]
+      - [teeth, tooth, dentist*, dental]
+
+  - word: pedodontic
+    pronunciation: pee'-dō-DON'-tik
+    partOfSpeech: adjective
+    definition: Pertaining to child dentistry
+    explanation: "The adjective: pedodontic."
+    roots: [paidos, odontos, -ic]
+    keywords:
+      - [child*, kid*, young*, pediatric]
+      - [teeth, tooth, dentist*, dental]
+
+  - word: periodontist
+    pronunciation: pair'-ee-ō-DON'-tist
+    partOfSpeech: noun
+    definition: Gum specialist
+    explanation: >-
+      A periodontist is a gum specialist — the term combines odontos with the prefix
+      peri-, around, surrounding. (As a quick glance in the mirror will tell you, the
+      gums surround the teeth, more or less.)
+    roots: [peri-, odontos, -ist]
+    keywords:
+      - [gum*]
+
+  - word: periodontia
+    pronunciation: pair'-ee-ō-DON'-shə
+    partOfSpeech: noun
+    definition: Specialty of the gums
+    roots: [peri-, odontos]
+    keywords:
+      - [gum*]
+
+  - word: periodontic
+    pronunciation: pair'-ee-ō-DON'-tik
+    partOfSpeech: adjective
+    definition: Pertaining to the specialty of the gums
+    roots: [peri-, odontos, -ic]
+    keywords:
+      - [gum*]
+
+  - word: endodontist
+    pronunciation: en'-dō-DON'-tist
+    partOfSpeech: noun
+    definition: Dentist specializing in treating the pulp of the tooth or in doing root-canal therapy
+    explanation: >-
+      An endodontist specializes in work on the pulp of the tooth and in root-canal
+      therapy — the prefix in this term is endo-, from Greek endon, inner, within.
+    roots: [endo-, odontos, -ist]
+    keywords:
+      - [pulp, root canal*, root-canal*, inner, inside, nerve*]
+
+  - word: endodontia
+    pronunciation: en'-dō-DON'-shə
+    partOfSpeech: noun
+    definition: Dental specialty involving the pulp and root canal
+    roots: [endo-, odontos]
+    keywords:
+      - [pulp, root canal*, root-canal*, inner, inside, nerve*]
+
+  - word: endodontic
+    pronunciation: en'-dō-DON'-tik
+    partOfSpeech: adjective
+    definition: Pertaining to the dental specialty involving the pulp and root canal
+    roots: [endo-, odontos, -ic]
+    keywords:
+      - [pulp, root canal*, root-canal*, inner, inside, nerve*]
+
+  - word: exodontist
+    pronunciation: eks'-ō-DON'-tist
+    partOfSpeech: noun
+    definition: Specialist in tooth extraction
+    explanation: The prefix ex-, out, combines with odontos to form exodontist.
+    roots: [ex-, odontos, -ist]
+    keywords:
+      - [extract*, pull*, remov*, out, take out, takes out]
+
+  - word: exodontia
+    pronunciation: eks'-ō-DON'-shə
+    partOfSpeech: noun
+    definition: Specialty of tooth extraction
+    roots: [ex-, odontos]
+    keywords:
+      - [extract*, pull*, remov*, out, take out, taking out]
+
+  - word: exodontic
+    pronunciation: eks'-ō-DON'-tik
+    partOfSpeech: adjective
+    definition: Pertaining to the specialty of tooth extraction
+    roots: [ex-, odontos, -ic]
+    keywords:
+      - [extract*, pull*, remov*, out, take out, taking out]
+
+  # ---- 2. measurement -----------------------------------------------------------
+  - word: thermometer
+    pronunciation: thər-MOM'-ə-tər
+    partOfSpeech: noun
+    definition: An instrument to measure heat
+    explanation: Thermometer — an instrument to measure heat (Greek therme, heat).
+    roots: [therme, metron]
+    keywords:
+      - [heat, temperature, hot, warm*, fever]
+
+  - word: barometer
+    pronunciation: bə-ROM'-ə-tər
+    partOfSpeech: noun
+    definition: An instrument to measure atmospheric pressure
+    explanation: Barometer — an instrument to measure atmospheric pressure (Greek baros, weight).
+    roots: [baros, metron]
+    keywords:
+      - [atmospher*, air pressure, air, weather, pressure]
+
+  - word: barometric
+    pronunciation: bair'-ə-MET'-rik
+    partOfSpeech: adjective
+    definition: Pertaining to the measurement of atmospheric pressure
+    explanation: The adjective is barometric.
+    roots: [baros, metron, -ic]
+    keywords:
+      - [atmospher*, air pressure, air, weather, pressure, barometer]
+
+  - word: sphygmomanometer
+    pronunciation: sfig'-mō-mə-NOM'-ə-tər
+    partOfSpeech: noun
+    definition: A device for measuring blood pressure
+    explanation: Sphygmomanometer — a device for measuring blood pressure (Greek sphygmos, pulse).
+    roots: [sphygmos, metron]
+    keywords:
+      - [blood pressure, blood-pressure, blood, pulse]
+
+  # ---- 3. bones, feet, and hands ---------------------------------------------------
+  - word: osteopathy
+    pronunciation: os'-tee-OP'-ə-thee
+    partOfSpeech: noun
+    definition: Specialty arising from the theory that pressure of the bones on nerves and blood vessels may cause disease
+    explanation: >-
+      Osteopath combines Greek osteon, bone, with pathos, suffering, disease.
+      Osteopathy, you will recall, was originally based on the theory that disease is
+      caused by pressure of the bones on blood vessels and nerves.
+    roots: [osteon, pathos]
+    keywords:
+      - [bone*, manipulat*, massag*, skelet*, osteopath*]
+
+  - word: osteopathic
+    pronunciation: os'-tee-ə-PATH'-ik
+    partOfSpeech: adjective
+    definition: Pertaining to the treatment of diseases by manipulation to relieve pressure of the bones on nerves and blood vessels
+    explanation: >-
+      An osteopathic physician is not a bone specialist, despite the misleading
+      etymology — and should not be confused with the orthopedist, who is.
+    roots: [osteon, pathos, -ic]
+    keywords:
+      - [bone*, manipulat*, massag*, skelet*, osteopath*]
+
+  - word: podiatry
+    pronunciation: pə-DĪ'-ə-tree
+    partOfSpeech: noun
+    definition: Treatment of minor ailments of the foot
+    explanation: >-
+      The podiatrist (Greek pous, podos, foot, plus iatreia, medical healing) practices
+      podiatry.
+    roots: [pous-podos, iatreia]
+    keywords:
+      - [foot, feet, toe*]
+
+  - word: podiatric
+    pronunciation: pō'-dee-AT'-rik
+    partOfSpeech: adjective
+    definition: Pertaining to treatment of the foot
+    explanation: The adjective is podiatric.
+    roots: [pous-podos, iatreia, -ic]
+    keywords:
+      - [foot, feet, toe*]
+
+  - word: octopus
+    pronunciation: OK'-tə-pəs
+    partOfSpeech: noun
+    definition: Eight-armed sea creature
+    explanation: >-
+      Octopus, the eight-armed (or, as the etymology has it, eight-footed) sea creature
+      (Greek okto, eight).
+    roots: [okto, pous-podos]
+    keywords:
+      - [eight]
+      - [arm*, leg*, feet, foot, tentacle*, sea, creature, animal]
+
+  - word: platypus
+    pronunciation: PLAT'-ə-pəs
+    partOfSpeech: noun
+    definition: Egg-laying mammal with webbed feet
+    explanation: >-
+      Platypus, the strange water mammal with a duck's bill, webbed feet, and a
+      beaver-like tail that reproduces by laying eggs (Greek platys, broad, flat —
+      hence, by etymology, a flatfoot!).
+    roots: [platys, pous-podos]
+    keywords:
+      - [egg*, duck*, bill, webbed, mammal*, flat*, beaver*]
+
+  - word: podium
+    pronunciation: PŌ'-dee-əm
+    partOfSpeech: noun
+    definition: A speaker's platform
+    explanation: >-
+      Podium, a speaker's platform, etymologically a place for the feet. (The suffix
+      -ium often signifies "place where," as in gymnasium, stadium, auditorium, etc.)
+    roots: [pous-podos, -ium]
+    keywords:
+      - [platform, stand, lectern, stage, dais, rostrum, speak*, lectur*]
+
+  - word: tripod
+    pronunciation: TRĪ'-pod
+    partOfSpeech: noun
+    definition: A three-legged stand
+    explanation: >-
+      Tripod, a three-legged (or "footed") stand for a camera or other device (tri-,
+      three).
+    roots: [tri-, pous-podos]
+    keywords:
+      - [three]
+      - [leg*, foot, feet, footed, stand*, support*, camera]
+
+  - word: chiropodist
+    pronunciation: kə-ROP'-ə-dist
+    partOfSpeech: noun
+    definition: Earlier title for a podiatrist
+    explanation: Chiropodist, earlier title for a podiatrist, and still often used.
+    roots: [cheir, pous-podos, -ist]
+    keywords:
+      - [foot, feet, podiatrist*, toe*, corn*]
+
+  - word: chiropody
+    pronunciation: kə-ROP'-ə-dee
+    partOfSpeech: noun
+    definition: Treatment of minor ailments of the foot
+    explanation: >-
+      The specialty is chiropody. Chiropody combines podos with Greek cheir, hand,
+      spelled chiro- in English words.
+    roots: [cheir, pous-podos]
+    keywords:
+      - [foot, feet, podiatry, toe*, corn*]
+
+  - word: chiropractic
+    pronunciation: kī'-rō-PRAK'-tik
+    partOfSpeech: noun
+    definition: The practice of manipulating bodily articulations to relieve ailments
+    explanation: Chiropractors heal with their hands — the specialty is chiropractic.
+    roots: [cheir]
+    keywords:
+      - [manipulat*, spin*, joint*, articulation*, adjust*, back, hand*]
+
+  - word: chirography
+    pronunciation: kī-ROG'-rə-fee
+    partOfSpeech: noun
+    definition: Handwriting
+    explanation: >-
+      Cheir (chiro-), hand, is the root in chirography. Recalling the graph- in
+      graphologist, can you figure out by etymology what chirography is?
+    roots: [cheir]
+    keywords:
+      - [handwriting, hand writing, writing by hand, penmanship, script]
+
+  - word: chirographer
+    pronunciation: kī-ROG'-rə-fər
+    partOfSpeech: noun
+    definition: An expert in writing by hand, or in penmanship
+    explanation: >-
+      An expert in writing by hand, or in penmanship (a lost art in these days of
+      electronic word-processing), would be a chirographer.
+    roots: [cheir]
+    keywords:
+      - [handwriting, hand writing, writing by hand, penmanship, script]
+
+  - word: chirographic
+    pronunciation: kī'-rə-GRAF'-ik
+    partOfSpeech: adjective
+    definition: Pertaining to handwriting
+    explanation: The adjective is chirographic.
+    roots: [cheir, -ic]
+    keywords:
+      - [handwriting, hand writing, writing by hand, penmanship, script]
+
+  - word: chiromancy
+    pronunciation: KĪ'-rə-man'-see
+    partOfSpeech: noun
+    definition: Palm reading
+    explanation: >-
+      If the suffix -mancy comes from a Greek word meaning foretelling or prediction,
+      can you decide what chiromancy must be?
+    roots: [cheir, -mancy]
+    keywords:
+      - [palm*, hand*]
+      - [read*, predict*, foretell*, fortune*, divin*]
+
+  - word: chiromancer
+    pronunciation: KĪ'-rə-man'-sər
+    partOfSpeech: noun
+    definition: One who reads palms
+    explanation: The person who practices chiromancy is a chiromancer.
+    roots: [cheir, -mancy]
+    keywords:
+      - [palm*, hand*]
+      - [read*, predict*, foretell*, fortune*, divin*]
+
+  - word: chiromantic
+    pronunciation: kī'-rə-MAN'-tik
+    partOfSpeech: adjective
+    definition: Pertaining to palm reading
+    explanation: The adjective is chiromantic.
+    roots: [cheir, -mancy, -ic]
+    keywords:
+      - [palm*, hand*]
+      - [read*, predict*, foretell*, fortune*, divin*]
+
+roots:
+  # 1. the whole tooth
+  - value: orthos
+    meaning: straight, correct
+    origin: Greek
+    note: Orthodontist, as we discovered in Chapter 4, is built on orthos, straight, correct, plus odontos, tooth.
+    words: [orthodontist-ch5]
+  - value: odontos
+    meaning: tooth
+    origin: Greek
+    words: [orthodontist-ch5]
+    distractors: [child, foot, bone]
+  - value: paidos
+    meaning: child
+    origin: Greek
+    note: The title is constructed from paidos (ped-), child, plus odontos.
+    distractors: [tooth, foot, hand]
+  - value: peri-
+    meaning: around, surrounding
+    origin: Greek
+    note: The term combines odontos with the prefix peri-, around, surrounding.
+    distractors: [out, inner, three]
+  - value: endo-
+    meaning: inner, within
+    origin: Greek
+    note: The prefix in this term is endo-, from Greek endon, inner, within.
+    distractors: [out, around, three]
+  - value: ex-
+    meaning: out
+    note: The prefix ex-, out, combines with odontos to form exodontist.
+    distractors: [inner, around, three]
+  # 2. measurement
+  - value: opsis, optikos
+    meaning: vision
+    origin: Greek
+    note: The optometrist, by etymology, measures vision — the term is built on opsis, optikos, view, vision, plus metron, measurement.
+    words: [optometrist-ch5, optician-ch5]
+  - value: metron
+    meaning: measurement
+    origin: Greek
+    note: Metron is the root in many other words.
+    words: [optometrist-ch5]
+    distractors: [heat, weight, pulse]
+  - value: therme
+    meaning: heat
+    origin: Greek
+  - value: baros
+    meaning: weight
+    origin: Greek
+  - value: sphygmos
+    meaning: pulse
+    origin: Greek
+  # 3. bones, feet, and hands
+  - value: osteon
+    meaning: bone
+    origin: Greek
+    note: Osteopath combines Greek osteon, bone, with pathos, suffering, disease.
+    words: [osteopath]
+  - value: pathos
+    meaning: suffering, disease
+    origin: Greek
+    words: [osteopath]
+  - value: iatreia
+    meaning: medical healing
+    origin: Greek
+    words: [podiatrist]
+  - value: pous, podos
+    meaning: foot
+    origin: Greek
+    note: The podiatrist (Greek pous, podos, foot, plus iatreia, medical healing) practices podiatry.
+    words: [podiatrist]
+  - value: okto
+    meaning: eight
+    origin: Greek
+  - value: platys
+    meaning: broad, flat
+    origin: Greek
+  - value: -ium
+    meaning: place where
+    note: The suffix -ium often signifies "place where," as in gymnasium, stadium, auditorium, etc.
+    distractors: [one who, adjective suffix, three]
+  - value: tri-
+    meaning: three
+    distractors: [eight, two, many]
+  - value: cheir
+    meaning: hand
+    origin: Greek
+    note: Chiropody combines podos with Greek cheir, hand, spelled chiro- in English words.
+    words: [chiropractor]
+    distractors: [foot, tooth, bone]
+  - value: -mancy
+    meaning: prediction
+    origin: Greek
+    note: The suffix -mancy comes from a Greek word meaning foretelling or prediction.
+    distractors: [place where, measurement, hand]
+
+flow:
+  # UNSUPPORTED: the text of topic 1 asks the reader to construct the specialty and
+  # adjective for periodontist, endodontist and exodontist (blanks with no printed
+  # answers); the answers are the words in the pronunciation list, introduced below.
+  - topic: "1. the whole tooth"
+    roots: [orthos, odontos, paidos, peri-, endo-, ex-]
+    words: [pedodontist, pedodontia, pedodontic, periodontist, periodontia, periodontic, endodontist, endodontia, endodontic, exodontist, exodontia, exodontic]
+  - topic: "2. measurement"
+    roots: [opsis-optikos, metron, therme, baros, sphygmos]
+    words: [thermometer, barometer, barometric, sphygmomanometer]
+  # UNSUPPORTED: inline blanks asking the reader to work out chirography and
+  # chiromancy from their roots (no printed answers).
+  - topic: "3. bones, feet, and hands"
+    roots: [osteon, pathos, pous-podos, iatreia, okto, platys, -ium, tri-, cheir, -mancy]
+    words: [osteopathy, osteopathic, podiatry, podiatric, octopus, platypus, podium, tripod, chiropodist, chiropody, chiropractic, chirography, chirographer, chirographic, chiromancy, chiromancer, chiromantic]
+  - exercise: etymology
+  - pronounce: [pedodontist, pedodontia, pedodontic, periodontist, periodontia, periodontic, endodontist, endodontia, endodontic, exodontist, exodontia, exodontic, thermometer, barometer, barometric, sphygmomanometer]
+    heading: Can you pronounce the words? (I)
+  - pronounce: [osteopathy, osteopathic, podiatry, podiatric, octopus, platypus, podium, tripod, chiropodist, chiropody, chiropractic, chirography, chirographer, chirographic, chiromancy, chiromancer, chiromantic]
+    heading: Can you pronounce the words? (II)
+  - exercise: work-1
+  - exercise: work-2
+  - exercise: understand
+  - exercise: recall-1
+  - exercise: recall-2
+
+exercises:
+  - id: etymology
+    type: roots
+    title: Review of etymology
+    items:
+      - [orthos, "straight, correct"]
+      - [odontos, tooth]
+      - [paidos, child]
+      - [-ic, adjective suffix]
+      - [peri-, "around, surrounding"]
+      - [endo-, "inner, within"]
+      - [ex-, out]
+      - ["opsis, optikos", vision]
+      - [metron, measurement]
+      - [therme, heat]
+      - [baros, weight]
+      - [sphygmos, pulse]
+      - [osteon, bone]
+      - [pathos, "suffering, disease"]
+      - ["pous, podos", foot]
+      - [okto, eight]
+      - [platys, "broad, flat"]
+      - [-ium, place where]
+      - [tri-, three]
+      - [cheir, hand]
+      - [-mancy, prediction]
+      - [iatreia, medical healing]
+
+  # Printed key reads "8-e" (duplicate of 7-e); osteopathy matches clue c,
+  # the only clue left over — reconstructed as 8-c.
+  - id: work-1
+    type: match
+    title: Can you work with the words? (I)
+    pairs:
+      - [orthodontia, specialty of tooth straightening]
+      - [pedodontia, specialty of child dentistry]
+      - [periodontia, specialty of the gums]
+      - [endodontia, dental specialty involving the pulp and root canal]
+      - [exodontia, specialty of tooth extraction]
+      - [barometer, instrument that measures atmospheric pressure]
+      - [sphygmomanometer, blood-pressure apparatus]
+      - [osteopathy, specialty arising from the theory that pressure of the bones on nerves and blood vessels may cause disease]
+      - [podiatry, treatment of minor ailments of the foot]
+      - [thermometer, instrument to measure heat]
+
+  - id: work-2
+    type: match
+    title: Can you work with the words? (II)
+    pairs:
+      - [octopus, eight-armed sea creature]
+      - [platypus, egg-laying mammal with webbed feet]
+      - [podium, speaker's platform]
+      - [chiropody, treatment of minor ailments of the foot]
+      - [chiropractic, maintenance of integrity of the nervous system by manipulation and massage]
+      - [chirography, handwriting]
+      - [chiromancy, palm reading]
+
+  # Printed key "10-T" is garbled ("l~T"); an exodontist does extract teeth.
+  - id: understand
+    type: yesno
+    labels: [True, False]
+    title: Do you understand the words?
+    items:
+      - [orthodontia, Orthodontia is a branch of dentistry., true]
+      - [sphygmomanometer, Doctors use sphygmomanometers to check blood pressure., true]
+      - [osteopathic, Osteopathic physicians may use standard medical procedures., true]
+      - [chiropractic, Chiropractic deals with handwriting., false]
+      - [chiropody, Chiropody and podiatry are synonymous terms., true]
+      - [podium, A podium is a place from which a lecture might be delivered., true]
+      - [pedodontist, A pedodontist is a foot doctor., false]
+      - [periodontist, A periodontist is a gum specialist., true]
+      - [endodontist, An endodontist does root-canal therapy., true]
+      - [exodontist, An exodontist extracts teeth., true]
+      - [barometer, A barometer measures heat., false]
+      - [octopus, An octopus has eight arms., true]
+      - [platypus, A platypus is a land mammal., false]
+      - [tripod, A tripod has four legs., false]
+      - [chirographer, A chirographer is an expert at penmanship., true]
+      - [chiromancer, A chiromancer reads palms., true]
+
+  # Printed key "10-endodontist" is garbled ("l~ndodontist").
+  - id: recall-1
+    type: recall
+    title: Do you recall the words? (I)
+    items:
+      - [pedodontic, pertaining to child dentistry (adj.)]
+      - [podiatric, pertaining to treatment of the foot (adj.)]
+      - [sphygmomanometer, blood-pressure apparatus]
+      - [tripod, three-legged stand]
+      - [osteopathic, pertaining to the treatment of diseases by manipulation to relieve pressure of the bones on nerves and blood vessels (adj.)]
+      - [chirographic, pertaining to handwriting (adj.)]
+      - [periodontist, gum specialist]
+      - [[podiatry, chiropody], treatment of ailments of the foot]
+      - [podium, stand for a speaker]
+      - [endodontist, dentist specializing in treating the pulp of the tooth or in doing root-canal therapy]
+
+  - id: recall-2
+    type: recall
+    title: Can you recall the words? (II)
+    items:
+      - [exodontic, pertaining to the specialty of tooth extraction (adj.)]
+      - [barometric, pertaining to the measurement of atmospheric pressure (adj.)]
+      - [chiromancy, palm reading (noun)]
+      - [chirography, handwriting]
+      - [chiropractic, the practice of manipulating bodily articulations to relieve ailments]
+      - [platypus, egg-laying mammal]
+      - [octopus, eight-armed sea creature]
+      - [thermometer, instrument to measure heat]

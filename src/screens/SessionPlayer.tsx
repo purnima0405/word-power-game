@@ -205,7 +205,13 @@ function StepView({ step, plan, onNext }: { step: Step; plan: SessionPlan; onNex
       const root = step.rootId ? content.root(step.rootId) : null;
       return (
         <div>
-          <Eyebrow>{root ? `Built on ${root.value.toUpperCase()} · ${root.meaning}` : 'The word'}</Eyebrow>
+          <Eyebrow>
+            {word.revisitOf
+              ? `Revisited · first met in Session ${content.sessionOfWord(word.revisitOf).number}`
+              : root
+                ? `Built on ${root.value.toUpperCase()} · ${root.meaning}`
+                : 'The word'}
+          </Eyebrow>
           <div className="mt-4 flex items-center gap-2">
             <h2 className="animate-pop font-serif text-5xl font-semibold tracking-tight sm:text-6xl">{word.word}</h2>
             <SpeakButton text={word.word} />

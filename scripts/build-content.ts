@@ -71,7 +71,7 @@ type RawExercise =
       type: 'choice';
       title: string;
       instructions?: string;
-      items: { question: string; options: string[]; answer: string; word?: string }[];
+      items: { question: string; options: string[]; answer: string | string[]; word?: string }[];
     }
   | { id: string; type: 'roots'; title: string; instructions?: string; items: (string | null)[][] }
   | { id: string; type: 'teaser'; title: string; instructions?: string; items: [string, string][] };
@@ -81,6 +81,7 @@ export interface RawSession {
   chapter: number;
   kind?: 'lesson' | 'review';
   covers?: [number, number];
+  scale?: { outOf: number; bands: { min: number; text: string }[] };
   title: string;
   subtitle?: string;
   intro?: string;
@@ -238,6 +239,9 @@ export function buildContent(rawBook: RawBook, rawSessions: RawSession[]) {
         examples: w.examples ?? [],
         keywords,
       };
+      // The book occasionally re-lists a word taught earlier; link it to the original.
+      const earlier = words.find((x) => x.word.replace(/^to\s+/i, '').toLowerCase() === w.word.replace(/^to\s+/i, '').toLowerCase());
+      if (earlier) word.revisitOf = earlier.revisitOf ?? earlier.id;
       wordRef.set(id, word);
       if (!wordRef.has(w.word.toLowerCase())) wordRef.set(w.word.toLowerCase(), word);
       return word;
@@ -349,13 +353,17 @@ export function buildContent(rawBook: RawBook, rawSessions: RawSession[]) {
           ...base,
           type: 'choice',
           items: e.items.map((it) => {
-            if (!it.options.includes(it.answer)) throw new Error(`${where}: ${ctx}: answer "${it.answer}" is not one of the options`);
-            it.options.forEach((o) => optionalWord(o, ctx));
+            const answers = (Array.isArray(it.answer) ? it.answer : [it.answer]).map(String);
+            for (const a of answers) {
+              if (!it.options.map(String).includes(a)) throw new Error(`${where}: ${ctx}: answer "${a}" is not one of the options`);
+            }
+            // Options are printed as the book has them (a wrong option may be a word taught later).
             return {
               question: it.question,
               options: it.options.map(String),
-              answer: String(it.answer),
-              wordId: optionalWord(it.word ?? it.answer, ctx)?.id,
+              answer: answers[0],
+              alsoCorrect: answers.length > 1 ? answers.slice(1) : undefined,
+              wordId: optionalWord(it.word ?? answers[0], ctx)?.id,
             };
           }),
         };
@@ -365,7 +373,7 @@ export function buildContent(rawBook: RawBook, rawSessions: RawSession[]) {
           type: 'roots',
           items: e.items.map(([root, meaning, example]) => {
             const r = rootRef.get(rootSlug(String(root))) ?? rootRef.get(String(root));
-            if (example) optionalWord(example, ctx);
+            // The example column is printed book text; it may name a word the book teaches later.
             return { root: String(root), meaning: String(meaning), example: example ? String(example) : undefined, rootId: r?.id };
           }),
         };
@@ -441,6 +449,7 @@ export function buildContent(rawBook: RawBook, rawSessions: RawSession[]) {
       chapter: raw.chapter,
       kind,
       covers: raw.covers,
+      scale: raw.scale,
       title: raw.title,
       subtitle: raw.subtitle,
       intro: raw.intro,

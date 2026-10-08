@@ -1,0 +1,278 @@
+# Session 14 — Chapter 7, How to Talk About Liars and Lying
+# Transcribed from the user's copy of Word Power Made Easy (pp. 148–157).
+#
+# Word list = the book's "Can you pronounce the words?" list for this session.
+# Definitions use the book's own wording (matching clues, recall clues, explanations).
+# Explanations quote the chapter's two tables: "special implication" (as a liar)
+# and "general meaning" (with the book's example phrase).
+
+number: 14
+chapter: 7
+title: Liars and Lying
+subtitle: Ten kinds of liar, ten words
+intro: >-
+  If lying is a prevalent and all-too-human phenomenon, there would of course be a
+  number of interesting words to describe different types of liars. The question is,
+  what kind of liar are you?
+teaser:
+  prompt: "What kind of liar are you if you:"
+  items:
+    - have developed a reputation for falsehood?
+    - are particularly skillful?
+    - cannot be reformed?
+    - have become habituated to your vice?
+    - started to lie from the moment of your birth?
+    - always lie?
+    - cannot distinguish fact from fancy?
+    - suffer no pangs of conscience?
+    - are suspiciously smooth and fluent in your lying?
+    - tell vicious lies?
+
+words:
+  - word: notorious
+    pronunciation: nə-TAWR'-ee-əs
+    partOfSpeech: adjective
+    definition: Widely and unfavorably known (as for antisocial acts, character weaknesses, immoral or unethical behavior, etc.)
+    idea:
+      title: you don't fool even some of the people
+      text: >-
+        Everybody knows your propensity for avoiding facts. You have built so solid and
+        unsavory a reputation that only a stranger is likely to be misled — and then, not for long.
+    explanation: >-
+      Famous — or infamous — for lying; tendency to falsify is well-known. Generally:
+      well-known for some bad quality — a notorious philanderer.
+    examples:
+      - a notorious philanderer
+    keywords:
+      - [known, famous, famed, infamous, reputation, reputed, notorious*]
+      - [bad*, unfavorabl*, ill, evil, negative*, wrong*, crim*, disreput*, shame*, infamous, notorious*, lying, liar]
+
+  - word: consummate
+    pronunciation: kən-SUM'-ət
+    partOfSpeech: adjective
+    definition: Perfect in the practice of an art; extremely skillful
+    idea:
+      title: to the highest summits of artistry
+      text: >-
+        Your ability is top-drawer — rarely does anyone lie as convincingly or as
+        artistically as you do. Your skill has, in short, reached the zenith of perfection.
+    explanation: >-
+      Great skill. Generally: perfect, highly skilled — consummate artistry at the keyboard.
+    examples:
+      - consummate artistry at the keyboard
+    keywords:
+      - [perfect*, skill*, expert*, master*, accomplish*, artist*, adept, supreme*, finished, complete]
+
+  - word: incorrigible
+    pronunciation: in-KAWR'-ə-jə-bəl
+    partOfSpeech: adjective
+    definition: Beyond correction; beyond reform
+    idea:
+      title: beyond redemption or salvation
+      text: >-
+        You are impervious to correction. Often as you may be caught in your fabrications,
+        there is no reforming you.
+    explanation: >-
+      Too far gone to be reformed — impervious to rehabilitation. Generally: beyond
+      reform — an incorrigible optimist.
+    examples:
+      - an incorrigible optimist
+    keywords:
+      - [beyond, cannot, can't, unable, impossible, not, never, no, incapable, hopeless*, impervious, irredeemable, unreformable, uncorrectable, incurable]
+      - [reform*, correct*, chang*, rehabilit*, redeem*, redemption, cured, fixed, improv*, impervious, irredeemable, unreformable, uncorrectable, incurable, hopeless*]
+
+  - word: inveterate
+    pronunciation: in-VET'-ə-rət
+    partOfSpeech: adjective
+    definition: Long addicted to a habit; from long-standing habit
+    idea:
+      title: too old to learn new tricks
+      text: >-
+        You are the victim of firmly fixed and deep-rooted habits. Telling untruths is as
+        frequent and customary an activity as brushing your teeth in the morning.
+    explanation: >-
+      Lying has become a deep-rooted habit. Generally: long-accustomed, deeply
+      habituated — an inveterate smoker (this adjective, like notorious, usually has an
+      unfavorable connotation).
+    examples:
+      - an inveterate smoker
+    keywords:
+      - [habit*, accustomed, addict*, ingrained, entrenched, deep-rooted, deep rooted, confirmed, hardened, chronic, set in]
+      - [long*, old, years, deep*, firmly, establish*, ingrained, entrenched, confirmed, hardened, chronic, set in]
+
+  - word: congenital
+    pronunciation: kən-JEN'-ə-təl
+    partOfSpeech: adjective
+    definition: Starting at birth; from birth
+    idea:
+      title: an early start
+      text: >-
+        In other words, and allowing for a great deal of exaggeration for effect, you have
+        been lying from the moment of your birth.
+    explanation: >-
+      Lying had very early beginnings — as if from birth. Generally: happening at or
+      during birth — a congenital deformity.
+    examples:
+      - a congenital deformity
+    keywords:
+      - [birth, born, inborn, innate, inherent, natal, gestation, womb]
+
+  - word: chronic
+    pronunciation: KRON'-ik
+    partOfSpeech: adjective
+    definition: Happening over and over again; continuing for a long time
+    idea:
+      title: no letup
+      text: >-
+        You never stop lying. While normal people lie on occasion, and often for special
+        reasons, you lie continually — not occasionally or even frequently, but over and over.
+    explanation: >-
+      Over and over. Generally: going on for a long time, or occurring again and
+      again — chronic appendicitis.
+    examples:
+      - chronic appendicitis
+    keywords:
+      - [over and over, again, repeat*, recur*, continu*, constant*, persist*, long time, long-term, long term, lasting, habitual*, always, frequent*, ongoing, never stop*]
+
+  - word: pathological
+    pronunciation: path'-ə-LOJ'-ə-kəl
+    partOfSpeech: adjective
+    definition: Diseased
+    idea:
+      title: a strange disease
+      text: >-
+        You are not concerned with the difference between truth and falsehood; you do not
+        bother to distinguish fact from fantasy. In fact, your lying is a disease that no
+        antibiotic can cure.
+    explanation: >-
+      An irresistible compulsion to lie — often for no rational reason; lying is a
+      disease. Generally: diseased — a pathological condition.
+    examples:
+      - a pathological condition
+    keywords:
+      - [disease*, ill*, sick*, morbid, abnormal*, compulsi*, patholog*, disorder*, unhealthy]
+
+  - word: unconscionable
+    pronunciation: un-KON'-shə-nə-bəl
+    partOfSpeech: adjective
+    definition: Unscrupulous; entirely without conscience
+    idea:
+      title: no regrets
+      text: >-
+        You are completely without a conscience. No matter what misery your fabrications
+        may cause your innocent victims, you never feel the slightest twinge of guilt.
+    explanation: >-
+      Lack of regret or remorse. Generally: without pangs of conscience —
+      unconscionable cruelty to children.
+    examples:
+      - unconscionable cruelty to children
+    keywords:
+      - [without, no, lack*, unscrupulous*, conscienceless, remorseless*, shameless*, guiltless, never feel, not feel, free of]
+      - [conscience*, scrupl*, scrupulous*, remorse*, regret*, guilt*, shame*]
+
+  - word: glib
+    pronunciation: GLIB
+    partOfSpeech: adjective
+    definition: Smooth and persuasive; unusually, almost suspiciously, fluent
+    idea:
+      title: smooth!
+      text: >-
+        Possessed of a lively imagination and a ready tongue, you can distort facts as
+        smoothly and as effortlessly as you can say your name. Ironically enough, it is
+        your very smoothness that makes you suspect: your answers are too quick to be true.
+    explanation: >-
+      Great smoothness. Generally: smooth, suspiciously fluent — a glib witness.
+    examples:
+      - a glib witness
+    keywords:
+      - [smooth*, fluen*, slick*, slippery, facile, persuasi*, ready tongue, quick answer*, too quick, easy talk*, effortless*]
+
+  - word: egregious
+    pronunciation: ə-GREE'-jəs
+    partOfSpeech: adjective
+    definition: Outstandingly vicious; so bad as to be in a class by itself
+    idea:
+      title: outstanding!
+      text: >-
+        In short, your lies are so outstandingly hurtful that people gasp in amazement and
+        disgust at hearing them.
+    explanation: >-
+      Viciousness of the lies. Generally: outstandingly bad or vicious — an egregious error.
+    examples:
+      - an egregious error
+    keywords:
+      - [outstanding*, extreme*, exceptional*, conspicuous*, flagrant*, glaring*, shocking*, terribl*, awful*, very, so bad, class by itself, stand* out, worst]
+      - [bad*, vicious*, terribl*, awful*, hurtful*, wicked*, evil, shocking*, flagrant*, glaring*, worst, egregious]
+
+flow:
+  - ideas: [notorious, consummate, incorrigible, inveterate, congenital, chronic, pathological, unconscionable, glib, egregious]
+  - pronounce: [notorious, consummate, incorrigible, inveterate, congenital, chronic, pathological, unconscionable, glib, egregious]
+    heading: Can you pronounce the words?
+  - exercise: work
+  - exercise: understand
+  - exercise: recall
+  - exercise: use
+
+exercises:
+  - id: work
+    type: match
+    title: Can you work with the words?
+    pairs:
+      - [notorious, unfavorably known]
+      - [consummate, "finished, perfect, artistic"]
+      - [incorrigible, beyond reform]
+      - [inveterate, from long-standing habit]
+      - [congenital, from birth]
+      - [chronic, "continuing over a long period of time; recurring"]
+      - [pathological, diseased]
+      - [unconscionable, without conscience or scruples]
+      - [glib, suspiciously smooth]
+      - [egregious, outstandingly bad or vicious]
+
+  - id: understand
+    type: yesno
+    title: Do you understand the words?
+    items:
+      - [notorious, Do people become notorious for good acts?, no]
+      - [consummate, Is Beethoven considered a consummate musical genius?, yes]
+      - [incorrigible, "If a criminal is truly incorrigible, is there any point in attempting rehabilitation?", no]
+      - [inveterate, Does an inveterate smoker smoke only occasionally?, no]
+      - [congenital, Is a congenital deformity one that occurs late in life?, no]
+      - [chronic, Is a chronic invalid ill much of the time?, yes]
+      - [pathological, Is a pathological condition normal and healthy?, no]
+      - [unconscionable, "If a person commits an unconscionable act of cruelty, is there any regret, remorse, or guilt?", no]
+      - [glib, Is a glib talker awkward and hesitant in speech?, no]
+      - [egregious, Is an egregious error very bad?, yes]
+
+  - id: recall
+    type: recall
+    title: Can you recall the words?
+    items:
+      - [egregious, "outstandingly vicious; so bad as to be in a class by itself"]
+      - [congenital, starting at birth]
+      - [chronic, "happening over and over again; continuing for a long time"]
+      - [notorious, "widely and unfavorably known (as for antisocial acts, character weaknesses, immoral or unethical behavior, etc.)"]
+      - [incorrigible, beyond correction]
+      - [glib, "smooth and persuasive; unusually, almost suspiciously, fluent"]
+      - [inveterate, long addicted to a habit]
+      - [consummate, "perfect in the practice of an art; extremely skillful"]
+      - [unconscionable, "unscrupulous; entirely without conscience"]
+      - [pathological, diseased]
+
+  # "Can you use the words?" — write the word that best fits each blank.
+  # The key's second entry is damaged in the scan ("~ongenital"); it reads 2-congenital.
+  - id: use
+    type: recall
+    title: Can you use the words?
+    instructions: Write the word that best fits each blank.
+    items:
+      - [inveterate, "This person has gambled, day in and day out, for as long as anyone can remember — gambling has become a deep-rooted habit. (An ___ gambler)"]
+      - [congenital, "Born with a clubfoot. (A ___ deformity)"]
+      - [notorious, "Someone known the world over for criminal acts. (A ___ criminal)"]
+      - [unconscionable, "An invading army kills, maims, and tortures without mercy, compunction, or regret. (___ acts of cruelty)"]
+      - [glib, "The suspect answers the detective's questions easily, fluently, almost too smoothly. (___ responses)"]
+      - [consummate, "A person reaches the acme of perfection as an actress or actor. (A ___ performer)"]
+      - [incorrigible, "No one can change someone's absurdly romantic attitude toward life. (An ___ romantic)"]
+      - [egregious, "A mistake so bad that it defies description. (An ___ blunder)"]
+      - [chronic, "Drunk almost all the time, again and again and again — periods of sobriety are few and very, very far between. (A ___ alcoholic)"]
+      - [pathological, "Doctors find a persistent, dangerous infection in the bladder. (A ___ condition)"]

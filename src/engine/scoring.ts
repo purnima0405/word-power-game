@@ -24,6 +24,8 @@ export interface SessionResult {
   roots?: Tally;
   family?: Tally;
   context?: Tally;
+  /** Reviews: the book's own test questions only, for the book's scoring scale. */
+  book?: Tally;
   /** Lessons: weighted mastery. Reviews: overall retention (share answered correctly). */
   mastery: number;
   weakWordIds: string[];
@@ -37,6 +39,7 @@ export function scoreSession(plan: SessionPlan, answers: Record<string, AnswerRe
     ]),
   ) as Record<ScoreCategory, Tally>;
   const weak = new Set<string>();
+  const book: Tally = { correct: 0, total: 0 };
 
   for (const step of plan.steps) {
     if (step.type !== 'question') continue;
@@ -44,6 +47,10 @@ export function scoreSession(plan: SessionPlan, answers: Record<string, AnswerRe
     const t = tallies[step.category];
     t.total++;
     if (a?.correct) t.correct++;
+    if (step.source) {
+      book.total++;
+      if (a?.correct) book.correct++;
+    }
     a?.missedWordIds.forEach((id) => weak.add(id));
   }
 
@@ -68,6 +75,7 @@ export function scoreSession(plan: SessionPlan, answers: Record<string, AnswerRe
     roots: tallies.root,
     family: tallies.family,
     context: tallies.context,
+    book: isReview ? book : undefined,
     mastery: isReview
       ? Math.round((all.total ? all.correct / all.total : 1) * 100)
       : computeMastery({ meaning: tallies.meaning, practice: tallies.practice, recall: tallies.recall, challenge: tallies.challenge }),

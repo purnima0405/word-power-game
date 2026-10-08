@@ -1,0 +1,708 @@
+# Session 13 — Chapter 6, Origins and Related Words (continued)
+# Transcribed from the user's copy of Word Power Made Easy (pp. 129–142).
+# Teaser answers transcribed from Chapter 18 (pp. 507–508).
+#
+# Word list = the book's three "Can you pronounce the words?" lists for this session.
+# philanthropy / philanthropist / philanthropic were already taught in Session 3, so
+# this session's entries have the explicit ids philanthropy-ch6 etc.
+# logos is re-explained here with a second meaning (word, speech); it gets its own
+# root id (logos-word) so the Session 12 meaning (science, study) is kept intact.
+# The closing essay "Where to get new ideas" (a reading list) is prose, not an
+# exercise, and is not transcribed.
+
+number: 13
+chapter: 6
+title: Origins and Related Words
+subtitle: "tome, philein, logos, socius — cutting, loving, and living together"
+intro: >-
+  Entomologist, philologist, semanticist, sociologist — the roots behind these
+  scientists lead to eccentric, epitome, philanderer, bibliophile, and asocial.
+
+words:
+  # ---- 1. cutting in and out --------------------------------------------------------
+  - word: entomology
+    pronunciation: en'-tə-MOL'-ə-jee
+    partOfSpeech: noun
+    definition: Science dealing with insects
+    explanation: >-
+      Flies, bees, beetles, wasps, and other insects are segmented creatures — head,
+      thorax, and abdomen. Where these parts join, there appears to the imaginative eye a
+      "cutting in" of the body. Hence the branch of zoology dealing with insects is aptly
+      named entomology, from Greek en-, in, plus tome, a cutting.
+    roots: [en-, tome, logos]
+    keywords:
+      - [insect*, bug*, beetle*]
+
+  - word: entomological
+    pronunciation: en'-tə-mə-LOJ'-ə-kəl
+    partOfSpeech: adjective
+    definition: Pertaining to the study of insects
+    explanation: The adjective is entomological.
+    roots: [en-, tome, logos]
+    keywords:
+      - [insect*, bug*, beetle*, entomology]
+
+  - word: eccentric
+    pronunciation: ək-SEN'-trik
+    partOfSpeech: adjective
+    definition: Out of the norm; odd
+    explanation: >-
+      Combine ec- with Greek kentron, center, to derive eccentric — out of the center,
+      hence deviating from the normal in behavior, attitudes, etc., or unconventional,
+      odd, strange.
+    roots: [ec-, kentron]
+    keywords:
+      - [odd*, strange*, unconventional*, unusual*, peculiar*, weird*, quirk*, abnormal*, deviat*, out of the norm, out of the center, not normal, offbeat, bizarre]
+
+  - word: eccentricity
+    pronunciation: ek'-sən-TRIS'-ə-tee
+    partOfSpeech: noun
+    definition: Strangeness; oddness; unconventionality
+    explanation: The noun is eccentricity.
+    roots: [ec-, kentron, -ity]
+    keywords:
+      - [odd*, strange*, unconventional*, unusual*, peculiar*, weird*, quirk*, abnormal*, deviat*, bizarre*]
+
+  # ---- 2. more cuts --------------------------------------------------------------------
+  - word: atom
+    pronunciation: AT'-əm
+    partOfSpeech: noun
+    definition: Smallest particle, so-called
+    explanation: >-
+      The Greek prefix a- makes a root negative; the atom was so named at a time when it
+      was considered the smallest possible particle of an element, that is, one that could
+      not be cut any further.
+    roots: [a-, tome]
+    keywords:
+      - [smallest, tiny, tiniest, minute, basic, indivisibl*, cannot be cut, can't be cut, not be cut, uncut*]
+      - [particle*, unit*, piece*, bit*, part*, element*, matter]
+
+  - word: atomic
+    pronunciation: ə-TOM'-ik
+    partOfSpeech: adjective
+    definition: Pertaining to the atom
+    explanation: The adjective is atomic.
+    roots: [a-, tome]
+    keywords:
+      - [atom*, particle*, nuclear, smallest]
+
+  - word: anatomy
+    pronunciation: ə-NAT'-ə-mee
+    partOfSpeech: noun
+    definition: Physical structure
+    explanation: >-
+      The Greek prefix ana- has a number of meanings, one of which is up, as in anatomy,
+      originally the cutting up of a plant or animal to determine its structure, later the
+      bodily structure itself.
+    roots: [ana-, tome]
+    keywords:
+      - [structur*, body, bodies, bodily, physical*, physique, form, makeup, make-up, dissect*, cutting up]
+
+  - word: anatomical
+    pronunciation: an'-ə-TOM'-ə-kəl
+    partOfSpeech: adjective
+    definition: Pertaining to the structure of a body
+    explanation: The adjective is anatomical.
+    roots: [ana-, tome]
+    keywords:
+      - [structur*, body, bodies, bodily, physical*, anatomy]
+
+  - word: tome
+    pronunciation: TŌM
+    partOfSpeech: noun
+    definition: A dull, heavy book
+    explanation: >-
+      Originally any book that was part of a larger work of many volumes was called a
+      tome — etymologically, a part cut from the whole. Today, a tome designates, often
+      disparagingly, an exceptionally large book, or one that is heavy and dull in content.
+    roots: [tome]
+    keywords:
+      - [book*, volume*, work]
+      - [dull*, heavy, large, big, huge, massive, long, thick, boring, ponderous, weighty]
+
+  - word: dichotomy
+    pronunciation: dī-KOT'-ə-mee
+    partOfSpeech: noun
+    definition: Condition or state of being split into two parts
+    explanation: >-
+      The Greek prefix dicho-, in two, combines with tome to construct dichotomy, a
+      splitting in two, a technical word used in astronomy, biology, botany, and the science
+      of logic. It is also employed as a non-technical term, as when we refer to the
+      dichotomy in the life of a man who is a government clerk all day and a night-school
+      teacher after working hours, so that his life is, in a sense, split into two parts.
+    roots: [dicho-, tome]
+    keywords:
+      - [split*, divi*, cut*, separat*, contrast*, branch*, half, halves, opposit*]
+      - [two, twofold, in half, halves, pair, dual*]
+
+  - word: to dichotomize
+    pronunciation: dī-KOT'-ə-mīz'
+    partOfSpeech: verb
+    definition: To split in two
+    explanation: The verb is dichotomize.
+    roots: [dicho-, tome]
+    keywords:
+      - [split*, divid*, cut*, separat*, halve*, bisect*]
+      - [two, half, halves, in half, parts, pair]
+
+  - word: dichotomous
+    pronunciation: dī-KOT'-ə-məs
+    partOfSpeech: adjective
+    definition: Split in two
+    explanation: >-
+      The adjective is dichotomous. Dichotomous thinking is the sort that divides
+      everything into two parts — good and bad; white and black; Democrats and
+      Republicans; etc.
+    roots: [dicho-, tome, -ous]
+    examples:
+      - Did Dr. Jekyll-Mr. Hyde lead a dichotomous existence?
+    keywords:
+      - [split*, divid*, cut*, separat*, halve*, dual*, twofold, two-fold]
+      - [two, half, halves, in half, parts, pair, dual*, twofold, two-fold]
+
+  - word: epitome
+    pronunciation: ə-PIT'-ə-mee
+    partOfSpeech: noun
+    definition: A condensation, summary, or representation of the whole
+    explanation: >-
+      Imagine a book, a complicated or massive report, or some other elaborate document —
+      now figuratively cut on or through it so that you can get to its essence, the very
+      heart of the idea contained in it. What you have is an epitome, a condensation of the
+      whole. (From epi-, on, upon, plus tome.)
+    roots: [epi-, tome]
+    examples:
+      - Let me have an epitome of the book.
+      - Give me the epitome of his speech.
+      - She is the epitome of kindness.
+    keywords:
+      - [summar*, condens*, abridg*, essence, representat*, represent*, embodiment, embod*, typical, perfect example, best example, ideal example, model, quintessen*, personification, stands for]
+
+  - word: to epitomize
+    pronunciation: ə-PIT'-ə-mīz'
+    partOfSpeech: verb
+    definition: To stand for the whole; to summarize
+    explanation: >-
+      An act that epitomizes a philosophy of life represents, by itself, the complete
+      philosophy.
+    roots: [epi-, tome]
+    examples:
+      - That one act epitomizes her philosophy of life.
+    keywords:
+      - [summar*, condens*, abridg*, represent*, embod*, typif*, exemplif*, personif*, stand for, stands for, symboliz*, sum up, sums up]
+
+  # ---- 3. love and words ----------------------------------------------------------------
+  - word: philology
+    pronunciation: fə-LOL'-ə-jee
+    partOfSpeech: noun
+    definition: Linguistics; etymologically, the love of words
+    explanation: >-
+      Logos, we know, means science or study; it may also mean word or speech, as it does
+      in philology, etymologically the love of words (from Greek philein, to love, plus
+      logos), or what is more commonly called linguistics.
+    roots: [philein, logos-word]
+    keywords:
+      - [linguistic*, language*, word*, tongue*, speech]
+
+  - word: philological
+    pronunciation: fil'-ə-LOJ'-ə-kəl
+    partOfSpeech: adjective
+    definition: Pertaining to the study of language
+    roots: [philein, logos-word]
+    keywords:
+      - [linguistic*, language*, word*, tongue*, speech, philology]
+
+  - word: linguistics
+    pronunciation: ling-GWIS'-tiks
+    partOfSpeech: noun
+    definition: The science of language
+    explanation: >-
+      Linguistics, the science of language, a term derived from Latin lingua, tongue.
+    roots: [lingua]
+    keywords:
+      - [language*, word*, tongue*, speech, philolog*]
+
+  # ---- 4. more love ------------------------------------------------------------------------
+  - word: philanthropy
+    id: philanthropy-ch6
+    pronunciation: fə-LAN'-thrə-pee
+    partOfSpeech: noun
+    definition: Charitable works; by etymology, the love of mankind
+    explanation: >-
+      Philanthropy is by etymology the love of mankind — one who devotes oneself to
+      philanthropy is a philanthropist, as we learned in Chapter 3.
+    roots: [philein, anthropos, -y]
+    keywords:
+      - [lov*, charit*, donat*, giv*, help*, generos*, benevolen*, goodwill, mankind, humanity]
+
+  - word: philanthropist
+    id: philanthropist-ch6
+    pronunciation: fə-LAN'-thrə-pist
+    partOfSpeech: noun
+    definition: One who devotes oneself to philanthropy; one who loves mankind
+    roots: [philein, anthropos, -ist]
+    keywords:
+      - [lov*, charit*, donat*, giv*, help*, generous*, benefact*, contribut*, gifts]
+
+  - word: philanthropic
+    id: philanthropic-ch6
+    pronunciation: fil'-ən-THROP'-ik
+    partOfSpeech: adjective
+    definition: Pertaining to charitable activities
+    explanation: The adjective is philanthropic.
+    roots: [philein, anthropos]
+    keywords:
+      - [lov*, charit*, donat*, giv*, help*, generous*, benevolent]
+
+  - word: to philander
+    pronunciation: fə-LAN'-dər
+    partOfSpeech: verb
+    definition: To "play around" sexually, be promiscuous, or have extramarital relations
+    explanation: >-
+      The verb philander, to "play around" sexually, be promiscuous, or have extramarital
+      relations, combines philein with andros, male. (Philandering, despite its derivation,
+      is not of course exclusively the male province. The word is, in fact, derived from the
+      proper name conventionally given to male lovers in plays and romances of the 1500s and
+      1600s.)
+    roots: [philein, andros]
+    keywords:
+      - [play around, play* around, promiscu*, extramarital, affair*, cheat*, unfaithful*, flirt*, womaniz*, sleep around, fool around, adulter*, make love, sex*]
+
+  - word: philanderer
+    pronunciation: fə-LAN'-dər-ər
+    partOfSpeech: noun
+    definition: One who "plays around"; one who has extramarital affairs
+    explanation: >-
+      One who engages in the interesting activities catalogued above is a philanderer.
+    roots: [philein, andros]
+    keywords:
+      - [play* around, promiscu*, extramarital, affair*, cheat*, unfaithful*, flirt*, womaniz*, sleep* around, fool* around, adulter*, lover*, casanova, don juan]
+
+  - word: philter
+    pronunciation: FIL'-tər
+    partOfSpeech: noun
+    definition: A love potion
+    explanation: A philter, a rarely used word, is a love potion.
+    roots: [philein]
+    keywords:
+      - [potion*, drink*, brew*, elixir*, drug*, aphrodisiac*]
+
+  - word: aphrodisiac
+    pronunciation: af'-rə-DIZ'-ee-ak'
+    partOfSpeech: noun
+    definition: That which causes sexual arousal
+    explanation: >-
+      Today we call whatever arouses sexual desire an aphrodisiac, from Aphrodite, the
+      Greek goddess of love and beauty. Aphrodisiac is an adjective as well as a noun.
+    keywords:
+      - [arous*, stimulat*, excit*, increas*, caus*, provok*, inflam*, kindl*, boost*]
+      - [sex*, desire, lust*, libido, passion*, love]
+
+  - word: aphrodisiacal
+    pronunciation: af'-rə-də-ZĪ'-ə-kəl
+    partOfSpeech: adjective
+    definition: Arousing sexual desire
+    explanation: >-
+      Aphrodisiac is an adjective as well as a noun, but a longer adjective form,
+      aphrodisiacal, is also used.
+    keywords:
+      - [arous*, stimulat*, excit*, increas*, caus*, provok*, inflam*, kindl*, boost*]
+      - [sex*, desire, lust*, libido, passion*, love]
+
+  - word: bibliophile
+    pronunciation: BIB'-lee-ə-fīl'
+    partOfSpeech: noun
+    definition: Lover and collector of books
+    explanation: >-
+      A bibliophile is one who loves books as collectibles, admiring their binding,
+      typography, illustrations, rarity, etc. — in short, a book collector. The combining
+      root is Greek biblion, book.
+    roots: [biblion, philein]
+    keywords:
+      - [book*, volume*]
+      - [lov*, collect*, admir*, fond*, enthusias*, devot*]
+
+  - word: Anglophile
+    pronunciation: ANG'-glə-fīl'
+    partOfSpeech: noun
+    definition: One who admires and is fond of the British people, customs, culture, etc.
+    explanation: >-
+      An Anglophile admires and is fond of the British people, customs, culture, etc. The
+      combining root is Latin Anglus, English.
+    roots: [Anglus, philein]
+    keywords:
+      - [british, britain, english, england, uk, u.k., united kingdom]
+      - [admir*, fond*, lov*, lik*, enthusias*, devot*]
+
+  # ---- 5. words and how they affect people ---------------------------------------------
+  - word: semantics
+    pronunciation: sə-MAN'-tiks
+    partOfSpeech: noun
+    definition: Science of the meanings and effects of words
+    explanation: >-
+      The semanticist is professionally involved in semantics. Semantics, like
+      orthopedics, pediatrics, and obstetrics, is a singular noun despite the -s ending.
+      Semantics is, not are, an exciting study.
+    examples:
+      - The semantics of your thinking are all wrong.
+    keywords:
+      - [meaning*, word*, language]
+      - [stud*, scien*, effect*, psycholog*, meaning*]
+
+  - word: semantic
+    pronunciation: sə-MAN'-tik
+    partOfSpeech: adjective
+    definition: Pertaining to the psychological effects of words
+    explanation: The adjective is semantic or semantical.
+    keywords:
+      - [meaning*, word*, language, semantics]
+
+  - word: semantical
+    pronunciation: sə-MAN'-tə-kəl
+    partOfSpeech: adjective
+    definition: Pertaining to the psychological effects of words
+    explanation: The adjective is semantic or semantical.
+    keywords:
+      - [meaning*, word*, language, semantics]
+
+  # ---- 6. how people live ----------------------------------------------------------------
+  - word: sociology
+    pronunciation: sō'-shee-OL'-ə-jee or sō'-see-OL'-ə-jee
+    partOfSpeech: noun
+    definition: Science of the manner in which groups function; science of social structures and customs
+    explanation: >-
+      The profession of the sociologist is sociology. Sociology is built on Latin socius,
+      companion, plus logos, science, study.
+    roots: [socius, logos]
+    keywords:
+      - [societ*, social*, communit*, famil*, group*, custom*, people live, living together, live together, structur*]
+
+  - word: sociological
+    pronunciation: sō'-shee-ə-LOJ'-ə-kəl or sō'-see-ə-LOJ'-ə-kəl
+    partOfSpeech: adjective
+    definition: Pertaining to the study of social customs
+    roots: [socius, logos]
+    keywords:
+      - [societ*, social*, communit*, famil*, group*, custom*, cultur*, convention*, sociology]
+
+  - word: asocial
+    pronunciation: ay-SŌ'-shəl
+    partOfSpeech: adjective
+    definition: Self-isolated from contact with people; withdrawn
+    explanation: >-
+      Someone who is asocial is withdrawn and self-centered, avoids contact with others,
+      and feels completely indifferent to the interests or welfare of society. The asocial
+      person doesn't want to "get involved."
+    roots: [a-, socius]
+    keywords:
+      - [withdrawn, withdraw*, isolat*, avoid*, indifferen*, self-centered, self-centred, alone, unsociable, uninvolved, not involved, aloof, solitary, detached, reclusive, keeps to themselves, keeps to himself, keeps to herself]
+
+roots:
+  # 1. cutting in and out
+  - value: en-
+    meaning: in
+    origin: Greek
+    note: Entomology, from Greek en-, in, plus tome, a cutting.
+    distractors: [out, up, against]
+  - value: tome
+    meaning: a cutting
+    origin: Greek
+    note: Entomology, from Greek en-, in, plus tome, a cutting.
+    words: [entomologist]
+  - value: in-
+    meaning: in
+    origin: Latin
+    note: The word insect makes the same point — it is built on Latin in-, in, plus sectus, a form of the verb meaning to cut.
+    distractors: [out, up, against]
+  - value: sectus
+    meaning: cut
+    origin: Latin
+    note: The word insect is built on Latin in-, in, plus sectus, a form of the verb meaning to cut.
+  - value: ec-
+    meaning: out
+    origin: Greek
+    note: The prefix ec-, from Greek ek-, means out. (The Latin prefix, you will recall, is ex-.)
+    distractors: [in, up, against]
+  - value: kentron
+    meaning: center
+    origin: Greek
+    note: Greek kentron, center (the Latin root, as we have discovered, is centrum).
+  # 2. more cuts
+  - value: a-
+    meaning: not, negative
+    origin: Greek
+    note: The Greek prefix a- makes a root negative.
+    distractors: [up, in two, on, upon]
+  - value: ana-
+    meaning: up
+    origin: Greek
+    note: The Greek prefix ana- has a number of meanings, one of which is up.
+    distractors: [in two, "on, upon", against]
+  - value: dicho-
+    meaning: in two
+    origin: Greek
+    note: The Greek prefix dicho-, in two, combines with tome to construct dichotomy.
+    distractors: [up, "on, upon", against]
+  - value: epi-
+    meaning: on, upon
+    origin: Greek
+    note: Epitome — from epi-, on, upon, plus tome.
+    distractors: [up, in two, against]
+  # 3. love and words
+  - id: logos-word
+    value: logos
+    meaning: word, speech
+    origin: Greek
+    note: Logos, we know, means science or study; it may also mean word or speech, as it does in philology.
+    words: [philologist]
+  - value: lingua
+    meaning: tongue
+    origin: Latin
+    note: Linguistics, the science of language, a term derived from Latin lingua, tongue.
+  - value: philein
+    meaning: to love
+    origin: Greek
+    note: Philology, etymologically the love of words (from Greek philein, to love, plus logos).
+    words: [philologist, philanthropist, philanthropy, philanthropic]
+  # 4. more love
+  - value: sophos
+    meaning: wise
+    origin: Greek
+    note: By etymology, philosophy is the love of wisdom (Greek sophos, wise).
+  - value: adelphos
+    meaning: brother
+    origin: Greek
+    note: Philadelphia is the City of Brotherly Love (Greek adelphos, brother).
+  - value: biblion
+    meaning: book
+    origin: Greek
+    note: The combining root is Greek biblion, book.
+  - value: Anglus
+    meaning: English
+    origin: Latin
+    note: The combining root is Latin Anglus, English.
+  # 6. how people live
+  - value: socius
+    meaning: companion
+    origin: Latin
+    note: Sociology is built on Latin socius, companion, plus logos, science, study.
+    words: [sociologist]
+  - value: anti-
+    meaning: against
+    note: The antisocial person actively dislikes people (anti-, against).
+    distractors: [not, negative, up, in two]
+  # earlier roots gaining members here
+  - value: logos
+    meaning: science, study
+    words: [entomologist]
+  - value: anthropos
+    meaning: mankind
+  - value: andros
+    meaning: male
+  - value: -ity
+    meaning: quality, condition, etc.
+  - value: -ous
+    meaning: adjective suffix
+  - value: -y
+    meaning: practice, custom, etc.
+  - value: -ist
+    meaning: person who
+
+flow:
+  - topic: "1. cutting in and out"
+    roots: [en-, tome, in-, sectus, ec-, kentron]
+    words: [entomology, entomological, eccentric, eccentricity]
+  - topic: "2. more cuts"
+    roots: [a-, ana-, dicho-, epi-]
+    words: [atom, atomic, anatomy, anatomical, tome, dichotomy, dichotomize, dichotomous, epitome, epitomize]
+  - topic: "3. love and words"
+    roots: [logos-word, philein, lingua]
+    words: [philology, philological, linguistics]
+  - topic: "4. more love"
+    roots: [andros, sophos, adelphos, biblion, Anglus]
+    words: [philanthropy-ch6, philanthropist-ch6, philanthropic-ch6, philander, philanderer, philter, aphrodisiac, aphrodisiacal, bibliophile, Anglophile]
+  - topic: "5. words and how they affect people"
+    words: [semantics, semantic, semantical]
+  - topic: "6. how people live"
+    roots: [socius, anti-]
+    words: [sociology, sociological, asocial]
+  - exercise: etymology
+  - pronounce: [entomology, entomological, eccentric, eccentricity, atom, atomic, anatomy, anatomical, tome, dichotomy, dichotomous, dichotomize]
+    heading: Can you pronounce the words? (I)
+  - pronounce: [epitome, epitomize, philology, philological, linguistics, philanthropy-ch6, philanthropist-ch6, philanthropic-ch6, philander, philanderer]
+    heading: Can you pronounce the words? (II)
+  - pronounce: [philter, aphrodisiac, aphrodisiacal, bibliophile, Anglophile, semantics, semantic, semantical, sociology, sociological, asocial]
+    heading: Can you pronounce the words? (III)
+  - exercise: work-1
+  - exercise: work-2
+  - exercise: understand
+  - exercise: recall
+  - exercise: review-words
+  - exercise: review-roots
+  - exercise: teasers
+
+exercises:
+  - id: etymology
+    type: roots
+    title: Review of etymology
+    items:
+      - [en-, in]
+      - [tome, a cutting]
+      - [in-, in]
+      - [sectus, cut]
+      - [kentron, center (Latin centrum)]
+      - [a-, "not, negative"]
+      - [ana-, up]
+      - [dicho-, in two]
+      - [epi-, "on, upon"]
+      - [logos, "word, speech"]
+      - [lingua, tongue]
+      - [philein, to love]
+      - [sophos, wise]
+      - [adelphos, brother]
+      - [biblion, book]
+      - [Anglus, English]
+      - [socius, companion]
+      - [anti-, against]
+
+  - id: work-1
+    type: match
+    title: Can you work with the words? (I)
+    pairs:
+      - [entomology, science dealing with insects]
+      - [eccentricity, strangeness; oddness; unconventionality]
+      - [anatomy, physical structure]
+      - [dichotomy, condition or state of being split into two parts]
+      - [epitome, summary; representation of the whole]
+      - [philology, linguistics]
+      - [semantics, science of the meanings and effects of words]
+      - [sociology, science of social structures and customs]
+      - [aphrodisiac, that which causes sexual arousal]
+      - [philanthropy-ch6, charitable works]
+
+  - id: work-2
+    type: match
+    title: Can you work with the words? (II)
+    pairs:
+      - [dichotomize, to split in two]
+      - [epitomize, to summarize]
+      - [philander, to engage in extramarital sex]
+      - [philter, love potion; aphrodisiac]
+      - [bibliophile, book collector]
+      - [Anglophile, "one fond of British people, customs, etc."]
+      - [asocial, withdrawn from contact with people]
+      - [tome, "dull, heavy book"]
+      - [philological, pertaining to the study of language]
+      - [sociological, "pertaining to the science of group cultures, conventions, etc."]
+
+  - id: understand
+    type: yesno
+    title: Do you understand the words?
+    items:
+      - [philanderer, Is a philanderer likely to be faithful to a spouse?, no]
+      - [dichotomous, Did Dr. Jekyll-Mr. Hyde lead a dichotomous existence?, yes]
+      - [epitome, Is an egoist the epitome of selfishness?, yes]
+      - [philanthropist-ch6, Is a philanthropist antisocial?, no]
+      - [aphrodisiac, Is an aphrodisiac intended to reduce sexual interest?, no]
+      - [bibliophile, Is a bibliophile's chief aim the enjoyment of literature?, no]
+      - [philologist, Does a philologist understand etymology?, yes]
+      - [semanticist, Is a semanticist interested in more than the dictionary meanings of words?, yes]
+      - [asocial, Is an asocial person interested in improving social conditions?, no]
+      - [tome, Is a light novel considered a tome?, no]
+
+  - id: recall
+    type: recall
+    title: Can you recall the words?
+    items:
+      - [sociological, pertaining to the study of social customs (adj.)]
+      - [[semantic, semantical], pertaining to the psychological effects of words (adj.)]
+      - [bibliophile, lover and collector of books]
+      - [philander, make love promiscuously]
+      - [philological, pertaining to the science of linguistics (adj.)]
+      - [entomological, pertaining to the study of insects (adj.)]
+      - [Anglophile, one who admires British customs]
+      - [atom, "smallest particle, so-called"]
+      - [anatomical, pertaining to the structure of a body (adj.)]
+      - [tome, "a dull, heavy book"]
+      - [dichotomous, split in two (adj.)]
+      - [dichotomize, to split in two]
+      - [epitome, "a condensation, summary, or representation of the whole"]
+      - [epitomize, to stand for the whole; to summarize]
+      - [philanthropic-ch6, pertaining to charitable activities (adj.)]
+      - [eccentric, out of the norm; odd]
+      - [philanderer, one who "plays around"]
+      - [[aphrodisiac, aphrodisiacal], arousing sexual desire (adj.)]
+      - [sociology, science of the manner in which groups function]
+      - [asocial, self-isolated from contact with people]
+
+  - id: review-words
+    type: choice
+    title: "Chapter review · A. Do you recognize the words?"
+    items:
+      - { question: "Student of the stars and other heavenly phenomena", options: [geologist, astronomer, anthropologist], answer: astronomer }
+      - { question: "Student of plant life", options: [botanist, zoologist, biologist], answer: botanist }
+      - { question: "Student of insect life", options: [sociologist, entomologist, etymologist], answer: entomologist }
+      - { question: "Student of the meaning and psychology of words", options: [philologist, semanticist, etymologist], answer: semanticist }
+      - { question: "Analysis of living tissue", options: [autopsy, biopsy, autonomy], answer: biopsy }
+      - { question: "That which arouses sexual desire", options: [zodiac, bibliophile, aphrodisiac], answer: aphrodisiac }
+      - { question: "Self-governing", options: [autobiographical, autonomous, dichotomous], answer: autonomous }
+      - { question: "Part that represents the whole", options: [epitome, dichotomy, metronome], answer: epitome }
+      - { question: "One who physically travels in space", options: [astronomer, astrologer, astronaut], answer: astronaut }
+      - { question: "One who has extramarital affairs", options: [cosmonaut, philanderer, philanthropist], answer: philanderer }
+
+  - id: review-roots
+    type: roots
+    title: "Chapter review · B. Can you recognize roots?"
+    items:
+      - [anthropos, mankind, anthropology]
+      - [logos, "word, speech", philology]
+      - [astron, star, astronomy]
+      - [nautes, sailor, astronaut]
+      - [nomos, "law, order, arrangement", metronome]
+      - [autos, self, autonomy]
+      - [ge (geo-), earth, geology]
+      - [graphein, to write, biography]
+      - ["opsis, optikos", "view, vision, sight", autopsy]
+      - [zoion, animal, zodiac]
+      - [tome, a cutting, entomology]
+      - [sectus, cut, insect]
+      - [lingua, tongue, linguistics]
+      - [philein, to love, philanthropy]
+      - [sophos, wise, philosophy]
+      - [biblion, book, bibliophile]
+      - [Anglus, English, Anglophile]
+      - [socius, companion, sociology]
+      - [logos, "science, study", biology]
+      - [bios, life, biopsy]
+
+  - id: teasers
+    type: teaser
+    title: Teaser questions for the amateur etymologist
+    items:
+      - - "sophos + moron: a second-year student in high school or college"
+        - >-
+          Sophomore; from sophos plus moros, foolish, the word etymologically designates one
+          who is half wise and half foolish. The adjective sophomoric describes people,
+          attitudes, statements, writings, etc. that are highly opinionated, self-assured, and
+          coming off as if wise, but which in reality are immature, inexperienced, foolish, etc.
+      - - "sophos: worldly-wise"
+        - >-
+          Sophisticated. The verb is sophisticate, the noun sophistication. One who is
+          worldly-wise is a sophisticate. Sophisticated has in recent years taken on the added
+          meaning of highly developed, mature, or complicated; appealing to a mature intellect;
+          or aware and knowledgeable.
+      - - bibliomaniac
+        - One who is obsessed with books, especially with collecting books.
+      - - "monolingual, bilingual, trilingual"
+        - (a) speaking one language, (b) speaking two languages, (c) speaking three languages.
+      - - multilingual
+        - Multilingual (multus, many, plus lingua) — speaking many languages.
+      - - linguist
+        - A linguist is one who is fluent in many languages, or else an expert in linguistics (or both).
+      - - multus
+        - >-
+          Multus, as indicated, means many, as in multitude, multiply, multiple, multicolored,
+          multifarious, multilateral, etc., etc.
+      - - "Francophile, Russophile, Hispanophile, Germanophile, Nipponophile, Sinophile"
+        - (a) France, (b) Russia, (c) Spain, (d) Germany, (e) Japan, (f) China.
+      - - "one who loves (a) males, (b) women, (c) children, (d) animals, (e) plants"
+        - (a) androphile, (b) gynephile (or philogynist), (c) pedophile, (d) zoophile, (e) botanophile.

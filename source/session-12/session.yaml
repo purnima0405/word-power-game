@@ -1,0 +1,662 @@
+# Session 12 — Chapter 6, Origins and Related Words
+# Transcribed from the user's copy of Word Power Made Easy (pp. 120–129).
+#
+# Word list = the book's three "Can you pronounce the words?" lists for this session.
+# "anthropology" and "anthropological" were already taught in Session 3, so this
+# session's entries have the explicit ids anthropology-ch6 / anthropological-ch6.
+# astrophysics and astrologer are explained in the text and used in the recall test,
+# but are not in the pronunciation lists, so they stay plain text.
+
+number: 12
+chapter: 6
+title: Origins and Related Words
+subtitle: "astron, nomos, ge, bios, botane, zoion — stars, earth, and life"
+intro: >-
+  Anthropologist, astronomer, geologist, biologist, botanist, zoologist — each opens
+  the door to a family of related words.
+
+words:
+  # ---- 1. people and the stars ---------------------------------------------------
+  - word: anthropology
+    id: anthropology-ch6
+    pronunciation: an'-thrə-POL'-ə-jee
+    partOfSpeech: noun
+    definition: Science of human development
+    explanation: >-
+      Anthropologist is constructed from roots we are familiar with — anthropos, mankind,
+      and logos, science, study. The science is anthropology.
+    roots: [anthropos, logos]
+    keywords:
+      - [stud*, scien*]
+      - [human*, mankind, people, man, humankind, race, culture*, develop*]
+
+  - word: anthropological
+    id: anthropological-ch6
+    pronunciation: an'-thrə-pə-LOJ'-ə-kəl
+    partOfSpeech: adjective
+    definition: Pertaining to the science of the development of mankind
+    roots: [anthropos, logos]
+    keywords:
+      - [stud*, scien*, anthropology]
+      - [human*, mankind, people, man, humankind, race, culture*, develop*, anthropology]
+
+  - word: astronomy
+    pronunciation: ə-STRON'-ə-mee
+    partOfSpeech: noun
+    definition: Science of heavenly bodies
+    explanation: >-
+      Astronomer is built on Greek astron, star, and nomos, arrangement, law, or order.
+      The astronomer is interested in the arrangement of stars and other celestial bodies.
+      The science is astronomy.
+    roots: [astron, nomos]
+    keywords:
+      - [heaven*, star*, planet*, galax*, celestial, universe*, space, sky, skies, cosmos]
+
+  - word: astronomical
+    pronunciation: as'-trə-NOM'-ə-kəl
+    partOfSpeech: adjective
+    definition: Very high in number; pertaining to the science of the heavens
+    explanation: >-
+      The adjective is astronomical, a word often used in a non-heavenly sense, as in
+      "the astronomical size of the national debt." Astronomy deals in such enormous
+      distances that the adjective astronomical is applied to any tremendously large figure.
+    roots: [astron, nomos]
+    examples:
+      - the astronomical size of the national debt
+    keywords:
+      - [huge, enormous*, tremendous*, immense*, vast, very large, very high, gigantic, large, big, high, heaven*, star*, astronomy]
+
+  - word: astrology
+    pronunciation: ə-STROL'-ə-jee
+    partOfSpeech: noun
+    definition: Theory of the influence of planets and stars on human events
+    explanation: >-
+      Astron, star, combines with logos to form astrology, which assesses the influence
+      of planets and stars on human events. The practitioner is an astrologer.
+    roots: [astron, logos]
+    keywords:
+      - [star*, planet*, heaven*, zodiac, horoscope*]
+      - [influen*, affect*, human event*, destin*, fate, fortune*, predict*, life, lives]
+
+  - word: astrological
+    pronunciation: as'-trə-LOJ'-ə-kəl
+    partOfSpeech: adjective
+    definition: Pertaining to the theory of the influence of planets and stars on human events
+    roots: [astron, logos]
+    keywords:
+      - [star*, planet*, heaven*, zodiac, horoscope*, astrology]
+      - [influen*, affect*, human event*, destin*, fate, fortune*, predict*, astrology]
+
+  - word: astronaut
+    pronunciation: AS'-trə-not'
+    partOfSpeech: noun
+    definition: '"Sailor among the stars"; one who physically travels in space'
+    explanation: By etymology, an astronaut is a sailor among the stars (Greek nautes, sailor).
+    roots: [astron, nautes]
+    keywords:
+      - [sail*, travel*, voyag*, fly*, flies, flier*, explor*, go*]
+      - [star*, space, universe, cosmos, outer space]
+
+  - word: cosmonaut
+    pronunciation: KOZ'-mə-not'
+    partOfSpeech: noun
+    definition: '"Sailor of the universe"; traveler through the universe'
+    explanation: >-
+      This person is termed with somewhat less exaggeration a cosmonaut by the Russians
+      (Greek kosmos, universe).
+    roots: [kosmos, nautes]
+    keywords:
+      - [sail*, travel*, voyag*, fly*, flies, flier*, explor*, astronaut*]
+      - [universe, space, cosmos, star*, outer space, russian*, soviet*]
+
+  - word: nautical
+    pronunciation: NOT'-ə-kəl
+    partOfSpeech: adjective
+    definition: Relating to sailors, sailing, ships, or navigation
+    explanation: >-
+      Nautical, relating to sailors, sailing, ships, or navigation, derives also from
+      nautes, and nautes in turn is from Greek naus, ship — a root used in nausea
+      (etymologically, ship-sickness or seasickness!).
+    roots: [nautes, naus]
+    keywords:
+      - [sail*, ship*, navigat*, sea, boat*, marine, maritime, naval, ocean*]
+
+  - word: aster
+    pronunciation: AS'-tər
+    partOfSpeech: noun
+    definition: A star-shaped flower
+    explanation: Aster is a star-shaped flower.
+    roots: [astron]
+    keywords:
+      - [flower*, plant*, bloom*, blossom*]
+
+  - word: asterisk
+    pronunciation: AS'-tə-risk
+    partOfSpeech: noun
+    definition: A star-shaped symbol (*)
+    explanation: >-
+      Asterisk, a star-shaped symbol (*), is generally used in writing or printing to
+      direct the reader to look for a footnote.
+    roots: [astron]
+    keywords:
+      - [symbol*, sign*, mark*, character*, footnote*, star-shaped, star]
+
+  - word: disaster
+    pronunciation: də-ZAS'-tər
+    partOfSpeech: noun
+    definition: Great misfortune
+    explanation: >-
+      Disaster and disastrous also come from astron, star. In ancient times it was
+      believed that the stars ruled human destiny; any misfortune or calamity, therefore,
+      happened to someone because the stars were in opposition. (Dis-, a prefix of many
+      meanings, in this word signifies against.)
+    roots: [dis-, astron]
+    keywords:
+      - [misfortune*, calamit*, catastroph*, tragedy, tragedies, disaster*, ruin*, terrible event*, bad luck]
+
+  - word: disastrous
+    pronunciation: də-ZAS'-trəs
+    partOfSpeech: adjective
+    definition: Causing great misfortune; calamitous
+    roots: [dis-, astron, -ous]
+    examples:
+      - Does a disastrous earthquake take a huge toll of life and property?
+    keywords:
+      - [misfortune*, calamit*, catastroph*, tragic*, ruinous, terrible, devastat*, destructive, disaster*]
+
+  - word: autonomy
+    pronunciation: aw-TON'-ə-mee
+    partOfSpeech: noun
+    definition: Self-rule; self-government
+    explanation: >-
+      If you can make your own laws for yourself, if you needn't answer to anyone else
+      for what you do, in short, if you are independent, then you enjoy autonomy, a word
+      that combines nomos, law, with autos, self. Autonomy, then, is self-law,
+      self-government.
+    roots: [autos, nomos]
+    keywords:
+      - [self-rul*, self rul*, self-govern*, self govern*, self-law, independen*, sovereign*, freedom, own laws, rule themselves, govern themselves, rule itself, govern itself]
+
+  - word: autonomous
+    pronunciation: aw-TON'-ə-məs
+    partOfSpeech: adjective
+    definition: Self-governing; independent
+    explanation: >-
+      The fifty states in our nation are fairly autonomous, but not completely so. On the
+      other hand, in most colleges each separate department is pretty much autonomous.
+    roots: [autos, nomos, -ous]
+    examples:
+      - The fifty states in our nation are fairly autonomous, but not completely so.
+      - In most colleges each separate department is pretty much autonomous.
+    keywords:
+      - [self-rul*, self rul*, self-govern*, self govern*, independen*, sovereign*, free, own laws, rule themselves, govern themselves, rule itself, govern itself]
+
+  - word: metronome
+    pronunciation: MET'-rə-nōm'
+    partOfSpeech: noun
+    definition: Instrument to measure musical time
+    explanation: >-
+      A pendulum swings back and forth, making an audible click at each swing, and in
+      that way governs or orders the measure (or timing) of the player. Hence it is
+      called a metronome, a word that combines nomos with metron, measurement.
+    roots: [metron, nomos]
+    keywords:
+      - [time*, timing, tempo, beat*, rhythm*, measur*, click*, pendulum]
+      - [music*, piano, player*, instrument*, device*]
+
+  # ---- 2. the earth and its life ---------------------------------------------------
+  - word: geology
+    pronunciation: jee-OL'-ə-jee
+    partOfSpeech: noun
+    definition: Science of the composition of the earth
+    explanation: Geologist derives from Greek ge (geo-), earth. The science is geology.
+    roots: [ge (geo-), logos]
+    keywords:
+      - [earth, rock*, ground, planet, soil, mineral*, composition]
+
+  - word: geological
+    pronunciation: jee'-ə-LOJ'-ə-kəl
+    partOfSpeech: adjective
+    definition: Pertaining to the science of the earth's composition
+    roots: [ge (geo-), logos]
+    examples:
+      - Do geological investigations sometimes determine where oil is to be found?
+    keywords:
+      - [earth*, rock*, ground, planet, soil, mineral*, composition, geology]
+
+  - word: geometry
+    pronunciation: jee-OM'-ə-tree
+    partOfSpeech: noun
+    definition: Mathematical science of figures, shapes, etc.
+    explanation: >-
+      Geometry — ge plus metron — by etymology "measurement of the earth," is that branch
+      of mathematics treating of the measurement and properties of solid and plane
+      figures, such as angles, triangles, squares, spheres, prisms, etc.
+    roots: [ge (geo-), metron]
+    keywords:
+      - [math*, measur*]
+      - [figure*, shape*, angle*, triangle*, square*, sphere*, solid*, plane*, line*, space*]
+
+  - word: geometrician
+    pronunciation: jee'-ə-mə-TRISH'-ən
+    partOfSpeech: noun
+    definition: A mathematician whose field is geometry
+    explanation: The mathematician is a geometrician.
+    roots: [ge (geo-), metron]
+    keywords:
+      - [math*, geometr*, measur*]
+      - [figure*, shape*, angle*, triangle*, geometr*, solid*, plane*]
+
+  - word: geometric
+    pronunciation: jee'-ə-MET'-rik
+    partOfSpeech: adjective
+    definition: Pertaining to geometry
+    explanation: The adjective is geometric.
+    roots: [ge (geo-), metron]
+    keywords:
+      - [geometr*, figure*, shape*, angle*, math*, measur*]
+
+  - word: geography
+    pronunciation: jee-OG'-rə-fee
+    partOfSpeech: noun
+    definition: Science of earth-mapping
+    explanation: Geography is writing about (graphein, to write), or mapping, the earth.
+    roots: [ge (geo-), graphein]
+    keywords:
+      - [map*, writ*, describ*, description]
+      - [earth, world, land*, planet, region*, countr*]
+
+  - word: geographer
+    pronunciation: jee-OG'-rə-fər
+    partOfSpeech: noun
+    definition: A practitioner of the science of mapping the earth
+    explanation: A practitioner of the science is a geographer.
+    roots: [ge (geo-), graphein]
+    keywords:
+      - [map*, writ*, describ*, geograph*]
+      - [earth, world, land*, planet, region*, countr*, geograph*]
+
+  - word: geographical
+    pronunciation: jee'-ə-GRAF'-ə-kəl
+    partOfSpeech: adjective
+    definition: Pertaining to the mapping of the earth
+    explanation: The adjective is geographic.
+    roots: [ge (geo-), graphein]
+    examples:
+      - Do geographical shifts in population sometimes affect the economy of an area?
+    keywords:
+      - [map*, writ*, describ*, geograph*, region*, location*, place*]
+      - [earth, world, land*, planet, region*, countr*, geograph*, area*, location*, place*]
+
+  - word: biology
+    pronunciation: bī-OL'-ə-jee
+    partOfSpeech: noun
+    definition: Science of all living matter
+    explanation: Biologist combines bios, life, with logos, science, study. The science is biology.
+    roots: [bios, logos]
+    keywords:
+      - [life, living, live, organism*]
+
+  - word: biological
+    pronunciation: bī'-ə-LOJ'-ə-kəl
+    partOfSpeech: adjective
+    definition: Pertaining to the science of all living matter
+    roots: [bios, logos]
+    examples:
+      - Is botany a biological science?
+    keywords:
+      - [life, living, live, organism*, biology]
+
+  - word: biography
+    pronunciation: bī-OG'-rə-fee
+    partOfSpeech: noun
+    definition: Story of someone's life
+    explanation: Bios, life, is also found in biography, writing about someone's life.
+    roots: [bios, graphein]
+    keywords:
+      - [life, lives, life story, life's story]
+      - [stor*, writ*, account*, histor*, book*, narrative*, someone, another person, other person]
+
+  - word: biographer
+    pronunciation: bī-OG'-rə-fər
+    partOfSpeech: noun
+    definition: One who writes the story of someone's life
+    roots: [bios, graphein]
+    keywords:
+      - [writ*, author*, tell*, biograph*]
+      - [life, lives, someone, another person, other person, biograph*]
+
+  - word: biographical
+    pronunciation: bī'-ə-GRAF'-ə-kəl
+    partOfSpeech: adjective
+    definition: Pertaining to the story of a person's life
+    roots: [bios, graphein]
+    examples:
+      - Does a biographical novel deal with the life of a real person?
+    keywords:
+      - [life, lives, biograph*, real person]
+
+  - word: autobiography
+    pronunciation: aw'-tə-bī-OG'-rə-fee
+    partOfSpeech: noun
+    definition: Story of one's life, self-written
+    explanation: Autobiography, the story of one's life written by oneself.
+    roots: [autos, bios, graphein]
+    keywords:
+      - [life, lives, life story, life's story, memoir*]
+      - [own, oneself, self, themselves, himself, herself, by the person, by yourself, yourself, self-written]
+
+  - word: autobiographer
+    pronunciation: aw'-tə-bī-OG'-rə-fər
+    partOfSpeech: noun
+    definition: One who writes the story of his or her own life
+    roots: [autos, bios, graphein]
+    keywords:
+      - [writ*, author*, tell*, memoir*, autobiograph*]
+      - [own, oneself, self, themselves, himself, herself, their life, his life, her life]
+
+  - word: autobiographical
+    pronunciation: aw'-tə-bī'-ə-GRAF'-ə-kəl
+    partOfSpeech: adjective
+    definition: Pertaining to the story of one's life, self-written
+    roots: [autos, bios, graphein]
+    keywords:
+      - [life, lives, memoir*, autobiograph*]
+      - [own, oneself, self, themselves, himself, herself, autobiograph*, author's]
+
+  - word: biopsy
+    pronunciation: BĪ'-op-see
+    partOfSpeech: noun
+    definition: Microscopic examination of living tissue
+    explanation: >-
+      Biopsy, a medical examination, or view (opsis, optikos, view, vision), generally
+      through a microscope, of living tissue, frequently performed when cancer is
+      suspected.
+    roots: [bios, "opsis, optikos"]
+    keywords:
+      - [exam*, test*, view*, analy*, study, studies, inspect*, investigat*]
+      - [living, live, tissue*, cell*, sample*]
+
+  - word: autopsy
+    pronunciation: AW'-top-see
+    partOfSpeech: noun
+    definition: Dissection and examination of a corpse to determine the cause of death
+    explanation: >-
+      A biopsy is contrasted with an autopsy, which is a medical examination of a corpse
+      in order to discover the cause of death. The autos in autopsy means, as you know,
+      self — in an autopsy, etymologically speaking, the surgeon or pathologist
+      determines, by actual view or sight rather than by theorizing (i.e., "by viewing or
+      seeing for oneself"), what brought the corpse to its present grievous state.
+    roots: [autos, "opsis, optikos"]
+    keywords:
+      - [exam*, dissect*, inspect*, investigat*, post-mortem, postmortem, analy*]
+      - [corpse*, dead, body, bodies, death, cadaver*, deceased]
+
+  - word: botany
+    pronunciation: BOT'-ə-nee
+    partOfSpeech: noun
+    definition: Science of plants
+    explanation: Botanist is from Greek botane, plant. The field is botany.
+    roots: [botane]
+    keywords:
+      - [plant*, flora, flower*, tree*, vegetation]
+
+  - word: botanical
+    pronunciation: bə-TAN'-ə-kəl
+    partOfSpeech: adjective
+    definition: Pertaining to the science of plants
+    explanation: The adjective is botanical.
+    roots: [botane]
+    keywords:
+      - [plant*, flora, flower*, tree*, vegetation, botany]
+
+  - word: zoology
+    pronunciation: zō-OL'-ə-jee
+    partOfSpeech: noun
+    definition: Science of animal life
+    explanation: >-
+      Zoologist is from Greek zoion, animal. The science is zoology. The two o's should
+      be separated, as in co-operate, even though no hyphen is used in the spelling to
+      indicate such separation.
+    roots: [zoion, logos]
+    keywords:
+      - [animal*, fauna, creature*, beast*, wildlife]
+
+  - word: zoological
+    pronunciation: zō'-ə-LOJ'-ə-kəl
+    partOfSpeech: adjective
+    definition: Pertaining to the science of animals
+    explanation: >-
+      Zoo, a park for animals, is a shortened form of zoological gardens, and is, of
+      course, pronounced in one syllable.
+    roots: [zoion, logos]
+    keywords:
+      - [animal*, fauna, creature*, beast*, wildlife, zoology]
+
+  - word: zodiac
+    pronunciation: ZŌ'-dee-ak
+    partOfSpeech: noun
+    definition: Diagram, used in astrology, of the paths of the sun, moon, and planets
+    explanation: >-
+      The zodiac is a diagram, used in astrology, of the paths of the sun, moon, and
+      planets; it contains, in part, Latin names for various animals — scorpio, scorpion;
+      leo, lion; cancer, crab; taurus, bull; aries, ram; and pisces, fish. Hence its
+      derivation from zoion, animal.
+    roots: [zoion]
+    keywords:
+      - [diagram*, chart*, map*, circle*, path*, sign*, astrolog*, horoscope*]
+
+  - word: zodiacal
+    pronunciation: zō-DĪ'-ə-kəl
+    partOfSpeech: adjective
+    definition: Pertaining to the zodiac, the astrological diagram of the paths of the sun, moon, and planets
+    explanation: The adjective is zodiacal.
+    roots: [zoion]
+    keywords:
+      - [zodiac*, diagram*, chart*, astrolog*, horoscope*, sign*]
+
+roots:
+  # 1. people and the stars
+  - value: anthropos
+    meaning: mankind
+    origin: Greek
+    note: Anthropologist is constructed from roots we are familiar with — anthropos, mankind, and logos, science, study.
+    words: [anthropologist-ch6]
+  - value: logos
+    meaning: science, study
+    origin: Greek
+    note: Anthropologist is constructed from roots we are familiar with — anthropos, mankind, and logos, science, study.
+    words: [anthropologist-ch6, geologist, biologist, zoologist, entomologist, philologist, sociologist, anthropology, anthropologist, gynecology, gynecologist]
+    distractors: [star, earth, life]
+  - value: astron
+    meaning: star
+    origin: Greek
+    note: Astronomer is built on Greek astron, star, and nomos, arrangement, law, or order.
+    words: [astronomer]
+  - value: nomos
+    meaning: arrangement, law, or order
+    origin: Greek
+    note: Astronomer is built on Greek astron, star, and nomos, arrangement, law, or order.
+    words: [astronomer]
+  - value: nautes
+    meaning: sailor
+    origin: Greek
+    note: By etymology, an astronaut is a sailor among the stars (Greek nautes, sailor).
+  - value: kosmos
+    meaning: universe
+    origin: Greek
+    note: This person is termed with somewhat less exaggeration a cosmonaut by the Russians (Greek kosmos, universe).
+  - value: naus
+    meaning: ship
+    origin: Greek
+    note: Nautes in turn is from Greek naus, ship — a root used in nausea (etymologically, ship-sickness or seasickness!).
+  - value: dis-
+    meaning: against
+    note: Dis-, a prefix of many meanings, in this word signifies against.
+    distractors: [self, star, two]
+  - value: autos
+    meaning: self
+    origin: Greek
+    note: Autonomy combines nomos, law, with autos, self.
+  - value: metron
+    meaning: measurement
+    origin: Greek
+    note: Metronome is a word that combines nomos with metron, measurement.
+  # 2. the earth and its life
+  - value: ge (geo-)
+    meaning: earth
+    origin: Greek
+    note: Geologist derives from Greek ge (geo-), earth.
+    words: [geologist]
+  - value: graphein
+    meaning: to write
+    origin: Greek
+    note: Geography is writing about (graphein, to write), or mapping, the earth.
+  - value: bios
+    meaning: life
+    origin: Greek
+    note: Biologist combines bios, life, with logos, science, study.
+    words: [biologist]
+  - value: opsis, optikos
+    meaning: view, vision, sight
+    origin: Greek
+    note: Biopsy, a medical examination, or view (opsis, optikos, view, vision), generally through a microscope, of living tissue.
+  - value: botane
+    meaning: plant
+    origin: Greek
+    note: Botanist is from Greek botane, plant.
+    words: [botanist]
+  - value: zoion
+    meaning: animal
+    origin: Greek
+    note: Zoologist is from Greek zoion, animal.
+    words: [zoologist]
+  - value: -ous
+    meaning: adjective suffix
+
+flow:
+  - topic: "1. people and the stars"
+    roots: [anthropos, logos, astron, nomos, nautes, kosmos, naus, dis-, autos, metron]
+    words: [anthropology-ch6, anthropological-ch6, astronomy, astronomical, astrology, astrological, astronaut, cosmonaut, nautical, aster, asterisk, disaster, disastrous, autonomy, autonomous, metronome]
+  - topic: "2. the earth and its life"
+    roots: [ge (geo-), graphein, bios, "opsis, optikos", botane, zoion]
+    words: [geology, geological, geometry, geometrician, geometric, geography, geographer, geographical, biology, biological, biography, biographer, biographical, autobiography, autobiographer, autobiographical, biopsy, autopsy, botany, botanical, zoology, zoological, zodiac, zodiacal]
+  - exercise: etymology
+  - pronounce: [anthropology-ch6, anthropological-ch6, astronomy, astronomical, astrology, astrological, astronaut, cosmonaut, nautical, aster, asterisk, disaster, disastrous]
+    heading: Can you pronounce the words? (I)
+  - pronounce: [geology, geological, geometry, geometrician, geometric, geography, geographer, geographical, biology, biological, biography, biographer, biographical]
+    heading: Can you pronounce the words? (II)
+  - pronounce: [autonomy, autonomous, metronome, autobiography, autobiographer, autobiographical, biopsy, autopsy, botany, botanical, zoology, zoological, zodiac, zodiacal]
+    heading: Can you pronounce the words? (III)
+  - exercise: work-1
+  - exercise: work-2
+  - exercise: understand
+  - exercise: recall-1
+  - exercise: recall-2
+
+exercises:
+  - id: etymology
+    type: roots
+    title: Review of etymology
+    items:
+      - [anthropos, mankind]
+      - [logos, "science, study"]
+      - [astron, star]
+      - [nautes, sailor]
+      - [naus, ship]
+      - [dis-, against]
+      - [nomos, "arrangement, law, order"]
+      - [autos, self]
+      - [metron, measurement]
+      - [ge (geo-), earth]
+      - [graphein, to write]
+      - [bios, life]
+      - ["opsis, optikos", "view, vision, sight"]
+      - [botane, plant]
+      - [zoion, animal]
+
+  - id: work-1
+    type: match
+    title: Can you work with the words? (I)
+    pairs:
+      - [anthropology-ch6, science of human development]
+      - [astronomy, science of the heavens]
+      - [astrology, theory of the influence of planets and stars on human events]
+      - [geology, science of the composition of the earth]
+      - [biology, science of all living matter]
+      - [geometry, "mathematical science of figures, shapes, etc."]
+      - [botany, science of plants]
+      - [zoology, science of animal life]
+      - [geography, science of earth-mapping]
+
+  - id: work-2
+    type: match
+    title: Can you work with the words? (II)
+    pairs:
+      - [autopsy, dissection and examination of a corpse to determine the cause of death]
+      - [biopsy, examination of living tissue]
+      - [biography, story of someone's life]
+      - [autobiography, story of one's own life]
+      - [zodiac, "diagram of paths of sun, moon, and planets"]
+      - [astronaut, '"sailor among the stars"']
+      - [cosmonaut, '"sailor of the universe"']
+      - [aster, star-shaped flower]
+      - [disaster, great misfortune]
+      - [autonomy, self-rule]
+      - [metronome, instrument to measure musical time]
+
+  - id: understand
+    type: yesno
+    title: Do you understand the words?
+    items:
+      - [anthropological-ch6, Are anthropological studies concerned with plant life?, no]
+      - [astronomical, Are astronomical numbers extremely small?, no]
+      - [astrology, Is an astrologer interested in the time and date of your birth?, yes]
+      - [nautical, Are nautical maneuvers carried on at sea?, yes]
+      - [disastrous, Does a disastrous earthquake take a huge toll of life and property?, yes]
+      - [geological, Do geological investigations sometimes determine where oil is to be found?, yes]
+      - [geometrician, Does a geometrician work with mathematics?, yes]
+      - [geographical, Do geographical shifts in population sometimes affect the economy of an area?, yes]
+      - [biographical, Does a biographical novel deal with the life of a real person?, yes]
+      - [botany, Is botany a biological science?, yes]
+      - [autonomous, Is the United States politically autonomous?, yes]
+      - [biopsy, Is a biopsy performed on a dead body?, no]
+      - [metronome, Is a metronome used in the study of mathematics?, no]
+      - [autopsy, Is an autopsy performed to correct a surgical problem?, no]
+      - [autobiography, Does an author write an autobiography about someone else's life?, no]
+
+  - id: recall-1
+    type: recall
+    title: Can you recall the words? (I)
+    items:
+      - [zoological, pertaining to the science of animals (adj.)]
+      - [botanical, pertaining to the science of plants (adj.)]
+      - [autopsy, dissection of a corpse to determine the cause of death]
+      - [autobiography, "story of one's life, self-written"]
+      - [biological, pertaining to the science of all living matter (adj.)]
+      - [geometry, science of the measurement of figures]
+      - [geological, pertaining to the science of the earth's composition (adj.)]
+      - [astrophysics, branch of physics dealing with the composition of celestial bodies]
+      - [aster, star-shaped flower]
+      - [astronomical, "very high in number; pertaining to the science of the heavens (adj.)"]
+      - [astronomy, science of heavenly bodies]
+      - [anthropology-ch6, science of the development of mankind]
+      - [astrologer, "person who believes human events are influenced by the paths of the sun, moon, and planets"]
+
+  - id: recall-2
+    type: recall
+    title: Can you recall the words? (II)
+    items:
+      - [biopsy, microscopic examination of living tissue]
+      - [autonomy, self-government]
+      - [metronome, time measurer for music]
+      - [astronaut, voyager among the stars]
+      - [cosmonaut, traveler through the universe]
+      - [disaster, great misfortune]
+      - [geography, mapping of the earth (noun)]
+      - [autonomous, self-governing (adj.)]
+      - [zodiac, diagram used in astrology]
+      - [zodiacal, pertaining to such a diagram (adj.)]
+      - [nautical, "pertaining to ships, sailing, etc."]
+      - [asterisk, star-shaped symbol]
+      - [biography, story of a person's life]
