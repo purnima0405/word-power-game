@@ -1,0 +1,540 @@
+# Session 22 — Chapter 9, Origins and Related Words (continued)
+# Transcribed from the user's copy of Word Power Made Easy (pp. 213–221).
+#
+# Word list = the book's two "Can you pronounce the words?" lists for this session.
+# Explanations are short excerpts of the book's passages.
+# Inline prompts not transcribed as exercises (the book prints no key for them):
+#   - "Can you follow the pattern?" — noun and adjective forms of describe, inscribe,
+#     proscribe, after the table prescribe/prescription/prescriptive,
+#     subscribe/subscription/subscriptive.
+#   - "Can you figure out, and pronounce, the noun form of maleficent?" — the answer,
+#     maleficence, is in the pronunciation list.
+
+number: 22
+chapter: 9
+title: Origins and Related Words
+subtitle: "scribo, via, militis, malus — tickling, flattering, writing, war, and the bad news"
+intro: >-
+  Titillate, adulate, proscribe, obviate, militate, and malign each open the door to
+  a family of related words.
+
+words:
+  # ---- 1. how to tickle ---------------------------------------------------------
+  - word: titillation
+    pronunciation: tit'-ə-LAY'-shən
+    partOfSpeech: noun
+    definition: Pleasurable stimulation; tickling
+    explanation: >-
+      Titillate comes from a Latin verb meaning to tickle. Titillation has the added
+      meaning of light sexual stimulation. (Note that both noun and verb are spelled
+      with a double l, not a double t.)
+    roots: [-ion]
+    keywords:
+      - [stimulat*, tickl*, pleas*, excit*, arous*, delight*, thrill*, titillat*]
+
+  # ---- 2. how to flatter --------------------------------------------------------
+  - word: adulation
+    pronunciation: aj'-ə-LAY'-shən
+    partOfSpeech: noun
+    definition: Worship; excessive flattery; exaggerated admiration
+    explanation: >-
+      Adulation is flattery and worship carried to an excessive, ridiculous degree.
+      (The derivation is from a Latin verb meaning to fawn upon.)
+    roots: [-ion]
+    keywords:
+      - [worship*, flatter*, adoration, ador*, idoliz*, idolis*, admir*, prais*, fawn*, hero-worship*, adulat*]
+
+  - word: adulatory
+    pronunciation: AJ'-ə-lə-tawr'-ee
+    partOfSpeech: adjective
+    definition: Worshipful, adoring
+    explanation: >-
+      The adjective adulatory ends in -ory, a suffix we are meeting for the first time
+      in these pages.
+    roots: [-ory]
+    keywords:
+      - [worship*, ador*, flatter*, fawn*, idoliz*, idolis*, admir*, prais*, sycophan*, obsequious*]
+
+  # ---- 3. ways of writing -------------------------------------------------------
+  - word: proscription
+    pronunciation: prō-SKRIP'-shən
+    partOfSpeech: noun
+    definition: Prohibition; prohibition against something injurious
+    explanation: >-
+      The church proscribes, or announces a proscription against, such activities as
+      may harm its parishioners.
+    roots: [pro-, "scribo, scriptus", -ion]
+    keywords:
+      - [prohibit*, ban, banning, forbid*, outlaw*, interdict*, bar, barring, embargo*, veto*]
+
+  - word: proscriptive
+    pronunciation: prō-SKRIP'-tiv
+    partOfSpeech: adjective
+    definition: Relating or pertaining to prohibitions
+    explanation: >-
+      Note how -scribe verbs change to nouns and adjectives: prescribe, prescription,
+      prescriptive; subscribe, subscription, subscriptive.
+    roots: [pro-, "scribo, scriptus"]
+    keywords:
+      - [prohibit*, ban, bans, banning, forbid*, outlaw*, interdict*, restrict*]
+
+  # ---- 4. it's obvious ----------------------------------------------------------
+  - word: obviation
+    pronunciation: ob'-vee-AY'-shən
+    partOfSpeech: noun
+    definition: >-
+      Prevention; fact or act of making unnecessary or of doing away with; fact or act
+      of taking effective steps toward prevention
+    explanation: >-
+      To obviate, then, is to make unnecessary, to do away with, to prevent by taking
+      effective measures or steps against. The noun is obviation.
+    roots: [via, -ion]
+    keywords:
+      - [prevent*, unnecessary, doing away, do away, removal, remov*, preclu*, eliminat*, avert*, forestall*]
+
+  - word: trivial
+    pronunciation: TRIV'-ee-əl
+    partOfSpeech: adjective
+    definition: Unimportant, insignificant; of no great consequence
+    explanation: >-
+      Surprisingly, via, road, is the root in the English word trivial (tri-, three).
+      Where three roads intersect, you are not going to talk of important or
+      confidential matters, lest you be overheard. You will, instead, talk of trivial
+      things — whatever is unimportant, without great significance.
+    roots: [tri-, via]
+    keywords:
+      - [unimportant, insignificant, petty, minor, trifling, small, slight, negligible, inconsequential, no consequence, no importance, not important, meaningless]
+
+  - word: trivialities
+    pronunciation: triv'-ee-AL'-ə-teez
+    partOfSpeech: noun
+    definition: Unimportant, insignificant things; trifles
+    explanation: You will confine your conversation to trivialities or to trivia, insignificant trifles.
+    roots: [tri-, via, -ity]
+    keywords:
+      - [trifl*, unimportant, insignificant, petty, minor, small, inconsequential, minutiae, details, trivia]
+
+  - word: trivia
+    pronunciation: TRIV'-ee-ə
+    partOfSpeech: noun
+    definition: Unimportant, insignificant things; trifles
+    explanation: Trivia (also a plural noun) — insignificant trifles.
+    roots: [tri-, via]
+    keywords:
+      - [trifl*, unimportant, insignificant, petty, minor, small, inconsequential, minutiae, details, trivialities]
+
+  # ---- 5. war -------------------------------------------------------------------
+  - word: militant
+    pronunciation: MIL'-ə-tənt
+    partOfSpeech: adjective
+    definition: Aggressive; "fighting"; (noun) a person aggressively fighting for a cause
+    explanation: >-
+      A militant reformer is one who fights for reforms; a militant campaign is one
+      waged aggressively and with determination. Militant is also a noun for the
+      person.
+    roots: [militis]
+    examples:
+      - Sally is a militant in the Women's Liberation movement.
+    keywords:
+      - [aggressiv*, fight*, combative*, belligerent*, activis*, militan*, crusad*, campaign*, zealo*, determin*]
+
+  - word: militancy
+    pronunciation: MIL'-ə-tən-see
+    partOfSpeech: noun
+    definition: Aggressiveness; aggressive attitude
+    explanation: The noun is militancy.
+    roots: [militis]
+    keywords:
+      - [aggressiv*, fight*, combative*, belligeren*, activis*, crusad*, zeal*, determin*]
+
+  # ---- 6. first the bad news ----------------------------------------------------
+  - word: malign
+    id: malign-adj
+    pronunciation: mə-LĪN'
+    partOfSpeech: adjective
+    definition: Bad, harmful, hurtful
+    explanation: >-
+      Malign is also an adjective meaning bad, harmful, evil, hateful, as in "the
+      malign influence of his unconscious will to fail."
+    roots: [malus]
+    examples:
+      - the malign influence of his unconscious will to fail
+    keywords:
+      - [bad, harm*, hurt*, evil*, hate*, malevolent*, malicious*, injurious*, baleful, sinister, wicked*, destructive*]
+
+  - word: malignity
+    pronunciation: mə-LIG'-nə-tee
+    partOfSpeech: noun
+    definition: Hatefulness; harmfulness
+    explanation: The noun form of the adjective malign is malignity.
+    roots: [malus, -ity]
+    keywords:
+      - [hate*, harm*, evil*, malice, malevolen*, ill will, ill-will, spite*, wicked*, hostil*]
+
+  - word: malignant
+    pronunciation: mə-LIG'-nənt
+    partOfSpeech: adjective
+    definition: Harmful, hurtful, bad; showing deep hatred; cancerous
+    explanation: >-
+      Another adjective form is malignant, as in "a malignant glance," i.e., one showing
+      deep hatred, or "a malignant growth," i.e., one that is cancerous (bad).
+    roots: [malus]
+    examples:
+      - a malignant glance
+      - a malignant growth
+    keywords:
+      - [harm*, hurt*, bad, evil*, hate*, hatred, cancer*, deadly, malevolent*, malicious*, spite*, hostile, dangerous]
+
+  - word: malignancy
+    pronunciation: mə-LIG'-nən-see
+    partOfSpeech: noun
+    definition: A cancerous growth; the condition, state, or attitude of harmfulness, hatefulness, evil intent
+    explanation: >-
+      The noun of malignant is malignancy, which, medically, is a cancerous growth, or,
+      generally, the condition, state, or attitude of harmfulness, hatefulness, evil
+      intent, etc.
+    roots: [malus, "-ence, -ancy"]
+    keywords:
+      - [cancer*, tumor*, tumour*, harm*, hate*, evil*, malice, malevolen*, growth]
+
+  - word: malediction
+    pronunciation: mal'-ə-DIK'-shən
+    partOfSpeech: noun
+    definition: A curse
+    explanation: >-
+      Add the root dico, dictus, to say or tell, to form malediction, a curse, i.e., an
+      evil saying.
+    roots: [malus, "dico, dictus", -ion]
+    keywords:
+      - [curse*, cursing, damn*, imprecation*, hex, evil saying, execration*, anathema*, jinx*]
+
+  - word: maledictory
+    pronunciation: mal'-ə-DIK'-tə-ree
+    partOfSpeech: adjective
+    definition: Of the nature of curses; cursing; relating to curses
+    explanation: "Adjective: maledictory."
+    roots: [malus, "dico, dictus", -ory]
+    keywords:
+      - [curse*, cursing, damn*, imprecat*, execrat*, abusive*]
+
+  - word: malevolent
+    pronunciation: mə-LEV'-ə-lənt
+    partOfSpeech: adjective
+    definition: Bearing ill-will; wishing harm
+    explanation: >-
+      Add the root volo, to wish, to will, or to be willing, and we can construct the
+      adjective malevolent, wishing evil or harm — a malevolent glance, attitude,
+      feeling, etc.
+    roots: [malus, volo]
+    keywords:
+      - [ill will, ill-will, wish* harm, wish* evil, wish* ill, harm*, evil*, malicious*, spite*, hostile, hateful, malign*, nasty, vicious]
+
+  - word: malevolence
+    pronunciation: mə-LEV'-ə-ləns
+    partOfSpeech: noun
+    definition: Quality of wishing evil; ill-will
+    explanation: The noun is malevolence.
+    roots: [malus, volo, "-ence, -ancy"]
+    keywords:
+      - [ill will, ill-will, wish* harm, wish* evil, wish* ill, malice, spite*, hostil*, hatred, hate*, evil*]
+
+  - word: maleficent
+    pronunciation: mə-LEF'-ə-sənt
+    partOfSpeech: adjective
+    definition: Doing harm or evil, or causing hurt; harmful, hurtful, bad
+    explanation: >-
+      Add the root facio, factus, to do or make, to form the adjective maleficent, doing
+      harm or evil, or causing hurt — maleficent acts, deeds, behavior.
+    roots: [malus, "facio (fec-, fic-, -fy)"]
+    keywords:
+      - [harm*, evil*, hurt*, bad, wicked*, injurious*, damag*, destructive*, malicious*]
+
+  - word: maleficence
+    pronunciation: mə-LEF'-ə-səns
+    partOfSpeech: noun
+    definition: The doing of harm or evil
+    explanation: Can you figure out, and pronounce, the noun form of maleficent?
+    roots: [malus, "facio (fec-, fic-, -fy)", "-ence, -ancy"]
+    keywords:
+      - [harm*, evil*, hurt*, wicked*, mischief, damag*, malice, wrongdoing]
+
+  - word: malefactor
+    pronunciation: MAL'-ə-fak'-tər
+    partOfSpeech: noun
+    definition: A wrongdoer, an evildoer, a criminal
+    explanation: >-
+      A malefactor is a wrongdoer, an evildoer, a criminal — a malefactor commits a
+      malefaction, a crime, an evil deed.
+    roots: [malus, "facio (fec-, fic-, -fy)"]
+    keywords:
+      - [wrongdoer*, wrong-doer*, evildoer*, evil-doer*, criminal*, crook*, felon*, villain*, offender*, lawbreaker*, culprit*, delinquent*]
+
+  - word: malefaction
+    pronunciation: mal'-ə-FAK'-shən
+    partOfSpeech: noun
+    definition: A crime; bad or evil act or behavior
+    explanation: A malefactor commits a malefaction, a crime, an evil deed.
+    roots: [malus, "facio (fec-, fic-, -fy)", -ion]
+    keywords:
+      - [crime*, evil, bad, wrong*, misdeed*, offen*, sin*, villain*, wicked*, felony, misconduct]
+
+  - word: maladroit
+    pronunciation: mal'-ə-DROYT'
+    partOfSpeech: adjective
+    definition: Clumsy, awkward; bungling, unskillful
+    explanation: >-
+      Latin malus became French mal, bad, the source of maladroit, clumsy, bungling,
+      awkward, unskillful, etymologically, having a "bad right hand." (See adroit,
+      Chapter 3.)
+    roots: [malus, droit]
+    keywords:
+      - [clums*, awkward*, bungl*, unskil*, inept*, gauche, inexpert*, ham-fisted, heavy-handed, butterfingers]
+
+  - word: maladroitness
+    pronunciation: mal'-ə-DROYT'-nəs
+    partOfSpeech: noun
+    definition: Clumsiness
+    explanation: The noun is maladroitness.
+    roots: [malus, droit]
+    keywords:
+      - [clums*, awkward*, bungl*, unskil*, ineptitude, inept*, gaucherie, lack of skill]
+
+  - word: malaise
+    pronunciation: mə-LAYZ'
+    partOfSpeech: noun
+    definition: Vague feeling of bodily discomfort; vague feeling of general physical discomfort
+    explanation: >-
+      Also from French mal: malaise, an indefinite feeling of bodily discomfort, as in a
+      mild illness, or as a symptom preceding an illness; etymologically, "bad ease,"
+      just as disease (dis-ease) is "lack of ease."
+    roots: [malus]
+    keywords:
+      - [discomfort*, uneas*, unwell, ill*, sick*, indispos*, out of sorts, vague*, under the weather, lethargy]
+
+roots:
+  # 2. how to flatter
+  - value: -ory
+    meaning: adjective suffix
+    note: >-
+      The adjective adulatory ends in -ory, a suffix we are meeting for the first time in
+      these pages. (Other adjective suffixes: -al, -ic, -ical, -ous.)
+    distractors: [place where, noun suffix, verb suffix]
+  # 3. ways of writing
+  - value: pro-
+    meaning: before
+    origin: Latin
+    note: The derivation is the prefix pro-, before, plus scribo, scriptus, to write.
+    words: [to proscribe]
+    distractors: [after, under, down]
+  - value: "scribo, scriptus"
+    meaning: to write
+    origin: Latin
+    note: >-
+      Scribo, scriptus is the building block of scores of common English words: scribe,
+      scribble, prescribe, describe, subscribe, script, the Scriptures, manuscript,
+      typescript, etc.
+    words: [to proscribe]
+    distractors: [to say, tell, to wish, to give]
+  - value: de-
+    meaning: down
+    origin: Latin
+    note: Describe uses the prefix de-, down — to describe is, etymologically, "to write down" about.
+    distractors: [under, after, before]
+  - value: manus
+    meaning: hand
+    origin: Latin
+    note: Manuscript, combining manus, hand (as in manual labor), with scriptus, is something handwritten.
+    distractors: [foot, road, soldier]
+  - value: sub-
+    meaning: under
+    origin: Latin
+    note: To subscribe (as to a magazine) is to write one's name under an order or contract (sub-, under, as in subway, subsurface, etc.).
+    distractors: [down, after, before]
+  - id: in-into-prefix
+    value: in-
+    meaning: in, into
+    origin: Latin
+    note: To inscribe is to write in or into (a book, for example, or metal or stone).
+    distractors: [not, under, after]
+  - value: post
+    meaning: after
+    origin: Latin
+    note: A postscript is something written after (Latin post, after) the main part is finished.
+    distractors: [before, under, down]
+  # 4. it's obvious
+  - value: via
+    meaning: road
+    origin: Latin
+    note: >-
+      You are familiar with the word via, by way of, which is from the Latin word for
+      road. When something is obvious, etymologically it is right there in the middle of
+      the road where no one can fail to see it.
+    words: [to obviate]
+    distractors: [soldier, hand, three]
+  - value: tri-
+    meaning: three
+    origin: Latin
+    note: Surprisingly, via, road, is the root in the English word trivial (tri-, three).
+    distractors: [two, one, many]
+  # 5. war
+  - value: militis
+    meaning: soldier
+    origin: Latin
+    note: >-
+      Militate derives from militis, one of the forms of the Latin noun meaning soldier
+      or fighting man. Military and militia also have their origin in militis.
+    words: [to militate]
+    distractors: [road, hand, bad, evil]
+  # 6. first the bad news
+  - value: malus
+    meaning: bad, evil
+    origin: Latin
+    note: Built on Latin malus, bad, evil, to malign is to speak evil about, to defame, to slander.
+    words: [to malign]
+    distractors: [good, well, to wish, soldier]
+  - value: "dico, dictus"
+    meaning: to say, tell
+    origin: Latin
+    note: Add the root dico, dictus, to say or tell, to form malediction, a curse, i.e., an evil saying.
+    distractors: [to write, to wish, to do, make]
+  - value: volo
+    meaning: to wish
+    origin: Latin
+    note: Add the root volo, to wish, to will, or to be willing, and we can construct the adjective malevolent.
+    distractors: [to say, tell, to write, to give]
+  - value: facio (fec-, fic-, -fy)
+    meaning: to do, make
+    origin: Latin
+    note: >-
+      Add the root facio, factus, to do or make (also spelled, in English words, fec-,
+      fic-, factus, or, as a verb ending, -fy), to form the adjective maleficent.
+    distractors: [to say, tell, to wish, to write]
+  - value: "-ence, -ancy"
+    meaning: noun suffix
+    distractors: [adjective suffix, verb suffix, person who]
+  # Re-declared from Session 3 (same meaning): maladroit is built on French droit.
+  - value: droit
+    meaning: right hand
+    origin: French
+    note: Maladroit — clumsy, bungling, awkward, unskillful, etymologically, having a "bad right hand." (See adroit, Chapter 3.)
+    words: [adroit, adroitness]
+
+flow:
+  - topic: "1. how to tickle"
+    words: [titillation]
+  - topic: "2. how to flatter"
+    roots: [-ory]
+    words: [adulation, adulatory]
+  - topic: "3. ways of writing"
+    roots: [pro-, "scribo, scriptus", de-, manus, sub-, in-into-prefix, post]
+    words: [proscription, proscriptive]
+  - topic: "4. it's obvious"
+    roots: [via, tri-]
+    words: [obviation, trivial, trivialities, trivia]
+  - topic: "5. war"
+    roots: [militis]
+    words: [militant, militancy]
+  - topic: "6. first the bad news"
+    roots: [malus, "dico, dictus", volo, "facio (fec-, fic-, -fy)", droit]
+    words: [malign-adj, malignant, malignancy, malignity, malediction, maledictory, malevolent, malevolence, maleficent, maleficence, malefactor, malefaction, maladroit, maladroitness, malaise]
+  - exercise: etymology
+  - pronounce: [titillation, adulation, adulatory, proscription, proscriptive, obviation, trivial, trivialities, trivia, militant, militancy, malign-adj, malignity, malignant, malignancy]
+    heading: Can you pronounce the words? (I)
+  - pronounce: [malediction, maledictory, malevolent, malevolence, maleficent, maleficence, malefactor, malefaction, maladroit, maladroitness, malaise]
+    heading: Can you pronounce the words? (II)
+  - exercise: work-1
+  - exercise: work-2
+  - exercise: understand
+  - exercise: recall-1
+  - exercise: recall-2
+
+exercises:
+  - id: etymology
+    type: roots
+    title: Review of etymology
+    items:
+      - [-ory, adjective suffix]
+      - ["scribo, scriptus", to write]
+      - [de-, down]
+      - [manus, hand]
+      - [sub-, under]
+      - [in-, "in, into"]
+      - [post, after]
+      - [via, road]
+      - [tri-, three]
+      - [militis, soldier]
+      - [malus, "bad, evil"]
+      - ["dico, dictus", "to say, tell"]
+      - [volo, to wish]
+      - ["facio (fec-, fic-, -fy)", "to do, make"]
+      - ["-ence, -ancy", noun suffix]
+
+  - id: work-1
+    type: match
+    title: Can you work with the words? (I)
+    pairs:
+      - [titillation, pleasurable stimulation; tickling]
+      - [adulation, worship; excessive flattery]
+      - [proscription, prohibition]
+      - [militancy, aggressiveness]
+      - [malignity, hatefulness; harmfulness]
+      - [malediction, a curse]
+      - [maladroitness, clumsiness]
+      - [obviation, prevention; fact or act of making unnecessary or of doing away with]
+      - [malevolence, quality of wishing evil; ill-will]
+      - [malaise, vague feeling of bodily discomfort]
+
+  - id: work-2
+    type: match
+    title: Can you work with the words? (II)
+    pairs:
+      - [adulatory, "worshipful, adoring"]
+      - [proscriptive, relating or pertaining to prohibitions]
+      - [militant, aggressive; "fighting"]
+      - [malign-adj, "bad, harmful, hurtful"]
+      - [trivial, of no great consequence]
+      - [maledictory, of the nature of curses]
+      - [malevolent, bearing ill-will; wishing harm]
+      - [maladroit, "clumsy, awkward"]
+
+  - id: understand
+    type: yesno
+    title: Do you understand the words?
+    items:
+      - [malignant, Does a malignant look indicate kindly feelings?, no]
+      - [malignancy, Is a cancer sometimes called a malignancy?, yes]
+      - [trivialities, Are trivialities important?, no]
+      - [trivia, "If your house is cluttered with trivia, are these objects of great value?", no]
+      - [malediction, Do people enjoy having maledictions hurled at them?, no]
+      - [maleficent, Is a maleficent act likely to cause harm or hurt?, yes]
+      - [maladroitness, Does maladroitness show skill?, no]
+      - [malefactor, Is a malefactor a wrongdoer?, yes]
+      - [adulatory, Does an adulatory attitude show exaggerated admiration?, yes]
+      - [militancy, Is militancy the same as passiveness?, no]
+
+  - id: recall-1
+    type: recall
+    title: Can you recall the words? (I)
+    items:
+      - [maladroit, "clumsy, awkward"]
+      - [malevolent, bearing ill-will; wishing harm]
+      - [titillation, pleasurable stimulation]
+      - [militant, a person aggressively fighting for a cause]
+      - [proscription, prohibition against something injurious]
+      - [adulation, excessive flattery; exaggerated admiration]
+      - [malaise, vague feeling of general physical discomfort]
+      - [malefactor, a criminal; a wrongdoer]
+      - [malediction, a curse]
+      - [malefaction, a crime; bad or evil act or behavior]
+
+  - id: recall-2
+    type: recall
+    title: Can you recall the words? (II)
+    items:
+      - [obviation, fact or act of making unnecessary or of taking effective steps toward prevention]
+      - [militancy, aggressive attitude]
+      - [[malign-adj, malignant, maleficent], "harmful, hurtful, bad"]
+      - [trivial, "unimportant, insignificant"]
+      - [[trivialities, trivia], "unimportant, insignificant things; trifles"]
+      - [maledictory, "cursing; of the nature of, or relating to, curses (adj.)"]
+      - [adulatory, worshipful]

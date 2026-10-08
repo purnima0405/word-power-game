@@ -27,10 +27,19 @@ describe('content ingestion', () => {
     expect(ego.sessionId).toBe('s02');
   });
 
-  it('rejects a reference to a word from a later session', () => {
+  it('rejects teaching a word from a later session', () => {
+    const s1 = load(1);
+    s1.roots = [{ value: 'centrum', meaning: 'center', words: ['egocentric'] }] as never;
+    expect(() => buildContent(book, [s1, load(2)])).toThrow(/egocentric.*taught later \(Session 2\)/);
+  });
+
+  it('keeps a book answer that names a later word as plain, unlinked text', () => {
     const s1 = load(1);
     s1.exercises![0] = { id: 'work', type: 'match', title: 'x', pairs: [['egocentric', 'self-centered']] } as never;
-    expect(() => buildContent(book, [s1, load(2)])).toThrow(/egocentric.*taught later \(Session 2\)/);
+    const { bundle, warnings } = buildContent(book, [s1, load(2)]);
+    const ex = bundle.exercises.find((e) => e.id === 's01-work')!;
+    expect(ex.type === 'match' && ex.pairs[0].wordId).toBeUndefined();
+    expect(warnings.some((w) => /egocentric.*Session 2.*kept as text/.test(w))).toBe(true);
   });
 
   it('rejects gaps in the session sequence', () => {

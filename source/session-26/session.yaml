@@ -1,0 +1,521 @@
+# Session 26 — Chapter 10, Origins and Related Words (continued)
+# Transcribed from the user's copy of Word Power Made Easy (pp. 253–263).
+# Book excerpts are kept short (one or two sentences per entry).
+#
+# Word list = the book's two "Can you pronounce the words?" lists for this session.
+# Words mentioned in passing but not in those lists (laconicness, magnify,
+# magnificent, magnitude, magnum, involve, …) are not included.
+
+number: 26
+chapter: 10
+title: Origins and Related Words
+subtitle: "Laconia, cogo, magnus, verbum, volvo"
+intro: >-
+  It is from the name Laconia that we derive our word laconic — pithy, concise,
+  economical in the use of words almost to the point of curtness.
+
+words:
+  # ---- 1. a Spartan virtue -------------------------------------------------------
+  - word: laconicity
+    pronunciation: lak'-ə-NIS'-ə-tee
+    partOfSpeech: noun
+    definition: Great economy in speech; quality of conciseness and economy in the use of words
+    explanation: >-
+      We have learned that -ness, -ity, and -ism are suffixes that transform
+      adjectives into nouns — and all three can be used with laconic.
+    roots: [Laconia, -ity]
+    examples:
+      - her usual laconicity
+    keywords:
+      - [economy, economical, concise*, brevity, brief*, terse*, pith*, few words, succinct*, curt*]
+
+  - word: laconism
+    pronunciation: LAK'-ə-niz-əm
+    partOfSpeech: noun
+    definition: Pithiness or economy of expression; word or phrase packed with meaning
+    explanation: >-
+      A laconism is also the expression itself that is pithy and concise, as the
+      famous report from a naval commander in World War II: "Saw sub, sank same."
+    roots: [Laconia, -ism]
+    examples:
+      - his habitual laconism
+    keywords:
+      - [economy, economical, concise*, brevity, brief*, terse*, pith*, few words, succinct*, curt*, packed with meaning]
+
+  - word: laconicism
+    pronunciation: lə-KON'-ə-siz-əm
+    partOfSpeech: noun
+    definition: Quality of conciseness and economy in the use of words
+    roots: [Laconia, -ism]
+    examples:
+      - with, for him, unusual laconicism
+    keywords:
+      - [economy, economical, concise*, brevity, brief*, terse*, pith*, few words, succinct*, curt*]
+
+  # ---- 2. brilliant -------------------------------------------------------------
+  - word: cogency
+    pronunciation: KŌ'-jən-see
+    partOfSpeech: noun
+    definition: Persuasiveness through logic; keen-mindedness in reasoning
+    explanation: >-
+      Cogency shows a keen mind, an ability to think clearly and logically. The
+      word derives from the Latin verb cogo, to drive together, compel, force.
+    roots: [cogo]
+    keywords:
+      - [persuasive*, convinc*, logic*, forceful*, compelling, reason*, clarity, clear*, keen*, soundness, power*]
+
+  # ---- 3. back to talk ----------------------------------------------------------
+  - word: eloquent
+    pronunciation: EL'-ə-kwənt
+    partOfSpeech: adjective
+    definition: Expressive; emotionally moving
+    explanation: >-
+      The eloquent person speaks out (e-, from ex-, out), is vividly expressive,
+      fluent, forceful, or persuasive in language.
+    roots: [e-, loquor, -ent]
+    examples:
+      - the prosecutor's eloquent plea to the jury
+    keywords:
+      - [expressive*, moving, emotional*, fluent*, forceful*, persuasive*, articulate, vivid*, stirring, well-spoken, well spoken, powerful]
+
+  - word: eloquence
+    pronunciation: EL'-ə-kwəns
+    partOfSpeech: noun
+    definition: Great, artistic, or emotional expressiveness
+    explanation: >-
+      Eloquent suggests artistic expression, strong emotional appeal, the skillful
+      use of language to move and arouse a listener.
+    roots: [e-, loquor, "-ence, -ency"]
+    keywords:
+      - [expressive*, moving, emotion*, fluen*, forceful*, persuasive*, articulate*, vivid*, artistic*, skill*]
+
+  - word: magniloquent
+    pronunciation: mag-NIL'-ə-kwənt
+    partOfSpeech: adjective
+    definition: Using flossy, flowery, elegant, or impressive phraseology
+    explanation: >-
+      Magniloquent (magnus, large) and grandiloquent (grandis, grand) are
+      virtually identical in meaning.
+    roots: [magnus, loquor, -ent]
+    keywords:
+      - [flowery, flossy, pompous*, grandiose, high-flown, lofty, elegant, impressive, bombastic, overblown, big words, large words, inflated]
+
+  - word: magniloquence
+    pronunciation: mag-NIL'-ə-kwəns
+    partOfSpeech: noun
+    definition: Floweriness, pompousness, or elegance in speech
+    explanation: >-
+      Magniloquence or grandiloquence is the use of high-flown, grandiose, even
+      pompous language; of large and impressive words; of lofty, flowery, or
+      overelegant phraseology.
+    roots: [magnus, loquor, "-ence, -ency"]
+    keywords:
+      - [flower*, flossy, pompous*, grandios*, high-flown, lofty, elegan*, impressive, bombast*, overblown, big words, large words, inflated]
+
+  - word: grandiloquent
+    pronunciation: gran-DIL'-ə-kwənt
+    partOfSpeech: adjective
+    definition: Using flossy, flowery, elegant, or impressive phraseology
+    explanation: >-
+      Magniloquent (magnus, large) and grandiloquent (grandis, grand) are
+      virtually identical in meaning.
+    roots: [grandis, loquor, -ent]
+    keywords:
+      - [flowery, flossy, pompous*, grandiose, high-flown, lofty, elegant, impressive, bombastic, overblown, big words, large words, inflated]
+
+  - word: grandiloquence
+    pronunciation: gran-DIL'-ə-kwəns
+    partOfSpeech: noun
+    definition: Floweriness, pompousness, or elegance in speech
+    roots: [grandis, loquor, "-ence, -ency"]
+    keywords:
+      - [flower*, flossy, pompous*, grandios*, high-flown, lofty, elegan*, impressive, bombast*, overblown, big words, large words, inflated]
+
+  - word: verbosity
+    pronunciation: vər-BOS'-ə-tee
+    partOfSpeech: noun
+    definition: Wordiness; quality of using excess words
+    explanation: Verbose is from Latin verbum, word — the verbose person is wordy.
+    roots: [verbum, -ity]
+    keywords:
+      - [wordiness, wordy, too many words, excess* words, long-winded*, prolix*, verbiage, padding, windiness]
+
+  - word: volubility
+    pronunciation: vol'-yə-BIL'-ə-tee
+    partOfSpeech: noun
+    definition: Fluency, ease, and/or rapidity of speech
+    explanation: >-
+      Voluble comes from Latin volvo, volutus, to roll — words effortlessly roll
+      off the voluble speaker's tongue.
+    roots: ["volvo, volutus", -ity]
+    keywords:
+      - [fluen*, rapid*, quick*, fast, glib*, ease, easy, effortless*, smooth*]
+
+  - word: garrulity
+    pronunciation: gə-RŌŌ'-lə-tee
+    partOfSpeech: noun
+    definition: Incessant chatter with little meaning
+    explanation: >-
+      Garrulous derives from Latin garrio, to chatter — a garrulous talker
+      chatters away like a monkey.
+    roots: [garrio, -ity]
+    keywords:
+      - [chatter*, rambl*, gab*, prattl*, babbl*, meaningless*, trivia*, trifl*, aimless*, incessant*, ceaseless*, blather*]
+
+  # ---- 4. at large --------------------------------------------------------------
+  - word: magnanimous
+    pronunciation: mag-NAN'-ə-məs
+    partOfSpeech: adjective
+    definition: Big-hearted, generous, forgiving; unselfish; noble in motive
+    explanation: >-
+      Magnanimous — big-hearted, generous, forgiving (etymologically,
+      "great-minded"). (Magnus plus animus, mind.)
+    roots: [magnus, animus, -ous]
+    keywords:
+      - [generous*, big-hearted, big hearted, forgiv*, unselfish*, noble, kind*, charitable, gracious, great-minded, benevolent, liberal]
+
+  - word: magnate
+    pronunciation: MAG'-nayt
+    partOfSpeech: noun
+    definition: A person of great power or influence, a big wheel
+    explanation: >-
+      Magnate — a person of great power or influence, a big wheel, as a business
+      magnate.
+    roots: [magnus]
+    keywords:
+      - [power*, influen*, important, big wheel, big shot, tycoon, mogul, wealthy, rich, baron, leader, VIP]
+
+  - word: magnum opus
+    pronunciation: MAG'-nəm Ō'-pəs
+    partOfSpeech: noun
+    definition: Great artistic work; masterpiece
+    explanation: >-
+      Magnum opus — etymologically, a "big work"; actually, the greatest work, or
+      masterpiece, of an artist, writer, or composer.
+    roots: [magnus, opus]
+    keywords:
+      - [masterpiece, master work, masterwork, greatest work, great work, best work, finest work, big work, chef-d'oeuvre]
+
+  # ---- 5. words, words, words! --------------------------------------------------
+  - word: verbatim
+    pronunciation: vər-BAY'-tim
+    partOfSpeech: adjective
+    definition: Word for word
+    explanation: Latin verbum is word. Verbatim is word-for-word (a verbatim report).
+    roots: [verbum]
+    examples:
+      - a verbatim report
+    keywords:
+      - [word for word, word-for-word, exact*, literal*, precise*, same words, identical*, quoted]
+
+  - word: verbal
+    pronunciation: VUR'-bəl
+    partOfSpeech: adjective
+    definition: Referring or pertaining to, or involving, words; oral, rather than written
+    explanation: >-
+      Verbal, ending in the adjective suffix -al, may refer either to a verb, or to
+      words in general (a verbal fight); or it may mean, loosely, oral or spoken,
+      rather than written (verbal agreement or contract).
+    roots: [verbum, -al]
+    examples:
+      - She is quite verbal.
+    keywords:
+      - [word*, oral*, spoken, speech, vocal, articulate, said, not written, by mouth]
+
+  - word: to verbalize
+    pronunciation: VUR'-bə-līz'
+    partOfSpeech: verb
+    definition: To put into words
+    explanation: Working from verbal, can you add a common verb suffix to form a word meaning to put into words?
+    roots: [verbum, -al, -ize]
+    keywords:
+      - [put into words, words, express*, articulat*, say, state, voice, speak, utter*]
+
+  - word: verbiage
+    pronunciation: VUR'-bee-əj
+    partOfSpeech: noun
+    definition: Wordiness; style or manner of using words; type of words
+    explanation: >-
+      Verbiage has two meanings: an excess of words ("Such verbiage!"); or a style
+      or manner of using words (medical verbiage, military verbiage).
+    roots: [verbum]
+    keywords:
+      - [word*, wordiness, excess*, too many, style, manner, jargon, language, phraseology, verbosity]
+
+  # ---- 6. roll on, and on! ------------------------------------------------------
+  - word: to revolve
+    pronunciation: rə-VOLV'
+    partOfSpeech: verb
+    definition: Turn round and round; roll again (and again)
+    explanation: >-
+      Revolve — roll again (and again), or keep turning round. Wheels revolve, the
+      earth revolves around the sun, the cylinder of a revolver revolves.
+    roots: [re-, "volvo, volutus"]
+    keywords:
+      - [turn*, rotat*, spin*, roll*, circl*, go around, go round, orbit*, whirl*, wheel*]
+
+  - word: revolution
+    pronunciation: rev'-ə-LŌŌ'-shən
+    partOfSpeech: noun
+    definition: '"A rolling round"; radical change; political upheaval'
+    explanation: >-
+      The noun is revolution, which can be one such complete rolling, or, by
+      logical extension, a radical change of any sort, especially political.
+    roots: [re-, "volvo, volutus"]
+    examples:
+      - TV was responsible for a revolution in the entertainment industry.
+    keywords:
+      - [radical*, drastic*, complete*, total*, sweeping, upheaval, overthrow*, revolt*, rebellion, uprising, turn*, rotation, rolling, chang*, transform*]
+
+  - word: revolutionary
+    pronunciation: rev'-ə-LŌŌ'-shə-nair'-ee
+    partOfSpeech: adjective
+    definition: Causing, or resulting from, radical change; new and totally different
+    explanation: >-
+      The adjective revolutionary introduces us to a new adjective suffix, -ary,
+      as in contrary, disciplinary, stationary, imaginary, etc.
+    roots: [re-, "volvo, volutus", -ary]
+    keywords:
+      - [radical*, drastic*, totally different, new, innovative, groundbreaking, sweeping, upheaval, revolt*, rebel*, overthrow*, chang*, transform*]
+
+  - word: to evolve
+    pronunciation: ə-VOLV'
+    partOfSpeech: verb
+    definition: To unfold, or gradually develop; etymologically, "roll out"
+    explanation: >-
+      Evolve — etymologically, "roll out" (e-, out); hence to unfold, or gradually
+      develop.
+    roots: [e-, "volvo, volutus"]
+    examples:
+      - The final plan evolved from some informal discussions.
+      - The political party evolved from a group of interested citizens who met frequently to protest government actions.
+    keywords:
+      - [develop*, unfold*, grow*, gradual*, emerge*, progress*, roll out, mature*, change gradually]
+
+  - word: evolution
+    pronunciation: ev'-ə-LŌŌ'-shən
+    partOfSpeech: noun
+    definition: A gradual unfolding or development; "a rolling out"
+    roots: [e-, "volvo, volutus"]
+    keywords:
+      - [develop*, unfold*, grow*, gradual*, emerg*, progress*, rolling out, maturing]
+
+  - word: evolutionary
+    pronunciation: ev'-ə-LŌŌ'-shə-nair'-ee
+    partOfSpeech: adjective
+    definition: Resulting or developing gradually from (something); gradually unfolding, resulting, or developing
+    roots: [e-, "volvo, volutus", -ary]
+    keywords:
+      - [develop*, unfold*, grow*, gradual*, emerg*, progress*, step by step, slow*]
+
+roots:
+  # 1. a Spartan virtue
+  - value: Laconia
+    meaning: Sparta
+    origin: Greek
+    note: In ancient Sparta, originally known as Laconia, the citizens were … even more noted for their economy of speech than Vermonters.
+    words: [laconic]
+    distractors: [word, to roll, mind]
+  # 2. brilliant
+  - value: cogo
+    meaning: to drive together, compel, force
+    origin: Latin
+    note: The word derives from the Latin verb cogo, to drive together, compel, force.
+    words: [cogent]
+    distractors: [to chatter, to roll, to speak]
+  # 3. back to talk
+  - value: e-
+    meaning: out
+    origin: Latin
+    note: The eloquent person speaks out (e-, from ex-, out).
+    distractors: [again, with, together, around]
+  - value: magnus
+    meaning: big
+    origin: Latin
+    note: We discovered magnus, large, big, great, in Chapter 9, in discussing Magnavox (etymologically, "big voice").
+    distractors: [grand, mind, word]
+  - value: grandis
+    meaning: grand
+    origin: Latin
+    note: Magniloquent (magnus, large) and grandiloquent (grandis, grand) are virtually identical in meaning.
+    distractors: [big, mind, word]
+  - value: verbum
+    meaning: word
+    origin: Latin
+    note: Verbose is from Latin verbum, word — the verbose person is wordy.
+    words: [verbose]
+    distractors: [work, mind, to speak]
+  - value: volvo, volutus
+    meaning: to roll
+    origin: Latin
+    note: Voluble comes from Latin volvo, volutus, to roll — words effortlessly roll off the voluble speaker's tongue.
+    words: [voluble]
+    distractors: [to chatter, to work, to speak]
+  - value: garrio
+    meaning: to chatter
+    origin: Latin
+    note: Garrulous derives from Latin garrio, to chatter — a garrulous talker chatters away like a monkey.
+    words: [garrulous]
+    distractors: [to roll, to speak, to be silent]
+  # 4. at large
+  - value: animus
+    meaning: mind
+    origin: Latin
+    note: Magnanimous — magnus plus animus, mind.
+    distractors: [work, word, big]
+  - value: -fy
+    meaning: to make
+    note: Magnify — magnus plus -fy from facio, to make.
+    distractors: [noun suffix, adjective suffix, to work]
+  - value: -tude
+    meaning: noun suffix
+    note: Magnitude — magnus plus the common noun suffix -tude, as in fortitude, multitude, gratitude, etc.
+    distractors: [adjective suffix, verb suffix, to make]
+  - value: opus
+    meaning: work
+    origin: Latin
+    note: Opus is the Latin word for work.
+    distractors: [word, mind, big]
+  - value: opero
+    meaning: to work
+    origin: Latin
+    note: The verb form opero, to work, occurs in operate, co-operate, operator, etc.
+    distractors: [to roll, to chatter, to make]
+  # 6. roll on, and on!
+  - value: -ary
+    meaning: adjective suffix
+    note: The adjective revolutionary introduces us to a new adjective suffix, -ary, as in contrary, disciplinary, stationary, imaginary, etc.
+    distractors: [noun suffix, verb suffix, again, back]
+  - id: in-into
+    value: in-
+    meaning: in
+    origin: Latin
+    note: Involve — etymologically, "roll in."
+    distractors: [out, again, back, around]
+
+flow:
+  - topic: "1. a Spartan virtue"
+    roots: [Laconia, -ness, -ity, -ism]
+    words: [laconicity, laconism, laconicism]
+  - topic: "2. brilliant"
+    roots: [cogo]
+    words: [cogency]
+  - topic: "3. back to talk"
+    roots: [loquor, e-, magnus, grandis, verbum, "volvo, volutus", garrio]
+    words: [eloquent, eloquence, magniloquent, magniloquence, grandiloquent, grandiloquence, verbosity, volubility, garrulity]
+  - topic: "4. at large"
+    roots: [magnus, animus, -fy, -tude, opus, opero]
+    words: [magnanimous, magnate, magnum opus]
+  - topic: "5. words, words, words!"
+    roots: [verbum, -al, -ize]
+    words: [verbatim, verbal, verbalize, verbiage]
+  - topic: "6. roll on, and on!"
+    roots: ["volvo, volutus", re-, -ary, in-into, e-]
+    words: [revolve, revolution, revolutionary, evolve, evolution, evolutionary]
+  - exercise: etymology
+  - pronounce: [laconicity, laconism, laconicism, eloquent, eloquence, magniloquent, magniloquence, grandiloquent, grandiloquence, verbosity, volubility, garrulity, cogency]
+    heading: Can you pronounce the words? (I)
+  - pronounce: [magnanimous, magnate, magnum opus, verbatim, verbal, verbalize, verbiage, revolve, revolution, revolutionary, evolve, evolution, evolutionary]
+    heading: Can you pronounce the words? (II)
+  - exercise: work-1
+  - exercise: work-2
+  - exercise: understand
+  - exercise: recall
+
+exercises:
+  # The book prints e- as "e- (ex-)" and -ence without -ency.
+  - id: etymology
+    type: roots
+    title: Review of etymology
+    items:
+      - [Laconia, Sparta]
+      - [-ness, noun suffix]
+      - [-ism, noun suffix]
+      - [-ity, noun suffix]
+      - [e-, out]
+      - [-ent, adjective suffix]
+      - ["-ence, -ency", noun suffix]
+      - [magnus, big]
+      - [grandis, grand]
+      - [verbum, word]
+      - ["volvo, volutus", to roll]
+      - [garrio, to chatter]
+      - [animus, mind]
+      - [-fy, to make]
+      - [-tude, noun suffix]
+      - [opus, work]
+      - [opero, to work]
+      - [-al, adjective suffix]
+      - [-ize, verb suffix]
+      - [re-, "again, back"]
+      - [-ary, adjective suffix]
+      - [in-, in]
+
+  - id: work-1
+    type: match
+    title: Can you work with the words? (I)
+    pairs:
+      - [laconicity, great economy in speech]
+      - [eloquence, "great, artistic, or emotional expressiveness"]
+      - [magniloquence, "floweriness, pompousness, or elegance in speech"]
+      - [verbosity, wordiness]
+      - [volubility, "fluency, ease, and/or rapidity of speech"]
+      - [garrulity, incessant chatter with little meaning]
+      - [magnum opus, great artistic work; masterpiece]
+      - [magnate, big wheel; important or influential person]
+      - [revolution, '"a rolling round"; radical change; political upheaval']
+      - [evolution, 'a gradual unfolding or development; "a rolling out"']
+      - [cogency, persuasiveness through logic; keen-mindedness in reasoning]
+
+  # The printed key reads "… 5-a, <H:, 7-d …"; "<H:" is an OCR error for 6-c
+  # (revolutionary = causing, or resulting from, radical change).
+  - id: work-2
+    type: match
+    title: Can you work with the words? (II)
+    pairs:
+      - [laconism, pithiness or economy of expression; word or phrase packed with meaning]
+      - [verbiage, wordiness; style or manner of using words; type of words]
+      - [verbalize, to put into words]
+      - [verbal, "referring or pertaining to, or involving, words; oral, rather than written"]
+      - [verbatim, word for word]
+      - [revolutionary, "causing, or resulting from, radical change; new and totally different"]
+      - [evolutionary, resulting or developing gradually from (something)]
+      - [grandiloquent, "using flossy, flowery, elegant, or impressive phraseology"]
+      - [eloquent, expressive; emotionally moving]
+      - [magnanimous, "big-hearted; generous, forgiving"]
+
+  - id: understand
+    type: yesno
+    title: Do you understand the words?
+    items:
+      - [laconicism, Is laconicism characteristic of a verbose speaker?, no]
+      - [magniloquent, "Does a magniloquent speaker use short, simple words?", no]
+      - [evolve, Does a frog evolve from a tadpole?, yes]
+      - [eloquent, Is an eloquent speaker interesting to listen to?, yes]
+      - [verbiage, Do verbose people use a lot of verbiage?, yes]
+      - [volubility, Is volubility characteristic of an inarticulate person?, no]
+      - [verbosity, Does verbosity show a careful and economical use of words?, no]
+      - [verbal, Is a verbal person usually inarticulate?, no]
+      - [magnum opus, "Is a magnum opus one of the lesser works of a writer, artist, or composer?", no]
+      - [magnanimous, Is a magnanimous person selfish and petty-minded?, no]
+
+  - id: recall
+    type: recall
+    title: Can you recall the words?
+    items:
+      - [evolutionary, "gradually unfolding, resulting, or developing (adj.)"]
+      - [revolutionary, "causing, or resulting from, radical change (adj.)"]
+      - [[laconism, laconicism, laconicity, laconicness], quality of conciseness and economy in the use of words]
+      - [eloquence, expressiveness in the use of words]
+      - [revolve, turn round and round]
+      - [magnate, "important person, as in the commercial world"]
+      - [magnanimous, "unselfish; generous; noble in motive; big-hearted; forgiving"]
+      - [verbal, "using words easily; vocal; articulate; referring to, or involving, words; oral, rather than written"]
+      - [verbiage, style of word usage; type of words; overabundance of words]
+      - [verbosity, wordiness; quality of using excess words]
+      - [[magniloquence, grandiloquence], elegance in word usage]
+      - [garrulity, "quality of chattering on and on about trivia, or with little meaning"]
+      - [volubility, fluency and ease in speech]
+      - [verbatim, word for word]
+      - [magnum opus, masterpiece; great artistic work]
+      - [cogency, persuasiveness and forcefulness in speech or writing through closely reasoned logic]

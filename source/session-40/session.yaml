@@ -1,0 +1,655 @@
+# Session 40 — Chapter 14, Origins and Related Words
+# Transcribed from the user's copy of Word Power Made Easy (pp. 409–421).
+#
+# Word list = the book's three "Can you pronounce the words?" lists for this session.
+# Definitions use the book's own wording (matching clues, recall clues, explanations).
+
+number: 40
+chapter: 14
+title: Origins and Related Words
+subtitle: "penuria, fluo, ephemera, vanesco, eu-, pheme, platys, odyne"
+intro: >-
+  Wealth and poverty, secondhand feelings, things that vanish, good words, and the
+  many forms of trite or teasing talk.
+
+words:
+  # ---- 1. money, and what it will buy ---------------------------------------------
+  - word: penurious
+    pronunciation: pə-NYOOR'-ee-əs or pə-NOOR'-ee-əs
+    partOfSpeech: adjective
+    definition: Stingy, close-fisted, niggardly; (also) poverty-stricken
+    explanation: >-
+      The adjective form, penurious, strangely enough, may mean poverty-stricken, but more
+      commonly signifies stingy, close-fisted, niggardly; so sparing in the use of money
+      as to give the appearance of penury.
+    roots: [penuria, -ous]
+    keywords:
+      - [sting*, close-fisted, tight-fisted, tightfisted, niggard*, miser*, cheap, frugal*, parsimon*, mean, penny-pinch*, poverty*, poor]
+
+  - word: penuriousness
+    pronunciation: pə-NYOOR'-ee-əs-nəs or pə-NOOR'-ee-əs-nəs
+    partOfSpeech: noun
+    definition: Stinginess, excessive frugality
+    explanation: Penury, then, is poverty; penuriousness is stinginess, excessive frugality.
+    roots: [penuria, -ous]
+    keywords:
+      - [sting*, frugal*, tightfisted*, tight-fisted*, miser*, niggard*, parsimon*, cheap*, penny-pinch*]
+
+  - word: parsimonious
+    pronunciation: pahr'-sə-MŌ'-nee-əs
+    partOfSpeech: adjective
+    definition: Stingy, frugal
+    explanation: >-
+      Penurious is a synonym of parsimonious, but is much stronger in implication. A
+      parsimonious person is stingy; a penurious person is twice as stingy.
+    roots: [-ous]
+    keywords:
+      - [sting*, frugal*, tight-fisted, tightfisted, close-fisted, miser*, niggard*, cheap, penny-pinch*, sparing]
+
+  - word: parsimony
+    pronunciation: PAHR'-sə-mō'-nee
+    partOfSpeech: noun
+    definition: Stinginess
+    explanation: The noun form of parsimonious is parsimony.
+    keywords:
+      - [sting*, frugal*, tightfisted*, tight-fisted*, miser*, niggard*, cheap*, penny-pinch*, thrift*]
+
+  - word: indigence
+    pronunciation: IN'-də-jəns
+    partOfSpeech: noun
+    definition: Poverty — a somewhat milder word than penury
+    explanation: >-
+      A somewhat milder word than penury for poverty (if you can imagine a mild degree
+      of poverty) is indigence.
+    roots: [-ence]
+    keywords:
+      - [poverty, poor*, need*, want, reduced circumstances, hardship*, lack of money, penury, destitut*]
+
+  - word: indigent
+    pronunciation: IN'-də-jənt
+    partOfSpeech: adjective
+    definition: Poor; of limited means; poverty-stricken
+    explanation: >-
+      Indigent people are not absolutely penniless — they are simply living in reduced
+      circumstances, forgoing many creature comforts.
+    roots: [-ent]
+    keywords:
+      - [poor*, poverty*, limited means, needy, need*, impoverish*, reduced circumstances, hard up, broke, destitut*]
+
+  - word: destitution
+    pronunciation: des'-tə-TOO'-shən
+    partOfSpeech: noun
+    definition: Poverty; extreme financial need
+    explanation: >-
+      A close synonym of penury, and one of equal strength, is destitution. Penury and
+      destitution are not merely straitened circumstances — they are downright desperate
+      circumstances.
+    keywords:
+      - [poverty, poor*, need*, want, penury, penniless*, desperate, starv*, nothing, indigen*]
+
+  - word: destitute
+    pronunciation: DES'-tə-toot
+    partOfSpeech: adjective
+    definition: In want; lacking the means for mere subsistence
+    explanation: >-
+      Destitute people do not even have the means for mere subsistence — as such, they
+      are perhaps on the verge of starvation.
+    keywords:
+      - [want, poor*, poverty*, need*, penniless*, starv*, nothing, impoverish*, broke, indigent]
+
+  - word: affluence
+    pronunciation: AF'-lōō-əns
+    partOfSpeech: noun
+    definition: Wealth; great and increasing wealth
+    explanation: >-
+      The possession of money, especially in increasing amounts, is expressed by
+      affluence. Affluence is that delightful condition in which money keeps flowing to
+      us, and no one ever turns off the spigot.
+    roots: [ad-, fluo, -ence]
+    keywords:
+      - [wealth*, rich*, money, prosper*, well-off, well off, opulen*, plenty, plentiful]
+
+  - word: affluent
+    pronunciation: AF'-lōō-ənt
+    partOfSpeech: adjective
+    definition: Wealthy (with the implication that the wealth is increasing)
+    explanation: >-
+      Affluent people, people of affluence, or those living in affluent circumstances,
+      are more than comfortable; in addition, there is the implication that their wealth
+      is increasing.
+    roots: [ad-, fluo, -ent]
+    keywords:
+      - [wealth*, rich*, money, prosper*, well-off, well off, well-to-do, moneyed, opulent]
+
+  - word: opulence
+    pronunciation: OP'-yə-ləns
+    partOfSpeech: noun
+    definition: Immense wealth; lavish luxury
+    explanation: >-
+      A much stronger term is opulence, which not only implies much greater wealth than
+      affluence, but in addition suggests lavish expenditures and ostentatiously
+      luxurious surroundings.
+    roots: [opulentus, -ence]
+    keywords:
+      - [wealth*, rich*, luxur*, lavish*, ostentati*, splendo*, affluen*, money, extravagan*]
+
+  - word: opulent
+    pronunciation: OP'-yə-lənt
+    partOfSpeech: adjective
+    definition: Ostentatiously wealthy
+    explanation: Opulent may describe people, surroundings, styles of life, or the like.
+    roots: [opulentus, -ent]
+    keywords:
+      - [wealth*, rich*, luxur*, lavish*, ostentati*, splendid, sumptuous, affluent, extravagan*]
+
+  # ---- 3. time is relative --------------------------------------------------------
+  - word: evanescent
+    pronunciation: ev'-ə-NES'-ənt
+    partOfSpeech: adjective
+    definition: Fleeting; staying for a remarkably short time; vanishing
+    explanation: >-
+      A synonym of ephemeral is evanescent, fleeting, staying for a remarkably short time,
+      vanishing. Something intangible, like a feeling, may be called evanescent; it's
+      here, and before you can quite comprehend it, it's gone — vanished.
+    roots: [e-, vanesco, -ent]
+    keywords:
+      - [fleeting, vanish*, short*, brief*, ephemeral, transient, transitory, temporar*, momentary, fading, disappear*, impermanent, passing]
+
+  - word: evanescence
+    pronunciation: ev'-ə-NES'-əns
+    partOfSpeech: noun
+    definition: Impermanence
+    explanation: The noun is evanescence.
+    roots: [e-, vanesco, -ence]
+    keywords:
+      - [impermanen*, fleeting*, transien*, brevity, briefness, short*, vanish*, ephemeral*, temporar*, fading, disappear*]
+
+  - word: to evanesce
+    id: evanesce
+    pronunciation: ev'-ə-NES'
+    partOfSpeech: verb
+    definition: To begin to vanish
+    explanation: The verb is to evanesce. evanesce — begin to vanish.
+    roots: [e-, vanesco, -esce]
+    keywords:
+      - [vanish*, fade*, disappear*, dissipat*, evaporat*, melt away]
+
+  # ---- 4. an exploration of various good things -----------------------------------
+  - word: euphemistic
+    pronunciation: yoo'-fə-MIS'-tik
+    partOfSpeech: adjective
+    definition: Substituting inoffensive words; inoffensive
+    explanation: >-
+      A euphemism is a word or expression that has been substituted for another that is
+      likely to offend — it is built on the Greek prefix eu-, good, the root pheme, voice,
+      and the noun suffix -ism. (Etymologically, "something said in a good voice!")
+      Adjective: euphemistic.
+    roots: [eu-, pheme, -ic]
+    keywords:
+      - [inoffensive, pleasant*, mild*, polite*, indirect*, gentle*, nice*, soft*, delicate, circumlocut*, substitut*, euphemism*]
+
+  - word: euphony
+    pronunciation: YOO'-fə-nee
+    partOfSpeech: noun
+    definition: Good sound; pleasant lilt or rhythm
+    explanation: euphony — good sound; pleasant lilt or rhythm (phone, sound)
+    roots: [eu-, phone]
+    keywords:
+      - [pleas*, sweet*, good, harmon*, melod*, musical*, lilt*, rhythm*, beautiful, agreeable]
+      - [sound*, rhythm*, lilt*, noise, tone*]
+
+  - word: euphonic
+    pronunciation: yoo-FON'-ik
+    partOfSpeech: adjective
+    definition: Pleasant-sounding
+    explanation: "Adjective: euphonic or euphonious"
+    roots: [eu-, phone, -ic]
+    keywords:
+      - [pleas*, sweet*, good, harmon*, melod*, musical*, lilt*, beautiful, agreeable]
+
+  - word: euphonious
+    pronunciation: yoo-FŌ'-nee-əs
+    partOfSpeech: adjective
+    definition: Pleasant in sound
+    explanation: "Adjective: euphonic or euphonious"
+    roots: [eu-, phone, -ous]
+    keywords:
+      - [pleas*, sweet*, good, harmon*, melod*, musical*, lilt*, beautiful, agreeable]
+
+  - word: eulogy
+    pronunciation: YOO'-lə-jee
+    partOfSpeech: noun
+    definition: A formal speech of praise, usually delivered as a funeral oration
+    explanation: >-
+      eulogy — etymologically, "good speech"; a formal speech of praise, usually
+      delivered as a funeral oration. Logos in this term means word or speech.
+    roots: [eu-, logos]
+    keywords:
+      - [prais*, tribute*, laud*, homage, acclaim*, commend*, honor*, honour*]
+
+  - word: eulogistic
+    pronunciation: yoo'-lə-JIS'-tik
+    partOfSpeech: adjective
+    definition: Laudatory — delivered in tones of formal praise; highly praising
+    roots: [eu-, logos, -ic]
+    keywords:
+      - [prais*, laud*, complimentary, admir*, commend*, flatter*, glowing, acclaim*]
+
+  - word: to eulogize
+    id: eulogize
+    pronunciation: YOO'-lə-jīz'
+    partOfSpeech: verb
+    definition: To praise (glowingly)
+    roots: [eu-, logos, -ize]
+    keywords:
+      - [prais*, laud*, extol*, acclaim*, commend*, glorif*, tribute, honor*, honour*]
+
+  - word: euphoria
+    pronunciation: yoo-FAWR'-ee-ə
+    partOfSpeech: noun
+    definition: Good feeling, a sense of mental buoyancy and physical well-being
+    explanation: euphoria — good feeling, a sense of mental buoyancy and physical well-being
+    roots: [eu-]
+    keywords:
+      - [well-being, wellbeing, well being, good feeling, buoyan*, elat*, happ*, joy*, bliss*, high, tiptop, great]
+
+  - word: euphoric
+    pronunciation: yoo-FAWR'-ik
+    partOfSpeech: adjective
+    definition: Feeling tiptop
+    roots: [eu-, -ic]
+    keywords:
+      - [tiptop, tip-top, well-being, good, great, elat*, happ*, joy*, bliss*, buoyan*, high, wonderful]
+
+  - word: euthanasia
+    pronunciation: yoo'-thə-NAY'-zhə
+    partOfSpeech: noun
+    definition: >-
+      Process of painlessly putting to death a victim of an incurable disease
+    explanation: >-
+      euthanasia — etymologically, "good death"; method of painless death inflicted on
+      people suffering from incurable diseases. The word derives from eu- plus Greek
+      thanatos, death.
+    roots: [eu-, thanatos]
+    keywords:
+      - [death, dying, kill*, put to death, end life, mercy]
+      - [painless*, incurabl*, mercy, suffering, good death, gentle]
+
+  # ---- 5. exploration of modes of expression ---------------------------------------
+  - word: persiflage
+    pronunciation: PUR'-sə-flahzh'
+    partOfSpeech: noun
+    definition: Light, teasing banter (a little more derisive than badinage)
+    explanation: >-
+      Badinage has a close synonym, persiflage, which is a little more derisive, a trifle
+      more indicative of contempt or mockery — but still totally unmalicious.
+    keywords:
+      - [banter*, teas*, mock*, joking, jest*, frivolous*, light*, deris*, raillery, kidding, chaff*, badinage]
+
+  - word: cliche
+    pronunciation: klee-SHAY'
+    partOfSpeech: noun
+    definition: A hackneyed phrase
+    explanation: >-
+      A cliche is a pattern of words which was once new and fresh, but which now is so
+      old, worn, and threadbare that only banal, unimaginative speakers and writers ever
+      use it. Examples are: fast and furious; unsung heroes; by leaps and bounds;
+      conspicuous by its absence; green with envy; etc.
+    examples:
+      - The most devastating criticism you can make of a piece of writing is to say, "It is full of cliches."
+    keywords:
+      - [hackney*, trite, worn*, overused, over-used, stale, threadbare, banal, stock, tired, old]
+      - [phrase*, expression*, saying*, words, remark*, pattern*]
+
+  - word: bromide
+    pronunciation: BRŌ'-mīd'
+    partOfSpeech: noun
+    definition: Trite remark
+    explanation: >-
+      A bromide is any trite, dull, and probably fallacious remark that shows little
+      evidence of original thinking. A bromide is also a drug, formerly used as a
+      sedative.
+    examples:
+      - 'Your sneering response might be: "Oh, that old bromide!"'
+    keywords:
+      - [trite, dull*, hackney*, banal, stale, unoriginal, platitude, cliche, commonplace, boring, fallacious]
+
+  - word: bromidic
+    pronunciation: brō-MID'-ik
+    partOfSpeech: adjective
+    definition: Trite
+    explanation: The adjective is bromidic, as in "his bromidic way of expressing himself."
+    roots: [-ic]
+    examples:
+      - his bromidic way of expressing himself
+    keywords:
+      - [trite, dull*, hackney*, banal, stale, unoriginal, commonplace, boring, stilted, platitudinous]
+
+  - word: platitude
+    pronunciation: PLAT'-ə-tood
+    partOfSpeech: noun
+    definition: Banal remark; a dull, trite, hackneyed pattern of words used with an air of novelty
+    explanation: >-
+      A platitude is similar to a cliche or bromide, in that it is a dull, trite,
+      hackneyed, unimaginative pattern of words — but the speaker uses it with an air of
+      novelty. Platitude derives from Greek platys, broad or flat, plus the noun suffix
+      -tude — a flat statement, i.e., one that falls flat.
+    roots: [platys]
+    keywords:
+      - [banal, trite, dull*, hackney*, flat, stale, commonplace, cliche, bromide, unoriginal, unimaginative]
+
+  - word: platitudinous
+    pronunciation: plat'-ə-TOO'-də-nəs
+    partOfSpeech: adjective
+    definition: Flat, dull, trite
+    explanation: The adjective is platitudinous, as in, "What a platitudinous remark."
+    roots: [platys, -ous]
+    examples:
+      - What a platitudinous remark.
+    keywords:
+      - [flat, dull*, trite, banal, hackney*, stale, commonplace, unoriginal, boring]
+
+  - word: anodyne
+    pronunciation: AN'-ə-dīn'
+    partOfSpeech: noun
+    definition: A statement, usually untrue, meant to alleviate fear; (medically) a drug that allays pain
+    explanation: >-
+      Figuratively, an anodyne is a statement made to allay someone's fears or anxieties,
+      not believed by the speaker, but intended to be believed by the listener.
+      "Prosperity is just around the corner" was a popular anodyne of the 1930s.
+      Anodyne is a combination of the negative prefix an- with Greek odyne, pain.
+    roots: [an-, odyne]
+    keywords:
+      - [allay*, alleviat*, sooth*, reliev*, reassur*, calm*, eas*, comfort*, lessen*, painkiller, pain]
+
+roots:
+  # 1. money, and what it will buy
+  - value: penuria
+    meaning: need, neediness
+    origin: Latin
+    note: Penury, from Latin penuria, need, neediness, is dire, abject poverty, complete lack of financial resources.
+    words: [penury]
+  - value: ad-
+    meaning: to, toward
+    origin: Latin
+    note: Affluent is a combination of the prefix ad-, to, toward (changing to af- before a root beginning with f), plus the Latin verb fluo, to flow.
+    distractors: [out, good, all]
+  - value: fluo
+    meaning: to flow
+    origin: Latin
+    note: Other words from the same root, fluo, to flow, are fluid, influence, confluence (a "flowing together"), fluent (the words flow smoothly), etc.
+  - value: opulentus
+    meaning: wealthy
+    origin: Latin
+    note: Opulent is from Latin opulentus, wealthy. No other English words derive from this root.
+  # 3. time is relative
+  - value: ephemera
+    meaning: dayfly
+    origin: Greek
+    note: One such short-lived creature is the dayfly, which in Greek was called ephemera.
+    words: [ephemeral]
+  - value: e-
+    meaning: out
+    origin: Latin
+    note: Evanescent is built on the prefix e- (ex-), out, the root vanesco, to vanish, and the adjective suffix -ent.
+    distractors: [to, toward, good, all]
+  - value: vanesco
+    meaning: to vanish
+    origin: Latin
+    note: Evanescent is built on the prefix e- (ex-), out, the root vanesco, to vanish, and the adjective suffix -ent.
+  - value: -esce
+    meaning: begin to
+    note: The suffix -esce often, but not always, means begin to. -Escent may mean becoming or beginning to.
+    distractors: [adjective suffix, noun suffix, verb suffix]
+  - value: -ent
+    meaning: adjective suffix
+    distractors: [noun suffix, begin to, verb suffix]
+  - value: -ence
+    meaning: noun suffix
+    distractors: [adjective suffix, begin to, verb suffix]
+  # 4. an exploration of various good things
+  - value: eu-
+    meaning: good
+    origin: Greek
+    note: A euphemism is built on the Greek prefix eu-, good, the root pheme, voice, and the noun suffix -ism.
+    words: [euphemism]
+    distractors: [bad, out, all]
+  - value: pheme
+    meaning: voice
+    origin: Greek
+    words: [euphemism]
+  - value: -ism
+    meaning: noun suffix
+    words: [euphemism]
+    distractors: [adjective suffix, verb suffix, begin to]
+  - value: phone
+    meaning: sound
+    origin: Greek
+  - value: -ic
+    meaning: adjective suffix
+    distractors: [noun suffix, verb suffix, begin to]
+  - value: -ous
+    meaning: adjective suffix
+    note: The ending -ous is a common adjective suffix (famous, dangerous, perilous, etc.).
+    words: [carnivorous]
+  - id: logos-word
+    value: logos
+    meaning: word, speech
+    origin: Greek
+    note: >-
+      Logos in this term means word or speech, as it did in philology. Logos more commonly
+      means science or study, but has the alternate meaning in eulogy, philology,
+      monologue, dialogue, epilogue, and prologue.
+  - value: -ize
+    meaning: verb suffix
+    distractors: [noun suffix, adjective suffix, begin to]
+  - value: thanatos
+    meaning: death
+    origin: Greek
+    note: The word derives from eu- plus Greek thanatos, death.
+  # 5. exploration of modes of expression
+  - value: platys
+    meaning: broad or flat
+    origin: Greek
+    note: >-
+      Platitude derives from Greek platys, broad or flat, plus the noun suffix -tude.
+      Words like plateau (flat land), plate and platter (flat dishes), and platypus (flat
+      foot) all derive from the same root.
+  - value: an-
+    meaning: negative prefix
+    origin: Greek
+    note: Anodyne is a combination of the negative prefix an- with Greek odyne, pain.
+    distractors: [good, out, to, toward]
+  - value: odyne
+    meaning: pain
+    origin: Greek
+    note: Anodynes, as drugs, lessen pain; as statements, they are intended to reduce or eliminate emotional pain or anxiety.
+
+flow:
+  - topic: "1. money, and what it will buy"
+    roots: [penuria, opulentus, ad-, fluo]
+    words: [penurious, penuriousness, parsimonious, parsimony, indigence, indigent, destitution, destitute, affluence, affluent, opulence, opulent]
+  # "2. doing and feeling" explains vicarious (Session 39) further; it introduces no new
+  # word from the pronunciation lists.
+  - topic: "2. doing and feeling"
+    words: []
+  - topic: "3. time is relative"
+    roots: [ephemera, e-, vanesco, -ent, -ence, -esce]
+    words: [evanescent, evanescence, evanesce]
+  - topic: "4. an exploration of various good things"
+    roots: [eu-, pheme, -ism, phone, -ic, -ous, logos, -ize, thanatos]
+    words: [euphemistic, euphony, euphonic, euphonious, eulogy, eulogistic, eulogize, euphoria, euphoric, euthanasia]
+  - topic: "5. exploration of modes of expression"
+    roots: [platys, an-, odyne]
+    words: [persiflage, cliche, bromide, bromidic, platitude, platitudinous, anodyne]
+  - exercise: etymology
+  - pronounce: [penurious, penuriousness, parsimonious, parsimony, indigence, indigent, destitution, destitute, affluence, affluent, opulence, opulent]
+    heading: Can you pronounce the words? (I)
+  - pronounce: [evanescent, evanescence, evanesce, euphemistic, euphony, euphonic, euphonious, eulogy, eulogistic, eulogize]
+    heading: Can you pronounce the words? (II)
+  - pronounce: [euphoria, euphoric, euthanasia, persiflage, cliche, bromide, bromidic, platitude, platitudinous, anodyne]
+    heading: Can you pronounce the words? (III)
+  - exercise: work-1
+  - exercise: work-2
+  - exercise: work-3
+  - exercise: work-4
+  - exercise: understand-1
+  - exercise: understand-2
+  - exercise: understand-3
+  - exercise: recall
+
+exercises:
+  - id: etymology
+    type: roots
+    title: Review of etymology
+    items:
+      - [penuria, "need, neediness"]
+      - [ad- (af-), "to, toward"]
+      - [fluo, to flow]
+      - [opulentus, wealthy]
+      - [ephemera, dayfly]
+      - ["e-, ex-", out]
+      - [vanesco, to vanish]
+      - [-esce, begin to]
+      - [-ent, adjective suffix]
+      - [-ence, noun suffix]
+      - [eu-, good]
+      - [pheme, voice]
+      - [-ism, noun suffix]
+      - [phone, sound]
+      - [-ic, adjective suffix]
+      - [-ous, adjective suffix]
+      - [logos, "word, speech"]
+      - [-ize, verb suffix]
+      - [thanatos, death]
+      - [platys, broad or flat]
+      - [an-, negative prefix]
+      - [odyne, pain]
+
+  - id: work-1
+    type: match
+    title: Can you work with the words? (I)
+    pairs:
+      - [penurious, "stingy; tight-fisted"]
+      - [indigent, "poor; of limited means"]
+      - [affluent, wealthy]
+      - [evanescent, fleeting]
+      - [euphemistic, inoffensive]
+      - [euphonious, pleasant in sound]
+      - [euphoric, feeling tiptop]
+      - [platitudinous, "flat, trite"]
+
+  - id: work-2
+    type: match
+    title: Can you work with the words? (II)
+    pairs:
+      - [parsimony, stinginess]
+      - [destitution, poverty]
+      - [opulence, lavish luxury]
+      - [evanescence, impermanence]
+      - [euphony, pleasant sound]
+      - [euphoria, feeling of well-being]
+      - [euthanasia, painless death]
+      - [platitude, trite remark]
+
+  - id: work-3
+    type: match
+    title: Can you work with the words? (III)
+    pairs:
+      - [anodyne, statement intended to allay anxiety]
+      - [bromide, trite statement]
+      - [persiflage, "light, teasing banter"]
+      - [eulogy, "high, formal praise"]
+      - [penuriousness, tightfistedness]
+      - [indigence, "poverty, want"]
+      - [affluence, wealth]
+
+  - id: work-4
+    type: match
+    title: Can you work with the words? (IV)
+    pairs:
+      - [parsimonious, "stingy, frugal"]
+      - [destitute, in want]
+      - [opulent, ostentatiously wealthy]
+      - [vicarious, secondhand]
+      - [euphonic, pleasant-sounding]
+      - [eulogistic, highly praising]
+      - [evanesce, begin to vanish]
+      - [eulogize, praise]
+      - [bromidic, stilted in expression]
+      - [cliche, hackneyed phrase]
+
+  - id: understand-1
+    type: yesno
+    title: Do you understand the words? (I)
+    items:
+      - [penurious, Do penurious people satisfy their extravagant desires?, no]
+      - [penuriousness, Is penuriousness the characteristic of a miser?, yes]
+      - [parsimonious, "If you are parsimonious with praise, do you lavish it on others?", no]
+      - [parsimony, Are people with extremely low incomes forced to live a life of parsimony?, yes]
+      - [indigence, Is indigence a sign of wealth?, no]
+      - [indigent, Are indigent people often aided by state welfare?, yes]
+      - [destitution, "If you live in a state of destitution, do you have all the money you need?", no]
+      - [destitute, Is a completely destitute person likely to have to live in want?, yes]
+      - [affluence, Does a person of affluence generally have petty money worries?, no]
+      - [opulent, Are opulent surroundings indicative of great wealth?, yes]
+
+  - id: understand-2
+    type: yesno
+    title: Do you understand the words? (II)
+    items:
+      - [vicarious, Can you engage in vicarious exploits by reading spy novels?, yes]
+      - [evanescent, Does an evanescent feeling remain for a considerable time?, no]
+      - [euphemism, Do parents generally indulge in euphemisms in front of young children?, yes]
+      - [euphonious, Is poetry generally euphonious?, yes]
+      - [eulogy, Does a sincere eulogy indicate one's feeling of admiration?, yes]
+      - [euphoria, Is euphoria a feeling of malaise?, no]
+      - [euthanasia, Is euthanasia practiced on animals?, yes]
+      - [persiflage, Is persiflage an indication of seriousness?, no]
+      - [cliche, Does a liberal use of cliches show original thinking?, no]
+      - [anodyne, Is an anodyne intended to relieve fears?, yes]
+
+  - id: understand-3
+    type: yesno
+    title: Do you understand the words? (III)
+    items:
+      - [platitude, Is a platitude flat and dull?, yes]
+      - [bromide, "If a person uses bromides, is he likely to be an interesting conversationalist?", no]
+      - [persiflage, "If you indulge in persiflage, are you being facetious?", yes]
+      - [euphonious, Are the works of Beethoven considered euphonious?, yes]
+      - [vicarious, Can parents receive a vicarious thrill from their children's triumphs?, yes]
+
+  - id: recall
+    type: recall
+    title: Can you recall the words?
+    items:
+      - [anodyne, "a statement, usually untrue, meant to alleviate fear"]
+      - [persiflage, light banter]
+      - [cliche, a hackneyed phrase]
+      - [evanescent, fleeting — lasting a very short time (adj.)]
+      - [eulogistic, laudatory — delivered in tones of formal praise (adj.)]
+      - [euthanasia, process of painlessly putting to death a victim of an incurable disease]
+      - [[parsimonious, penurious], stingy (adj.)]
+      - [destitute, in want (adj.)]
+      - [affluence, wealth]
+      - [opulence, immense wealth]
+      - [vicariously, adverb describing the manner of responding empathetically to another's acts]
+      - [[parsimony, penuriousness], stinginess (noun)]
+      - [indigence, poverty (I…)]
+      - [destitution, poverty (D…)]
+      - [evanescence, impermanence]
+      - [euphony, pleasing sound]
+      - [euphemistic, substituting inoffensive words (adj.)]
+      - [euphoria, sense of well-being]
+      - [bromide, trite remark]
+      - [platitude, banal remark]
+      - [evanesce, begin to vanish (v.)]
+      - [indigent, poverty-stricken (adj.)]
+      - [affluent, wealthy (A…)]
+      - [opulent, wealthy (O…)]
+      - [euphoric, feeling tiptop (adj.)]
+      - [[euphonic, euphonious], pleasant in sound (adj.)]
+      - [eulogy, formal praise]
+      - [bromidic, trite (adj.)]
+      - [platitudinous, "flat, dull (adj.)"]
+      - [eulogize, to praise]

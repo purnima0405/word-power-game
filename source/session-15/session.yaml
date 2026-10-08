@@ -231,7 +231,8 @@ roots:
     note: The word derives from Latin corrigo, to correct or set straight, plus the negative prefix in-.
     words: [incorrigible]
     distractors: [to know, to turn, to hate]
-  - value: in-
+  - id: in-negative
+    value: in-
     meaning: negative prefix
     origin: Latin
     note: >-

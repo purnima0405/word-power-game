@@ -1,0 +1,224 @@
+# Session 28 — Chapter 11, How to Insult Your Enemies
+# Transcribed from the user's copy of Word Power Made Easy (pp. 282–289).
+#
+# Word list = the book's "Can you pronounce the words?" list for this session.
+# Definitions use the book's own wording (recall clues, matching clues, IDEAS).
+# Explanations and idea texts are short excerpts from the book.
+
+number: 28
+chapter: 11
+title: Insults
+subtitle: Ten ideas, ten words
+intro: >-
+  It is a mark of your own emotional maturity if you can accept hostility as well as
+  dish it out. What label exactly fits your personality?
+teaser:
+  prompt: What do you call a person who…
+  items:
+    - insists on complete and blind obedience?
+    - toadies to the rich or influential?
+    - dabbles in the fine arts?
+    - is a loud-mouthed, quarrelsome woman?
+    - has a one-track mind?
+    - sneers at other people's cherished traditions?
+    - does not believe in God?
+    - has imaginary ailments?
+
+words:
+  - word: martinet
+    pronunciation: mahr-tə-NET'
+    partOfSpeech: noun
+    definition: A strict disciplinarian
+    idea:
+      title: slave driver
+      text: >-
+        You exact blind, unquestioning obedience; demand the strictest conformity to
+        rules, however arbitrary or tyrannical; and will not tolerate the slightest
+        deviation from your orders.
+    keywords:
+      - [strict*, disciplin*, harsh*, rigid*, tyrant*, tyrann*, drill*, obedien*, authoritarian, stern, severe]
+
+  - word: sycophant
+    pronunciation: SIK'-ə-fənt
+    partOfSpeech: noun
+    definition: A toady to people of wealth or power
+    idea:
+      title: bootlicker
+      text: >-
+        You toady to rich or influential people, catering to their vanity, flattering
+        their ego. You cultivate people of power or property so that you can curry favor
+        at the opportune moment.
+    keywords:
+      - [toad*, flatter*, bootlick*, suck* up, kiss* up, fawn*, servile, yes man, yes-man, crawl*, grovel*, curry* favor, brown-nos*, brownnos*, lackey, obsequious]
+
+  - word: dilettante
+    pronunciation: dil'-ə-TAN'-tee
+    partOfSpeech: noun
+    definition: A dabbler in the arts
+    idea:
+      title: dabbler
+      text: >-
+        You engage superficially in the pursuit of one of the fine arts — painting,
+        writing, sculpturing, composing, etc. You do this largely for your own amusement
+        and not to achieve any professional competence.
+    keywords:
+      - [dabbl*, amateur*, superficial*, hobby*, hobbyist, dilettant*, not serious*, for fun, amusement, part-time, part time]
+
+  - word: virago
+    pronunciation: və-RAY'-gō
+    partOfSpeech: noun
+    definition: A shrewish, loud-mouthed female
+    idea:
+      title: battle-ax
+      text: >-
+        You are a loud-mouthed, shrewish, turbulent woman; you're quarrelsome and
+        aggressive. You're strong-minded, unyielding, sharp-tongued, and dangerous.
+    keywords:
+      - [shrew*, loud*, quarrel*, aggressiv*, nag*, scold*, battle-ax*, battleax*, harridan, termagant, turbulent, sharp-tongued, abusive, domineering]
+
+  - word: chauvinist
+    pronunciation: SHŌ'-və-nist
+    partOfSpeech: noun
+    definition: A blatant superpatriot
+    idea:
+      title: superpatriot
+      text: >-
+        In short, you are exaggeratedly, aggressively, absurdly, and excessively devoted
+        to your own affiliations — and you make no bones about advertising such prejudice.
+    keywords:
+      - [patriot*, superpatriot*, nationalis*, jingois*, prejudic*, devot*, affiliation*, own group, own country, own side, own sex, superior*, better than]
+
+  - word: monomaniac
+    pronunciation: mon'-ə-MAY'-nee-ak
+    partOfSpeech: noun
+    definition: A person with a one-track mind
+    idea:
+      title: fanatic
+      text: >-
+        You have a one-track mind — and when you're riding a particular hobby, you ride
+        it hard. You talk, eat, sleep that one thing — to the point where you bore
+        everyone to distraction.
+    keywords:
+      - [one-track, one track, single-mind*, obsess*, fanatic*, fixat*, one thing, one interest, one idea, monomania*]
+
+  - word: iconoclast
+    pronunciation: ī-KON'-ə-klast'
+    partOfSpeech: noun
+    definition: A scoffer at tradition
+    idea:
+      title: attacker
+      text: >-
+        You are violently against established beliefs, revered traditions, cherished
+        customs — such, you say, stand in the way of reform and progress.
+    keywords:
+      - [tradition*, convention*, belief*, custom*, established, institution*, sacred, cherished]
+      - [scoff*, sneer*, attack*, against, oppos*, reject*, mock*, rebel*, challeng*, break*, destroy*, defy*, contempt*]
+
+  - word: atheist
+    pronunciation: AY'-thee-ist
+    partOfSpeech: noun
+    definition: A disbeliever in God
+    idea:
+      title: skeptic
+      text: >-
+        There is no God — that's your position and you're not going to budge from it.
+    keywords:
+      - [disbeliev*, not believ*, doesn't believ*, does not believ*, no god, deny*, denies, denial, godless*, unbeliev*, nonbeliev*, non-believ*, no belief]
+
+  - word: lecher
+    pronunciation: LECH'-ər
+    partOfSpeech: noun
+    definition: A lewd and sexually aggressive male
+    idea:
+      title: self-indulger
+      text: >-
+        You are, as a male, lascivious, libidinous, lustful, lewd, wanton, immoral — but
+        more important, you promiscuously attempt to satisfy your sexual desires with any
+        woman within your arm's reach.
+    keywords:
+      - [lewd*, lust*, lech*, sex*, lascivious*, libidinous*, wanton*, promiscu*, womaniz*, philander*, immoral*, letch*]
+
+  - word: hypochondriac
+    pronunciation: hī'-pə-KON'-dree-ak
+    partOfSpeech: noun
+    definition: A person whose emotional disorder is reflected in non-organic or imaginary bodily ailments
+    idea:
+      title: worrier
+      text: >-
+        You are always sick, though no doctor can find an organic cause for your
+        ailments. Organically, of course, there's nothing the matter with you.
+    keywords:
+      - [imaginar*, imagin*, non-organic, nonorganic, no organic, nonexistent, non-existent, not real, fake, invent*, worri*, anxi*, obsess*, convinced, fancied, think* sick, believ* sick, health]
+      - [ill*, ailment*, sick*, disease*, malad*, health, symptom*]
+
+roots: []
+
+flow:
+  - ideas: [martinet, sycophant, dilettante, virago, chauvinist, monomaniac, iconoclast, atheist, lecher, hypochondriac]
+  - pronounce: [martinet, sycophant, dilettante, virago, chauvinist, monomaniac, iconoclast, atheist, lecher, hypochondriac]
+  - exercise: work
+  - exercise: understand
+  - exercise: recall
+  - exercise: use
+
+exercises:
+  - id: work
+    type: match
+    title: Can you work with the words?
+    pairs:
+      - [martinet, discipline]
+      - [sycophant, flattery]
+      - [dilettante, superficiality]
+      - [virago, turbulence]
+      - [chauvinist, patriotism]
+      - [monomaniac, single-mindedness]
+      - [iconoclast, antitradition]
+      - [atheist, godlessness]
+      - [lecher, sex]
+      - [hypochondriac, illness]
+
+  # Key printed as "… 6-yes, 1:...yes, 8-no …" in the scan; item 7 is "yes".
+  - id: understand
+    type: yesno
+    title: Do you understand the words?
+    items:
+      - [martinet, Does a martinet condone carelessness and neglect of duty?, no]
+      - [sycophant, Is a sycophant a sincere person?, no]
+      - [dilettante, Is a dilettante a hard worker?, no]
+      - [virago, Is a virago sweet and gentle?, no]
+      - [chauvinist, Is a chauvinist modest and self-effacing?, no]
+      - [monomaniac, Does a monomaniac have a one-track mind?, yes]
+      - [iconoclast, Does an iconoclast scoff at tradition?, yes]
+      - [atheist, Does an atheist believe in God?, no]
+      - [lecher, Is a lecher misogynous?, no]
+      - [hypochondriac, Does a hypochondriac have a lively imagination?, yes]
+
+  - id: recall
+    type: recall
+    title: Can you recall the words?
+    items:
+      - [hypochondriac, a person whose emotional disorder is reflected in non-organic or imaginary bodily ailments]
+      - [martinet, a strict disciplinarian]
+      - [lecher, a lewd and sexually aggressive male]
+      - [sycophant, a toady to people of wealth or power]
+      - [atheist, a disbeliever in God]
+      - [dilettante, a dabbler in the arts]
+      - [virago, "a shrewish, loud-mouthed female"]
+      - [iconoclast, a scoffer at tradition]
+      - [monomaniac, person with a one-track mind]
+      - [chauvinist, a blatant superpatriot]
+
+  - id: use
+    type: recall
+    title: Can you use the words?
+    items:
+      - [iconoclast, She scoffs at beliefs you have always held dear.]
+      - [hypochondriac, "You know he's hale and hearty — but he constantly complains of his illness."]
+      - [chauvinist, She insists her political affiliations are superior to yours.]
+      - [martinet, She insists on her subordinates toeing the mark.]
+      - [lecher, "He makes sexual advances to everyone else's wife — and is too often successful."]
+      - [sycophant, "He cultivates friends that can do him good — financially."]
+      - [dilettante, She dabbles with water colors.]
+      - [atheist, She insists there is no Deity.]
+      - [virago, "She's a shrew, a harridan, a scold, and a nag."]
+      - [monomaniac, "His only interest in life is his fish collection — and he is fanatically, almost psychotically, devoted to it."]

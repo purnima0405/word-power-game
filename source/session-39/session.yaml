@@ -1,0 +1,240 @@
+# Session 39 — Chapter 14, How to Talk About Common Phenomena and Occurrences
+# Transcribed from the user's copy of Word Power Made Easy (pp. 401–409).
+#
+# Word list = the book's "Can you pronounce the words?" list for this session.
+# Definitions use the book's own wording (matching clues, recall clues, explanations).
+
+number: 39
+chapter: 14
+title: Common Phenomena and Occurrences
+subtitle: Ten ideas, ten words
+intro: >-
+  In this chapter we are going to discuss a number of things to be found in the world
+  and in the minds of its inhabitants — poverty and wealth; secondhand emotions; the
+  relativity of time; praise of various sorts; small talk and how to indulge in it;
+  animals; longings for the past; sounds; eating habits; and many kinds and conditions
+  of secrecy.
+teaser:
+  prompt: "What word aptly describes:"
+  items:
+    - dire poverty?
+    - emotion experienced without direct participation?
+    - something which lasts a very short time?
+    - an inoffensive word for an unpleasant idea?
+    - light and easy banter?
+    - someone who is cowlike in his stolidity?
+    - homesickness?
+    - harsh sound?
+    - a meat-eating animal?
+    - something kept secret?
+
+words:
+  - word: penury
+    pronunciation: PEN'-yə-ree
+    partOfSpeech: noun
+    definition: Dire poverty
+    idea:
+      title: for want of the green stuff
+      text: >-
+        There are those people who are forced (often through no fault of their own) to
+        pursue an existence not only devoid of such luxuries as radios, television sets,
+        automobiles, etc., but lacking also in many of the pure necessities of living —
+        sufficient food, heated homes, hot water, decent clothing, etc. Such people live
+        in penury.
+    keywords:
+      - [poverty, poor*, destitut*, need*, want, penniless*, impoverish*, indigen*, broke]
+
+  - word: vicarious
+    pronunciation: vī-KAIR'-ee-əs
+    partOfSpeech: adjective
+    definition: Experienced as a spectator, rather than as a participant; secondhand
+    idea:
+      title: at least watch it
+      text: >-
+        If no one loves them, and if they can find no one on whom to lavish their own
+        love, they may often satisfy their emotional longings and needs by getting their
+        feelings secondhand — through reading love stories, attending motion pictures,
+        watching soap operas, etc. These are vicarious feelings.
+    keywords:
+      - [secondhand, second-hand, second hand, spectator*, watch*, indirect*, through others, through another, someone else, not direct*, without participat*, others' experience*, imagin*]
+
+  - word: ephemeral
+    pronunciation: ə-FEM'-ə-rəl
+    partOfSpeech: adjective
+    definition: Having a short life; lasting but a short time and leaving no trace
+    idea:
+      title: time is fleeting
+      text: >-
+        For a short time, pyramid clubs were a rage — soon they had vanished from the
+        American scene. Anything that lasts for but a short time and leaves no trace is
+        ephemeral.
+    keywords:
+      - [short*, brief*, fleeting, temporar*, transient, transitory, momentary, impermanent, passing, short-lived, not last*]
+
+  - word: euphemism
+    pronunciation: YOO'-fə-miz-əm
+    partOfSpeech: noun
+    definition: Substitution of an indirect or pleasant word or phrase for a possibly offensive one of the same meaning
+    idea:
+      title: how not to call a spade …
+      text: >-
+        Words having to do with death, sex, certain portions of the anatomy, excretion,
+        etc. are avoided by certain people. These people prefer circumlocutions — words
+        that "talk around" an idea or that mean or imply something but don't come right
+        out and say so directly. The left-hand column is the direct, non-pussyfooting
+        word. The right-hand column is made up of euphemisms.
+    keywords:
+      - [inoffensive, pleasant*, mild*, polite*, indirect*, gentle*, nice*, soft*, delicate, circumlocution*, substitut*, talk around]
+
+  - word: badinage
+    # OCR prints the respelling as "BAD'-a-naj".
+    pronunciation: BAD'-ə-naj
+    partOfSpeech: noun
+    definition: Light, half-teasing banter
+    idea:
+      title: small talk
+      text: >-
+        "Whenever I'm in the dumps, I get a new suit." "Oh, so that's where you get
+        them!" … "I took a twip yesterday." "A twip?" "Yes, I took a twip on a twain!"
+        These are examples of badinage.
+    keywords:
+      - [banter*, teas*, joking, jest*, playful*, light*, small talk, witty, wit, repartee, frivolous, chitchat, kidding]
+
+  - word: bovine
+    pronunciation: BŌ'-vīn'
+    partOfSpeech: adjective
+    definition: Cowlike; stolid; placid
+    idea:
+      title: everything but give milk
+      text: >-
+        You've seen a cow contentedly munching its cud. Nothing seems capable of
+        disturbing this animal. Some people are like a cow — calm, patient, placid,
+        phlegmatic, vegetable-like. They are bovine.
+    keywords:
+      - [cow*, ox, cattle, stolid*, placid*, calm*, phlegmatic*, patient*, dull*, unexcit*, sluggish*, vegetable*]
+
+  - word: nostalgia
+    pronunciation: nə-STAL'-jə
+    partOfSpeech: noun
+    definition: Acute feeling of homesickness; longing for the past
+    idea:
+      title: good old days
+      text: >-
+        Do you sometimes experience a keen, almost physical, longing for associations or
+        places of the past? This common feeling is called nostalgia.
+    keywords:
+      - [homesick*, longing, long for, yearn*, past, old days, miss*, wistful*, remember*, memor*, sentimental*]
+
+  - word: cacophony
+    pronunciation: kə-KOF'-ə-nee
+    partOfSpeech: noun
+    definition: Harsh sound
+    idea:
+      title: sounds that grate
+      text: >-
+        Some sounds are so harsh, grating, and discordant that they offend the ear. They
+        lack all sweetness, harmony, pleasantness. Traffic noises of a big city,
+        electronic rock music, chalk squeaking on a blackboard. Such blaring,
+        ear-splitting, or spine-tingling sounds are called cacophonous.
+    keywords:
+      - [harsh*, grating, discord*, unpleasant*, ugly, jarring, noise*, noisy, racket, din, ear-split*, unmusical]
+
+  - word: carnivorous
+    pronunciation: kahr-NIV'-ər-əs
+    partOfSpeech: adjective
+    definition: Meat-eating; subsisting solely on meat
+    idea:
+      title: eating habits
+      text: >-
+        Lions, tigers, wolves, and some other mammals subsist entirely on flesh. No
+        spinach, salad greens, whole-wheat cereals, sugar, or spices — just good, red
+        meat. These mammals are carnivorous.
+    keywords:
+      - [meat*, flesh*]
+
+  - word: clandestine
+    pronunciation: klan-DES'-tin
+    partOfSpeech: adjective
+    definition: Secret; concealed
+    idea:
+      title: private and public
+      text: >-
+        But there are other activities that are kept not only private, but
+        well-shrouded in secrecy and concealed from public knowledge. These activities
+        are unethical, illegal, or unsafe. Arrangements, activities, or meetings that
+        fall under this category are called clandestine.
+    keywords:
+      - [secret*, conceal*, hidden, hide, covert*, surreptitious*, stealth*, furtive*, undercover, underhand*, sneak*, illicit]
+
+flow:
+  - ideas: [penury, vicarious, ephemeral, euphemism, badinage, bovine, nostalgia, cacophony, carnivorous, clandestine]
+  - pronounce: [penury, vicarious, ephemeral, euphemism, badinage, bovine, nostalgia, cacophony, carnivorous, clandestine]
+  - exercise: work
+  - exercise: understand-1
+  - exercise: understand-2
+  - exercise: recall
+
+exercises:
+  - id: work
+    type: match
+    title: Can you work with the words?
+    pairs:
+      - [penury, poverty]
+      - [vicarious, secondhand]
+      - [ephemeral, impermanent]
+      - [euphemism, circumlocution]
+      - [badinage, banter]
+      - [bovine, "placid; stolid; cowlike"]
+      - [nostalgia, homesickness]
+      - [cacophony, harsh noise]
+      - [carnivorous, meat-eating]
+      - [clandestine, secret]
+
+  - id: understand-1
+    type: yesno
+    title: Do you understand the words? (I)
+    items:
+      - [penury, Do wealthy people normally live in penury?, no]
+      - [vicarious, Is a vicarious thrill one that comes from direct participation?, no]
+      - [ephemeral, Do ephemeral things last a very short time?, yes]
+      - [euphemism, "Is a euphemism the substitution of an inoffensive term for another of the same meaning that may sound offensive, vulgar, or indelicate?", yes]
+      - [badinage, Does badinage show lighthearted frivolity?, yes]
+      - [bovine, Are bovine people high-strung and nervous?, no]
+      - [nostalgia, Does one get a feeling of nostalgia for past occurrences and relationships?, yes]
+      - [cacophony, Is cacophony pleasant and musical?, no]
+      - [carnivorous, Do carnivorous animals eat meat?, yes]
+      - [clandestine, Is a clandestine meeting conducted in secrecy?, yes]
+
+  # The printed key reads "7-O" in the scan; "nostalgia — longing for the past" is plainly
+  # a pair of synonyms, so item 7 is keyed Same.
+  - id: understand-2
+    type: yesno
+    labels: [Same, Opposite]
+    title: Do you understand the words? (II)
+    instructions: (The new words used in this test will be discussed in later sections of this chapter.)
+    items:
+      - [penury, penury — affluence, opposite]
+      - [vicarious, vicarious — actual, opposite]
+      - [ephemeral, ephemeral — eternal, opposite]
+      - [euphemism, euphemism — less offensive word, same]
+      - [badinage, "badinage — light, teasing talk", same]
+      - [bovine, bovine — high-strung, opposite]
+      - [nostalgia, nostalgia — longing for the past, same]
+      - [cacophony, cacophony — euphony, opposite]
+      - [carnivorous, carnivorous — herbivorous, opposite]
+      - [clandestine, clandestine — hidden, same]
+
+  - id: recall
+    type: recall
+    title: Can you recall the words?
+    items:
+      - [cacophony, harsh sound]
+      - [ephemeral, having a short life]
+      - [penury, dire poverty]
+      - [euphemism, substitution of an indirect or pleasant word or phrase for a possibly offensive one of the same meaning]
+      - [vicarious, "experienced as a spectator, rather than as a participant"]
+      - [nostalgia, acute feeling of homesickness]
+      - [badinage, "light, half-teasing banter"]
+      - [carnivorous, subsisting solely on meat]
+      - [bovine, cowlike; stolid]
+      - [clandestine, secret; concealed]

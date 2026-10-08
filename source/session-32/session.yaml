@@ -1,0 +1,226 @@
+# Session 32 — Chapter 12, How to Flatter Your Friends
+# Transcribed from the user's copy of Word Power Made Easy (pp. 341–347).
+#
+# Word list = the book's "Can you pronounce the words?" list for this session.
+# Definitions use the book's own wording (teaser preview, matching clues, recall clues).
+# Idea texts are short excerpts of the book's IDEAS paragraphs.
+
+number: 32
+chapter: 12
+title: How to Flatter Your Friends
+subtitle: Ten adjectives of wholehearted approval
+intro: >-
+  In Chapter 11 we discussed ten basic words that you might use to show your
+  disapproval. In this chapter we discuss ten adjectives that indicate wholehearted approval.
+teaser:
+  prompt: "What adjective aptly describes people who are:"
+  items:
+    - friendly and easy to get along with?
+    - tireless?
+    - simple, frank, aboveboard?
+    - keen-minded?
+    - generous, noble, and forgiving?
+    - able to do many things skillfully?
+    - unflinching in the face of pain or disaster?
+    - brave, fearless?
+    - charming and witty?
+    - smooth, polished, cultured?
+
+words:
+  - word: convivial
+    pronunciation: kən-VIV'-ee-əl
+    partOfSpeech: adjective
+    definition: Friendly and easy to get along with; companionable, gregarious
+    idea:
+      title: put the kettle on, Polly
+      text: >-
+        They are friendly, happy, extroverted, and gregarious — the sort of people who will
+        invite you out for a drink. They're sociable, genial, cordial, affable — and they like
+        parties and all the eating and drinking that goes with them.
+    keywords:
+      - [friend*, sociab*, gregarious*, companionab*, genial*, cordial*, affab*, jovial*, part*, festive, convivial, outgoing, good company, good fellowship]
+
+  - word: indefatigable
+    pronunciation: in'-də-FAT'-ə-gə-bəl
+    partOfSpeech: adjective
+    definition: Tireless
+    idea:
+      title: you can't tire them
+      text: >-
+        Some people apparently have boundless, illimitable energy — they're on the go from
+        morning to night, working hard, playing hard, never tiring.
+    keywords:
+      - [tireless*, never tir*, untiring, inexhaustib*, energ*, unflagging, not tire, don't tire, without tiring, never get tired, never gets tired, never fatigue*]
+
+  - word: ingenuous
+    pronunciation: in-JEN'-yōō-əs
+    partOfSpeech: adjective
+    definition: Simple and honest; frank, aboveboard
+    idea:
+      title: no tricks, no secrets
+      text: >-
+        They are pleasingly frank, utterly lacking in pretense or artificiality, in fact quite
+        unable to hide their feelings or thoughts.
+    keywords:
+      - [frank*, honest*, aboveboard, above board, open*, artless*, simple, sincere*, candid*, guileless*, innocent*, naive, natural*, unsophisticat*, without pretense, no pretense]
+
+  - word: perspicacious
+    pronunciation: pur'-spə-KAY'-shəs
+    partOfSpeech: adjective
+    definition: Keen-minded
+    idea:
+      title: sharp as a razor
+      text: >-
+        They have minds like steel traps; their insight into problems that would confuse or
+        mystify people of less keenness or discernment is just short of amazing.
+    keywords:
+      - [keen*, sharp*, astute*, shrewd*, perceptive*, insight*, discern*, acute*, clever*, intelligen*, smart, quick-witted, quick witted]
+
+  - word: magnanimous
+    pronunciation: mag-NAN'-ə-məs
+    partOfSpeech: adjective
+    definition: Noble, forgiving; generous about forgiving a slight, an insult, an injury
+    idea:
+      title: no placating necessary
+      text: >-
+        They are most generous about forgiving a slight, an insult, an injury. Never do they
+        harbor resentment, store up petty grudges, or waste energy or thought on means of
+        revenge or retaliation.
+    keywords:
+      - [forgiv*, generous*, generosity, noble, big-hearted*, big hearted*, no grudge*, not resent*, no resentment, bighearted*, magnanim*, gracious*, high-minded]
+
+  - word: versatile
+    pronunciation: VUR'-sə-təl
+    partOfSpeech: adjective
+    definition: Capable in many fields; able to do many things skillfully
+    idea:
+      title: one-person orchestras
+      text: >-
+        The range of their aptitudes is truly formidable. In case you're thinking "Jack of
+        all trades …," you're wrong — they're masters of all trades.
+    keywords:
+      - [many, multiple, various, several, wide range, all-round*, all round*, all trades, multi*, every]
+      - [skill*, field*, thing*, talent*, abilit*, capab*, able, trade*, direction*, area*, task*, gifted]
+
+  - word: stoical
+    pronunciation: STŌ'-ə-kəl
+    partOfSpeech: adjective
+    definition: Uncomplaining; unflinching in the face of pain or disaster
+    idea:
+      title: no grumbling
+      text: >-
+        They bear their troubles bravely, never ask for sympathy, never yield to sorrow,
+        never wince at pain.
+    keywords:
+      - [uncomplain*, without complain*, not complain*, never complain*, no complain*, unflinching*, never flinch*, without flinch*, endur*, bear*, brave*, patien*, unemotional*, impassive*, fortitude, calm*, stoic*, accept*]
+
+  - word: intrepid
+    pronunciation: in-TREP'-id
+    partOfSpeech: adjective
+    definition: Courageous; brave, fearless
+    idea:
+      title: no fear
+      text: >-
+        They are strangers to fear, they're audacious, dauntless, contemptuous of danger and
+        hardship.
+    keywords:
+      - [fearless*, brave*, courag*, bold*, dauntless*, daring*, valiant*, valor*, no fear, without fear, unafraid, heroic*, audacious*, gutsy]
+
+  - word: scintillating
+    pronunciation: SIN'-tə-layt-ing
+    partOfSpeech: adjective
+    definition: Witty; charming and witty, brilliant and entertaining
+    idea:
+      title: no dullness
+      text: >-
+        They are witty, clever, delightful; and naturally, also, they are brilliant and
+        entertaining conversationalists.
+    keywords:
+      - [witty, wit, clever*, brilliant*, sparkl*, charming*, entertain*, dazzl*, lively, vivacious*, delightful*, interesting]
+
+  - word: urbane
+    pronunciation: ur-BAYN'
+    partOfSpeech: adjective
+    definition: Polished, sophisticated; smooth, polished, cultured; courteous, suave
+    idea:
+      title: city slickers
+      text: >-
+        They are cultivated, poised, tactful, socially so experienced, sophisticated, and
+        courteous that they're at home in any group, at ease under all circumstances of social
+        intercourse.
+    keywords:
+      - [polish*, sophisticat*, suave*, cultured, cultivat*, refined*, refinement, courteous*, smooth*, poised*, tactful*, elegant*, worldly, graceful*, gracious*, debonair]
+
+flow:
+  - ideas: [convivial, indefatigable, ingenuous, perspicacious, magnanimous, versatile, stoical, intrepid, scintillating, urbane]
+  - pronounce: [convivial, indefatigable, ingenuous, perspicacious, magnanimous, versatile, stoical, intrepid, scintillating, urbane]
+    heading: Can you pronounce the words?
+  - exercise: work
+  - exercise: understand-1
+  - exercise: understand-2
+  - exercise: recall
+
+exercises:
+  # Printed key: "1-i, 2~, 3-a, …" — item 2 is damaged in the scan; indefatigable = e (tireless)
+  # is the only remaining clue.
+  - id: work
+    type: match
+    title: Can you work with the words?
+    pairs:
+      - [convivial, friendly]
+      - [indefatigable, tireless]
+      - [ingenuous, frank]
+      - [perspicacious, keen-minded]
+      - [magnanimous, noble]
+      - [versatile, capable in many directions]
+      - [stoical, unflinching]
+      - [intrepid, fearless]
+      - [scintillating, witty]
+      - [urbane, "polished, sophisticated"]
+
+  - id: understand-1
+    type: yesno
+    labels: [True, False]
+    title: Do you understand the words? (I)
+    items:
+      - [convivial, Convivial people are unfriendly., false]
+      - [indefatigable, Anyone who is indefatigable tires easily., false]
+      - [ingenuous, An ingenuous person is artful and untrustworthy., false]
+      - [perspicacious, A perspicacious person is hard to fool., true]
+      - [magnanimous, A magnanimous person is easily insulted., false]
+      - [versatile, A versatile person does many things well., true]
+      - [stoical, A stoical person always complains of his hard lot., false]
+      - [intrepid, An intrepid explorer is not easily frightened., true]
+      - [scintillating, A scintillating speaker is interesting to listen to., true]
+      - [urbane, Someone who is urbane is always making enemies., false]
+
+  - id: understand-2
+    type: yesno
+    labels: [Same, Opposite]
+    title: Do you understand the words? (II)
+    items:
+      - [convivial, convivial — hostile, opposite]
+      - [indefatigable, indefatigable — enervated, opposite]
+      - [ingenuous, ingenuous — worldly, opposite]
+      - [perspicacious, perspicacious — obtuse, opposite]
+      - [magnanimous, magnanimous — petty, opposite]
+      - [versatile, versatile — well-rounded, same]
+      - [stoical, stoical — unemotional, same]
+      - [intrepid, intrepid — timid, opposite]
+      - [scintillating, scintillating — banal, opposite]
+      - [urbane, urbane — crude, opposite]
+
+  - id: recall
+    type: recall
+    title: Can you recall the words?
+    items:
+      - [scintillating, witty]
+      - [magnanimous, "noble, forgiving"]
+      - [versatile, capable in many fields]
+      - [perspicacious, keen-minded]
+      - [stoical, uncomplaining]
+      - [convivial, friendly]
+      - [urbane, poised; polished]
+      - [intrepid, courageous]
+      - [indefatigable, tireless]
+      - [ingenuous, simple and honest; frank]

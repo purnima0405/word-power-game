@@ -1,0 +1,364 @@
+# Session 37 — Chapter 12, Ready for a Strong Review?
+# Transcribed from the user's copy of Word Power Made Easy (pp. 380–391).
+# Teaser answers transcribed from Chapter 18 (pp. 518–519).
+#
+# This session introduces no new words: it is the book's series of tests on all the
+# chapter words, followed by the chapter review and the teaser questions.
+
+number: 37
+chapter: 12
+title: Ready for a Strong Review?
+subtitle: Drill, drill, drill! Review, review, review!
+intro: >-
+  Drill, drill, drill! This is the important secret of learning words thoroughly. Review,
+  review, review! This is the secret of remembering, assimilating, digesting, and keeping as
+  permanent acquisitions all the new words you have learned.
+
+flow:
+  - exercise: work-1
+  - exercise: work-2
+  - exercise: work-3
+  - exercise: work-4
+  - exercise: understand-1
+  - exercise: understand-2
+  - exercise: understand-3
+  - exercise: understand-4
+  - exercise: recall-1
+  - exercise: recall-2
+  - exercise: recall-3
+  - exercise: recall-4
+  - exercise: recall-5
+  - exercise: recall-6
+  - exercise: further-1
+  - exercise: further-2
+  - exercise: further-3
+  - exercise: review-words
+  - exercise: review-roots
+  - exercise: teasers
+
+exercises:
+  - id: work-1
+    type: match
+    title: Can you work with the words? (I)
+    pairs:
+      - [retrospect, backward look]
+      - [acumen, mental keenness]
+      - [magnanimity, generosity]
+      - [pusillanimity, pettiness]
+      - [unanimity, complete agreement]
+      - [equanimity, calmness]
+      - [animosity, malevolence]
+      - [versatility, ability in many fields]
+
+  - id: work-2
+    type: match
+    title: Can you work with the words? (II)
+    pairs:
+      - [stoicism, uncomplaining attitude to pain or trouble]
+      - [intrepidity, fearlessness]
+      - [trepidation, fear]
+      - [scintillation, sparkle]
+      - [urbanity, "polish, cultivation"]
+      - [introspection, inward look]
+      - [circumspection, "care, cautiousness"]
+      - [speciousness, falsity]
+
+  # "urban" is explained in Session 36 but not in its pronunciation lists, so it is plain text here.
+  - id: work-3
+    type: match
+    title: Can you work with the words? (III)
+    pairs:
+      - [exurbs, regions far from the city]
+      - [pusillanimous, petty]
+      - [unanimous, of one mind]
+      - [animus-word, ill will]
+      - [rustic, countrified]
+      - [urban, pertaining to the city]
+      - [introspective, self-analytical]
+      - [circumspect, cautious]
+      - [specious, "false, though plausible"]
+
+  # Printed key "… 3-cl, … 7~, …" is damaged in the scan; stoic = d (one who controls his
+  # emotions) and rusticate = c (spend time in the country) are the only remaining clues.
+  - id: work-4
+    type: match
+    title: Can you work with the words? (IV)
+    pairs:
+      - [perspicacity, keen intelligence]
+      - [perspicuity, clearness]
+      - [stoic, one who controls his emotions]
+      - [scintilla, a very small amount]
+      - [scintillate, to be witty]
+      - [rural, pertaining to the country]
+      - [rusticate, spend time in the country]
+      - [introspect, to look inward]
+      - [perspicuous, "clear, understandable"]
+      - [perspicacious, keen-minded]
+
+  - id: understand-1
+    type: yesno
+    title: Do you understand the words? (I)
+    items:
+      - [retrospect, Does life often seem pleasanter in retrospect?, yes]
+      - [acuity, Are people of acuity gullible?, no]
+      - [perspicacity, Is perspicacity a common characteristic?, no]
+      - [acumen, Is a person of acumen likely to be naive?, no]
+      - [perspicuous, Is a perspicuous style of writing easy to read?, yes]
+      - [perspicuity, Should all writers aim at perspicuity?, yes]
+      - [magnanimity, Is magnanimity a characteristic of small-minded people?, no]
+      - [pusillanimous, Does a person of pusillanimous mind often think of petty revenge?, yes]
+      - [unanimous, Is a unanimous opinion one in which all concur?, yes]
+
+  - id: understand-2
+    type: yesno
+    title: Do you understand the words? (II)
+    items:
+      - [equanimity, Is it easy to preserve one's equanimity under trying circumstances?, no]
+      - [animus-word, Do we bear animus toward our enemies?, yes]
+      - [animosity, Do we usually feel great animosity toward our friends?, no]
+      - [versatility, Do we admire versatility?, yes]
+      - [stoic, Does a stoic usually complain?, no]
+      - [stoicism, Is stoicism a mark of an uninhibited personality?, no]
+      - [intrepidity, Do cowards show intrepidity in the face of danger?, no]
+      - [trepidation, Do cowards often feel a certain amount of trepidation?, yes]
+      - [scintilla, Is a scintilla of evidence a great amount?, no]
+      - [scintillate, Do dull people scintillate?, no]
+      - [urbanity, Is urbanity a characteristic of boorish people?, no]
+
+  # Item 2 concerns "urban", which is not in the pronunciation lists (plain text).
+  - id: understand-3
+    type: yesno
+    title: Do you understand the words? (III)
+    items:
+      - [rural, Is New York City a rural community?, no]
+      - [urban, Is a village an urban community?, no]
+      - [rusticate, Do you rusticate in the city?, no]
+      - [introspective, Are extroverts very introspective?, no]
+      - [introspection, Does an introvert spend a good deal of time in introspection?, yes]
+      - [circumspect, "In dangerous circumstances, is it wise to be circumspect?", yes]
+      - [specious, Do specious arguments often sound convincing?, yes]
+
+  # Printed key for items 11–19 is damaged in the scan ("11~1~~13~14-0,1~1~1~18~1~");
+  # only 14-O and the S/O pattern are legible. Items 11–19 below are reconstructed from
+  # meaning: 11 O, 12 O, 13 O, 14 O, 15 S, 16 S, 17 S, 18 O, 19 S.
+  - id: understand-4
+    type: yesno
+    labels: [Same, Opposite]
+    title: Do you understand the words? (IV)
+    items:
+      - [retrospect, retrospect — prospect, opposite]
+      - [acute, acute — perspicacious, same]
+      - [acumen, acumen — stupidity, opposite]
+      - [perspicuous, perspicuous — confused, opposite]
+      - [magnanimous, magnanimous — noble, same]
+      - [pusillanimous, pusillanimous — petty, same]
+      - [unanimous, unanimous — divided, opposite]
+      - [equanimity, equanimity — nervousness, opposite]
+      - [animosity, animosity — hostility, same]
+      - [animus-word, animus — friendliness, opposite]
+      - [versatility, versatility — monomania, opposite]
+      - [stoicism, stoicism — cowardice, opposite]
+      - [intrepidity, intrepidity — fear, opposite]
+      - [trepidation, trepidation — courage, opposite]
+      - [scintilla, scintilla — slight amount, same]
+      - [urbanity, urbanity — refinement, same]
+      - [rustic, rustic — crude, same]
+      - [rural, rural — urban, opposite]
+      - [introspective, introspective — self-analytic, same]
+      - [circumspect, circumspect — careless, opposite]
+      - [specious, specious — true, opposite]
+
+  - id: recall-1
+    type: recall
+    title: Can you recall the words? (I)
+    items:
+      - [versatility, ability in many fields]
+      - [urban, pertaining to the city (adj.)]
+      - [rusticate, to spend time in the country]
+      - [scintilla, merest spark; small amount]
+      - [intrepidity, courage]
+
+  - id: recall-2
+    type: recall
+    title: Can you recall the words? (II)
+    items:
+      - [stoicism, unflinching fortitude]
+      - [rustic, countrified; unpolished]
+      - [rural, pertaining to the countryside (adj.)]
+      - [retrospect, a looking back to the past]
+      - [magnanimity, nobleness of mind or spirit]
+
+  - id: recall-3
+    type: recall
+    title: Can you recall the words? (III)
+    items:
+      - [acuity, keen-mindedness]
+      - [perspicuous, "clear, lucid"]
+      - [pusillanimous, "petty, mean"]
+      - [unanimous, all of one mind or opinion]
+      - [[animus-word, animosity], ill will]
+
+  # Items 1–4 share one clue ("keenness of mind"); the key accepts perspicacity or
+  # perspicaciousness for 1 and acumen, acuity, acuteness "(2–4 in any order)".
+  - id: recall-4
+    type: recall
+    title: Can you recall the words? (IV)
+    items:
+      - [[perspicacity, perspicaciousness], keenness of mind (p…)]
+      - [[acumen, acuity, acuteness], keenness of mind]
+      - [[acumen, acuity, acuteness], keenness of mind (a…)]
+      - [[acumen, acuity, acuteness], keenness of mind (a…)]
+      - [perspicuity, clearness of style or language]
+      - [stoic, "one who keeps his emotions, during times of trouble, hidden"]
+      - [urbanity, "sophistication, courtesy, refinement"]
+
+  # Headed "(VI" in the scan; it is the fifth recall test.
+  - id: recall-5
+    type: recall
+    title: Can you recall the words? (V)
+    items:
+      - [pusillanimity, pettiness of character]
+      - [unanimity, noun form of unanimous]
+      - [equanimity, "mental calmness, balance"]
+      - [trepidation, fear and trembling]
+      - [scintillate, to sparkle with wit and humor]
+
+  # The book's key gives "introspective" for item 1, whose clue calls for a noun
+  # ("a looking inward …"); introspection is accepted as well.
+  - id: recall-6
+    type: recall
+    title: Can you recall the words? (VI)
+    items:
+      - [[introspective, introspection], a looking inward; an examining of one's mental processes or emotional reactions]
+      - [circumspect, cautious]
+      - [specious, "seemingly true, actually false"]
+      - [introspect, to think of one's mental processes]
+      - [circumspection, "care, watchfulness"]
+
+  - id: further-1
+    type: match
+    title: "Three further tests · I. matching"
+    pairs:
+      - [convivial, "companionable, gregarious"]
+      - [indefatigable, tireless]
+      - [ingenuous, frank]
+      - [perspicacious, keen-minded]
+      - [magnanimous, "noble, forgiving"]
+      - [versatile, capable in many directions]
+      - [stoical, unflinching; unemotional]
+      - [intrepid, brave]
+      - [scintillating, witty]
+      - [urbane, courteous; polished; suave]
+
+  - id: further-2
+    type: yesno
+    labels: [Same, Opposite]
+    title: "Three further tests · II. same or opposite?"
+    items:
+      - [vivacious, vivacious — sluggish, opposite]
+      - [vital, vital — crucial, same]
+      - [ennui, ennui — boredom, same]
+      - [bon vivant, bon vivant — gourmand, same]
+      - [gourmet, gourmet — ascetic, opposite]
+      - [ingenuous, ingenuous — crafty, opposite]
+      - [naive, naive — sophisticated, opposite]
+      - [credulous, credulous — skeptical, opposite]
+      - [disingenuous, disingenuous — insincere, same]
+      - [credo-word, credo — belief, same]
+
+  - id: further-3
+    type: recall
+    title: "Three further tests · III. changing parts of speech"
+    instructions: Change these adjectives to nouns not ending in -ness.
+    items:
+      - [indefatigability, indefatigable]
+      - [perspicacity, perspicacious]
+      - [stoicism, stoical]
+      - [urbanity, urbane]
+      - [naivete, naive]
+      - [incredulity, incredulous]
+      - [incredibility, incredible]
+      - [perspicuity, perspicuous]
+      - [magnanimity, magnanimous]
+      - [pusillanimity, pusillanimous]
+
+  - id: review-words
+    type: choice
+    title: "Chapter review · A. Do you recognize the words?"
+    items:
+      - { question: "Tireless", options: [convivial, indefatigable, versatile], answer: indefatigable }
+      - { question: "Frank, unsophisticated", options: [ingenuous, ingenious, intrepid], answer: ingenuous }
+      - { question: "Unflinching, uncomplaining", options: [perspicacious, urbane, stoical], answer: stoical }
+      - { question: "Noble, forgiving, generous", options: [pusillanimous, unanimous, magnanimous], answer: magnanimous }
+      - { question: "Between cities", options: [interurban, intraurban, exurban], answer: interurban }
+      - { question: "Giving birth to live young", options: [oviparous, ovulation, viviparous], answer: viviparous }
+      - { question: "Tedium, boredom", options: [ennui, joie de vivre, vitality], answer: ennui }
+      - { question: "Connoisseur of choice food", options: [gourmet, gourmand, glutton], answer: gourmet }
+      - { question: "Inexperienced in the ways of the world", options: [credulous, naive, credible], answer: naive }
+      - { question: "Easily tricked", options: [gullible, incredulous, ingenious], answer: gullible }
+      - { question: "Backward look", options: [prospect, retrospect, introspection], answer: retrospect }
+      - { question: "Clearness", options: [perspicacity, perspicuity, intrepidity], answer: perspicuity }
+      - { question: "Resentment", options: [animosity, stoicism, urbanity], answer: animosity }
+      - { question: "Countrified", options: [rustic, specious, circumspect], answer: rustic }
+
+  # Key item 4 is printed "Hgg" in the scan: ovum = egg.
+  - id: review-roots
+    type: roots
+    title: "Chapter review · B. Can you recognize roots?"
+    items:
+      - [vivo, to live, vivacious]
+      - [sectus, cut, vivisection]
+      - [pareo, "to give birth, produce", viviparous]
+      - [ovum, egg, oviparous]
+      - [vita, life, vital]
+      - [bon, good, bon vivant]
+      - [credo, to believe, credible]
+      - [specto, to look, spectator]
+      - [acuo, to sharpen, acupuncture]
+      - [punctus, point, punctuate]
+      - [pungo, to pierce sharply, pungent]
+      - [animus, mind, animosity]
+      - [pusillus, tiny, pusillanimous]
+      - [magnus, "big, great, large", magnanimous]
+      - [unus, one, unanimous]
+      - [aequus (equ-), equal, equanimity]
+      - ["verto, versus", to turn, versatile]
+      - [stoa, porch, stoical]
+      - [trepido, to tremble, trepidation]
+      - [scintilla, spark, scintillate]
+      - [urbs, city, urban]
+      - ["rus, ruris", "country, countryside", rural]
+
+  # Answers from Chapter 18, "CHAPTER 12". Multi-part questions are split into one item per part.
+  - id: teasers
+    type: teaser
+    title: Teaser questions for the amateur etymologist
+    items:
+      - ["to live on (verb; noun form) — from vivo, to live", "Survive. Noun: survival."]
+      - - vivarium
+        - >-
+          Vivarium (vī-VAIR'-ee-əm) — enclosed area in which plants and (small) animals live in
+          conditions resembling their natural habitat. The suffix -ium usually signifies place
+          where — solarium, a place for the sun to enter; aquarium, a place for water (Latin
+          aqua, water), or fish tank.
+      - [vita (asked for before an interview for a professional position), "Vita (VĪ'-tə), etymologically, life, is one's professional or career resume."]
+      - ["animal with one horn (unus, one)", "Unicorn (Latin cornu, horn)."]
+      - [of one form (unus), Uniform.]
+      - [to make one (unus), "Unify (-fy, from facio, to make)."]
+      - [oneness (unus), Unity.]
+      - [one-wheeled vehicle (unus), "Unicycle (Greek kyklos, circle, wheel)."]
+      - ["anniversary (annus, year; verto, versus, to turn)", Anniversary — a year has turned.]
+      - ["universe (unus, one; verto, versus, to turn)", Universe — everything turning as one.]
+      - - university (unus, one; verto, versus, to turn)
+        - >-
+          University — highest institute of education — universal subjects taught, learned,
+          etc., i.e., the curriculum covers the universe, is in no way restricted, etc.
+      - [between states (adj.; inter-), Interstate.]
+      - [between nations (adj.; inter-), International.]
+      - [in the middle between elementary and advanced (adj.; inter-), Intermediate.]
+      - [to break in (between people conversing; inter-), "Interrupt (Latin rumpo, ruptus, to break)."]
+      - [between persons (adj.; inter-), Interpersonal.]
+      - [within one state (adj.; intra-), Intrastate.]
+      - [within one nation (adj.; intra-), Intranational.]
+      - [within one's own person or mind (adj.; intra-), Intrapersonal or intrapsychic.]
+      - [within the muscles (adj.; intra-), Intramuscular.]

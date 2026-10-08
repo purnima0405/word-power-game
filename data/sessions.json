@@ -2220,7 +2220,7 @@
         "heading": "3. no help",
         "rootIds": [
           "corrigo",
-          "in-prefix"
+          "in-negative"
         ],
         "wordIds": [
           "incorrigibility"
@@ -2322,6 +2322,7 @@
       "notus",
       "summus",
       "corrigo",
+      "in-negative",
       "vetus",
       "con-prefix"
     ],
@@ -2346,7 +2347,7 @@
         "heading": "1. of time and place",
         "rootIds": [
           "chronos",
-          "ana-prefix",
+          "ana-negative",
           "metron",
           "syn-prefix",
           "suffix-ize"
@@ -2499,6 +2500,7 @@
     ],
     "rootIds": [
       "chronos",
+      "ana-negative",
       "syn-prefix",
       "suffix-ize",
       "sym-prefix",
@@ -2792,6 +2794,5243 @@
       "s18-matching",
       "s18-more-matching",
       "s18-recall"
+    ]
+  },
+  {
+    "id": "s19",
+    "number": 19,
+    "chapter": 9,
+    "kind": "lesson",
+    "title": "Actions",
+    "subtitle": "Ten ideas, ten verbs",
+    "intro": "The richer and more extensive your vocabulary of verbs, the more accurately and expressively you can communicate your understanding of actions, reactions, attitudes, and emotions.",
+    "teaser": {
+      "prompt": "What verb means to:",
+      "items": [
+        "belittle?",
+        "be purposely confusing?",
+        "tickle someone's fancy?",
+        "flatter fulsomely?",
+        "prohibit some food or activity?",
+        "make unnecessary?",
+        "work against?",
+        "spread slander?",
+        "give implicit forgiveness for a misdeed?",
+        "change hostility to friendliness?"
+      ]
+    },
+    "sections": [
+      {
+        "kind": "ideas",
+        "wordIds": [
+          "disparage",
+          "equivocate",
+          "titillate",
+          "adulate",
+          "proscribe",
+          "obviate",
+          "militate",
+          "malign",
+          "condone",
+          "placate"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "wordIds": [
+          "disparage",
+          "equivocate",
+          "titillate",
+          "adulate",
+          "proscribe",
+          "obviate",
+          "militate",
+          "malign",
+          "condone",
+          "placate"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s19-work"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s19-understand"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s19-use"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s19-recall"
+      }
+    ],
+    "wordIds": [
+      "disparage",
+      "equivocate",
+      "titillate",
+      "adulate",
+      "proscribe",
+      "obviate",
+      "militate",
+      "malign",
+      "condone",
+      "placate"
+    ],
+    "rootIds": [],
+    "exerciseIds": [
+      "s19-work",
+      "s19-understand",
+      "s19-use",
+      "s19-recall"
+    ]
+  },
+  {
+    "id": "s20",
+    "number": 20,
+    "chapter": 9,
+    "kind": "lesson",
+    "title": "Origins and Related Words",
+    "subtitle": "par, aequus, vox — equality, yes and no, and statements of various kinds",
+    "intro": "Disparage and equivocate are both built on Latin words meaning equal.",
+    "sections": [
+      {
+        "kind": "topic",
+        "heading": "1. equality",
+        "rootIds": [
+          "par",
+          "dis-negative",
+          "suffix-ment",
+          "con-com-prefix"
+        ],
+        "wordIds": [
+          "disparagement",
+          "disparaging",
+          "parity",
+          "disparity",
+          "disparate",
+          "peer"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "2. how to say yes and no",
+        "rootIds": [
+          "aequus-equ",
+          "vox-vocis"
+        ],
+        "wordIds": [
+          "equivocation",
+          "equivocal",
+          "unequivocal"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "3. statements of various kinds",
+        "rootIds": [
+          "ambi-prefix"
+        ],
+        "wordIds": [
+          "ambiguous",
+          "ambiguity",
+          "double-entendre"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s20-etymology"
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words?",
+        "wordIds": [
+          "parity",
+          "disparity",
+          "disparate",
+          "disparagement",
+          "disparaging",
+          "peer",
+          "equivocate",
+          "equivocation",
+          "equivocal",
+          "unequivocal",
+          "ambiguous",
+          "ambiguity",
+          "double-entendre"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s20-work"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s20-understand"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s20-recall"
+      }
+    ],
+    "wordIds": [
+      "parity",
+      "disparity",
+      "disparate",
+      "disparagement",
+      "disparaging",
+      "peer",
+      "equivocation",
+      "equivocal",
+      "unequivocal",
+      "ambiguous",
+      "ambiguity",
+      "double-entendre"
+    ],
+    "rootIds": [
+      "par",
+      "dis-negative",
+      "suffix-ment",
+      "con-com-prefix",
+      "aequus-equ",
+      "vox-vocis",
+      "suffix-ate"
+    ],
+    "exerciseIds": [
+      "s20-etymology",
+      "s20-work",
+      "s20-understand",
+      "s20-recall"
+    ]
+  },
+  {
+    "id": "s21",
+    "number": 21,
+    "chapter": 9,
+    "kind": "lesson",
+    "title": "Origins and Related Words",
+    "subtitle": "aequus, equus, vox — more on equality, horses, and voices",
+    "intro": "The root aequus, spelled equ- in English words, is a building block of a whole family of words.",
+    "sections": [
+      {
+        "kind": "topic",
+        "heading": "1. more on equality",
+        "rootIds": [
+          "aequus-equ",
+          "in-negative",
+          "nox-noctis",
+          "animus",
+          "libra",
+          "latus-lateris"
+        ],
+        "wordIds": [
+          "equity",
+          "equitable",
+          "inequity",
+          "inequitable",
+          "iniquity",
+          "iniquitous",
+          "equinox",
+          "equinoctial",
+          "nocturnal",
+          "nocturne",
+          "equanimity",
+          "equability",
+          "equable",
+          "equilibrium",
+          "equilibrist",
+          "equilateral"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "2. not to be confused with horses",
+        "rootIds": [
+          "equus",
+          "suffix-ine",
+          "pedis",
+          "paidos-ped"
+        ],
+        "wordIds": [
+          "equestrian",
+          "equine"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "3. hear voices?",
+        "rootIds": [
+          "vox-vocis",
+          "fero",
+          "magnus"
+        ],
+        "wordIds": [
+          "vociferous",
+          "vocal",
+          "vocalize",
+          "vocalization",
+          "vocalist"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s21-etymology"
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (I)",
+        "wordIds": [
+          "equity",
+          "equitable",
+          "inequity",
+          "inequitable",
+          "iniquity",
+          "iniquitous",
+          "equinox",
+          "equinoctial",
+          "nocturnal",
+          "nocturne"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (II)",
+        "wordIds": [
+          "equanimity",
+          "equability",
+          "equable",
+          "equilibrium",
+          "equilibrist",
+          "equilateral",
+          "equestrian",
+          "equine",
+          "vociferous",
+          "vocal",
+          "vocalize",
+          "vocalization",
+          "vocalist"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s21-work-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s21-work-2"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s21-understand"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s21-recall-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s21-recall-2"
+      }
+    ],
+    "wordIds": [
+      "equity",
+      "equitable",
+      "inequity",
+      "inequitable",
+      "iniquity",
+      "iniquitous",
+      "equinox",
+      "equinoctial",
+      "nocturnal",
+      "nocturne",
+      "equanimity",
+      "equability",
+      "equable",
+      "equilibrium",
+      "equilibrist",
+      "equilateral",
+      "equestrian",
+      "equine",
+      "vociferous",
+      "vocal",
+      "vocalize",
+      "vocalization",
+      "vocalist"
+    ],
+    "rootIds": [
+      "nox-noctis",
+      "animus",
+      "libra",
+      "latus-lateris",
+      "equus",
+      "suffix-ine",
+      "paidos-ped",
+      "fero",
+      "magnus"
+    ],
+    "exerciseIds": [
+      "s21-etymology",
+      "s21-work-1",
+      "s21-work-2",
+      "s21-understand",
+      "s21-recall-1",
+      "s21-recall-2"
+    ]
+  },
+  {
+    "id": "s22",
+    "number": 22,
+    "chapter": 9,
+    "kind": "lesson",
+    "title": "Origins and Related Words",
+    "subtitle": "scribo, via, militis, malus — tickling, flattering, writing, war, and the bad news",
+    "intro": "Titillate, adulate, proscribe, obviate, militate, and malign each open the door to a family of related words.",
+    "sections": [
+      {
+        "kind": "topic",
+        "heading": "1. how to tickle",
+        "rootIds": [],
+        "wordIds": [
+          "titillation"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "2. how to flatter",
+        "rootIds": [
+          "suffix-ory"
+        ],
+        "wordIds": [
+          "adulation",
+          "adulatory"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "3. ways of writing",
+        "rootIds": [
+          "pro-prefix",
+          "scribo-scriptus",
+          "de-prefix",
+          "manus",
+          "sub-prefix",
+          "in-into-prefix",
+          "post"
+        ],
+        "wordIds": [
+          "proscription",
+          "proscriptive"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "4. it's obvious",
+        "rootIds": [
+          "via",
+          "tri-prefix"
+        ],
+        "wordIds": [
+          "obviation",
+          "trivial",
+          "trivialities",
+          "trivia"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "5. war",
+        "rootIds": [
+          "militis"
+        ],
+        "wordIds": [
+          "militant",
+          "militancy"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "6. first the bad news",
+        "rootIds": [
+          "malus",
+          "dico-dictus",
+          "volo",
+          "facio-fec-fic-fy",
+          "droit"
+        ],
+        "wordIds": [
+          "malign-adj",
+          "malignant",
+          "malignancy",
+          "malignity",
+          "malediction",
+          "maledictory",
+          "malevolent",
+          "malevolence",
+          "maleficent",
+          "maleficence",
+          "malefactor",
+          "malefaction",
+          "maladroit",
+          "maladroitness",
+          "malaise"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s22-etymology"
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (I)",
+        "wordIds": [
+          "titillation",
+          "adulation",
+          "adulatory",
+          "proscription",
+          "proscriptive",
+          "obviation",
+          "trivial",
+          "trivialities",
+          "trivia",
+          "militant",
+          "militancy",
+          "malign-adj",
+          "malignity",
+          "malignant",
+          "malignancy"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (II)",
+        "wordIds": [
+          "malediction",
+          "maledictory",
+          "malevolent",
+          "malevolence",
+          "maleficent",
+          "maleficence",
+          "malefactor",
+          "malefaction",
+          "maladroit",
+          "maladroitness",
+          "malaise"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s22-work-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s22-work-2"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s22-understand"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s22-recall-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s22-recall-2"
+      }
+    ],
+    "wordIds": [
+      "titillation",
+      "adulation",
+      "adulatory",
+      "proscription",
+      "proscriptive",
+      "obviation",
+      "trivial",
+      "trivialities",
+      "trivia",
+      "militant",
+      "militancy",
+      "malign-adj",
+      "malignity",
+      "malignant",
+      "malignancy",
+      "malediction",
+      "maledictory",
+      "malevolent",
+      "malevolence",
+      "maleficent",
+      "maleficence",
+      "malefactor",
+      "malefaction",
+      "maladroit",
+      "maladroitness",
+      "malaise"
+    ],
+    "rootIds": [
+      "suffix-ory",
+      "pro-prefix",
+      "scribo-scriptus",
+      "de-prefix",
+      "manus",
+      "sub-prefix",
+      "in-into-prefix",
+      "post",
+      "via",
+      "militis",
+      "malus",
+      "dico-dictus",
+      "volo",
+      "facio-fec-fic-fy",
+      "suffix-ence-ancy"
+    ],
+    "exerciseIds": [
+      "s22-etymology",
+      "s22-work-1",
+      "s22-work-2",
+      "s22-understand",
+      "s22-recall-1",
+      "s22-recall-2"
+    ]
+  },
+  {
+    "id": "s23",
+    "number": 23,
+    "chapter": 9,
+    "kind": "lesson",
+    "title": "Origins and Related Words",
+    "subtitle": "bonus, fides, dico, facio, volo, plac-, dono — the good news",
+    "intro": "Malus is bad; bonus is good. The adverb from the Latin adjective bonus is bene, and bene is the root found in words that contrast with the mal- terms of the previous session.",
+    "sections": [
+      {
+        "kind": "topic",
+        "heading": "1. so now what's the good news?",
+        "rootIds": [
+          "bonus-bene",
+          "fides"
+        ],
+        "wordIds": [
+          "benign",
+          "benignant",
+          "benignity",
+          "benignancy",
+          "benediction",
+          "benedictory",
+          "beneficent",
+          "beneficence",
+          "benefactor",
+          "benefaction",
+          "beneficiary",
+          "benevolent",
+          "benevolence",
+          "bona-fide",
+          "fidelity",
+          "infidel",
+          "infidelity"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "2. say, do, and wish",
+        "rootIds": [
+          "dico-dictus",
+          "pre-prefix",
+          "phone",
+          "contra-prefix",
+          "ad-prefix",
+          "facio-fec-fic-fy",
+          "suffix-ory-place",
+          "manus",
+          "volo"
+        ],
+        "wordIds": [
+          "dictatorial",
+          "volition"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "3. if you please!",
+        "rootIds": [
+          "plac-prefix",
+          "suffix-ive",
+          "suffix-ory-place",
+          "im-in",
+          "con-com-prefix"
+        ],
+        "wordIds": [
+          "placation",
+          "placative",
+          "placatory",
+          "implacable",
+          "placable",
+          "implacability",
+          "placability",
+          "placid",
+          "placidity",
+          "complacent",
+          "complacence",
+          "complacency"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "4. how to give — and forgive",
+        "rootIds": [
+          "dono"
+        ],
+        "wordIds": [
+          "condonation"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s23-etymology"
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (I)",
+        "wordIds": [
+          "benign",
+          "benignity",
+          "benignant",
+          "benignancy",
+          "benediction",
+          "benedictory",
+          "beneficent",
+          "beneficence",
+          "benefactor",
+          "benefaction",
+          "beneficiary",
+          "benevolent",
+          "benevolence",
+          "bona-fide",
+          "fidelity",
+          "infidelity",
+          "infidel"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (II)",
+        "wordIds": [
+          "dictatorial",
+          "volition",
+          "placation",
+          "placative",
+          "placatory",
+          "placable",
+          "implacable",
+          "placability",
+          "implacability",
+          "placid",
+          "placidity",
+          "complacent",
+          "complacence",
+          "complacency",
+          "condonation"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s23-work-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s23-work-2"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s23-understand-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s23-understand-2"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s23-recall"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s23-review-words"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s23-review-roots"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s23-teasers"
+      }
+    ],
+    "wordIds": [
+      "benign",
+      "benignity",
+      "benignant",
+      "benignancy",
+      "benediction",
+      "benedictory",
+      "beneficent",
+      "beneficence",
+      "benefactor",
+      "benefaction",
+      "beneficiary",
+      "benevolent",
+      "benevolence",
+      "bona-fide",
+      "fidelity",
+      "infidelity",
+      "infidel",
+      "dictatorial",
+      "volition",
+      "placation",
+      "placative",
+      "placatory",
+      "implacable",
+      "placable",
+      "placability",
+      "implacability",
+      "placid",
+      "placidity",
+      "complacent",
+      "complacence",
+      "complacency",
+      "condonation"
+    ],
+    "rootIds": [
+      "bonus-bene",
+      "fides",
+      "phone",
+      "contra-prefix",
+      "suffix-ory-place",
+      "plac-prefix",
+      "suffix-ive",
+      "im-in",
+      "dono"
+    ],
+    "exerciseIds": [
+      "s23-etymology",
+      "s23-work-1",
+      "s23-work-2",
+      "s23-understand-1",
+      "s23-understand-2",
+      "s23-recall",
+      "s23-review-words",
+      "s23-review-roots",
+      "s23-teasers"
+    ]
+  },
+  {
+    "id": "s24",
+    "number": 24,
+    "chapter": 10,
+    "kind": "lesson",
+    "title": "Speech Habits",
+    "subtitle": "Ten ways of talking — and not talking",
+    "intro": "What kinds of people might you find yourself in conversation with? In this chapter we start by examining ten types, discovering the adjective that aptly describes each one.",
+    "teaser": {
+      "prompt": "What adjective describes people who…",
+      "items": [
+        "are disinclined to conversation?",
+        "are brief and to the point in their speech?",
+        "are blocked or incoherent in their speech?",
+        "show by their speech that they are trite and unimaginative?",
+        "use more words than necessary?",
+        "are forcefully compelling and logical in their speech?",
+        "talk rapidly and fluently?",
+        "are noisy and clamorous?",
+        "are talkative?"
+      ]
+    },
+    "sections": [
+      {
+        "kind": "ideas",
+        "wordIds": [
+          "taciturn",
+          "laconic",
+          "inarticulate",
+          "garrulous",
+          "banal",
+          "verbose",
+          "voluble",
+          "cogent",
+          "vociferous-s24",
+          "loquacious"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words?",
+        "wordIds": [
+          "taciturn",
+          "laconic",
+          "inarticulate",
+          "garrulous",
+          "banal",
+          "verbose",
+          "voluble",
+          "cogent",
+          "vociferous-s24",
+          "loquacious"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s24-work"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s24-understand"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s24-recall"
+      }
+    ],
+    "wordIds": [
+      "taciturn",
+      "laconic",
+      "inarticulate",
+      "garrulous",
+      "banal",
+      "verbose",
+      "voluble",
+      "cogent",
+      "vociferous-s24",
+      "loquacious"
+    ],
+    "rootIds": [],
+    "exerciseIds": [
+      "s24-work",
+      "s24-understand",
+      "s24-recall"
+    ]
+  },
+  {
+    "id": "s25",
+    "number": 25,
+    "chapter": 10,
+    "kind": "lesson",
+    "title": "Origins and Related Words",
+    "subtitle": "taceo and loquor — keeping silent and speaking",
+    "intro": "Taciturn is from a Latin verb taceo, to be silent; loquacious derives from Latin loquor, to speak.",
+    "sections": [
+      {
+        "kind": "topic",
+        "heading": "1. about keeping one's mouth shut",
+        "rootIds": [
+          "taceo",
+          "suffix-ity"
+        ],
+        "wordIds": [
+          "taciturnity"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "2. better left unsaid",
+        "rootIds": [
+          "suffix-ness",
+          "re-prefix",
+          "suffix-ent",
+          "suffix-ence-ency"
+        ],
+        "wordIds": [
+          "tacit",
+          "tacitness",
+          "reticent",
+          "reticence",
+          "reticency"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "3. talk, talk, talk!",
+        "rootIds": [
+          "loquor",
+          "solus",
+          "suffix-ist",
+          "suffix-ize",
+          "venter-ventris",
+          "suffix-ic",
+          "con-prefix",
+          "suffix-al",
+          "suffix-ism",
+          "circum-prefix",
+          "suffix-ory"
+        ],
+        "wordIds": [
+          "loquaciousness",
+          "loquacity",
+          "soliloquy",
+          "soliloquist",
+          "soliloquize",
+          "ventriloquist",
+          "ventriloquism",
+          "ventriloquistic",
+          "ventriloquize",
+          "colloquial",
+          "colloquialism",
+          "circumlocution",
+          "circumlocutory"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s25-etymology"
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words?",
+        "wordIds": [
+          "taciturnity",
+          "tacit",
+          "tacitness",
+          "reticent",
+          "reticence",
+          "reticency",
+          "loquaciousness",
+          "loquacity",
+          "soliloquy",
+          "soliloquist",
+          "soliloquize",
+          "ventriloquist",
+          "ventriloquism",
+          "ventriloquistic",
+          "ventriloquize",
+          "colloquial",
+          "colloquialism",
+          "circumlocution",
+          "circumlocutory"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s25-work"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s25-understand"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s25-recall"
+      }
+    ],
+    "wordIds": [
+      "taciturnity",
+      "tacit",
+      "tacitness",
+      "reticent",
+      "reticence",
+      "reticency",
+      "loquaciousness",
+      "loquacity",
+      "soliloquy",
+      "soliloquist",
+      "soliloquize",
+      "ventriloquist",
+      "ventriloquism",
+      "ventriloquistic",
+      "ventriloquize",
+      "colloquial",
+      "colloquialism",
+      "circumlocution",
+      "circumlocutory"
+    ],
+    "rootIds": [
+      "taceo",
+      "re-prefix",
+      "suffix-ent",
+      "suffix-ence-ency",
+      "loquor",
+      "solus",
+      "venter-ventris",
+      "suffix-al",
+      "suffix-ism",
+      "circum-prefix"
+    ],
+    "exerciseIds": [
+      "s25-etymology",
+      "s25-work",
+      "s25-understand",
+      "s25-recall"
+    ]
+  },
+  {
+    "id": "s26",
+    "number": 26,
+    "chapter": 10,
+    "kind": "lesson",
+    "title": "Origins and Related Words",
+    "subtitle": "Laconia, cogo, magnus, verbum, volvo",
+    "intro": "It is from the name Laconia that we derive our word laconic — pithy, concise, economical in the use of words almost to the point of curtness.",
+    "sections": [
+      {
+        "kind": "topic",
+        "heading": "1. a Spartan virtue",
+        "rootIds": [
+          "laconia",
+          "suffix-ness",
+          "suffix-ity",
+          "suffix-ism"
+        ],
+        "wordIds": [
+          "laconicity",
+          "laconism",
+          "laconicism"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "2. brilliant",
+        "rootIds": [
+          "cogo"
+        ],
+        "wordIds": [
+          "cogency"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "3. back to talk",
+        "rootIds": [
+          "loquor",
+          "e-prefix",
+          "magnus",
+          "grandis",
+          "verbum",
+          "volvo-volutus",
+          "garrio"
+        ],
+        "wordIds": [
+          "eloquent",
+          "eloquence",
+          "magniloquent",
+          "magniloquence",
+          "grandiloquent",
+          "grandiloquence",
+          "verbosity",
+          "volubility",
+          "garrulity"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "4. at large",
+        "rootIds": [
+          "magnus",
+          "animus",
+          "suffix-fy",
+          "suffix-tude",
+          "opus",
+          "opero"
+        ],
+        "wordIds": [
+          "magnanimous",
+          "magnate",
+          "magnum-opus"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "5. words, words, words!",
+        "rootIds": [
+          "verbum",
+          "suffix-al",
+          "suffix-ize"
+        ],
+        "wordIds": [
+          "verbatim",
+          "verbal",
+          "verbalize",
+          "verbiage"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "6. roll on, and on!",
+        "rootIds": [
+          "volvo-volutus",
+          "re-prefix",
+          "suffix-ary",
+          "in-into",
+          "e-prefix"
+        ],
+        "wordIds": [
+          "revolve",
+          "revolution",
+          "revolutionary",
+          "evolve",
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s26-etymology"
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (I)",
+        "wordIds": [
+          "laconicity",
+          "laconism",
+          "laconicism",
+          "eloquent",
+          "eloquence",
+          "magniloquent",
+          "magniloquence",
+          "grandiloquent",
+          "grandiloquence",
+          "verbosity",
+          "volubility",
+          "garrulity",
+          "cogency"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (II)",
+        "wordIds": [
+          "magnanimous",
+          "magnate",
+          "magnum-opus",
+          "verbatim",
+          "verbal",
+          "verbalize",
+          "verbiage",
+          "revolve",
+          "revolution",
+          "revolutionary",
+          "evolve",
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s26-work-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s26-work-2"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s26-understand"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s26-recall"
+      }
+    ],
+    "wordIds": [
+      "laconicity",
+      "laconism",
+      "laconicism",
+      "cogency",
+      "eloquent",
+      "eloquence",
+      "magniloquent",
+      "magniloquence",
+      "grandiloquent",
+      "grandiloquence",
+      "verbosity",
+      "volubility",
+      "garrulity",
+      "magnanimous",
+      "magnate",
+      "magnum-opus",
+      "verbatim",
+      "verbal",
+      "verbalize",
+      "verbiage",
+      "revolve",
+      "revolution",
+      "revolutionary",
+      "evolve",
+      "evolution",
+      "evolutionary"
+    ],
+    "rootIds": [
+      "laconia",
+      "cogo",
+      "grandis",
+      "verbum",
+      "volvo-volutus",
+      "garrio",
+      "suffix-fy",
+      "suffix-tude",
+      "opus",
+      "opero",
+      "suffix-ary",
+      "in-into"
+    ],
+    "exerciseIds": [
+      "s26-etymology",
+      "s26-work-1",
+      "s26-work-2",
+      "s26-understand",
+      "s26-recall"
+    ]
+  },
+  {
+    "id": "s27",
+    "number": 27,
+    "chapter": 10,
+    "kind": "lesson",
+    "title": "Origins and Related Words",
+    "subtitle": "venter, dorsum, fero, somnus, ambulo, sopor",
+    "intro": "The ventriloquist appears to talk from the belly (venter, ventris plus loquor) rather than through the lips.",
+    "sections": [
+      {
+        "kind": "topic",
+        "heading": "1. front and back — and uncles",
+        "rootIds": [
+          "venter-ventris",
+          "auris",
+          "avunculus",
+          "dorsum"
+        ],
+        "wordIds": [
+          "ventral",
+          "ventricle",
+          "auricle",
+          "ventricular",
+          "auricular",
+          "avuncular",
+          "dorsal",
+          "endorse",
+          "endorsement"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "2. the noise and the fury",
+        "rootIds": [
+          "vox-vocis",
+          "fero"
+        ],
+        "wordIds": [
+          "vociferousness",
+          "vociferate",
+          "vociferation"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "3. to sleep or not to sleep — that is the question",
+        "rootIds": [
+          "fero",
+          "somnus",
+          "suffix-ous",
+          "in-negative",
+          "suffix-ent",
+          "suffix-ence-ency",
+          "ambulo"
+        ],
+        "wordIds": [
+          "somniferous",
+          "insomnia",
+          "insomniac",
+          "insomnious",
+          "somnolent",
+          "somnolence",
+          "somnolency",
+          "somnambulism",
+          "somnambulist",
+          "somnambulistic"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "4. a walkaway",
+        "rootIds": [
+          "ambulo",
+          "suffix-ory",
+          "per-prefix",
+          "pre-prefix"
+        ],
+        "wordIds": [
+          "ambulatory",
+          "perambulator",
+          "perambulate",
+          "perambulation",
+          "amble",
+          "preamble"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "5. back to sleep",
+        "rootIds": [
+          "sopor",
+          "fic-prefix"
+        ],
+        "wordIds": [
+          "soporific"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "6. noun suffixes",
+        "rootIds": [
+          "suffix-ness",
+          "articulus",
+          "suffix-ity",
+          "suffix-ion-ation"
+        ],
+        "wordIds": [
+          "inarticulateness",
+          "articulate",
+          "banality"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s27-etymology"
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (I)",
+        "wordIds": [
+          "ventral",
+          "ventricle",
+          "auricle",
+          "ventricular",
+          "auricular",
+          "avuncular",
+          "dorsal",
+          "endorse",
+          "endorsement",
+          "vociferousness",
+          "vociferate",
+          "vociferation"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (II)",
+        "wordIds": [
+          "somniferous",
+          "insomnia",
+          "insomniac",
+          "insomnious",
+          "somnolent",
+          "somnolence",
+          "somnolency",
+          "somnambulism",
+          "somnambulist",
+          "somnambulistic"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (III)",
+        "wordIds": [
+          "ambulatory",
+          "perambulator",
+          "perambulate",
+          "perambulation",
+          "amble",
+          "preamble",
+          "soporific",
+          "inarticulateness",
+          "articulate",
+          "banality"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s27-work-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s27-work-2"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s27-work-3"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s27-understand"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s27-recall"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s27-review-words"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s27-review-roots"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s27-teasers"
+      }
+    ],
+    "wordIds": [
+      "ventral",
+      "ventricle",
+      "auricle",
+      "ventricular",
+      "auricular",
+      "avuncular",
+      "dorsal",
+      "endorse",
+      "endorsement",
+      "vociferousness",
+      "vociferate",
+      "vociferation",
+      "somniferous",
+      "insomnia",
+      "insomniac",
+      "insomnious",
+      "somnolent",
+      "somnolence",
+      "somnolency",
+      "somnambulism",
+      "somnambulist",
+      "somnambulistic",
+      "ambulatory",
+      "perambulator",
+      "perambulate",
+      "perambulation",
+      "amble",
+      "preamble",
+      "soporific",
+      "inarticulateness",
+      "articulate",
+      "banality"
+    ],
+    "rootIds": [
+      "auris",
+      "avunculus",
+      "dorsum",
+      "somnus",
+      "ambulo",
+      "per-prefix",
+      "sopor",
+      "fic-prefix",
+      "articulus",
+      "suffix-ion-ation"
+    ],
+    "exerciseIds": [
+      "s27-etymology",
+      "s27-work-1",
+      "s27-work-2",
+      "s27-work-3",
+      "s27-understand",
+      "s27-recall",
+      "s27-review-words",
+      "s27-review-roots",
+      "s27-teasers"
+    ]
+  },
+  {
+    "id": "s28",
+    "number": 28,
+    "chapter": 11,
+    "kind": "lesson",
+    "title": "Insults",
+    "subtitle": "Ten ideas, ten words",
+    "intro": "It is a mark of your own emotional maturity if you can accept hostility as well as dish it out. What label exactly fits your personality?",
+    "teaser": {
+      "prompt": "What do you call a person who…",
+      "items": [
+        "insists on complete and blind obedience?",
+        "toadies to the rich or influential?",
+        "dabbles in the fine arts?",
+        "is a loud-mouthed, quarrelsome woman?",
+        "has a one-track mind?",
+        "sneers at other people's cherished traditions?",
+        "does not believe in God?",
+        "has imaginary ailments?"
+      ]
+    },
+    "sections": [
+      {
+        "kind": "ideas",
+        "wordIds": [
+          "martinet",
+          "sycophant",
+          "dilettante",
+          "virago",
+          "chauvinist",
+          "monomaniac",
+          "iconoclast",
+          "atheist",
+          "lecher",
+          "hypochondriac"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "wordIds": [
+          "martinet",
+          "sycophant",
+          "dilettante",
+          "virago",
+          "chauvinist",
+          "monomaniac",
+          "iconoclast",
+          "atheist",
+          "lecher",
+          "hypochondriac"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s28-work"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s28-understand"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s28-recall"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s28-use"
+      }
+    ],
+    "wordIds": [
+      "martinet",
+      "sycophant",
+      "dilettante",
+      "virago",
+      "chauvinist",
+      "monomaniac",
+      "iconoclast",
+      "atheist",
+      "lecher",
+      "hypochondriac"
+    ],
+    "rootIds": [],
+    "exerciseIds": [
+      "s28-work",
+      "s28-understand",
+      "s28-recall",
+      "s28-use"
+    ]
+  },
+  {
+    "id": "s29",
+    "number": 29,
+    "chapter": 11,
+    "kind": "lesson",
+    "title": "Origins and Related Words",
+    "subtitle": "sykon, phanein, vir, pater, mater — and murder most foul",
+    "intro": "Martinet, sycophant, dilettante, virago, chauvinist — a French drillmaster, a Greek \"fig-shower,\" and a Napoleonic soldier lead us to father, mother, and every kind of killing.",
+    "sections": [
+      {
+        "kind": "topic",
+        "heading": "1. the French drillmaster",
+        "rootIds": [],
+        "wordIds": [
+          "martinetish"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "2. a Greek \"fig-shower\"",
+        "rootIds": [
+          "sykon",
+          "phanein",
+          "dia-prefix"
+        ],
+        "wordIds": [
+          "sycophancy",
+          "sycophantic",
+          "diaphanous"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "3. just for one's own amusement",
+        "rootIds": [
+          "dilettare"
+        ],
+        "wordIds": [
+          "dilettanti",
+          "dilettantism",
+          "dilettantish",
+          "tyro",
+          "virtuoso",
+          "virtuosi"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "4. \"masculine\" women",
+        "rootIds": [
+          "vir"
+        ],
+        "wordIds": [
+          "termagant",
+          "harridan"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "5. the old man",
+        "rootIds": [
+          "pater-patris",
+          "onyma",
+          "syn-prefix",
+          "anti-prefix",
+          "homos",
+          "phone",
+          "archein",
+          "suffix-cide",
+          "suffix-ity",
+          "suffix-ism",
+          "suffix-al",
+          "suffix-ic"
+        ],
+        "wordIds": [
+          "chauvinism",
+          "chauvinistic",
+          "patrimony",
+          "patronymic",
+          "synonym",
+          "synonymous",
+          "antonym",
+          "antonymous",
+          "homonym",
+          "homonymous",
+          "homophone",
+          "homophonous",
+          "paternity",
+          "paternal",
+          "paternalism",
+          "paternalistic",
+          "patriarch",
+          "patriarchal",
+          "patriarchy",
+          "patricide",
+          "patricidal"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "6. the old lady",
+        "rootIds": [
+          "mater-matris",
+          "alma",
+          "suffix-mony"
+        ],
+        "wordIds": [
+          "matriarch",
+          "matriarchy",
+          "matriarchal",
+          "maternity",
+          "maternal",
+          "matron",
+          "matronly",
+          "alma-mater",
+          "matrimony",
+          "matrimonial",
+          "matricide",
+          "matricidal"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "7. murder most foul…",
+        "rootIds": [
+          "sui",
+          "frater-fratris",
+          "soror",
+          "homo",
+          "rex-regis",
+          "uxor",
+          "maritus",
+          "infans-infantis",
+          "genos"
+        ],
+        "wordIds": [
+          "suicide",
+          "suicidal",
+          "fratricide",
+          "fratricidal",
+          "sororicide",
+          "sororicidal",
+          "homicide",
+          "homicidal",
+          "regicide",
+          "regicidal",
+          "uxoricide",
+          "uxoricidal",
+          "mariticide",
+          "mariticidal",
+          "infanticide",
+          "infanticidal",
+          "genocide",
+          "genocidal",
+          "parricide",
+          "parricidal"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s29-etymology"
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (I)",
+        "wordIds": [
+          "martinetish",
+          "sycophancy",
+          "sycophantic",
+          "diaphanous",
+          "dilettanti",
+          "dilettantism",
+          "dilettantish",
+          "tyro",
+          "virtuoso",
+          "virtuosi",
+          "termagant",
+          "harridan"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (II)",
+        "wordIds": [
+          "chauvinism",
+          "chauvinistic",
+          "patrimony",
+          "patronymic",
+          "synonym",
+          "synonymous",
+          "antonym",
+          "antonymous",
+          "homonym",
+          "homonymous",
+          "homophone",
+          "homophonous"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (III)",
+        "wordIds": [
+          "paternity",
+          "paternal",
+          "paternalism",
+          "paternalistic",
+          "patriarch",
+          "patriarchal",
+          "patriarchy",
+          "patricide",
+          "patricidal"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (IV)",
+        "wordIds": [
+          "matriarch",
+          "matriarchy",
+          "matriarchal",
+          "maternity",
+          "maternal",
+          "matron",
+          "matronly",
+          "alma-mater",
+          "matrimony",
+          "matrimonial",
+          "matricide",
+          "matricidal"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (V)",
+        "wordIds": [
+          "suicide",
+          "suicidal",
+          "fratricide",
+          "fratricidal",
+          "sororicide",
+          "sororicidal",
+          "homicide",
+          "homicidal",
+          "regicide",
+          "regicidal"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (VI)",
+        "wordIds": [
+          "uxoricide",
+          "uxoricidal",
+          "mariticide",
+          "mariticidal",
+          "infanticide",
+          "infanticidal",
+          "genocide",
+          "genocidal",
+          "parricide",
+          "parricidal"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s29-work-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s29-work-2"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s29-work-3"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s29-work-4"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s29-work-5"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s29-understand"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s29-recall-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s29-recall-2"
+      }
+    ],
+    "wordIds": [
+      "martinetish",
+      "sycophancy",
+      "sycophantic",
+      "diaphanous",
+      "dilettanti",
+      "dilettantism",
+      "dilettantish",
+      "tyro",
+      "virtuoso",
+      "virtuosi",
+      "termagant",
+      "harridan",
+      "chauvinism",
+      "chauvinistic",
+      "patrimony",
+      "patronymic",
+      "synonym",
+      "synonymous",
+      "antonym",
+      "antonymous",
+      "homonym",
+      "homonymous",
+      "homophone",
+      "homophonous",
+      "paternity",
+      "paternal",
+      "paternalism",
+      "paternalistic",
+      "patriarch",
+      "patriarchal",
+      "patriarchy",
+      "patricide",
+      "patricidal",
+      "matriarch",
+      "matriarchy",
+      "matriarchal",
+      "maternity",
+      "maternal",
+      "matron",
+      "matronly",
+      "alma-mater",
+      "matrimony",
+      "matrimonial",
+      "matricide",
+      "matricidal",
+      "suicide",
+      "suicidal",
+      "fratricide",
+      "fratricidal",
+      "sororicide",
+      "sororicidal",
+      "homicide",
+      "homicidal",
+      "regicide",
+      "regicidal",
+      "uxoricide",
+      "uxoricidal",
+      "mariticide",
+      "mariticidal",
+      "infanticide",
+      "infanticidal",
+      "genocide",
+      "genocidal",
+      "parricide",
+      "parricidal"
+    ],
+    "rootIds": [
+      "sykon",
+      "phanein",
+      "dia-prefix",
+      "dilettare",
+      "vir",
+      "pater-patris",
+      "onyma",
+      "homos",
+      "archein",
+      "suffix-cide",
+      "mater-matris",
+      "alma",
+      "suffix-mony",
+      "sui",
+      "frater-fratris",
+      "soror",
+      "homo",
+      "rex-regis",
+      "uxor",
+      "maritus",
+      "infans-infantis",
+      "genos"
+    ],
+    "exerciseIds": [
+      "s29-etymology",
+      "s29-work-1",
+      "s29-work-2",
+      "s29-work-3",
+      "s29-work-4",
+      "s29-work-5",
+      "s29-understand",
+      "s29-recall-1",
+      "s29-recall-2"
+    ]
+  },
+  {
+    "id": "s30",
+    "number": 30,
+    "chapter": 11,
+    "kind": "lesson",
+    "title": "Origins and Related Words",
+    "subtitle": "frater, soror, uxor, maritus, rex — manias and phobias",
+    "intro": "Brothers and sisters, wives and husbands, kings — and then the \"madnesses\" and morbid dreads that psychology has named.",
+    "sections": [
+      {
+        "kind": "topic",
+        "heading": "1. brothers and sisters, wives and husbands",
+        "rootIds": [
+          "frater-fratris",
+          "soror",
+          "uxor",
+          "maritus",
+          "pre-prefix",
+          "extra-prefix"
+        ],
+        "wordIds": [
+          "fraternize",
+          "fraternization",
+          "fraternal",
+          "fraternity",
+          "sorority",
+          "uxorious",
+          "uxorial",
+          "marital",
+          "extramarital",
+          "premarital"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "2. of cabbages and kings (without the cabbage)",
+        "rootIds": [
+          "rex-regis"
+        ],
+        "wordIds": [
+          "regal",
+          "regality",
+          "regalia"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "3. \"madness\" of all sorts",
+        "rootIds": [
+          "mania",
+          "monos",
+          "suffix-ac",
+          "dipsa",
+          "klepte",
+          "pyros",
+          "incendo-incensus",
+          "ardo-arsus",
+          "mega",
+          "satyros",
+          "nymphe"
+        ],
+        "wordIds": [
+          "monomania",
+          "monomaniacal",
+          "dipsomania",
+          "dipsomaniac",
+          "dipsomaniacal",
+          "kleptomania",
+          "kleptomaniac",
+          "kleptomaniacal",
+          "pyromania",
+          "pyromaniac",
+          "pyromaniacal",
+          "incendiarism",
+          "incendiary",
+          "arson",
+          "arsonist",
+          "megalomania",
+          "megalomaniac",
+          "megalomaniacal",
+          "nymphomania",
+          "nymphomaniac",
+          "nymphomaniacal",
+          "satyromania",
+          "satyromaniacal",
+          "satyriasis"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "4. and now phobias",
+        "rootIds": [
+          "phobia",
+          "claustrum",
+          "agora",
+          "akros"
+        ],
+        "wordIds": [
+          "claustrophobia",
+          "claustrophobe",
+          "claustrophobic",
+          "agoraphobia",
+          "agoraphobe",
+          "agoraphobic",
+          "acrophobia",
+          "acrophobe",
+          "acrophobic"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s30-etymology"
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (I)",
+        "wordIds": [
+          "fraternize",
+          "fraternization",
+          "fraternal",
+          "fraternity",
+          "sorority",
+          "uxorious",
+          "uxorial",
+          "marital",
+          "extramarital",
+          "premarital",
+          "regal",
+          "regality",
+          "regalia"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s30-work-1"
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (II)",
+        "wordIds": [
+          "monomania",
+          "monomaniac",
+          "monomaniacal",
+          "dipsomania",
+          "dipsomaniac",
+          "dipsomaniacal",
+          "kleptomania",
+          "kleptomaniac",
+          "kleptomaniacal",
+          "pyromania",
+          "pyromaniac",
+          "pyromaniacal"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s30-work-2"
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (III)",
+        "wordIds": [
+          "incendiarism",
+          "incendiary",
+          "arson",
+          "arsonist",
+          "megalomania",
+          "megalomaniac",
+          "megalomaniacal",
+          "nymphomania",
+          "nymphomaniac",
+          "nymphomaniacal",
+          "satyromania",
+          "satyromaniacal",
+          "satyriasis"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (IV)",
+        "wordIds": [
+          "claustrophobia",
+          "claustrophobe",
+          "claustrophobic",
+          "agoraphobia",
+          "agoraphobe",
+          "agoraphobic",
+          "acrophobia",
+          "acrophobe",
+          "acrophobic"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s30-work-3"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s30-work-4"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s30-understand"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s30-recall"
+      }
+    ],
+    "wordIds": [
+      "fraternize",
+      "fraternization",
+      "fraternal",
+      "fraternity",
+      "sorority",
+      "uxorious",
+      "uxorial",
+      "marital",
+      "extramarital",
+      "premarital",
+      "regal",
+      "regality",
+      "regalia",
+      "monomania",
+      "monomaniacal",
+      "dipsomania",
+      "dipsomaniac",
+      "dipsomaniacal",
+      "kleptomania",
+      "kleptomaniac",
+      "kleptomaniacal",
+      "pyromania",
+      "pyromaniac",
+      "pyromaniacal",
+      "incendiarism",
+      "incendiary",
+      "arson",
+      "arsonist",
+      "megalomania",
+      "megalomaniac",
+      "megalomaniacal",
+      "nymphomania",
+      "nymphomaniac",
+      "nymphomaniacal",
+      "satyromania",
+      "satyromaniacal",
+      "satyriasis",
+      "claustrophobia",
+      "claustrophobe",
+      "claustrophobic",
+      "agoraphobia",
+      "agoraphobe",
+      "agoraphobic",
+      "acrophobia",
+      "acrophobe",
+      "acrophobic"
+    ],
+    "rootIds": [
+      "extra-prefix",
+      "suffix-ac",
+      "dipsa",
+      "klepte",
+      "pyros",
+      "incendo-incensus",
+      "ardo-arsus",
+      "mega",
+      "satyros",
+      "nymphe",
+      "phobia",
+      "claustrum",
+      "agora",
+      "akros"
+    ],
+    "exerciseIds": [
+      "s30-etymology",
+      "s30-work-1",
+      "s30-work-2",
+      "s30-work-3",
+      "s30-work-4",
+      "s30-understand",
+      "s30-recall"
+    ]
+  },
+  {
+    "id": "s31",
+    "number": 31,
+    "chapter": 11,
+    "kind": "lesson",
+    "title": "Origins and Related Words",
+    "subtitle": "eikon, theos, gnosis — sex, the tongue, the itch, under and over",
+    "intro": "Iconoclast, atheist, lecher, hypochondriac — the last of the chapter's ten words lead to knowing, believing, longing, and being under and over.",
+    "sections": [
+      {
+        "kind": "topic",
+        "heading": "1. no reverence",
+        "rootIds": [
+          "eikon",
+          "klaein"
+        ],
+        "wordIds": [
+          "iconoclasm",
+          "iconoclastic"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "2. is there a God?",
+        "rootIds": [
+          "a-prefix",
+          "theos"
+        ],
+        "wordIds": [
+          "atheism",
+          "atheistic",
+          "agnostic",
+          "agnosticism"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "3. how to know",
+        "rootIds": [
+          "gnostos",
+          "gnosis",
+          "dia-prefix",
+          "pro-prefix",
+          "suffix-ate",
+          "suffix-ion",
+          "suffix-ician"
+        ],
+        "wordIds": [
+          "diagnosis",
+          "diagnose",
+          "diagnostic",
+          "diagnostician",
+          "prognosis",
+          "prognostic",
+          "prognosticate",
+          "prognostication"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "4. getting back to God",
+        "rootIds": [
+          "monos",
+          "polys",
+          "pan",
+          "logos"
+        ],
+        "wordIds": [
+          "monotheism",
+          "monotheist",
+          "monotheistic",
+          "polytheism",
+          "polytheist",
+          "polytheistic",
+          "pantheism",
+          "pantheist",
+          "pantheistic",
+          "theology",
+          "theologian",
+          "theological"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "5. of sex and the tongue",
+        "rootIds": [
+          "lechier",
+          "libido",
+          "lascivia",
+          "lubricus",
+          "licere",
+          "lewed"
+        ],
+        "wordIds": [
+          "lechery",
+          "lecherous",
+          "libidinous",
+          "lascivious",
+          "lubricious",
+          "lubricity",
+          "licentious",
+          "lewd",
+          "lustful",
+          "lust"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "6. of sex and the itch",
+        "rootIds": [
+          "prurio"
+        ],
+        "wordIds": [
+          "prurient",
+          "prurience",
+          "pruritis",
+          "pruritic"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "7. under and over",
+        "rootIds": [
+          "hypos",
+          "chondros",
+          "hyper",
+          "suffix-ive"
+        ],
+        "wordIds": [
+          "hypochondria",
+          "hypochondriacal",
+          "hypotension",
+          "hypertension",
+          "hypotensive",
+          "hypertensive"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s31-etymology"
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (I)",
+        "wordIds": [
+          "iconoclasm",
+          "iconoclastic",
+          "atheism",
+          "atheistic",
+          "agnostic",
+          "agnosticism",
+          "diagnosis",
+          "diagnose",
+          "diagnostic",
+          "diagnostician",
+          "prognosis",
+          "prognostic",
+          "prognosticate",
+          "prognostication"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (II)",
+        "wordIds": [
+          "monotheism",
+          "monotheist",
+          "monotheistic",
+          "polytheism",
+          "polytheist",
+          "polytheistic",
+          "pantheism",
+          "pantheist",
+          "pantheistic",
+          "theology",
+          "theologian",
+          "theological"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (III)",
+        "wordIds": [
+          "lechery",
+          "lecherous",
+          "libidinous",
+          "lascivious",
+          "lubricious",
+          "lubricity",
+          "licentious",
+          "lewd",
+          "lustful",
+          "lust"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (IV)",
+        "wordIds": [
+          "prurient",
+          "prurience",
+          "pruritis",
+          "pruritic",
+          "hypochondria",
+          "hypochondriacal",
+          "hypotension",
+          "hypertension",
+          "hypotensive",
+          "hypertensive"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s31-work-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s31-work-2"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s31-work-3"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s31-work-4"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s31-work-5"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s31-recall-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s31-recall-2"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s31-recall-3"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s31-recall-4"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s31-review-words"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s31-review-roots"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s31-teasers"
+      }
+    ],
+    "wordIds": [
+      "iconoclasm",
+      "iconoclastic",
+      "atheism",
+      "atheistic",
+      "agnostic",
+      "agnosticism",
+      "diagnosis",
+      "diagnose",
+      "diagnostic",
+      "diagnostician",
+      "prognosis",
+      "prognostic",
+      "prognosticate",
+      "prognostication",
+      "monotheism",
+      "monotheist",
+      "monotheistic",
+      "polytheism",
+      "polytheist",
+      "polytheistic",
+      "pantheism",
+      "pantheist",
+      "pantheistic",
+      "theology",
+      "theologian",
+      "theological",
+      "lechery",
+      "lecherous",
+      "libidinous",
+      "lascivious",
+      "lubricious",
+      "lubricity",
+      "licentious",
+      "lewd",
+      "lustful",
+      "lust",
+      "prurient",
+      "prurience",
+      "pruritis",
+      "pruritic",
+      "hypochondria",
+      "hypochondriacal",
+      "hypotension",
+      "hypertension",
+      "hypotensive",
+      "hypertensive"
+    ],
+    "rootIds": [
+      "eikon",
+      "klaein",
+      "theos",
+      "gnostos",
+      "gnosis",
+      "pan",
+      "lechier",
+      "libido",
+      "lascivia",
+      "lubricus",
+      "licere",
+      "lewed",
+      "prurio",
+      "chondros",
+      "hyper"
+    ],
+    "exerciseIds": [
+      "s31-etymology",
+      "s31-work-1",
+      "s31-work-2",
+      "s31-work-3",
+      "s31-work-4",
+      "s31-work-5",
+      "s31-recall-1",
+      "s31-recall-2",
+      "s31-recall-3",
+      "s31-recall-4",
+      "s31-review-words",
+      "s31-review-roots",
+      "s31-teasers"
+    ]
+  },
+  {
+    "id": "s32",
+    "number": 32,
+    "chapter": 12,
+    "kind": "lesson",
+    "title": "How to Flatter Your Friends",
+    "subtitle": "Ten adjectives of wholehearted approval",
+    "intro": "In Chapter 11 we discussed ten basic words that you might use to show your disapproval. In this chapter we discuss ten adjectives that indicate wholehearted approval.",
+    "teaser": {
+      "prompt": "What adjective aptly describes people who are:",
+      "items": [
+        "friendly and easy to get along with?",
+        "tireless?",
+        "simple, frank, aboveboard?",
+        "keen-minded?",
+        "generous, noble, and forgiving?",
+        "able to do many things skillfully?",
+        "unflinching in the face of pain or disaster?",
+        "brave, fearless?",
+        "charming and witty?",
+        "smooth, polished, cultured?"
+      ]
+    },
+    "sections": [
+      {
+        "kind": "ideas",
+        "wordIds": [
+          "convivial",
+          "indefatigable",
+          "ingenuous",
+          "perspicacious",
+          "magnanimous-s32",
+          "versatile",
+          "stoical",
+          "intrepid",
+          "scintillating",
+          "urbane"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words?",
+        "wordIds": [
+          "convivial",
+          "indefatigable",
+          "ingenuous",
+          "perspicacious",
+          "magnanimous-s32",
+          "versatile",
+          "stoical",
+          "intrepid",
+          "scintillating",
+          "urbane"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s32-work"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s32-understand-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s32-understand-2"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s32-recall"
+      }
+    ],
+    "wordIds": [
+      "convivial",
+      "indefatigable",
+      "ingenuous",
+      "perspicacious",
+      "magnanimous-s32",
+      "versatile",
+      "stoical",
+      "intrepid",
+      "scintillating",
+      "urbane"
+    ],
+    "rootIds": [],
+    "exerciseIds": [
+      "s32-work",
+      "s32-understand-1",
+      "s32-understand-2",
+      "s32-recall"
+    ]
+  },
+  {
+    "id": "s33",
+    "number": 33,
+    "chapter": 12,
+    "kind": "lesson",
+    "title": "Origins and Related Words",
+    "subtitle": "vivo, vita, ovum — and how to enjoy food",
+    "intro": "The Latin verb vivo, to live, and the noun vita, life, are the source of a number of important English words.",
+    "sections": [
+      {
+        "kind": "topic",
+        "heading": "1. eat, drink, and be merry",
+        "rootIds": [
+          "vivo"
+        ],
+        "wordIds": [
+          "conviviality"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "2. living it up",
+        "rootIds": [
+          "suffix-ness",
+          "re-prefix",
+          "sectus",
+          "anti-prefix",
+          "pareo",
+          "ovum",
+          "suffix-ate"
+        ],
+        "wordIds": [
+          "vivacious",
+          "vivacity",
+          "vivid",
+          "vividness",
+          "revive",
+          "revival",
+          "vivisection",
+          "antivivisectionist",
+          "viviparous",
+          "oviparous",
+          "oval",
+          "ovoid",
+          "ovary",
+          "ovarian",
+          "ovulate",
+          "ovulation"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "3. more about life",
+        "rootIds": [
+          "vita",
+          "suffix-ize",
+          "suffix-ation",
+          "de-negative"
+        ],
+        "wordIds": [
+          "vital",
+          "vitality",
+          "vitalize",
+          "vitalization",
+          "revitalize",
+          "revitalization",
+          "devitalize",
+          "devitalization",
+          "vitamin"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "4. French life",
+        "rootIds": [
+          "bon"
+        ],
+        "wordIds": [
+          "joie-de-vivre",
+          "ennui",
+          "bon-vivant"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "5. food and how to enjoy it",
+        "rootIds": [],
+        "wordIds": [
+          "gourmand",
+          "gourmet",
+          "gormandize",
+          "glutton",
+          "gluttonous",
+          "gluttonize"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s33-etymology"
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (I)",
+        "wordIds": [
+          "conviviality",
+          "vivacious",
+          "vivacity",
+          "vivid",
+          "vividness",
+          "revive",
+          "revival",
+          "vivisection",
+          "antivivisectionist",
+          "viviparous",
+          "oviparous",
+          "oval",
+          "ovoid",
+          "ovary",
+          "ovarian",
+          "ovulate",
+          "ovulation"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (II)",
+        "wordIds": [
+          "vital",
+          "vitality",
+          "vitalize",
+          "vitalization",
+          "revitalize",
+          "revitalization",
+          "devitalize",
+          "devitalization",
+          "joie-de-vivre",
+          "ennui",
+          "bon-vivant",
+          "gourmand",
+          "gourmet",
+          "gormandize",
+          "glutton",
+          "gluttonous",
+          "gluttonize",
+          "vitamin"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s33-work-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s33-work-2"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s33-work-3"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s33-understand-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s33-understand-2"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s33-understand-3"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s33-recall"
+      }
+    ],
+    "wordIds": [
+      "conviviality",
+      "vivacious",
+      "vivacity",
+      "vivid",
+      "vividness",
+      "revive",
+      "revival",
+      "vivisection",
+      "antivivisectionist",
+      "viviparous",
+      "oviparous",
+      "oval",
+      "ovoid",
+      "ovary",
+      "ovarian",
+      "ovulate",
+      "ovulation",
+      "vital",
+      "vitality",
+      "vitalize",
+      "vitalization",
+      "revitalize",
+      "revitalization",
+      "devitalize",
+      "devitalization",
+      "vitamin",
+      "joie-de-vivre",
+      "ennui",
+      "bon-vivant",
+      "gourmand",
+      "gourmet",
+      "gormandize",
+      "glutton",
+      "gluttonous",
+      "gluttonize"
+    ],
+    "rootIds": [
+      "vivo",
+      "pareo",
+      "ovum",
+      "vita",
+      "suffix-ation",
+      "de-negative",
+      "bon"
+    ],
+    "exerciseIds": [
+      "s33-etymology",
+      "s33-work-1",
+      "s33-work-2",
+      "s33-work-3",
+      "s33-understand-1",
+      "s33-understand-2",
+      "s33-understand-3",
+      "s33-recall"
+    ]
+  },
+  {
+    "id": "s34",
+    "number": 34,
+    "chapter": 12,
+    "kind": "lesson",
+    "title": "Origins and Related Words",
+    "subtitle": "credo — and how simple can one be?",
+    "intro": "Ingenuous is a complimentary term, though its synonyms naive, gullible, and credulous are faintly derogatory.",
+    "sections": [
+      {
+        "kind": "topic",
+        "heading": "1. no fatigue",
+        "rootIds": [
+          "in-negative",
+          "suffix-able"
+        ],
+        "wordIds": [
+          "indefatigability"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "2. how simple can one be?",
+        "rootIds": [],
+        "wordIds": [
+          "ingenuousness",
+          "ingenious",
+          "ingenuity",
+          "naive",
+          "naivete",
+          "credulous",
+          "credulity",
+          "gullible",
+          "gullibility"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "3. belief and disbelief",
+        "rootIds": [
+          "credo",
+          "suffix-ous",
+          "suffix-ible"
+        ],
+        "wordIds": [
+          "credible",
+          "incredulous",
+          "incredible",
+          "incredulity",
+          "credibility",
+          "incredibility"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s34-use"
+      },
+      {
+        "kind": "topic",
+        "heading": "4. what people believe in",
+        "rootIds": [
+          "suffix-ence"
+        ],
+        "wordIds": [
+          "credo-word",
+          "creed",
+          "credence",
+          "credentials"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "5. heads and tails",
+        "rootIds": [
+          "dis-negative"
+        ],
+        "wordIds": [
+          "disingenuous",
+          "disingenuousness"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s34-etymology"
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words?",
+        "wordIds": [
+          "indefatigability",
+          "ingenuousness",
+          "ingenious",
+          "ingenuity",
+          "naive",
+          "naivete",
+          "credulous",
+          "incredulous",
+          "gullible",
+          "gullibility",
+          "credible",
+          "incredible",
+          "credulity",
+          "incredulity",
+          "credibility",
+          "incredibility",
+          "credo-word",
+          "creed",
+          "credence",
+          "credentials",
+          "disingenuous",
+          "disingenuousness"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s34-work-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s34-work-2"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s34-understand"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s34-recall"
+      }
+    ],
+    "wordIds": [
+      "indefatigability",
+      "ingenuousness",
+      "ingenious",
+      "ingenuity",
+      "naive",
+      "naivete",
+      "credulous",
+      "gullible",
+      "gullibility",
+      "credulity",
+      "incredulous",
+      "credible",
+      "incredible",
+      "incredulity",
+      "credibility",
+      "incredibility",
+      "credo-word",
+      "creed",
+      "credence",
+      "credentials",
+      "disingenuous",
+      "disingenuousness"
+    ],
+    "rootIds": [
+      "suffix-able",
+      "credo",
+      "suffix-ible",
+      "suffix-ence"
+    ],
+    "exerciseIds": [
+      "s34-use",
+      "s34-etymology",
+      "s34-work-1",
+      "s34-work-2",
+      "s34-understand",
+      "s34-recall"
+    ]
+  },
+  {
+    "id": "s35",
+    "number": 35,
+    "chapter": 12,
+    "kind": "lesson",
+    "title": "Origins and Related Words",
+    "subtitle": "specto, acuo, punctus — how to look, and sharpness",
+    "intro": "The Latin root specto, to look, is the source of a host of common English words.",
+    "sections": [
+      {
+        "kind": "topic",
+        "heading": "1. how to look",
+        "rootIds": [
+          "specto",
+          "per-prefix",
+          "acuo"
+        ],
+        "wordIds": [
+          "perspicacity",
+          "acumen"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "2. sharpness",
+        "rootIds": [
+          "punctus",
+          "suffix-al",
+          "pungo",
+          "suffix-ent",
+          "suffix-ency",
+          "suffix-ence"
+        ],
+        "wordIds": [
+          "acute",
+          "acupuncture",
+          "acuity",
+          "punctuate",
+          "punctilious",
+          "puncture",
+          "pungent",
+          "pungence",
+          "pungency"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "3. some more looking",
+        "rootIds": [
+          "retro-prefix",
+          "pro-prefix",
+          "intro-prefix",
+          "circum-prefix",
+          "suffix-ion",
+          "suffix-ive"
+        ],
+        "wordIds": [
+          "perspicuous",
+          "perspicuity",
+          "retrospect",
+          "prospect",
+          "prospective",
+          "introspective",
+          "introspect",
+          "introspection",
+          "circumspect",
+          "circumspection",
+          "specious"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s35-etymology"
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (I)",
+        "wordIds": [
+          "perspicacious",
+          "perspicacity",
+          "acumen",
+          "acute",
+          "acuity",
+          "acupuncture",
+          "punctuate",
+          "punctilious",
+          "puncture",
+          "pungent",
+          "pungence",
+          "pungency"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (II)",
+        "wordIds": [
+          "perspicuous",
+          "perspicuity",
+          "retrospect",
+          "prospect",
+          "prospective",
+          "introspective",
+          "introspect",
+          "introspection",
+          "circumspect",
+          "circumspection",
+          "specious"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s35-work-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s35-work-2"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s35-understand"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s35-recall-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s35-recall-2"
+      }
+    ],
+    "wordIds": [
+      "perspicacity",
+      "acumen",
+      "acute",
+      "acuity",
+      "acupuncture",
+      "punctuate",
+      "punctilious",
+      "puncture",
+      "pungent",
+      "pungence",
+      "pungency",
+      "perspicuous",
+      "perspicuity",
+      "retrospect",
+      "prospect",
+      "prospective",
+      "introspective",
+      "introspect",
+      "introspection",
+      "circumspect",
+      "circumspection",
+      "specious"
+    ],
+    "rootIds": [
+      "specto",
+      "acuo",
+      "punctus",
+      "pungo",
+      "suffix-ency",
+      "retro-prefix"
+    ],
+    "exerciseIds": [
+      "s35-etymology",
+      "s35-work-1",
+      "s35-work-2",
+      "s35-understand",
+      "s35-recall-1",
+      "s35-recall-2"
+    ]
+  },
+  {
+    "id": "s36",
+    "number": 36,
+    "chapter": 12,
+    "kind": "lesson",
+    "title": "Origins and Related Words",
+    "subtitle": "animus, stoa, trepido, scintilla, urbs, rus",
+    "intro": "Animus, mind, and a related root, anima, life principle, soul, spirit, are the source of such words as animal, animate and inanimate, animated, and animation.",
+    "sections": [
+      {
+        "kind": "topic",
+        "heading": "1. the great and the small",
+        "rootIds": [
+          "animus",
+          "anima",
+          "magnus",
+          "pusillus",
+          "unus",
+          "aequus"
+        ],
+        "wordIds": [
+          "magnanimity",
+          "pusillanimous",
+          "pusillanimity",
+          "unanimous",
+          "unanimity",
+          "equanimity-s36",
+          "animus-word",
+          "animosity"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "2. turning",
+        "rootIds": [
+          "verto"
+        ],
+        "wordIds": [
+          "versatility"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "3. Zeno and the front porch",
+        "rootIds": [
+          "stoa"
+        ],
+        "wordIds": [
+          "stoic",
+          "stoicism"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "4. fear and trembling",
+        "rootIds": [
+          "trepido",
+          "in-negative"
+        ],
+        "wordIds": [
+          "intrepidity",
+          "trepidation"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "5. quick flash",
+        "rootIds": [
+          "scintilla"
+        ],
+        "wordIds": [
+          "scintilla",
+          "scintillate",
+          "scintillation"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "6. city and country",
+        "rootIds": [
+          "urbs",
+          "sub-prefix",
+          "inter-prefix",
+          "intra-prefix",
+          "ex-prefix",
+          "rus",
+          "pejor"
+        ],
+        "wordIds": [
+          "urbanity",
+          "suburbia",
+          "interurban",
+          "intraurban",
+          "exurbs",
+          "exurban",
+          "exurbanite",
+          "exurbia",
+          "rural",
+          "rustic",
+          "rusticity",
+          "rusticate",
+          "rustication",
+          "pejorative"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s36-etymology"
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (I)",
+        "wordIds": [
+          "magnanimity",
+          "pusillanimous",
+          "pusillanimity",
+          "unanimous",
+          "unanimity",
+          "equanimity-s36",
+          "animus-word",
+          "animosity",
+          "versatility",
+          "stoic",
+          "stoicism"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (II)",
+        "wordIds": [
+          "intrepidity",
+          "trepidation",
+          "scintilla",
+          "scintillate",
+          "scintillation",
+          "urbanity",
+          "suburbia",
+          "interurban",
+          "intraurban",
+          "exurbs",
+          "exurban",
+          "exurbanite",
+          "exurbia"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (III)",
+        "wordIds": [
+          "rural",
+          "rustic",
+          "rusticity",
+          "rusticate",
+          "rustication",
+          "pejorative"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s36-work-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s36-work-2"
+      }
+    ],
+    "wordIds": [
+      "magnanimity",
+      "pusillanimous",
+      "pusillanimity",
+      "unanimous",
+      "unanimity",
+      "equanimity-s36",
+      "animus-word",
+      "animosity",
+      "versatility",
+      "stoic",
+      "stoicism",
+      "intrepidity",
+      "trepidation",
+      "scintilla",
+      "scintillate",
+      "scintillation",
+      "urbanity",
+      "suburbia",
+      "interurban",
+      "intraurban",
+      "exurbs",
+      "exurban",
+      "exurbanite",
+      "exurbia",
+      "rural",
+      "rustic",
+      "rusticity",
+      "rusticate",
+      "rustication",
+      "pejorative"
+    ],
+    "rootIds": [
+      "anima",
+      "pusillus",
+      "unus",
+      "aequus",
+      "stoa",
+      "trepido",
+      "scintilla",
+      "urbs",
+      "inter-prefix",
+      "intra-prefix",
+      "rus",
+      "pejor"
+    ],
+    "exerciseIds": [
+      "s36-etymology",
+      "s36-work-1",
+      "s36-work-2"
+    ]
+  },
+  {
+    "id": "s37",
+    "number": 37,
+    "chapter": 12,
+    "kind": "lesson",
+    "title": "Ready for a Strong Review?",
+    "subtitle": "Drill, drill, drill! Review, review, review!",
+    "intro": "Drill, drill, drill! This is the important secret of learning words thoroughly. Review, review, review! This is the secret of remembering, assimilating, digesting, and keeping as permanent acquisitions all the new words you have learned.",
+    "sections": [
+      {
+        "kind": "exercise",
+        "exerciseId": "s37-work-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s37-work-2"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s37-work-3"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s37-work-4"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s37-understand-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s37-understand-2"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s37-understand-3"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s37-understand-4"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s37-recall-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s37-recall-2"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s37-recall-3"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s37-recall-4"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s37-recall-5"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s37-recall-6"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s37-further-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s37-further-2"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s37-further-3"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s37-review-words"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s37-review-roots"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s37-teasers"
+      }
+    ],
+    "wordIds": [],
+    "rootIds": [],
+    "exerciseIds": [
+      "s37-work-1",
+      "s37-work-2",
+      "s37-work-3",
+      "s37-work-4",
+      "s37-understand-1",
+      "s37-understand-2",
+      "s37-understand-3",
+      "s37-understand-4",
+      "s37-recall-1",
+      "s37-recall-2",
+      "s37-recall-3",
+      "s37-recall-4",
+      "s37-recall-5",
+      "s37-recall-6",
+      "s37-further-1",
+      "s37-further-2",
+      "s37-further-3",
+      "s37-review-words",
+      "s37-review-roots",
+      "s37-teasers"
+    ]
+  },
+  {
+    "id": "s38",
+    "number": 38,
+    "chapter": 13,
+    "kind": "review",
+    "covers": [
+      19,
+      37
+    ],
+    "scale": {
+      "outOf": 120,
+      "bands": [
+        {
+          "min": 100,
+          "text": "Masterly work; you are ready to move right along."
+        },
+        {
+          "min": 80,
+          "text": "Good work; this review was useful to you."
+        },
+        {
+          "min": 65,
+          "text": "Average work; you're getting a good deal out of your study, but perhaps you should review thoroughly after each session."
+        },
+        {
+          "min": 50,
+          "text": "Barely acceptable; work harder."
+        },
+        {
+          "min": 35,
+          "text": "Poor; further review is suggested before you go on."
+        },
+        {
+          "min": 0,
+          "text": "You can do much better if you really try."
+        }
+      ]
+    },
+    "title": "Comprehensive Test II",
+    "subtitle": "Sessions 19–37",
+    "intro": "Let us pause now for another checkup of the success of your study. Take the test cold if you feel that all the material is at your fingertips; or spend a little time reviewing Chapters 9, 10, 11, and 12 if you believe such review is necessary.",
+    "sections": [
+      {
+        "kind": "exercise",
+        "exerciseId": "s38-etymology"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s38-more-etymology"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s38-same-or-opposite"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s38-matching"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s38-more-matching"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s38-recall"
+      },
+      {
+        "kind": "generate",
+        "mode": "meaning",
+        "count": 5
+      },
+      {
+        "kind": "generate",
+        "mode": "root",
+        "count": 4
+      },
+      {
+        "kind": "generate",
+        "mode": "family",
+        "count": 3
+      },
+      {
+        "kind": "generate",
+        "mode": "odd-one-out",
+        "count": 3
+      },
+      {
+        "kind": "generate",
+        "mode": "complete-family",
+        "count": 3
+      },
+      {
+        "kind": "generate",
+        "mode": "build",
+        "count": 3
+      },
+      {
+        "kind": "generate",
+        "mode": "context",
+        "count": 3
+      },
+      {
+        "kind": "generate",
+        "mode": "recall",
+        "count": 5
+      },
+      {
+        "kind": "generate",
+        "mode": "challenge",
+        "count": 10
+      }
+    ],
+    "wordIds": [],
+    "rootIds": [],
+    "exerciseIds": [
+      "s38-etymology",
+      "s38-more-etymology",
+      "s38-same-or-opposite",
+      "s38-matching",
+      "s38-more-matching",
+      "s38-recall"
+    ]
+  },
+  {
+    "id": "s39",
+    "number": 39,
+    "chapter": 14,
+    "kind": "lesson",
+    "title": "Common Phenomena and Occurrences",
+    "subtitle": "Ten ideas, ten words",
+    "intro": "In this chapter we are going to discuss a number of things to be found in the world and in the minds of its inhabitants — poverty and wealth; secondhand emotions; the relativity of time; praise of various sorts; small talk and how to indulge in it; animals; longings for the past; sounds; eating habits; and many kinds and conditions of secrecy.",
+    "teaser": {
+      "prompt": "What word aptly describes:",
+      "items": [
+        "dire poverty?",
+        "emotion experienced without direct participation?",
+        "something which lasts a very short time?",
+        "an inoffensive word for an unpleasant idea?",
+        "light and easy banter?",
+        "someone who is cowlike in his stolidity?",
+        "homesickness?",
+        "harsh sound?",
+        "a meat-eating animal?",
+        "something kept secret?"
+      ]
+    },
+    "sections": [
+      {
+        "kind": "ideas",
+        "wordIds": [
+          "penury",
+          "vicarious",
+          "ephemeral",
+          "euphemism",
+          "badinage",
+          "bovine",
+          "nostalgia",
+          "cacophony",
+          "carnivorous",
+          "clandestine"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "wordIds": [
+          "penury",
+          "vicarious",
+          "ephemeral",
+          "euphemism",
+          "badinage",
+          "bovine",
+          "nostalgia",
+          "cacophony",
+          "carnivorous",
+          "clandestine"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s39-work"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s39-understand-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s39-understand-2"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s39-recall"
+      }
+    ],
+    "wordIds": [
+      "penury",
+      "vicarious",
+      "ephemeral",
+      "euphemism",
+      "badinage",
+      "bovine",
+      "nostalgia",
+      "cacophony",
+      "carnivorous",
+      "clandestine"
+    ],
+    "rootIds": [],
+    "exerciseIds": [
+      "s39-work",
+      "s39-understand-1",
+      "s39-understand-2",
+      "s39-recall"
+    ]
+  },
+  {
+    "id": "s40",
+    "number": 40,
+    "chapter": 14,
+    "kind": "lesson",
+    "title": "Origins and Related Words",
+    "subtitle": "penuria, fluo, ephemera, vanesco, eu-, pheme, platys, odyne",
+    "intro": "Wealth and poverty, secondhand feelings, things that vanish, good words, and the many forms of trite or teasing talk.",
+    "sections": [
+      {
+        "kind": "topic",
+        "heading": "1. money, and what it will buy",
+        "rootIds": [
+          "penuria",
+          "opulentus",
+          "ad-prefix",
+          "fluo"
+        ],
+        "wordIds": [
+          "penurious",
+          "penuriousness",
+          "parsimonious",
+          "parsimony",
+          "indigence",
+          "indigent",
+          "destitution",
+          "destitute",
+          "affluence",
+          "affluent",
+          "opulence",
+          "opulent"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "2. doing and feeling",
+        "rootIds": [],
+        "wordIds": []
+      },
+      {
+        "kind": "topic",
+        "heading": "3. time is relative",
+        "rootIds": [
+          "ephemera",
+          "e-prefix",
+          "vanesco",
+          "suffix-ent",
+          "suffix-ence",
+          "suffix-esce"
+        ],
+        "wordIds": [
+          "evanescent",
+          "evanescence",
+          "evanesce"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "4. an exploration of various good things",
+        "rootIds": [
+          "eu-prefix",
+          "pheme",
+          "suffix-ism",
+          "phone",
+          "suffix-ic",
+          "suffix-ous",
+          "logos-word",
+          "suffix-ize",
+          "thanatos"
+        ],
+        "wordIds": [
+          "euphemistic",
+          "euphony",
+          "euphonic",
+          "euphonious",
+          "eulogy",
+          "eulogistic",
+          "eulogize",
+          "euphoria",
+          "euphoric",
+          "euthanasia"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "5. exploration of modes of expression",
+        "rootIds": [
+          "platys",
+          "an-prefix",
+          "odyne"
+        ],
+        "wordIds": [
+          "persiflage",
+          "cliche",
+          "bromide",
+          "bromidic",
+          "platitude",
+          "platitudinous",
+          "anodyne"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s40-etymology"
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (I)",
+        "wordIds": [
+          "penurious",
+          "penuriousness",
+          "parsimonious",
+          "parsimony",
+          "indigence",
+          "indigent",
+          "destitution",
+          "destitute",
+          "affluence",
+          "affluent",
+          "opulence",
+          "opulent"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (II)",
+        "wordIds": [
+          "evanescent",
+          "evanescence",
+          "evanesce",
+          "euphemistic",
+          "euphony",
+          "euphonic",
+          "euphonious",
+          "eulogy",
+          "eulogistic",
+          "eulogize"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (III)",
+        "wordIds": [
+          "euphoria",
+          "euphoric",
+          "euthanasia",
+          "persiflage",
+          "cliche",
+          "bromide",
+          "bromidic",
+          "platitude",
+          "platitudinous",
+          "anodyne"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s40-work-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s40-work-2"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s40-work-3"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s40-work-4"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s40-understand-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s40-understand-2"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s40-understand-3"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s40-recall"
+      }
+    ],
+    "wordIds": [
+      "penurious",
+      "penuriousness",
+      "parsimonious",
+      "parsimony",
+      "indigence",
+      "indigent",
+      "destitution",
+      "destitute",
+      "affluence",
+      "affluent",
+      "opulence",
+      "opulent",
+      "evanescent",
+      "evanescence",
+      "evanesce",
+      "euphemistic",
+      "euphony",
+      "euphonic",
+      "euphonious",
+      "eulogy",
+      "eulogistic",
+      "eulogize",
+      "euphoria",
+      "euphoric",
+      "euthanasia",
+      "persiflage",
+      "cliche",
+      "bromide",
+      "bromidic",
+      "platitude",
+      "platitudinous",
+      "anodyne"
+    ],
+    "rootIds": [
+      "penuria",
+      "fluo",
+      "opulentus",
+      "ephemera",
+      "vanesco",
+      "suffix-esce",
+      "eu-prefix",
+      "pheme",
+      "thanatos",
+      "an-prefix",
+      "odyne"
+    ],
+    "exerciseIds": [
+      "s40-etymology",
+      "s40-work-1",
+      "s40-work-2",
+      "s40-work-3",
+      "s40-work-4",
+      "s40-understand-1",
+      "s40-understand-2",
+      "s40-understand-3",
+      "s40-recall"
+    ]
+  },
+  {
+    "id": "s41",
+    "number": 41,
+    "chapter": 14,
+    "kind": "lesson",
+    "title": "Origins and Related Words",
+    "subtitle": "animals, nostos, kakos, carnis, voro, omnis, clam",
+    "intro": "Humans are sometimes compared to animals; and from the roots for flesh, devouring, sound, and \"allness\" come dozens of further words.",
+    "sections": [
+      {
+        "kind": "topic",
+        "heading": "1. people are the craziest animals",
+        "rootIds": [
+          "bovis",
+          "suffix-ine",
+          "leo",
+          "canis",
+          "felis",
+          "porcus",
+          "vulpus",
+          "ursus",
+          "lupus",
+          "equus",
+          "piscis"
+        ],
+        "wordIds": [
+          "leonine",
+          "canine",
+          "feline",
+          "porcine",
+          "vulpine",
+          "ursine",
+          "lupine",
+          "equine-s41",
+          "piscine"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "2. you can't go home again",
+        "rootIds": [
+          "nostos",
+          "algos"
+        ],
+        "wordIds": [
+          "nostalgic"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "3. soundings",
+        "rootIds": [
+          "kakos",
+          "phone",
+          "xylon"
+        ],
+        "wordIds": [
+          "cacophonous",
+          "phonetics",
+          "phonetic",
+          "phonetician"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "4. the flesh and all",
+        "rootIds": [
+          "carnis",
+          "voro",
+          "herba"
+        ],
+        "wordIds": [
+          "carnivore",
+          "herbivorous",
+          "herbivore",
+          "omnivorous",
+          "voracious",
+          "voracity"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "5. \"allness\"",
+        "rootIds": [
+          "omnis",
+          "potens-potentis",
+          "sciens",
+          "ubique"
+        ],
+        "wordIds": [
+          "omnipotent",
+          "impotent",
+          "impotence",
+          "omnipotence",
+          "omniscient-s41",
+          "omniscience-s41",
+          "omnipresent",
+          "omnipresence",
+          "ubiquitous",
+          "ubiquity",
+          "ubiquitousness",
+          "omnibus"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "6. more flesh",
+        "rootIds": [
+          "vale",
+          "suffix-al",
+          "re-prefix",
+          "suffix-ate",
+          "in-into"
+        ],
+        "wordIds": [
+          "carnelian",
+          "carnal",
+          "carnality",
+          "carnage",
+          "reincarnation",
+          "reincarnate",
+          "incarnate-adj",
+          "incarnate-verb"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "7. dark secrets",
+        "rootIds": [
+          "clam"
+        ],
+        "wordIds": [
+          "surreptitious",
+          "surreptitiousness"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s41-etymology"
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (I)",
+        "wordIds": [
+          "leonine",
+          "canine",
+          "feline",
+          "porcine",
+          "vulpine",
+          "ursine",
+          "lupine",
+          "equine-s41",
+          "piscine",
+          "nostalgic"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (II)",
+        "wordIds": [
+          "cacophonous",
+          "phonetics",
+          "phonetic",
+          "phonetician",
+          "carnivore",
+          "herbivore",
+          "herbivorous",
+          "omnivorous",
+          "voracious",
+          "voracity",
+          "omnipotent",
+          "impotent",
+          "impotence",
+          "omnipotence"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (III)",
+        "wordIds": [
+          "omniscient-s41",
+          "omniscience-s41",
+          "omnipresent",
+          "omnipresence",
+          "ubiquitous",
+          "ubiquity",
+          "ubiquitousness",
+          "omnibus"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (IV)",
+        "wordIds": [
+          "carnelian",
+          "carnal",
+          "carnality",
+          "carnage",
+          "reincarnation",
+          "reincarnate",
+          "incarnate-adj",
+          "incarnate-verb",
+          "surreptitious",
+          "surreptitiousness"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s41-work-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s41-work-2"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s41-work-3"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s41-work-4"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s41-understand-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s41-understand-2"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s41-recall-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s41-recall-2"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s41-recall-3"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s41-recall-4"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s41-recall-5"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s41-review-words"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s41-review-roots"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s41-teasers"
+      }
+    ],
+    "wordIds": [
+      "leonine",
+      "canine",
+      "feline",
+      "porcine",
+      "vulpine",
+      "ursine",
+      "lupine",
+      "equine-s41",
+      "piscine",
+      "nostalgic",
+      "cacophonous",
+      "phonetics",
+      "phonetic",
+      "phonetician",
+      "carnivore",
+      "herbivorous",
+      "herbivore",
+      "omnivorous",
+      "voracious",
+      "voracity",
+      "omnipotent",
+      "impotent",
+      "impotence",
+      "omnipotence",
+      "omniscient-s41",
+      "omniscience-s41",
+      "omnipresent",
+      "omnipresence",
+      "ubiquitous",
+      "ubiquity",
+      "ubiquitousness",
+      "omnibus",
+      "carnelian",
+      "carnal",
+      "carnality",
+      "carnage",
+      "reincarnation",
+      "reincarnate",
+      "incarnate-adj",
+      "incarnate-verb",
+      "surreptitious",
+      "surreptitiousness"
+    ],
+    "rootIds": [
+      "bovis",
+      "leo",
+      "canis",
+      "felis",
+      "porcus",
+      "vulpus",
+      "ursus",
+      "lupus",
+      "piscis",
+      "nostos",
+      "xylon",
+      "carnis",
+      "voro",
+      "herba",
+      "potens-potentis",
+      "ubique",
+      "vale",
+      "clam"
+    ],
+    "exerciseIds": [
+      "s41-etymology",
+      "s41-work-1",
+      "s41-work-2",
+      "s41-work-3",
+      "s41-work-4",
+      "s41-understand-1",
+      "s41-understand-2",
+      "s41-recall-1",
+      "s41-recall-2",
+      "s41-recall-3",
+      "s41-recall-4",
+      "s41-recall-5",
+      "s41-review-words",
+      "s41-review-roots",
+      "s41-teasers"
+    ]
+  },
+  {
+    "id": "s42",
+    "number": 42,
+    "chapter": 15,
+    "kind": "lesson",
+    "title": "What Goes On",
+    "subtitle": "Ten ideas, ten verbs ending in -ate",
+    "intro": "In this session we learn words that tell what's going on, what's happening, what people do to each other or to themselves, or what others do to them.",
+    "teaser": {
+      "prompt": "What verb, ending in -ate, means…",
+      "items": [
+        "to exhaust?",
+        "to scold severely?",
+        "to deny oneself?",
+        "to repeat the main points?",
+        "to be a victim of mental or intellectual stagnation?",
+        "to pretend?",
+        "to hint?",
+        "to make (something) easier to bear?",
+        "to show sympathy?",
+        "to waver indecisively?"
+      ]
+    },
+    "sections": [
+      {
+        "kind": "ideas",
+        "wordIds": [
+          "enervate",
+          "castigate",
+          "self-abnegate",
+          "recapitulate",
+          "vegetate",
+          "simulate",
+          "intimate",
+          "alleviate",
+          "commiserate",
+          "vacillate"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words?",
+        "wordIds": [
+          "enervate",
+          "castigate",
+          "self-abnegate",
+          "recapitulate",
+          "vegetate",
+          "simulate",
+          "intimate",
+          "alleviate",
+          "commiserate",
+          "vacillate"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s42-work"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s42-understand-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s42-understand-2"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s42-recall"
+      }
+    ],
+    "wordIds": [
+      "enervate",
+      "castigate",
+      "self-abnegate",
+      "recapitulate",
+      "vegetate",
+      "simulate",
+      "intimate",
+      "alleviate",
+      "commiserate",
+      "vacillate"
+    ],
+    "rootIds": [],
+    "exerciseIds": [
+      "s42-work",
+      "s42-understand-1",
+      "s42-understand-2",
+      "s42-recall"
+    ]
+  },
+  {
+    "id": "s43",
+    "number": 43,
+    "chapter": 15,
+    "kind": "lesson",
+    "title": "Origins and Related Words",
+    "subtitle": "nervus, ergon, nego, caput, vegeto",
+    "intro": "When you are enervated, you feel as if your nerves have been ripped out — or so the etymology of the word indicates.",
+    "sections": [
+      {
+        "kind": "topic",
+        "heading": "1. more than fatigue",
+        "rootIds": [
+          "e-prefix",
+          "nervus",
+          "en-prefix",
+          "ergon",
+          "syn-prefix",
+          "suffix-ic",
+          "suffix-ion"
+        ],
+        "wordIds": [
+          "enervation",
+          "synergism",
+          "synergy",
+          "synergistic"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "2. verbal punishment",
+        "rootIds": [],
+        "wordIds": [
+          "castigation"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "3. saying \"No!\" to oneself",
+        "rootIds": [
+          "ab-prefix",
+          "nego"
+        ],
+        "wordIds": [
+          "self-abnegation",
+          "negate",
+          "negation"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "4. heads and headings",
+        "rootIds": [
+          "caput",
+          "de-negative",
+          "capitulum",
+          "re-prefix",
+          "suffix-ory"
+        ],
+        "wordIds": [
+          "decapitate",
+          "decapitation",
+          "recapitulation",
+          "recapitulatory",
+          "capitulate",
+          "capitulation"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "5. mere vegetables",
+        "rootIds": [
+          "vegeto"
+        ],
+        "wordIds": []
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s43-etymology"
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words?",
+        "wordIds": [
+          "enervation",
+          "synergism",
+          "synergy",
+          "synergistic",
+          "castigation",
+          "self-abnegation",
+          "negate",
+          "negation",
+          "decapitate",
+          "decapitation",
+          "recapitulation",
+          "recapitulatory",
+          "capitulate",
+          "capitulation"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s43-work"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s43-understand"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s43-recall"
+      }
+    ],
+    "wordIds": [
+      "enervation",
+      "synergism",
+      "synergy",
+      "synergistic",
+      "castigation",
+      "self-abnegation",
+      "negate",
+      "negation",
+      "decapitate",
+      "decapitation",
+      "recapitulation",
+      "recapitulatory",
+      "capitulate",
+      "capitulation"
+    ],
+    "rootIds": [
+      "nervus",
+      "ergon",
+      "ab-prefix",
+      "nego",
+      "caput",
+      "capitulum",
+      "vegeto"
+    ],
+    "exerciseIds": [
+      "s43-etymology",
+      "s43-work",
+      "s43-understand",
+      "s43-recall"
+    ]
+  },
+  {
+    "id": "s44",
+    "number": 44,
+    "chapter": 15,
+    "kind": "lesson",
+    "title": "Origins and Related Words",
+    "subtitle": "simulo, intimus, levis, miser, vacillo, oscillum",
+    "intro": "Simulate is from Latin simulo, to copy; and simulo itself derives from the Latin adjective similis, like or similar.",
+    "sections": [
+      {
+        "kind": "topic",
+        "heading": "1. not the real McCoy",
+        "rootIds": [
+          "simulo",
+          "similis",
+          "dis-negative"
+        ],
+        "wordIds": [
+          "simulation",
+          "dissimulate",
+          "dissimulation",
+          "dissemble",
+          "dissemblance"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "2. hints and helps",
+        "rootIds": [
+          "intimus",
+          "ad-prefix",
+          "levis",
+          "suffix-ate",
+          "e-prefix"
+        ],
+        "wordIds": [
+          "intimation",
+          "alleviation",
+          "alleviative",
+          "levitate",
+          "levitation",
+          "levity"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "3. sharing someone's misery",
+        "rootIds": [
+          "miser"
+        ],
+        "wordIds": [
+          "commiseration"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "4. swing and sway",
+        "rootIds": [
+          "vacillo",
+          "ambi-prefix",
+          "oscillum"
+        ],
+        "wordIds": [
+          "vacillation",
+          "vacillatory",
+          "ambivalent",
+          "ambivalence",
+          "oscillate",
+          "oscillation"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s44-etymology"
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words?",
+        "wordIds": [
+          "simulation",
+          "dissimulate",
+          "dissimulation",
+          "dissemble",
+          "dissemblance",
+          "intimation",
+          "alleviation",
+          "alleviative",
+          "levitate",
+          "levitation",
+          "levity",
+          "commiseration",
+          "vacillation",
+          "vacillatory",
+          "ambivalent",
+          "ambivalence",
+          "oscillate",
+          "oscillation"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s44-work-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s44-work-2"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s44-understand"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s44-recall"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s44-review-words"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s44-review-roots"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s44-teasers"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s44-teasers-check"
+      }
+    ],
+    "wordIds": [
+      "simulation",
+      "dissimulate",
+      "dissimulation",
+      "dissemble",
+      "dissemblance",
+      "intimation",
+      "alleviation",
+      "alleviative",
+      "levitate",
+      "levitation",
+      "levity",
+      "commiseration",
+      "vacillation",
+      "vacillatory",
+      "ambivalent",
+      "ambivalence",
+      "oscillate",
+      "oscillation"
+    ],
+    "rootIds": [
+      "simulo",
+      "similis",
+      "intimus",
+      "levis",
+      "miser",
+      "vacillo",
+      "oscillum"
+    ],
+    "exerciseIds": [
+      "s44-etymology",
+      "s44-work-1",
+      "s44-work-2",
+      "s44-understand",
+      "s44-recall",
+      "s44-review-words",
+      "s44-review-roots",
+      "s44-teasers",
+      "s44-teasers-check"
+    ]
+  },
+  {
+    "id": "s45",
+    "number": 45,
+    "chapter": 16,
+    "kind": "lesson",
+    "title": "A Variety of Personal Characteristics",
+    "subtitle": "Ten ideas of \"fullness\" — ten words ending in -ous",
+    "intro": "There are thousands of English words that end in the letters -ous — a Latin suffix meaning full of. The central theme about which the words in this chapter revolve is the idea of \"fullness.\"",
+    "teaser": {
+      "prompt": "What word, ending in -ous, describes someone who is:",
+      "items": [
+        "fawning, servilely attentive, transparently self-ingratiating?",
+        "nagging, dissatisfied, complaining?",
+        "snobbish, haughtily contemptuous, arrogant?",
+        "noisily troublesome, unmanageable?",
+        "habitually short of cash?",
+        "attentive and courteous to women?",
+        "harmless?",
+        "fond of liquor?",
+        "pale, gaunt, haggard?",
+        "melancholy, sorrowful?"
+      ]
+    },
+    "sections": [
+      {
+        "kind": "ideas",
+        "wordIds": [
+          "obsequious",
+          "querulous",
+          "supercilious",
+          "obstreperous",
+          "impecunious",
+          "chivalrous",
+          "innocuous",
+          "bibulous",
+          "cadaverous",
+          "dolorous"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s45-etymology"
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words?",
+        "wordIds": [
+          "obsequious",
+          "querulous",
+          "supercilious",
+          "obstreperous",
+          "impecunious",
+          "chivalrous",
+          "innocuous",
+          "bibulous",
+          "cadaverous",
+          "dolorous"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s45-work-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s45-work-2"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s45-understand"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s45-recall"
+      }
+    ],
+    "wordIds": [
+      "obsequious",
+      "querulous",
+      "supercilious",
+      "obstreperous",
+      "impecunious",
+      "chivalrous",
+      "innocuous",
+      "bibulous",
+      "cadaverous",
+      "dolorous"
+    ],
+    "rootIds": [
+      "sequor",
+      "queror",
+      "cilium",
+      "super",
+      "strepo",
+      "pecus",
+      "cheval",
+      "caballus",
+      "noceo",
+      "bibo",
+      "cado",
+      "doleo"
+    ],
+    "exerciseIds": [
+      "s45-etymology",
+      "s45-work-1",
+      "s45-work-2",
+      "s45-understand",
+      "s45-recall"
+    ]
+  },
+  {
+    "id": "s46",
+    "number": 46,
+    "chapter": 16,
+    "kind": "lesson",
+    "title": "Related Words",
+    "subtitle": "sequor, pecus, caballus, cado, doleo — the families behind the -ous words",
+    "intro": "Any other word containing the root sequ- is likely to have some relationship to the idea of following.",
+    "sections": [
+      {
+        "kind": "words",
+        "heading": "B. Related words",
+        "wordIds": [
+          "obsequies",
+          "subsequent",
+          "sequel",
+          "sequence",
+          "pecuniary",
+          "noxious",
+          "imbibe",
+          "dolor",
+          "doleful",
+          "cavalcade",
+          "cavalier",
+          "cavalry",
+          "chivalry",
+          "chivalric",
+          "condole",
+          "condolence",
+          "equestrian-horseman",
+          "equestrienne-horsewoman",
+          "equine-horselike",
+          "cadaver",
+          "decadent",
+          "decadence"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (I)",
+        "wordIds": [
+          "obsequies",
+          "subsequent",
+          "sequel",
+          "sequence",
+          "pecuniary",
+          "noxious",
+          "imbibe",
+          "dolor",
+          "doleful",
+          "cavalcade",
+          "cavalier"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (II)",
+        "wordIds": [
+          "cavalry",
+          "chivalry",
+          "chivalric",
+          "condole",
+          "condolence",
+          "equestrian-horseman",
+          "equestrienne-horsewoman",
+          "equine-horselike",
+          "cadaver",
+          "decadent",
+          "decadence"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s46-work"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s46-understand-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s46-understand-2"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s46-understand-3"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s46-recall"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s46-review-words"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s46-review-roots"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s46-teasers"
+      }
+    ],
+    "wordIds": [
+      "obsequies",
+      "subsequent",
+      "sequel",
+      "sequence",
+      "pecuniary",
+      "noxious",
+      "imbibe",
+      "dolor",
+      "doleful",
+      "cavalcade",
+      "cavalier",
+      "cavalry",
+      "chivalry",
+      "chivalric",
+      "condole",
+      "condolence",
+      "equestrian-horseman",
+      "equestrienne-horsewoman",
+      "equine-horselike",
+      "cadaver",
+      "decadent",
+      "decadence"
+    ],
+    "rootIds": [],
+    "exerciseIds": [
+      "s46-work",
+      "s46-understand-1",
+      "s46-understand-2",
+      "s46-understand-3",
+      "s46-recall",
+      "s46-review-words",
+      "s46-review-roots",
+      "s46-teasers"
+    ]
+  },
+  {
+    "id": "s47",
+    "number": 47,
+    "chapter": 17,
+    "kind": "review",
+    "covers": [
+      39,
+      46
+    ],
+    "scale": {
+      "outOf": 120,
+      "bands": [
+        {
+          "min": 100,
+          "text": "Masterly"
+        },
+        {
+          "min": 80,
+          "text": "Good"
+        },
+        {
+          "min": 65,
+          "text": "Average"
+        },
+        {
+          "min": 50,
+          "text": "Barely acceptable"
+        },
+        {
+          "min": 35,
+          "text": "Poor"
+        },
+        {
+          "min": 0,
+          "text": "Terrible!"
+        }
+      ]
+    },
+    "title": "Comprehensive Test III",
+    "subtitle": "Sessions 39–46 · the final review",
+    "intro": "Record your score, as well as your scores from Chapters 8 and 13. You will then have a comparison chart of all three achievement tests.",
+    "sections": [
+      {
+        "kind": "exercise",
+        "exerciseId": "s47-etymology"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s47-more-etymology"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s47-same-or-opposite"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s47-matching"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s47-more-matching"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s47-recall"
+      },
+      {
+        "kind": "generate",
+        "mode": "meaning",
+        "count": 5
+      },
+      {
+        "kind": "generate",
+        "mode": "root",
+        "count": 4
+      },
+      {
+        "kind": "generate",
+        "mode": "family",
+        "count": 3
+      },
+      {
+        "kind": "generate",
+        "mode": "odd-one-out",
+        "count": 3
+      },
+      {
+        "kind": "generate",
+        "mode": "complete-family",
+        "count": 3
+      },
+      {
+        "kind": "generate",
+        "mode": "build",
+        "count": 3
+      },
+      {
+        "kind": "generate",
+        "mode": "context",
+        "count": 3
+      },
+      {
+        "kind": "generate",
+        "mode": "recall",
+        "count": 5
+      },
+      {
+        "kind": "generate",
+        "mode": "challenge",
+        "count": 10
+      }
+    ],
+    "wordIds": [],
+    "rootIds": [],
+    "exerciseIds": [
+      "s47-etymology",
+      "s47-more-etymology",
+      "s47-same-or-opposite",
+      "s47-matching",
+      "s47-more-matching",
+      "s47-recall"
     ]
   }
 ]

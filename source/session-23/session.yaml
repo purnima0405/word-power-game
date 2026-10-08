@@ -1,0 +1,643 @@
+# Session 23 — Chapter 9, Origins and Related Words (concluded) and Chapter Review
+# Transcribed from the user's copy of Word Power Made Easy (pp. 222–233).
+# Teaser answers transcribed from Chapter 18 (p. 511).
+#
+# Word list = the book's two "Can you pronounce the words?" lists for this session.
+# Explanations are short excerpts of the book's passages.
+# Inline prompts not transcribed as exercises (the book prints no key; each answer is
+# in the pronunciation lists): noun of beneficent (beneficence), noun of benevolent
+# (benevolence), noun of placable (placability).
+
+number: 23
+chapter: 9
+title: Origins and Related Words
+subtitle: "bonus, fides, dico, facio, volo, plac-, dono — the good news"
+intro: >-
+  Malus is bad; bonus is good. The adverb from the Latin adjective bonus is bene, and
+  bene is the root found in words that contrast with the mal- terms of the previous session.
+
+words:
+  # ---- 1. so now what's the good news? ------------------------------------------
+  - word: benign
+    pronunciation: bə-NĪN'
+    partOfSpeech: adjective
+    definition: Kindly, good-natured; not cancerous; not harmful
+    explanation: >-
+      Benign and benignant are kindly, good-natured, not harmful, as in benign neglect,
+      a benign judge, a benign tumor (not cancerous).
+    roots: ["bonus, bene"]
+    examples:
+      - a benign tumor (not cancerous)
+    keywords:
+      - [kind*, good-natur*, good natur*, gentle, harmless, not harm*, not cancer*, noncancer*, non-cancer*, mild, benevolent, well disposed, well-disposed, gracious, friendly]
+
+  - word: benignity
+    pronunciation: bə-NIG'-nə-tee
+    partOfSpeech: noun
+    definition: Kindliness, good nature (noun corresponding to benign)
+    explanation: The corresponding nouns are benignity and benignancy.
+    roots: ["bonus, bene", -ity]
+    keywords:
+      - [kind*, good nature, good-nature*, gentle*, goodwill, good will, benevolen*, harmless*, graciousness]
+
+  - word: benignant
+    pronunciation: bə-NIG'-nənt
+    partOfSpeech: adjective
+    definition: Kindly, good-natured, not harmful
+    explanation: >-
+      Benign and benignant are kindly, good-natured, not harmful, as in a benignant
+      attitude to malefactors and scoundrels.
+    roots: ["bonus, bene"]
+    keywords:
+      - [kind*, good-natur*, good natur*, gentle, harmless, not harm*, benevolent, well disposed, well-disposed, gracious, friendly]
+
+  - word: benignancy
+    pronunciation: bə-NIG'-nən-see
+    partOfSpeech: noun
+    definition: Kindliness, good nature (noun corresponding to benignant)
+    explanation: The corresponding nouns are benignity and benignancy.
+    roots: ["bonus, bene", "-ence, -ancy"]
+    keywords:
+      - [kind*, good nature, good-nature*, gentle*, goodwill, good will, benevolen*, harmless*, graciousness]
+
+  - word: benediction
+    pronunciation: ben'-ə-DIK'-shən
+    partOfSpeech: noun
+    definition: A blessing, a "saying good"
+    explanation: A malediction is a curse; a benediction is a blessing, a "saying good."
+    roots: ["bonus, bene", "dico, dictus", -ion]
+    keywords:
+      - [bless*, saying good, prayer, benison, invocation]
+
+  - word: benedictory
+    pronunciation: ben'-ə-DIK'-tə-ree
+    partOfSpeech: adjective
+    definition: Of the nature of, or relating to, blessings; involving a blessing
+    explanation: The adjective is benedictory.
+    roots: ["bonus, bene", "dico, dictus", -ory]
+    keywords:
+      - [bless*]
+
+  - word: beneficent
+    pronunciation: bə-NEF'-ə-sənt
+    partOfSpeech: adjective
+    definition: Doing good; doing something good or kind
+    explanation: In contrast to maleficent is beneficent, doing good.
+    roots: ["bonus, bene", "facio (fec-, fic-, -fy)"]
+    keywords:
+      - [good, kind*, charit*, generous*, helpful*, benevolent*, philanthrop*, beneficial]
+
+  - word: beneficence
+    pronunciation: bə-NEF'-ə-səns
+    partOfSpeech: noun
+    definition: The doing of good; kindness, charity
+    explanation: "In contrast to maleficent is beneficent, doing good. The noun?"
+    roots: ["bonus, bene", "facio (fec-, fic-, -fy)", "-ence, -ancy"]
+    keywords:
+      - [good, kind*, charit*, generos*, helpful*, benevolen*, philanthrop*, good deed*]
+
+  - word: benefactor
+    pronunciation: BEN'-ə-fak'-tər
+    partOfSpeech: noun
+    definition: One who does something good, kind, or charitable (for another)
+    explanation: >-
+      In contrast to malefactor is benefactor, one who does good things for another, as
+      by giving help, providing financial gifts or aid, or coming to the rescue when
+      someone is in need.
+    roots: ["bonus, bene", "facio (fec-, fic-, -fy)"]
+    keywords:
+      - [help*, giv*, donor*, patron*, sponsor*, supporter*, philanthrop*, charit*, good*, kind*, aid*, rescue*, does good, doer of good]
+
+  - word: benefaction
+    pronunciation: ben'-ə-FAK'-shən
+    partOfSpeech: noun
+    definition: Good deed; act of charity or kindness; a kind or charitable deed
+    explanation: The person receiving the benefaction, the recipient of money, help, etc., is a beneficiary.
+    roots: ["bonus, bene", "facio (fec-, fic-, -fy)", -ion]
+    keywords:
+      - [good deed*, good act*, kind*, charit*, gift*, donation*, help, aid, generos*, philanthrop*]
+
+  - word: beneficiary
+    pronunciation: ben'-ə-FISH'-ər-ee or ben'-ə-FISH'-ee-air-ee
+    partOfSpeech: noun
+    definition: Recipient of money, kindness, gift, etc.
+    explanation: The person receiving the benefaction, the recipient of money, help, etc., is a beneficiary.
+    roots: ["bonus, bene", "facio (fec-, fic-, -fy)"]
+    keywords:
+      - [recipient*, receiv*, receiver*, heir*, inherit*, gets, gets the, given, beneficiary]
+
+  - word: benevolent
+    pronunciation: bə-NEV'-ə-lənt
+    partOfSpeech: adjective
+    definition: Wishing good things (for another); well disposed
+    explanation: >-
+      So let others be malevolent toward you — confuse them by being benevolent — wish
+      them well.
+    roots: ["bonus, bene", volo]
+    keywords:
+      - [wish* well, wish* good, well disposed, well-disposed, kind*, good will, goodwill, charit*, generous*, benign*, friendly, caring, humane]
+
+  - word: benevolence
+    pronunciation: bə-NEV'-ə-ləns
+    partOfSpeech: noun
+    definition: Attitude of wishing good things for another
+    explanation: "Benevolent — wish them well. The noun?"
+    roots: ["bonus, bene", volo, "-ence, -ancy"]
+    keywords:
+      - [wish* well, wish* good, good will, goodwill, kind*, charit*, generos*, benign*, good wishes, humanit*]
+
+  - word: bona fide
+    pronunciation: BŌ'-nə FĪD' or BŌ'-nə FĪ'-dee
+    partOfSpeech: adjective
+    definition: In good faith; sincere; valid
+    explanation: >-
+      Etymologically, "in good faith," hence valid, without pretense, deception, or
+      fraudulent intent — as a bona fide offer, a bona fide effort to negotiate
+      differences, etc.
+    roots: [fides]
+    examples:
+      - a bona fide offer
+    keywords:
+      - [good faith, sincere*, valid*, genuine*, real, authentic*, honest*, legitimate*, "true", without pretense, no pretense]
+
+  - word: fidelity
+    pronunciation: fə-DEL'-ə-tee
+    partOfSpeech: noun
+    definition: Faithfulness
+    explanation: Fides is Latin for faith or trust, as in fidelity, faithfulness.
+    roots: [fides, -ity]
+    keywords:
+      - [faithful*, loyal*, devot*, constan*, allegiance*, "true", trustworth*]
+
+  - word: infidelity
+    pronunciation: in'-fə-DEL'-ə-tee
+    partOfSpeech: noun
+    definition: Unfaithfulness, especially to the marriage vows; faithlessness
+    explanation: Infidelity — unfaithfulness, especially to the marriage vows.
+    roots: [in-, fides, -ity]
+    keywords:
+      - [unfaithful*, faithless*, disloyal*, adulter*, cheat*, affair*, betray*, two-timing, not faithful]
+
+  - word: infidel
+    pronunciation: IN'-fə-dəl
+    partOfSpeech: noun
+    definition: Non-believer in the "true" religion; one who has no religion
+    explanation: >-
+      Infidel, one who does not have the right faith or religion (depending on who is
+      using the term), or one who has no religion (Latin in-, not).
+    roots: [in-, fides]
+    keywords:
+      - [unbeliev*, non-believer*, nonbeliever*, disbeliev*, heathen*, pagan*, heretic*, atheist*, no religion, wrong faith, wrong religion, not believ*, no faith, without faith]
+
+  # ---- 2. say, do, and wish -----------------------------------------------------
+  - word: dictatorial
+    pronunciation: dik'-tə-TAWR'-ee-əl
+    partOfSpeech: adjective
+    definition: Domineering; giving orders in a manner permitting no refusal; tending to give orders
+    explanation: >-
+      Dictate, dictator, dictation, dictatorial — words that signify telling others what
+      to do ("Do as I say!") — are built on dico.
+    roots: ["dico, dictus"]
+    keywords:
+      - [domineer*, bossy, boss*, order*, command*, authoritarian*, overbearing*, autocratic*, tyrann*, imperious*, high-handed, dogmatic*, peremptor*]
+
+  - word: volition
+    pronunciation: vō-LISH'-ən
+    partOfSpeech: noun
+    definition: The act or power of willing or wishing; free will; one's desire, wishes, or unforced will
+    explanation: >-
+      Less common, and from the same root, is volition, the act or power of willing or
+      wishing, as in "of her own volition," i.e., voluntarily, or "against her
+      volition."
+    roots: [volo, -ion]
+    examples:
+      - of her own volition
+    keywords:
+      - [will, free will, willing*, wish*, choice, choos*, desire*, voluntar*, own accord, intention*, decision]
+
+  # ---- 3. if you please! --------------------------------------------------------
+  - word: placation
+    pronunciation: play-KAY'-shən
+    partOfSpeech: noun
+    definition: Act of pacifying, or of turning hostility or anger into friendly feelings
+    explanation: >-
+      If you succeed in placating an angry colleague, you turn that person's hostile
+      attitude into one that is friendly or favorable. The noun is placation.
+    roots: [plac-, -ion]
+    keywords:
+      - [pacif*, sooth*, appeas*, calm*, mollif*, concilia*, propitiat*, friendl*, making peace, peacemaking]
+
+  - word: placative
+    pronunciation: PLAK'-ə-tiv or PLAY'-kə-tiv
+    partOfSpeech: adjective
+    definition: Tending, or intended, to pacify, to soothe, or to change hostility to friendliness
+    explanation: >-
+      One of them finally makes a placative gesture if the war no longer fulfills his or
+      her neurotic needs.
+    roots: [plac-, -ive]
+    keywords:
+      - [pacif*, sooth*, appeas*, calm*, mollif*, concilia*, propitiat*, friendl*, peace*]
+
+  - word: placatory
+    pronunciation: PLAK'-ə-tawr-ee or PLAY'-kə-tawr-ee
+    partOfSpeech: adjective
+    definition: Tending, or intended, to pacify, to soothe, or to change hostility to friendliness
+    explanation: >-
+      A more placatory attitude to those you have offended may help you regain their
+      friendship.
+    roots: [plac-, -ory]
+    keywords:
+      - [pacif*, sooth*, appeas*, calm*, mollif*, concilia*, propitiat*, friendl*, peace*]
+
+  - word: implacable
+    pronunciation: im-PLAK'-ə-bəl or im-PLAY'-kə-bəl
+    partOfSpeech: adjective
+    definition: Not to be soothed or pacified; unyielding to pity or entreaty; relentless, pitiless
+    explanation: >-
+      Implacable has taken on the added meaning of unyielding to entreaty or pity;
+      hence, harsh, relentless, as "The governor was implacable in his refusal to grant
+      clemency."
+    roots: [im- (in-), plac-]
+    examples:
+      - The governor was implacable in his refusal to grant clemency.
+    keywords:
+      - [unyielding*, relentless*, pitiless*, harsh*, unforgiving*, inexorable*, intransigent*, unappeas*, cannot be sooth*, can't be sooth*, not be sooth*, cannot be pacif*, can't be pacif*, not be pacif*, merciless*, unrelenting*, inflexibl*, hostile]
+
+  - word: placable
+    pronunciation: PLAK'-ə-bəl or PLAY'-kə-bəl
+    partOfSpeech: adjective
+    definition: Able to be soothed or pacified
+    explanation: One who can be soothed, whose hostility can be changed to friendliness, is placable.
+    roots: [plac-]
+    keywords:
+      - [sooth*, pacif*, appeas*, forgiv*, mollif*, concilia*, calm*, tolerant*, easygoing, easy-going, reasonable]
+
+  - word: placability
+    pronunciation: plak'-ə-BIL'-ə-tee or play'-kə-BIL'-ə-tee
+    partOfSpeech: noun
+    definition: The quality of being able to be soothed or pacified
+    explanation: Can you write (and pronounce) the noun derived from placable?
+    roots: [plac-, -ity]
+    keywords:
+      - [sooth*, pacif*, appeas*, forgiv*, mollif*, concilia*, calm*, toleran*]
+
+  - word: implacability
+    pronunciation: im-plak'-ə-BIL'-ə-tee or im-play'-kə-BIL'-ə-tee
+    partOfSpeech: noun
+    definition: The quality of being not to be soothed or pacified; relentlessness
+    explanation: The noun form of implacable is implacability.
+    roots: [im- (in-), plac-, -ity]
+    keywords:
+      - [unyielding*, relentless*, pitiless*, harsh*, unforgiving*, inexorab*, intransigen*, merciless*, inflexib*, hostil*, cannot be sooth*, can't be sooth*, not be sooth*]
+
+  - word: placid
+    pronunciation: PLAS'-id
+    partOfSpeech: adjective
+    definition: Calm, unruffled, undisturbed; easygoing, serene
+    explanation: >-
+      If you are placid, you are calm, easygoing, serene, undisturbed — etymologically,
+      you are pleased with things as they are.
+    roots: [plac-]
+    keywords:
+      - [calm*, unruffl*, undisturb*, easygoing, easy-going, serene*, tranquil*, peaceful*, quiet*, still, untroubled, composed, equable]
+
+  - word: placidity
+    pronunciation: plə-SID'-ə-tee
+    partOfSpeech: noun
+    definition: Calmness
+    explanation: The noun is placidity.
+    roots: [plac-, -ity]
+    keywords:
+      - [calm*, serenit*, tranquil*, peace*, quiet*, stillness, composure, equanimity]
+
+  - word: complacent
+    pronunciation: kəm-PLAY'-sənt
+    partOfSpeech: adjective
+    definition: Self-satisfied; smug
+    explanation: >-
+      If you are complacent, you are pleased with yourself (com-, from con-, with,
+      together); you may, in fact, be smug, too pleased with your position or narrow
+      accomplishments, too easily self-satisfied.
+    roots: ["con-, com-", plac-]
+    keywords:
+      - [self-satisf*, self satisf*, smug*, pleased with yourself, pleased with oneself, self-content*, self-congratulat*, satisfied, contented*, pleased with self, too pleased, unconcern*]
+
+  - word: complacence
+    pronunciation: kəm-PLAY'-səns
+    partOfSpeech: noun
+    definition: Self-satisfaction; smugness
+    explanation: The noun is complacence or complacency.
+    roots: ["con-, com-", plac-, "-ence, -ancy"]
+    keywords:
+      - [self-satisf*, self satisf*, smug*, self-content*, self-congratulat*, satisfaction, contentment]
+
+  - word: complacency
+    pronunciation: kəm-PLAY'-sən-see
+    partOfSpeech: noun
+    definition: Self-satisfaction; smugness
+    explanation: The noun is complacence or complacency.
+    roots: ["con-, com-", plac-, "-ence, -ancy"]
+    keywords:
+      - [self-satisf*, self satisf*, smug*, self-content*, self-congratulat*, satisfaction, contentment]
+
+  # ---- 4. how to give — and forgive ---------------------------------------------
+  - word: condonation
+    pronunciation: kon'-dō-NAY'-shən
+    partOfSpeech: noun
+    definition: Act of overlooking, or of forgiving, an offense or transgression
+    explanation: >-
+      To condone is to forgive, overlook, pardon, or be uncritical of (an offense, or of
+      an antisocial or illegal act). The noun is condonation.
+    roots: [dono, -ion]
+    keywords:
+      - [overlook*, forgiv*, pardon*, excus*, toleran*, toleration, condon*, letting go, acceptance, indulgence]
+
+roots:
+  # 1. so now what's the good news?
+  - value: "bonus, bene"
+    meaning: good, well
+    origin: Latin
+    note: >-
+      Malus is bad; bonus is good. The adverb from the Latin adjective bonus is bene,
+      and bene is the root found in words that contrast with the mal- terms.
+    distractors: [bad, evil, faith, to give]
+  - value: fides
+    meaning: faith
+    origin: Latin
+    note: Fides is Latin for faith or trust, as in fidelity, faithfulness.
+    distractors: [good, well, sound, to give]
+  # 2. say, do, and wish
+  - value: pre-
+    meaning: before, beforehand
+    origin: Latin
+    note: Predict, to tell beforehand, i.e., to say that something will occur before it actually does (pre-, before, as in prescient).
+    distractors: [after, against, "to, toward"]
+  - value: phone
+    meaning: sound
+    origin: Greek
+    note: The brand name Dictaphone combines dico with phone, sound.
+    distractors: [voice, hand, faith]
+  - value: contra-
+    meaning: against, opposite
+    origin: Latin
+    note: Contradict, to say against, or to make an opposite statement, combines dico with contra-, against, opposite.
+    distractors: ["to, toward", before, under]
+  - value: ad-
+    meaning: to, toward
+    origin: Latin
+    note: Addiction, etymologically "a saying to or toward," combines dico with ad-, to, toward.
+    distractors: [against, before, after]
+  - id: suffix-ory-place
+    value: -ory
+    meaning: place where
+    note: Thus factory is a place where things are made (-ory, place where).
+    distractors: [adjective suffix, person who, noun suffix]
+  # 3. if you please!
+  - value: plac-
+    meaning: to please, appease, soothe, pacify
+    origin: Latin
+    note: >-
+      Placate is built on the root plac- which derives from two related Latin verbs
+      meaning, 1) to please, and 2) to appease, soothe, or pacify.
+    words: [to placate]
+    distractors: [to give, faith, to wish]
+  - value: -ive
+    meaning: adjective suffix
+    note: The adjective is either placative or placatory.
+    distractors: [noun suffix, verb suffix, place where]
+  - value: im- (in-)
+    meaning: not; negative prefix
+    origin: Latin
+    note: Implacable — im- is a respelling of in-, not, before the letter p.
+    distractors: ["in, into", "with, together", before]
+  # 4. how to give — and forgive
+  - value: dono
+    meaning: to give
+    origin: Latin
+    note: >-
+      Condone is built on Latin dono, to give, the root found in donor, one who gives;
+      donate, to give; and donation, a gift.
+    words: [to condone]
+    distractors: [to wish, to say, tell, faith]
+
+flow:
+  - topic: "1. so now what's the good news?"
+    roots: ["bonus, bene", fides]
+    words: [benign, benignant, benignity, benignancy, benediction, benedictory, beneficent, beneficence, benefactor, benefaction, beneficiary, benevolent, benevolence, bona fide, fidelity, infidel, infidelity]
+  - topic: "2. say, do, and wish"
+    roots: ["dico, dictus", pre-, phone, contra-, ad-, "facio (fec-, fic-, -fy)", suffix-ory-place, manus, volo]
+    words: [dictatorial, volition]
+  - topic: "3. if you please!"
+    roots: [plac-, -ive, -ory, im- (in-), "con-, com-"]
+    words: [placation, placative, placatory, implacable, placable, implacability, placability, placid, placidity, complacent, complacence, complacency]
+  - topic: "4. how to give — and forgive"
+    roots: [dono]
+    words: [condonation]
+  - exercise: etymology
+  - pronounce: [benign, benignity, benignant, benignancy, benediction, benedictory, beneficent, beneficence, benefactor, benefaction, beneficiary, benevolent, benevolence, bona fide, fidelity, infidelity, infidel]
+    heading: Can you pronounce the words? (I)
+  - pronounce: [dictatorial, volition, placation, placative, placatory, placable, implacable, placability, implacability, placid, placidity, complacent, complacence, complacency, condonation]
+    heading: Can you pronounce the words? (II)
+  - exercise: work-1
+  - exercise: work-2
+  - exercise: understand-1
+  - exercise: understand-2
+  - exercise: recall
+  - exercise: review-words
+  - exercise: review-roots
+  - exercise: teasers
+
+exercises:
+  - id: etymology
+    type: roots
+    title: Review of etymology
+    items:
+      - ["bonus, bene", "good, well"]
+      - [fides, faith]
+      - ["dico, dictus", "to say, tell"]
+      - [pre-, "before, beforehand"]
+      - [phone, sound]
+      - [contra-, "against, opposite"]
+      - [ad-, "to, toward"]
+      - ["facio, factus, fec-, fic-, -fy", to make or do]
+      - [-ory, place where]
+      - [manus, hand]
+      - [volo, "to wish, to will, to be willing"]
+      - [plac-, "to please, appease, soothe, pacify"]
+      - [-ive, adjective suffix]
+      - [-ory, adjective suffix]
+      - [im- (in-), not; negative prefix]
+      - [com- (con-), "with, together"]
+      - [dono, to give]
+
+  - id: work-1
+    type: match
+    title: Can you work with the words? (I)
+    pairs:
+      - [benign, "kindly, good-natured; not cancerous"]
+      - [benedictory, "of the nature of, or relating to, blessings"]
+      - [benevolent, wishing good things (for another); well disposed]
+      - [bona fide, in good faith; sincere; valid]
+      - [dictatorial, domineering; giving orders in a manner permitting no refusal]
+      - [placatory, "tending, or intended, to pacify, to soothe, or to change hostility to friendliness"]
+      - [implacable, not to be soothed or pacified; unyielding to pity or entreaty]
+      - [placid, "calm, unruffled, undisturbed"]
+      - [complacent, self-satisfied; smug]
+
+  # The printed key's eighth entry is damaged in the scan ("7-d, k, 9-f");
+  # 8-c (condonation — act of overlooking, or of forgiving) is the only clue left.
+  - id: work-2
+    type: match
+    title: Can you work with the words? (II)
+    pairs:
+      - [benevolence, attitude of wishing good things for another]
+      - [benefaction, good deed; act of charity or kindness]
+      - [beneficiary, "recipient of money, kindness, etc."]
+      - [infidelity, faithlessness]
+      - [volition, free will]
+      - [placation, "act of pacifying, or of turning hostility or anger into friendly feelings"]
+      - [fidelity, faithfulness]
+      - [condonation, "act of overlooking, or of forgiving, an offense or transgression"]
+      - [placidity, calmness]
+      - [complacency, self-satisfaction; smugness]
+
+  - id: understand-1
+    type: yesno
+    title: Do you understand the words? (I)
+    items:
+      - [benediction, Are benedictions given in houses of worship?, yes]
+      - [beneficent, Is it pleasant to be the recipient of a beneficent act?, yes]
+      - [benevolent, Are kind people benevolent?, yes]
+      - [placatory, Do placatory gestures often heal wounds and soothe disgruntled friends?, yes]
+      - [complacent, Are some unambitious people complacent?, yes]
+      - [benignity, Does benignity show malice?, no]
+      - [benefaction, Is a benefaction an act of philanthropy?, yes]
+      - [implacable, Is an implacable foe of corruption likely to condone corrupt acts?, no]
+      - [bona fide, Is a bona fide offer made insincerely?, no]
+      - [benignant, Does a benignant attitude indicate hostility?, no]
+
+  - id: understand-2
+    type: yesno
+    labels: [Same, Opposite]
+    title: Do you understand the words? (II)
+    items:
+      - [benign, benign — hateful, opposite]
+      - [benignant, benignant — kindly, same]
+      - [benediction, benediction — malediction, opposite]
+      - [benefactor, benefactor — evildoer, opposite]
+      - [beneficiary, beneficiary — giver, opposite]
+      - [benevolent, benevolent — well disposed, same]
+      - [bona fide, bona fide — valid, same]
+      - [fidelity, fidelity — unfaithfulness, opposite]
+      - [infidel, infidel — true believer, opposite]
+      - [dictatorial, dictatorial — submissive, opposite]
+      - [placative, placative — pacifying, same]
+      - [implacable, implacable — unyielding, same]
+      - [placid, placid — calm, same]
+      - [complacent, complacent — discontented, opposite]
+      - [condonation, condonation — forgiveness, same]
+
+  - id: recall
+    type: recall
+    title: Can you recall the words?
+    items:
+      - [dictatorial, tending to give orders]
+      - [condonation, "act of overlooking (an offense, etc.)"]
+      - [implacable, unyieldingly hostile; beyond soothing; relentless; pitiless]
+      - [[placatory, placative], intended to soothe or pacify (adj.)]
+      - [volition, "one's desire, wishes, or unforced will"]
+      - [placidity, calmness]
+      - [[complacence, complacency], self-satisfaction; smugness]
+      - [infidel, non-believer in the "true" religion]
+      - [[benign, benignant, benevolent], kindly; well disposed]
+      - [infidelity, unfaithfulness]
+      - [benedictory, involving a blessing (adj.)]
+      - [beneficent, doing something good or kind (adj.)]
+      - [fidelity, faithfulness]
+      - [bona fide, sincere; valid; in good faith]
+      - [benefactor, "one who does something good, kind, or charitable (for another)"]
+      - [benefaction, a kind or charitable deed]
+      - [beneficiary, "recipient of kindness, gift, etc."]
+      - [placable, able to be soothed or pacified]
+
+  # Chapter review key item 6 is damaged in the scan ("6-k"); only (c) double entendre
+  # fits "phrase that may have two interpretations, one of them indelicate or off-color".
+  - id: review-words
+    type: choice
+    title: "Chapter review · A. Do you recognize the words?"
+    items:
+      - { question: "To belittle", options: [titillate, disparage, adulate], answer: disparage }
+      - { question: "To be purposely confusing", options: [equivocate, obviate, proscribe], answer: equivocate }
+      - { question: "To work to the disadvantage of", options: [malign, militate, placate], answer: militate }
+      - { question: "To slander", options: [malign, condone, placate], answer: malign }
+      - { question: "Lack of equality", options: [parity, disparity, ambiguity], answer: disparity }
+      - { question: "Phrase that may have two interpretations, one of them indelicate or off-color", options: [equivocation, ambiguity, double entendre], answer: double entendre }
+      - { question: "Hateful", options: [malignant, benignant, malaise], answer: malignant }
+      - { question: "Ill will", options: [malaise, malevolence, maleficence], answer: malevolence }
+      - { question: "Kindly", options: [benevolent, placid, complacent], answer: benevolent }
+      - { question: "Inflexibly hostile", options: [implacable, placatory, militant], answer: implacable }
+      - { question: "Giving orders imperiously", options: [benedictory, dictatorial, adulatory], answer: dictatorial }
+      - { question: "Self-satisfaction", options: [complacency, placation, placidity], answer: complacency }
+
+  # Example column: item 20 (facio) lists three examples and items 21–22 one each, as
+  # reconstructed from the scan's flattened column (benefactor, fiction, simplify /
+  # bona fide / fidelity).
+  - id: review-roots
+    type: roots
+    title: "Chapter review · B. Can you recognize roots?"
+    items:
+      - [par, equal, parity]
+      - [aequus (equ-), equal, equivocal]
+      - ["vox, vocis", voice, vocal]
+      - ["nox, noctis", night, nocturnal]
+      - [libra, balance, equilibrist]
+      - ["latus, lateris", side, equilateral]
+      - [equus, horse, equine]
+      - [pedis, foot, pedestrian]
+      - [paidos (ped-), child, pedagogue]
+      - [fero, "carry, bear", vociferous]
+      - [magnus, large, magnify]
+      - ["scribo, scriptus", write, proscribe]
+      - [manus, hand, manuscript]
+      - [post, after, postscript]
+      - [via, road, trivial]
+      - [militis, soldier, to militate]
+      - [malus, bad, malefactor]
+      - ["dico, dictus", "say, tell", dictatorial]
+      - [volo, wish, volition]
+      - ["facio (fec-, fic-, -fy)", "do, make", "benefactor, fiction, simplify"]
+      - [bonus, good, bona fide]
+      - [fides, faith, fidelity]
+      - [phone, sound, Dictaphone]
+      - [plac-, "please, soothe, pacify", to placate]
+      - [dono, give, donation]
+
+  - id: teasers
+    type: teaser
+    title: Teaser questions for the amateur etymologist
+    items:
+      - - "animus + magnus: a noun meaning, etymologically, largeness of mind (and its adjective in -ous)"
+        - "Magnanimity (mag'-nə-NIM'-ə-tee). Adjective: magnanimous (mag-NAN'-ə-məs)."
+      - - "If equilateral means equal-sided, an adjective meaning two-sided"
+        - >-
+          Bilateral (bī-LAT'-ər-əl), as in a bilateral decision, i.e., one made by the
+          two sides or two people involved. On the other hand, a unilateral
+          (yōō-nə-LAT'-ər-əl) decision is made by one person, without consultation with
+          others.
+      - - "trans- (across): a verb meaning to write across (from one form or language to another), and its noun"
+        - >-
+          Transcribe. Noun: transcription. A stenographer transcribes shorthand notes
+          into English words, or a musical transcriber arranges or adapts a musical
+          composition for an instrument, group, etc. other than the one for which the
+          work was originally written.
+      - - "A disease so named on the erroneous assumption that it was caused by \"bad air\""
+        - >-
+          Malaria was once thought to have been caused by the "bad air" of swamps;
+          actually, it was (and is) transmitted to humans by infected anopheles
+          mosquitoes breeding and living in swamps and other places where there is
+          stagnant water.
+      - - "con- + facio (fec-): a noun sometimes used as a synonym for candy, cake, or ice cream (\"something made together\")"
+        - >-
+          Confection. The word is hardly used much today with this meaning, except
+          perhaps by members of an older generation who remember confectioner's shops
+          and confectionery stores.

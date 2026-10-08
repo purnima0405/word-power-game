@@ -189,16 +189,25 @@ export function buildContent(rawBook: RawBook, rawSessions: RawSession[]) {
     // keeps its original home and simply gains family members.
     const sessionRootIds: string[] = [];
     const rawRootTargets: [RawRoot, Root][] = [];
+    // Roots declared in this session win when its words refer to a root by value
+    // (the book uses e.g. "in-" both for "in" and for "not").
+    const localRoots = new Map<string, Root>();
     for (const r of raw.roots ?? []) {
       const id = r.id ?? rootSlug(r.value);
       const existing = rootRef.get(id);
+      const remember = (root: Root) => {
+        localRoots.set(r.value, root);
+        localRoots.set(rootSlug(r.value), root);
+        localRoots.set(id, root);
+      };
       if (existing) {
         if (existing.sessionId === sid) throw new Error(`${where}: root "${id}" is defined twice`);
-        if (normalizeMeaning(existing.meaning) !== normalizeMeaning(r.meaning)) {
+        if (!meaningsOverlap(existing.meaning, r.meaning)) {
           warnings.push(`${where}: root "${id}" was "${existing.meaning}" in an earlier session, here "${r.meaning}" (kept the earlier meaning)`);
         }
         for (const d of r.distractors ?? []) if (!existing.distractors.includes(d)) existing.distractors.push(d);
         rawRootTargets.push([r, existing]);
+        remember(existing);
         continue;
       }
       const root: Root = {
@@ -214,11 +223,15 @@ export function buildContent(rawBook: RawBook, rawSessions: RawSession[]) {
       rootRef.set(id, root);
       sessionRootIds.push(id);
       rawRootTargets.push([r, root]);
+      remember(root);
     }
 
+    const local = new Map<string, Word>();
     const sessionWords: Word[] = (raw.words ?? []).map((w) => {
-      const id = w.id ?? slug(w.word);
-      if (wordRef.has(id)) throw new Error(`${where}: word id "${id}" is already used (Session ${homeOf.get(id)}); give this word an explicit id`);
+      let id = w.id ?? slug(w.word);
+      // A word the book lists again in a later session gets its own id (it is linked back via revisitOf).
+      if (wordRef.has(id) && !w.id) id = `${id}-${sid}`;
+      if (wordRef.has(id) || local.has(id)) throw new Error(`${where}: word id "${id}" is already used; give this word an explicit id`);
       if (!w.definition) throw new Error(`${where}: "${w.word}" has no definition`);
       const keywords = (w.keywords ?? []).map((g) => g.map((k) => String(k).toLowerCase()));
       if (!keywords.length || keywords.some((g) => !g.length)) {
@@ -244,11 +257,20 @@ export function buildContent(rawBook: RawBook, rawSessions: RawSession[]) {
       if (earlier) word.revisitOf = earlier.revisitOf ?? earlier.id;
       wordRef.set(id, word);
       if (!wordRef.has(w.word.toLowerCase())) wordRef.set(w.word.toLowerCase(), word);
+      local.set(id, word);
+      local.set(w.word.toLowerCase(), word);
+      local.set(slug(w.word), word);
       return word;
     });
 
+    // This session's own words win, so a re-listed word resolves to its local copy.
     const findWord = (ref: string) =>
-      wordRef.get(ref) ?? wordRef.get(ref.toLowerCase()) ?? wordRef.get(slug(ref));
+      local.get(ref) ??
+      local.get(ref.toLowerCase()) ??
+      local.get(slug(ref)) ??
+      wordRef.get(ref) ??
+      wordRef.get(ref.toLowerCase()) ??
+      wordRef.get(slug(ref));
     const futureError = (ref: string, ctx: string) => {
       const later = homeOf.get(ref) ?? homeOf.get(ref.toLowerCase()) ?? homeOf.get(slug(ref));
       return new Error(
@@ -257,22 +279,37 @@ export function buildContent(rawBook: RawBook, rawSessions: RawSession[]) {
           : `${where}: ${ctx} refers to "${ref}", which is not in this or an earlier session`,
       );
     };
+    /** "synonyms" → synonym, "alleviating" → alleviate: only when that base word exists. */
+    const inflectionOf = (ref: string) => {
+      const t = ref.toLowerCase();
+      const bases = [t.replace(/es$/, ''), t.replace(/s$/, ''), t.replace(/ing$/, 'e'), t.replace(/ing$/, '')];
+      for (const b of bases) if (b !== t) {
+        const w = findWord(b);
+        if (w) return w;
+      }
+      return undefined;
+    };
     const resolveWord = (ref: string, ctx: string) => {
       const w = findWord(String(ref));
       if (!w) throw futureError(String(ref), ctx);
       return w;
     };
-    /** Exercise answers may be plain text, but never a word from a later session. */
+    /**
+     * Exercise items are the book's printed text. When the book asks for a word it
+     * only formally lists later, the item stays plain text — it is never linked to
+     * (and so never unlocks) the later word.
+     */
     const optionalWord = (ref: string | null | undefined, ctx: string): Word | undefined => {
       if (ref === null || ref === undefined || ref === '') return undefined;
-      const w = findWord(String(ref));
+      const w = findWord(String(ref)) ?? inflectionOf(String(ref));
       if (w) return w;
       const later = homeOf.get(String(ref).toLowerCase()) ?? homeOf.get(slug(String(ref)));
-      if (later && later > raw.number) throw futureError(String(ref), ctx);
+      if (later && later > raw.number) warnings.push(`${where}: ${ctx} asks for "${ref}", which the book lists in Session ${later}; kept as text`);
       return undefined;
     };
     const resolveRoot = (ref: string, ctx: string) => {
-      const r = rootRef.get(ref) ?? rootRef.get(rootSlug(ref)) ?? rootRef.get(slug(ref));
+      const r =
+        localRoots.get(ref) ?? localRoots.get(rootSlug(ref)) ?? rootRef.get(ref) ?? rootRef.get(rootSlug(ref)) ?? rootRef.get(slug(ref));
       if (!r) throw new Error(`${where}: ${ctx} refers to root "${ref}", which is not in this or an earlier session`);
       return r;
     };
@@ -372,7 +409,8 @@ export function buildContent(rawBook: RawBook, rawSessions: RawSession[]) {
           ...base,
           type: 'roots',
           items: e.items.map(([root, meaning, example]) => {
-            const r = rootRef.get(rootSlug(String(root))) ?? rootRef.get(String(root));
+            const r =
+              localRoots.get(String(root)) ?? localRoots.get(rootSlug(String(root))) ?? rootRef.get(rootSlug(String(root))) ?? rootRef.get(String(root));
             // The example column is printed book text; it may name a word the book teaches later.
             return { root: String(root), meaning: String(meaning), example: example ? String(example) : undefined, rootId: r?.id };
           }),
@@ -472,4 +510,10 @@ export function assertContiguous(bundle: ContentBundle) {
   });
 }
 
-const normalizeMeaning = (m: string) => m.toLowerCase().replace(/^to /, '').replace(/[^a-z]/g, '');
+const STOP = new Set(['to', 'a', 'an', 'the', 'of', 'or', 'and', 'prefix', 'suffix', 'noun', 'adjective', 'verb', 'etc']);
+const meaningWords = (m: string) => m.toLowerCase().split(/[^a-z]+/).filter((w) => w && !STOP.has(w));
+/** Two wordings of one root ("before" / "before, beforehand") share at least one content word. */
+const meaningsOverlap = (a: string, b: string) => {
+  const A = new Set(meaningWords(a));
+  return meaningWords(b).some((w) => A.has(w)) || meaningWords(a).length === 0 || meaningWords(b).length === 0;
+};

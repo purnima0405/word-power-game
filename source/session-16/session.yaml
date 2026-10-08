@@ -377,7 +377,8 @@ roots:
     note: The derivation of the word is Greek chronos, time.
     words: [chronic]
     distractors: [birth, feeling, measurement]
-  - value: ana-
+  - id: ana-negative
+    value: ana-
     meaning: negative prefix
     origin: Greek
     note: The prefix ana- like a-, is negative.

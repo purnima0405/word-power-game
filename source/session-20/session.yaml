@@ -1,0 +1,290 @@
+# Session 20 — Chapter 9, Origins and Related Words
+# Transcribed from the user's copy of Word Power Made Easy (pp. 200–205).
+#
+# Word list = the book's "Can you pronounce the words?" list for this session.
+# "equivocate" (item 7 of that list) was introduced in Session 19; it appears here
+# only in the pronunciation list (book's respelling here: ə-KWIV'-ə-kayt').
+# Explanations are short excerpts of the book's passages.
+
+number: 20
+chapter: 9
+title: Origins and Related Words
+subtitle: "par, aequus, vox — equality, yes and no, and statements of various kinds"
+intro: >-
+  Disparage and equivocate are both built on Latin words meaning equal.
+
+words:
+  # ---- 1. equality ------------------------------------------------------------
+  - word: parity
+    pronunciation: PAIR'-ə-tee
+    partOfSpeech: noun
+    definition: Equality
+    explanation: Parity as a noun means equality.
+    roots: [par, -ity]
+    keywords:
+      - [equal*, same level, par, even*, parity]
+
+  - word: disparity
+    pronunciation: dis-PAIR'-ə-tee
+    partOfSpeech: noun
+    definition: Lack of equality; inequality; a difference
+    explanation: >-
+      Disparity means a lack of equality, or a difference. We may speak, for example,
+      of the disparity between someone's promise and performance.
+    roots: [dis-, par, -ity]
+    examples:
+      - We may speak, for example, of the disparity between someone's promise and performance.
+    keywords:
+      - [inequal*, unequal*, lack of equality, not equal, differen*, gap, imbalance, mismatch, discrepan*]
+
+  - word: disparate
+    pronunciation: DIS'-pə-rət
+    partOfSpeech: adjective
+    definition: Essentially or widely unequal or different
+    explanation: >-
+      The adjective disparate indicates essential or complete difference or inequality,
+      as in "Our philosophies are so disparate that we can never come to any agreement
+      on action."
+    roots: [dis-, par]
+    examples:
+      - Our philosophies are so disparate that we can never come to any agreement on action.
+    keywords:
+      - [differen*, unequal*, inequal*, unlike, dissimilar*, distinct*, contrast*, incompatib*, divers*, not equal]
+
+  - word: disparagement
+    pronunciation: dis-PAIR'-əj-mənt
+    partOfSpeech: noun
+    definition: Belittlement
+    explanation: >-
+      So when you disparage, you lower someone's par, or feeling of equality. The noun
+      is disparagement.
+    roots: [dis-, par, -ment]
+    keywords:
+      - [belittl*, play* down, downplay*, put-down, put down, criticis*, criticiz*, depreciat*, deprecat*, contempt*, scorn*, lower*, disparag*]
+
+  - word: disparaging
+    pronunciation: dis-PAIR'-əj-ing
+    partOfSpeech: adjective
+    definition: Belittling
+    explanation: >-
+      The adjective is disparaging, as in "Why do you always make disparaging remarks
+      about me?"
+    roots: [dis-, par]
+    examples:
+      - Why do you always make disparaging remarks about me?
+    keywords:
+      - [belittl*, deprecat*, depreciat*, derogat*, critical, scorn*, contempt*, insult*, demean*, put* down, run* down]
+
+  - word: peer
+    pronunciation: PEER
+    partOfSpeech: noun
+    definition: One's equal in age, rank, etc.
+    explanation: >-
+      Your peers are those equal to you, as in age, position, rank, or ability. Hence
+      the expression "to be judged by a jury of one's peers."
+    roots: [par]
+    examples:
+      - To be judged by a jury of one's peers.
+    keywords:
+      - [equal*, same age, same rank, same level, same position, same status, contemporar*, colleague*, fellow*, counterpart*]
+
+  # ---- 2. how to say yes and no -------------------------------------------------
+  - word: equivocation
+    pronunciation: ə-kwiv'-ə-KAY'-shən
+    partOfSpeech: noun
+    definition: >-
+      Act of being deliberately vague or indirectly deceptive; statement that is
+      deceptive or purposely open to contrary interpretations
+    explanation: Professional politicians are masters of equivocation.
+    roots: [aequus (equ-), "vox, vocis", -ion]
+    examples:
+      - Professional politicians are masters of equivocation.
+    keywords:
+      - [vague*, deliberate*, purpose*, intention*, deceiv*, decept*, mislead*, evasi*, ambigu*, hedg*, doubletalk, double talk, contrary, waffl*]
+
+  - word: equivocal
+    pronunciation: ə-KWIV'-ə-kəl
+    partOfSpeech: adjective
+    definition: Purposely vague; by design vague, indefinite, and susceptible of contradictory interpretations
+    explanation: >-
+      An equivocal answer, therefore, is by design vague, indefinite, and susceptible
+      of contradictory interpretations.
+    roots: [aequus (equ-), "vox, vocis"]
+    keywords:
+      - [vague*, ambigu*, unclear, indefinite, mislead*, evasive*, noncommittal, non-committal, uncertain, two ways, contradictory, deliberate*, purpose*]
+
+  - word: unequivocal
+    pronunciation: un'-ə-KWIV'-ə-kəl
+    partOfSpeech: adjective
+    definition: Clear; direct; capable of only one interpretation
+    explanation: >-
+      Quite the opposite of an unequivocal response, which says Yes! or No!, and no
+      kidding.
+    roots: [aequus (equ-), "vox, vocis"]
+    keywords:
+      - [clear*, direct*, definite*, plain*, unambiguous*, explicit*, certain*, absolute*, categorical*, one interpretation, one meaning, straightforward, firm*]
+
+  # ---- 3. statements of various kinds -------------------------------------------
+  - word: ambiguous
+    pronunciation: am-BIG'-yōō-əs
+    partOfSpeech: adjective
+    definition: Accidentally vague
+    explanation: >-
+      An equivocal statement is purposely, deliberately couched in language that will
+      be deceptive; an ambiguous statement is accidentally couched in such language.
+      Anything ambiguous may have both one meaning and another meaning.
+    roots: [ambi-, -ous]
+    keywords:
+      - [vague*, unclear, two meaning*, double meaning, more than one meaning, both meaning*, open to interpretation, uncertain, confus*, accident*, unintention*, obscure]
+
+  - word: ambiguity
+    pronunciation: am'-bə-GYŌŌ'-ə-tee
+    partOfSpeech: noun
+    definition: Quality of being open to misinterpretation; statement with this quality
+    explanation: >-
+      If you say, "That sentence is the height of ambiguity," you mean that you find it
+      vague because it admits of both affirmative and negative interpretations, or
+      because it may mean two different things.
+    roots: [ambi-, -ity]
+    examples:
+      - That sentence is the height of ambiguity.
+    keywords:
+      - [vague*, unclear*, misinterpret*, two meaning*, double meaning, more than one meaning, open to interpretation, uncertain*, obscur*, confus*]
+
+  - word: double entendre
+    pronunciation: DOOB'-lahn-TAHN'-drə
+    partOfSpeech: noun
+    definition: >-
+      Statement or word with two meanings, one of them risqué, indelicate, or of
+      possible sexual connotation
+    explanation: >-
+      Another type of statement or word contains the possibility of two
+      interpretations — one of them suggestive, risqué, or sexy. Such a statement or
+      word is a double entendre. This is from the French and translates literally as
+      double meaning.
+    keywords:
+      - [two meaning*, double meaning, second meaning, two interpretation*, pun*, innuendo*]
+      - [risqu*, sex*, suggestive*, indelicate, naughty, dirty, off-color, off colour, off-colour, rude, racy, indecent*, bawdy]
+
+roots:
+  - value: par
+    meaning: equal
+    origin: Latin
+    note: Par is from a Latin word meaning equal.
+    distractors: [voice, night, both]
+  - id: dis-negative
+    value: dis-
+    meaning: negative prefix
+    origin: Latin
+    note: "dis- as you know, may be a negative prefix"
+  - value: -ment
+    meaning: noun suffix attached to verbs
+    note: The noun is disparagement.
+    words: []
+  - value: "con-, com-"
+    meaning: with, together
+    origin: Latin
+    note: Two things are compared when they have certain equal or similar qualities (con-, com-, together, with).
+  - value: aequus (equ-)
+    meaning: equal
+    origin: Latin
+    note: >-
+      Equivocate is built on another Latin word meaning equal — aequus (the spelling
+      in English is always equ-) — plus vox, vocis, voice.
+    words: [to equivocate]
+    distractors: [horse, voice, night]
+  - value: "vox, vocis"
+    meaning: voice
+    origin: Latin
+    note: When you equivocate, you seem to be saying both yes and no with equal voice.
+    words: [to equivocate]
+    distractors: [equal, night, to bear, carry]
+  - value: -ate
+    meaning: verb suffix
+    words: [to equivocate]
+  - value: -ion
+    meaning: noun suffix attached to verbs ending in -ate
+  # Re-declared from Session 3 (same meaning) to add this chapter's family member.
+  - value: ambi-
+    meaning: both
+    origin: Latin
+    note: >-
+      You will recall that ambi-, which we last met in ambivert and ambidextrous, is a
+      root meaning both; anything ambiguous may have both one meaning and another meaning.
+    words: [ambivert, ambidextrous]
+
+flow:
+  - topic: "1. equality"
+    roots: [par, dis-, -ment, "con-, com-"]
+    words: [disparagement, disparaging, parity, disparity, disparate, peer]
+  - topic: "2. how to say yes and no"
+    roots: [aequus (equ-), "vox, vocis"]
+    words: [equivocation, equivocal, unequivocal]
+  - topic: "3. statements of various kinds"
+    roots: [ambi-]
+    words: [ambiguous, ambiguity, double entendre]
+  - exercise: etymology
+  - pronounce: [parity, disparity, disparate, disparagement, disparaging, peer, to equivocate, equivocation, equivocal, unequivocal, ambiguous, ambiguity, double entendre]
+    heading: Can you pronounce the words?
+  - exercise: work
+  - exercise: understand
+  - exercise: recall
+
+exercises:
+  - id: etymology
+    type: roots
+    title: Review of etymology
+    items:
+      - [par, equal]
+      - [-ment, noun suffix attached to verbs]
+      - [-ity, noun suffix attached to adjectives]
+      - [dis-, negative prefix]
+      - ["con-, com-", "with, together"]
+      - [aequus (equ-), equal]
+      - ["vox, vocis", voice]
+      - [-ate, verb suffix]
+      - [-ion, noun suffix attached to verbs ending in -ate]
+      - [-ous, adjective suffix]
+      - [ambi-, both]
+
+  - id: work
+    type: match
+    title: Can you work with the words?
+    pairs:
+      - [parity, equality]
+      - [disparity, inequality]
+      - [disparagement, belittlement]
+      - [peer, one's equal]
+      - [equivocation, "act of being deliberately vague or indirectly deceptive; statement that is deceptive or purposely open to contrary interpretations"]
+      - [ambiguity, quality of being open to misinterpretation; statement with this quality]
+      - [double entendre, "statement or word with two meanings, one of them risqué, indelicate, or of possible sexual connotation"]
+
+  - id: understand
+    type: yesno
+    title: Do you understand the words?
+    items:
+      - [disparity, Is there a disparity in age between a grandfather and his granddaughter?, yes]
+      - [equivocal, Is an equivocal statement clear and direct?, no]
+      - [unequivocal, Is an unequivocal answer vague and misleading?, no]
+      - [equivocation, Are politicians often masters of equivocation?, yes]
+      - [ambiguous, Are ambiguous sentences somewhat confusing?, yes]
+      - [disparate, Are people with disparate perceptions of life likely to experience reality in the same way?, no]
+      - [disparaging, Is a disparaging look one of admiration?, no]
+      - [to equivocate, "When people equivocate, are they evading the issue?", yes]
+      - [double entendre, Is the deliberate use of double entendres likely to shock puritanical people?, yes]
+      - [peer, Are supervisors and their subordinates peers?, no]
+
+  - id: recall
+    type: recall
+    title: Can you recall the words?
+    items:
+      - [ambiguous, accidentally vague]
+      - [equivocal, purposely vague]
+      - [parity, equality]
+      - [double entendre, word or statement one meaning of which may be interpreted as risqué]
+      - [disparity, lack of equality]
+      - [disparagement, belittlement]
+      - [unequivocal, clear; direct; capable of only one interpretation]
+      - [disparate, essentially or widely unequal or different]
+      - [peer, "one's equal in age, rank, etc."]
+      - [to equivocate, to use words in a calculated effort to mislead or to be ambiguous]

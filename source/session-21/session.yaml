@@ -1,0 +1,450 @@
+# Session 21 — Chapter 9, Origins and Related Words (continued)
+# Transcribed from the user's copy of Word Power Made Easy (pp. 205–212).
+#
+# Word list = the book's two "Can you pronounce the words?" lists for this session.
+# Explanations are short excerpts of the book's passages.
+# Inline prompt not transcribed as an exercise (the book prints no key for it):
+#   "Can you write the noun form of the verb vocalize?" — the answer, vocalization,
+#   is in the pronunciation list.
+
+number: 21
+chapter: 9
+title: Origins and Related Words
+subtitle: "aequus, equus, vox — more on equality, horses, and voices"
+intro: >-
+  The root aequus, spelled equ- in English words, is a building block of a whole
+  family of words.
+
+words:
+  # ---- 1. more on equality ------------------------------------------------------
+  - word: equity
+    pronunciation: EK'-wə-tee
+    partOfSpeech: noun
+    definition: Justice, fairness; i.e., equal treatment
+    explanation: Equity — justice, fairness; i.e., equal treatment.
+    roots: [aequus (equ-), -ity]
+    keywords:
+      - [justice, just, fair*, equal treatment, impartial*, evenhanded*, even-handed*]
+
+  - word: equitable
+    pronunciation: EK'-wə-tə-bəl
+    partOfSpeech: adjective
+    definition: Fair, just, evenhanded
+    explanation: The adjective is equitable.
+    roots: [aequus (equ-)]
+    keywords:
+      - [fair*, just, evenhanded*, even-handed*, impartial*, equal*, reasonable]
+
+  - word: inequity
+    pronunciation: in-EK'-wə-tee
+    partOfSpeech: noun
+    definition: Injustice, unfairness
+    explanation: Inequity — injustice, unfairness (equity plus the negative prefix in-).
+    roots: [in-, aequus (equ-), -ity]
+    keywords:
+      - [injustice, unjust*, unfair*, inequal*, bias*, partial*, discriminat*, not fair]
+
+  - word: inequitable
+    pronunciation: in-EK'-wə-tə-bəl
+    partOfSpeech: adjective
+    definition: Unfair, unjust
+    explanation: "Adjective: inequitable."
+    roots: [in-, aequus (equ-)]
+    keywords:
+      - [unfair*, unjust*, not fair, not just, bias*, partial*, inequal*, one-sided, uneven*]
+
+  - word: iniquity
+    pronunciation: in-IK'-wə-tee
+    partOfSpeech: noun
+    definition: Sinfulness; wickedness; immoral act; sin
+    explanation: >-
+      So a "den of iniquity" is a place where vice flourishes; an iniquity is a sin or
+      vice, or an egregiously immoral act; and iniquity is wickedness, sinfulness.
+    roots: [in-, aequus (equ-), -ity]
+    examples:
+      - A "den of iniquity" is a place where vice flourishes.
+    keywords:
+      - [sin*, wicked*, evil*, immoral*, vice*, depravit*, corrupt*, villain*]
+
+  - word: iniquitous
+    pronunciation: in-IK'-wə-təs
+    partOfSpeech: adjective
+    definition: Sinful, wicked, immoral
+    explanation: "Adjective: iniquitous."
+    roots: [in-, aequus (equ-), -ous]
+    keywords:
+      - [sin*, wicked*, evil*, immoral*, vicious*, deprav*, corrupt*, villain*, nefarious*]
+
+  - word: equinox
+    pronunciation: EE'-kwə-noks'
+    partOfSpeech: noun
+    definition: Time when night and day are of equal length
+    explanation: >-
+      Etymologically, "equal night," a combination of aequus and nox, noctis, night.
+      The equinox, when day and night are of equal length, occurs twice a year.
+    roots: [aequus (equ-), "nox, noctis"]
+    keywords:
+      - [equal*, same length, same]
+      - [night*, day*]
+
+  - word: equinoctial
+    pronunciation: ee'-kwə-NOK'-shəl
+    partOfSpeech: adjective
+    definition: Descriptive of time when night and day are of equal length
+    explanation: The adjective is equinoctial.
+    roots: [aequus (equ-), "nox, noctis"]
+    keywords:
+      - [equal*, same length, equinox*]
+      - [night*, day*, equinox*]
+
+  - word: nocturnal
+    pronunciation: nok-TURN'-əl
+    partOfSpeech: adjective
+    definition: Active or flourishing at night
+    explanation: >-
+      Nocturnal, derived from nox, noctis, describes people, animals, or plants that are
+      active or flourish at night rather than during daylight hours. Cats and owls are
+      nocturnal.
+    roots: ["nox, noctis"]
+    examples:
+      - Cats and owls are nocturnal.
+    keywords:
+      - [night*, nocturn*, dark*, after dark, after sunset]
+
+  - word: nocturne
+    pronunciation: NOK'-turn
+    partOfSpeech: noun
+    definition: Night music
+    explanation: >-
+      A nocturne is a musical composition of dreamy character (i.e., night music), or a
+      painting of a night scene.
+    roots: ["nox, noctis"]
+    keywords:
+      - [night*]
+      - [music*, musical, composition, piece, painting, song, tune, dreamy, scene]
+
+  - word: equanimity
+    pronunciation: ee'-kwə (or ek'-wə) -NIM'-ə-tee
+    partOfSpeech: noun
+    definition: Balance of mind; composure; calmness under trying circumstances
+    explanation: >-
+      Etymologically aequus plus animus, mind, hence "equal mind." Maintain your
+      equanimity, your evenness of temper, your composure, your coolness or calmness,
+      when everyone around you is getting excited or hysterical.
+    roots: [aequus (equ-), animus, -ity]
+    keywords:
+      - [calm*, compos*, even temper*, even-temper*, evenness, balance*, cool*, serenit*, serene, poise*, level-head*, level head*, unflap*, self-control*, tranquil*, steady, steadiness]
+
+  - word: equability
+    pronunciation: ee'-kwə (or ek'-wə) -BIL'-ə-tee
+    partOfSpeech: noun
+    definition: Calmness or evenness of temper (a close synonym of equanimity)
+    explanation: Equability — a close synonym of equanimity.
+    roots: [aequus (equ-), -ity]
+    keywords:
+      - [calm*, compos*, even temper*, even-temper*, evenness, balance*, cool*, serenit*, serene, poise*, unflap*, tranquil*, equanimity, steady, steadiness]
+
+  - word: equable
+    pronunciation: EE'-kwə-bəl or EK'-wə-bəl
+    partOfSpeech: adjective
+    definition: Calm and unflappable in temperament; calm, unruffled, even-tempered
+    explanation: >-
+      A person of equable temperament is characteristically calm, serene, unflappable,
+      even-tempered.
+    roots: [aequus (equ-)]
+    keywords:
+      - [calm*, serene*, unflap*, even-temper*, even temper*, unruffled, placid*, composed, cool*, tranquil*, steady, level-head*, easygoing, easy-going]
+
+  - word: equilibrium
+    pronunciation: ee'-kwə-LIB'-ree-əm
+    partOfSpeech: noun
+    definition: Physical balance; balance between opposing forces
+    explanation: >-
+      By derivation aequus plus libra, balance, weight, pound, hence "equal balance."
+      Equilibrium is a state of physical balance, especially between opposing forces.
+    roots: [aequus (equ-), libra]
+    keywords:
+      - [balanc*, stabilit*, stable, steady, steadiness, equipoise, upright]
+
+  - word: equilibrist
+    pronunciation: ee-KWIL'-ə-brist
+    partOfSpeech: noun
+    definition: Tightrope walker
+    explanation: >-
+      An equilibrist, as you might guess, is a professional tightrope walker — a
+      performer successfully defying the law of gravity by balancing on a thin overhead
+      wire.
+    roots: [aequus (equ-), libra, -ist]
+    keywords:
+      - [tightrope*, tight rope*, rope walker, wire walker, high wire, high-wire, funambul*, balanc*, acrobat*]
+
+  - word: equilateral
+    pronunciation: ee-kwə-LAT'-ər-əl
+    partOfSpeech: adjective
+    definition: Having equal sides
+    explanation: >-
+      Words like equation, equivalent, equidistant, equiangular, and equilateral (from
+      Latin latus, lateris, side) are self-explanatory.
+    roots: [aequus (equ-), "latus, lateris"]
+    keywords:
+      - [equal*, same]
+      - [side*]
+
+  # ---- 2. not to be confused with horses ----------------------------------------
+  - word: equestrian
+    pronunciation: ə-KWES'-tree-ən
+    partOfSpeech: noun
+    definition: Person on horseback; horseback rider
+    explanation: >-
+      Equestrian is someone on a horse (as pedestrian is someone on foot). Equestrian
+      is also an adjective referring to horseback riding, as an equestrian statue.
+    roots: [equus]
+    keywords:
+      - [horse*, horseback, rider*, riding, ride*, mounted]
+
+  - word: equine
+    pronunciation: EE'-kwīn
+    partOfSpeech: adjective
+    definition: Descriptive or characteristic of, or like, a horse
+    explanation: >-
+      Equine is like a horse, as in appearance or characteristics, or descriptive of
+      horses. Equine is also a noun, i.e., a horse.
+    roots: [equus, -ine]
+    keywords:
+      - [horse*]
+
+  # ---- 3. hear voices? ----------------------------------------------------------
+  - word: vociferous
+    pronunciation: vō-SIF'-ər-əs
+    partOfSpeech: adjective
+    definition: Loud, noisy, clamorous
+    explanation: >-
+      Vox, vocis combines with fero, to bear or carry, to form vociferous,
+      etymologically "carrying (much) voice," hence loud, noisy, clamorous, as
+      vociferous demands.
+    roots: ["vox, vocis", fero, -ous]
+    keywords:
+      - [loud*, nois*, clamor*, clamour*, vocal*, shout*, rowdy, boister*, strident*, uproar*, vehement*, outspoken*]
+
+  - word: vocal
+    pronunciation: VŌ'-kəl
+    partOfSpeech: adjective
+    definition: Referring to the voice; skillful or fluent in expressing by voice
+    explanation: >-
+      If you are vocal, you express yourself readily and freely by voice; vocal sounds
+      are voiced; vocal music is sung.
+    roots: ["vox, vocis"]
+    keywords:
+      - [voice*, spoken, speak*, express*, outspoken*, articulate*, sung, sing*, verbal*, say*]
+
+  - word: to vocalize
+    pronunciation: VŌ'-kə-līz'
+    partOfSpeech: verb
+    definition: To give voice to; to express aloud; to sing
+    explanation: >-
+      To vocalize is to give voice to ("Vocalize your anger, don't hold it in!"), or to
+      sing the vocals (or voice parts) of music.
+    roots: ["vox, vocis"]
+    examples:
+      - Vocalize your anger, don't hold it in!
+    keywords:
+      - [voice*, express*, say*, speak*, utter*, aloud, out loud, sing*, articulat*, voic*]
+
+  - word: vocalization
+    pronunciation: vō'-kə-lə-ZAY'-shən
+    partOfSpeech: noun
+    definition: The act of giving voice to, expressing aloud, or singing
+    explanation: (Can you write the noun form of the verb vocalize?)
+    roots: ["vox, vocis", -ion]
+    keywords:
+      - [voice*, express*, say*, saying, speak*, speech, utter*, aloud, out loud, sing*, articulat*, sound*]
+
+  - word: vocalist
+    pronunciation: VŌ'-kə-list
+    partOfSpeech: noun
+    definition: Singer
+    explanation: A vocalist is a singer.
+    roots: ["vox, vocis", -ist]
+    keywords:
+      - [sing*, vocal*, crooner, chanteuse]
+
+roots:
+  # 1. more on equality
+  - id: in-negative
+    value: in-
+    meaning: negative prefix
+    origin: Latin
+    note: Inequity — injustice, unfairness (equity plus the negative prefix in-).
+    distractors: [in, into, with, together, before]
+  - value: "nox, noctis"
+    meaning: night
+    origin: Latin
+    note: Equinox — etymologically, "equal night," a combination of aequus and nox, noctis, night.
+    distractors: [equal, horse, mind]
+  - value: animus
+    meaning: mind
+    origin: Latin
+    note: Equanimity — etymologically aequus plus animus, mind, hence "equal mind."
+    distractors: [night, side, voice]
+  - value: libra
+    meaning: balance, weight, pound
+    origin: Latin
+    note: Equilibrium — by derivation aequus plus libra, balance, weight, pound, hence "equal balance."
+    distractors: [side, mind, horse]
+  - value: "latus, lateris"
+    meaning: side
+    origin: Latin
+    note: Equilateral (from Latin latus, lateris, side).
+    distractors: [night, mind, large]
+  # 2. not to be confused with horses
+  - value: equus
+    meaning: horse
+    origin: Latin
+    note: >-
+      The equ- in these words, from Latin equus, horse, is not to be confused with the
+      equ- in the words of the previous section — that equ- is from aequus, equal.
+    distractors: [equal, foot, child]
+  - value: -ine
+    meaning: like, descriptive of
+    note: Equine is like a horse, as in appearance or characteristics, or descriptive of horses.
+  - value: pedis
+    meaning: foot
+    origin: Latin
+    note: Remember, also, not to confuse the ped- in pedestrian, from Latin pedis, foot, with the ped- in pediatrician, from Greek paidos, child.
+    distractors: [child, horse, hand]
+  - value: paidos (ped-)
+    meaning: child
+    origin: Greek
+    note: The ped- in pediatrician, from Greek paidos, child.
+    distractors: [foot, horse, hand]
+  # 3. hear voices?
+  - value: fero
+    meaning: to bear, carry
+    origin: Latin
+    note: Vox, vocis combines with fero, to bear or carry, to form vociferous, etymologically "carrying (much) voice."
+    distractors: [voice, to write, large]
+  - value: magnus
+    meaning: large
+    origin: Latin
+    note: Magnavox (vox plus magnus, large) is the trade name for a brand of radios and TV sets.
+    distractors: [voice, night, side]
+
+flow:
+  - topic: "1. more on equality"
+    roots: [aequus (equ-), in-, "nox, noctis", animus, libra, "latus, lateris"]
+    words: [equity, equitable, inequity, inequitable, iniquity, iniquitous, equinox, equinoctial, nocturnal, nocturne, equanimity, equability, equable, equilibrium, equilibrist, equilateral]
+  - topic: "2. not to be confused with horses"
+    roots: [equus, -ine, pedis, paidos (ped-)]
+    words: [equestrian, equine]
+  - topic: "3. hear voices?"
+    roots: ["vox, vocis", fero, magnus]
+    words: [vociferous, vocal, to vocalize, vocalization, vocalist]
+  - exercise: etymology
+  - pronounce: [equity, equitable, inequity, inequitable, iniquity, iniquitous, equinox, equinoctial, nocturnal, nocturne]
+    heading: Can you pronounce the words? (I)
+  - pronounce: [equanimity, equability, equable, equilibrium, equilibrist, equilateral, equestrian, equine, vociferous, vocal, to vocalize, vocalization, vocalist]
+    heading: Can you pronounce the words? (II)
+  - exercise: work-1
+  - exercise: work-2
+  - exercise: understand
+  - exercise: recall-1
+  - exercise: recall-2
+
+exercises:
+  - id: etymology
+    type: roots
+    title: Review of etymology
+    items:
+      - [aequus (equ-), equal]
+      - [in-, negative prefix]
+      - ["nox, noctis", night]
+      - [animus, mind]
+      - [-ity, noun suffix]
+      - [libra, "balance, weight, pound"]
+      - [-ist, person who]
+      - ["latus, lateris", side]
+      - [equus, horse]
+      - [-ine, "like, descriptive of"]
+      - [pedis, foot]
+      - [paidos (ped-), child]
+      - ["vox, vocis", voice]
+      - [fero, "to bear, carry"]
+      - [magnus, large]
+
+  - id: work-1
+    type: match
+    title: Can you work with the words? (I)
+    pairs:
+      - [equity, "fairness, justice"]
+      - [inequity, "unfairness, injustice"]
+      - [iniquity, sinfulness; wickedness; immoral act; sin]
+      - [equinox, time when night and day are of equal length]
+      - [nocturne, night music]
+      - [equanimity, balance of mind; composure; calmness under trying circumstances]
+      - [equilibrium, "balance, especially between opposing forces"]
+      - [equestrian, horseback rider]
+      - [equilibrist, tightrope walker]
+      - [equine, a horse]
+      - [vocalist, singer]
+
+  - id: work-2
+    type: match
+    title: Can you work with the words? (II)
+    pairs:
+      - [equitable, "fair, just"]
+      - [inequitable, "unfair, unjust"]
+      - [iniquitous, "sinful, wicked, immoral"]
+      - [equinoctial, descriptive of time when night and day are of equal length]
+      - [nocturnal, "referring or pertaining to, or active at, night"]
+      - [equable, "calm, unruffled, even-tempered"]
+      - [equilateral, having equal sides]
+      - [vociferous, "noisy, loud, clamorous"]
+      - [vocal, "using, or referring to, the voice; freely expressing by voice"]
+      - [to vocalize, give voice to; sing]
+
+  - id: understand
+    type: yesno
+    title: Do you understand the words?
+    items:
+      - [equitable, Is life always equitable?, no]
+      - [inequity, Does the cynic expect more inequity than equity in life?, yes]
+      - [iniquity, Do ethical people practice iniquity?, no]
+      - [equinox, Does the equinox occur once a month?, no]
+      - [nocturnal, Are nocturnal animals active at night?, yes]
+      - [equanimity, "If you generally preserve your equanimity, do you often get very excited?", no]
+      - [equilibrium, Is it easy to maintain your equilibrium on icy ground?, no]
+      - [equability, "Is equability the mark of a calm, even-tempered person?", yes]
+      - [equilateral, Does an equilateral triangle have equal sides?, yes]
+      - [equine, Is an equine a dog?, no]
+      - [vociferous, "If you demand something vociferously, do you make a lot of noise?", yes]
+      - [vocal, "If you are vocal, do you have difficulty expressing yourself?", no]
+      - [vocalist, Is a vocalist the same as an instrumentalist?, no]
+
+  - id: recall-1
+    type: recall
+    title: Can you recall the words? (I)
+    items:
+      - [to vocalize, to give voice to; to express aloud; to sing]
+      - [equilibrist, tightrope walker]
+      - [nocturnal, active or flourishing at night]
+      - [equine, "descriptive or characteristic of, or like, a horse"]
+      - [vocal, referring to the voice; skillful or fluent in expressing by voice]
+      - [equable, calm and unflappable in temperament]
+      - [iniquitous, "wicked, sinful"]
+      - [nocturne, night music]
+      - [equity, "fairness, justice"]
+
+  - id: recall-2
+    type: recall
+    title: Can you recall the words? (II)
+    items:
+      - [vociferous, "loud, noisy, clamorous"]
+      - [[equestrian, equestrienne], person on horseback]
+      - [[equanimity, equability], calmness or evenness of temper]
+      - [inequitable, "unfair, unjust"]
+      - [iniquity, sin; wickedness; grossly immoral behavior]
+      - [equinox, time when day and night are of equal length]
+      - [equitable, "fair, just, evenhanded"]
+      - [equilibrium, physical balance; balance between opposing forces]
+      - [equilateral, having equal sides]
+      - [vocalist, singer]

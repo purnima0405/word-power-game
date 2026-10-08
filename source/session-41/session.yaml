@@ -1,0 +1,941 @@
+# Session 41 — Chapter 14, Origins and Related Words (continued)
+# Transcribed from the user's copy of Word Power Made Easy (pp. 421–440).
+# Teaser answers transcribed from Chapter 18 (pp. 519–520).
+#
+# Word list = the book's four "Can you pronounce the words?" lists for this session.
+# Definitions use the book's own wording (matching clues, recall clues, explanations).
+
+number: 41
+chapter: 14
+title: Origins and Related Words
+subtitle: "animals, nostos, kakos, carnis, voro, omnis, clam"
+intro: >-
+  Humans are sometimes compared to animals; and from the roots for flesh, devouring,
+  sound, and "allness" come dozens of further words.
+
+words:
+  # ---- 1. people are the craziest animals -----------------------------------------
+  - word: leonine
+    pronunciation: LEE'-ə-nīn'
+    partOfSpeech: adjective
+    definition: Like a lion in appearance or temperament; lionlike
+    explanation: leonine — like a lion in appearance or temperament.
+    roots: [leo, -ine]
+    keywords:
+      - [lion*]
+
+  - word: canine
+    pronunciation: KAY'-nīn'
+    partOfSpeech: adjective
+    definition: Like a dog; doglike
+    explanation: >-
+      canine — like a dog. As a noun, the word refers to the species to which dogs
+      belong. Our canine teeth are similar to those of a dog.
+    roots: [canis, -ine]
+    keywords:
+      - [dog*, hound*, canine*]
+
+  - word: feline
+    pronunciation: FEE'-līn'
+    partOfSpeech: adjective
+    definition: Catlike
+    explanation: >-
+      feline — catlike. We may speak of feline grace; or (insultingly) of feline
+      temperament when we mean that a person is "catty."
+    roots: [felis, -ine]
+    examples:
+      - We may speak of feline grace.
+    keywords:
+      - [cat*, kitten*]
+
+  - word: porcine
+    pronunciation: PAWR'-sīn'
+    partOfSpeech: adjective
+    definition: Piglike
+    explanation: porcine — piglike. The word for meat from a pig — pork — derives, obviously, from porcus.
+    roots: [porcus, -ine]
+    keywords:
+      - [pig*, swine*, hog*, pork*]
+
+  - word: vulpine
+    pronunciation: VUL'-pīn'
+    partOfSpeech: adjective
+    definition: Foxlike in appearance or temperament
+    explanation: >-
+      vulpine — foxlike in appearance or temperament. When applied to people, this
+      adjective usually indicates the shrewdness of a fox.
+    roots: [vulpus, -ine]
+    keywords:
+      - [fox*, crafty, cunning, shrewd*, sly, wily]
+
+  - word: ursine
+    pronunciation: UR'-sīn'
+    partOfSpeech: adjective
+    definition: Bearlike
+    explanation: ursine — bearlike.
+    roots: [ursus, -ine]
+    keywords:
+      - [bear*]
+
+  - word: lupine
+    pronunciation: LOO'-pīn'
+    partOfSpeech: adjective
+    definition: Wolflike
+    explanation: lupine — wolflike.
+    roots: [lupus, -ine]
+    keywords:
+      - [wolf*, wolv*]
+
+  - word: equine
+    pronunciation: EE'-kwīn'
+    partOfSpeech: adjective
+    definition: Horselike; "horsy"
+    explanation: equine — horselike; "horsy."
+    roots: [equus, -ine]
+    keywords:
+      - [hors*, pony, ponies, steed*, mare*, stallion*]
+
+  - word: piscine
+    pronunciation: PIS'-īn'
+    partOfSpeech: adjective
+    definition: Fishlike
+    explanation: piscine — fishlike.
+    roots: [piscis, -ine]
+    keywords:
+      - [fish*]
+
+  # ---- 2. you can't go home again --------------------------------------------------
+  - word: nostalgic
+    pronunciation: nos-TAL'-jik
+    partOfSpeech: adjective
+    definition: Homesick; feeling a longing for past experiences
+    explanation: >-
+      The adjective is nostalgic, as in "motion pictures that are nostalgic of the
+      fifties," or as in, "He feels nostalgic whenever he passes 138th Street and sees
+      the house in which he grew up."
+    roots: [nostos, algos, -ic]
+    examples:
+      - He feels nostalgic whenever he passes 138th Street and sees the house in which he grew up.
+    keywords:
+      - [homesick*, longing, long for, yearn*, past, old days, wistful*, sentimental*, memor*, reminisc*]
+
+  # ---- 3. soundings ------------------------------------------------------------------
+  - word: cacophonous
+    pronunciation: kə-KOF'-ə-nəs
+    partOfSpeech: adjective
+    definition: Harsh-sounding; grating in sound
+    explanation: >-
+      Cacophony is itself a harsh-sounding word — and is the only one that exactly
+      describes the unmusical, grating, ear-offending noises you are likely to hear in
+      man-made surroundings. Adjective: cacophonous. These words are built on the Greek
+      roots kakos, bad, harsh, or ugly, and phone, sound.
+    roots: [kakos, phone, -ous]
+    keywords:
+      - [harsh*, grating, discord*, unpleasant*, ugly, jarring, nois*, unmusical, ear-split*, strident]
+
+  - word: phonetics
+    pronunciation: fə-NET'-iks
+    partOfSpeech: noun
+    definition: The science of the sounds of language; science of speech sounds
+    explanation: phonetics — the science of the sounds of language.
+    roots: [phone]
+    keywords:
+      - [scien*, stud*]
+      - [sound*, speech, pronunciation, language]
+
+  - word: phonetic
+    pronunciation: fə-NET'-ik
+    partOfSpeech: adjective
+    definition: Referring to speech sounds
+    explanation: The adjective is phonetic.
+    roots: [phone, -ic]
+    keywords:
+      - [sound*, speech, pronunciation, phonetics]
+
+  - word: phonetician
+    pronunciation: fō'-nə-TISH'-ən
+    partOfSpeech: noun
+    definition: Expert in speech sounds
+    explanation: The expert a phonetician.
+    roots: [phone]
+    keywords:
+      - [expert*, specialist*, scientist*, scholar*, stud*, linguist*]
+      - [sound*, speech, pronunciation, phonetics]
+
+  # ---- 4. the flesh and all ----------------------------------------------------------
+  - word: carnivore
+    pronunciation: KAHR'-nə-vawr'
+    partOfSpeech: noun
+    definition: Meat-eater; an animal whose main diet is meat
+    explanation: >-
+      Carnivorous combines carnis, flesh, and voro, to devour. A carnivorous animal, or
+      carnivore, is one whose main diet is meat.
+    roots: [carnis, voro]
+    keywords:
+      - [meat*, flesh*]
+
+  - word: herbivorous
+    pronunciation: hur-BIV'-ər-əs
+    partOfSpeech: adjective
+    definition: Grass-eating; subsisting on grains, grasses, and other vegetation
+    explanation: >-
+      herbivorous — subsisting on grains, grasses, and other vegetation, as cows, deer,
+      horses, etc. Derivation: Latin herba, herb, plus voro, to devour.
+    roots: [herba, voro, -ous]
+    keywords:
+      - [grass*, plant*, vegeta*, grain*, herb*, leaves]
+
+  - word: herbivore
+    pronunciation: HUR'-bə-vawr'
+    partOfSpeech: noun
+    definition: An animal subsisting on grains, grasses, and other vegetation
+    explanation: The animal is a herbivore.
+    roots: [herba, voro]
+    keywords:
+      - [grass*, plant*, vegeta*, grain*, herb*, leaves]
+
+  - word: omnivorous
+    pronunciation: om-NIV'-ər-əs
+    partOfSpeech: adjective
+    definition: Eating everything; all-eating; indiscriminate
+    explanation: >-
+      omnivorous — eating everything: meat, grains, grasses, fish, insects, and anything
+      else digestible. Omnivorous (combining Latin omnis, all, with voro, plus the
+      adjective suffix -ous) refers not only to food. An omnivorous reader reads
+      everything in great quantities (that is, devours all kinds of reading matter).
+    roots: [omnis, voro, -ous]
+    examples:
+      - An omnivorous reader reads everything in great quantities.
+    keywords:
+      - [everything, all, any, indiscriminate*, anything]
+
+  - word: voracious
+    pronunciation: vaw-RAY'-shəs
+    partOfSpeech: adjective
+    definition: Devouring; hence, greedy or gluttonous
+    explanation: >-
+      voracious — devouring; hence, greedy or gluttonous; may refer either to food or to
+      any other habits. One may be a voracious eater, voracious reader, voracious in
+      one's pursuit of money, pleasure, etc.
+    roots: [voro]
+    keywords:
+      - [greed*, glutton*, devour*, insatiab*, ravenous*, hungry, avid*, rapacious]
+
+  - word: voracity
+    pronunciation: vaw-RAS'-ə-tee
+    partOfSpeech: noun
+    definition: Greediness
+    explanation: Think of the two noun forms of loquacious. Can you write two nouns derived from voracious?
+    roots: [voro, -ity]
+    keywords:
+      - [greed*, glutton*, devour*, insatiab*, ravenous*, hunger, avid*, rapacity]
+
+  # ---- 5. "allness" -------------------------------------------------------------------
+  - word: omnipotent
+    pronunciation: om-NIP'-ə-tənt
+    partOfSpeech: adjective
+    definition: All-powerful
+    explanation: >-
+      omnipotent — all-powerful, an adjective usually applied to God; also, to any ruler
+      whose governing powers are unlimited. (Omnis plus Latin potens, potentis,
+      powerful.)
+    roots: [omnis, potens-potentis, -ent]
+    keywords:
+      - [all-powerful, all powerful, almighty, unlimited power, infinite power, supreme*, invincible, power*]
+
+  - word: impotent
+    pronunciation: IM'-pə-tənt
+    partOfSpeech: adjective
+    definition: Powerless
+    explanation: impotent, powerless; potent, powerful.
+    roots: [potens-potentis, -ent]
+    keywords:
+      - [powerless*, weak*, helpless*, ineffect*, incapable, unable, no power, without power, impoten*]
+
+  - word: impotence
+    pronunciation: IM'-pə-təns
+    partOfSpeech: noun
+    definition: Powerlessness
+    roots: [potens-potentis, -ence]
+    keywords:
+      - [powerless*, weak*, helpless*, ineffect*, incapab*, inabilit*, no power, lack of power]
+
+  - word: omnipotence
+    pronunciation: om-NIP'-ə-təns
+    partOfSpeech: noun
+    definition: Unlimited power; infinite power
+    explanation: Can you write the noun form of omnipotent?
+    roots: [omnis, potens-potentis, -ence]
+    keywords:
+      - [all-powerful*, unlimited power, infinite power, absolute power, almighti*, total power, supreme power, all power]
+
+  - word: omniscient
+    pronunciation: om-NISH'-ənt
+    partOfSpeech: adjective
+    definition: All-knowing; hence, infinitely wise
+    explanation: omniscient — all-knowing; hence, infinitely wise. (Omnis plus sciens, knowing.)
+    roots: [omnis, sciens, -ent]
+    keywords:
+      - [all-knowing, all knowing, know* everything, infinitely wise, wise, knows all, omniscien*]
+
+  - word: omniscience
+    pronunciation: om-NISH'-əns
+    partOfSpeech: noun
+    definition: Infinite knowledge; infinite wisdom
+    explanation: We have discussed this adjective in a previous chapter, so you will have no problem writing the noun.
+    roots: [omnis, sciens, -ence]
+    keywords:
+      - [infinite knowledge, infinite wisdom, all-knowing, knowing everything, knowledge of everything, total knowledge, unlimited knowledge, all knowledge, wisdom, knowledge]
+
+  - word: omnipresent
+    pronunciation: om'-nə-PREZ'-ənt
+    partOfSpeech: adjective
+    definition: Present in all places at once; present or existing everywhere
+    explanation: omnipresent — present in all places at once.
+    roots: [omnis, -ent]
+    examples:
+      - Fear was omnipresent in Europe during 1939 just before World War II.
+    keywords:
+      - [everywhere, all places, ubiquitous, universal*, pervasive, all over]
+
+  - word: omnipresence
+    pronunciation: om'-nə-PREZ'-əns
+    partOfSpeech: noun
+    definition: Existence everywhere; universality
+    roots: [omnis, -ence]
+    keywords:
+      - [everywhere, all places, ubiquit*, universal*, pervasive*, all over]
+
+  - word: ubiquitous
+    pronunciation: yoo-BIK'-wə-təs
+    partOfSpeech: adjective
+    definition: Found everywhere
+    explanation: >-
+      A synonym of omnipresent is ubiquitous, from Latin ubique, everywhere. The
+      ubiquitous ice cream vendor seems to be everywhere at the same time, tinkling those
+      little bells, once spring arrives.
+    roots: [ubique, -ous]
+    examples:
+      - The ubiquitous ice cream vendor seems to be everywhere at the same time, tinkling those little bells, once spring arrives.
+      - The ubiquitous little red wagon rides around everywhere in airports to refuel departing planes.
+    keywords:
+      - [everywhere, all places, omnipresent, universal*, pervasive, all over, common]
+
+  - word: ubiquity
+    pronunciation: yoo-BIK'-wə-tee
+    partOfSpeech: noun
+    definition: Occurrence, or existence, everywhere
+    explanation: The noun forms are ubiquity or ubiquitousness.
+    roots: [ubique, -ity]
+    keywords:
+      - [everywhere, all places, omnipresen*, universal*, pervasive*, all over]
+
+  - word: ubiquitousness
+    pronunciation: yoo-BIK'-wə-təs-nəs
+    partOfSpeech: noun
+    definition: Existence everywhere
+    explanation: The noun forms are ubiquity or ubiquitousness.
+    roots: [ubique, -ous]
+    keywords:
+      - [everywhere, all places, omnipresen*, universal*, pervasive*, all over]
+
+  - word: omnibus
+    pronunciation: OM'-nə-bəs
+    partOfSpeech: noun
+    definition: A collection of all things; a gathering of all things
+    explanation: >-
+      omnibus — etymologically, "for all, including all." In the shortened form bus we
+      have a public vehicle for all who can pay; in a John Galsworthy omnibus we have a
+      book containing all of Galsworthy's works.
+    roots: [omnis]
+    keywords:
+      - [collection, gathering, compilation, anthology, all, everything, including all, bus, vehicle]
+
+  # ---- 6. more flesh ------------------------------------------------------------------
+  - word: carnelian
+    pronunciation: kahr-NEEL'-yən
+    partOfSpeech: noun
+    definition: A reddish color, the color of red flesh
+    explanation: carnelian — a reddish color, the color of red flesh.
+    roots: [carnis]
+    keywords:
+      - [red*, color, colour, flesh]
+
+  - word: carnal
+    pronunciation: KAHR'-nəl
+    partOfSpeech: adjective
+    definition: Of the flesh rather than of the spirit; lewd, lascivious, lecherous
+    explanation: >-
+      carnal — most often found in phrases like "carnal pleasures" or "carnal appetites,"
+      and signifying pleasures or appetites of the flesh rather than of the spirit —
+      hence, sensual, lecherous, lascivious, lubricious, etc.
+    roots: [carnis, -al]
+    examples:
+      - carnal pleasures
+    keywords:
+      - [flesh*, sensual*, sexual*, lewd*, lechero*, lasciv*, lustful, physical, bodily, lubricious, sensuous]
+
+  - word: carnality
+    pronunciation: kahr-NAL'-ə-tee
+    partOfSpeech: noun
+    definition: Lechery; indulgence in fleshly pleasures
+    explanation: The noun is carnality.
+    roots: [carnis, -al, -ity]
+    keywords:
+      - [lecher*, lasciv*, lust*, sensual*, flesh*, lewd*, sexual*, lubricity, carnal]
+
+  - word: carnage
+    pronunciation: KAHR'-nəj
+    partOfSpeech: noun
+    definition: Great destruction of life, as in war or mass murders; slaughter
+    explanation: carnage — great destruction of life (that is, of human flesh), as in war or mass murders.
+    roots: [carnis]
+    keywords:
+      - [slaughter*, massacre*, destruct*, killing, bloodshed, butcher*, death*, mass murder]
+
+  - word: reincarnation
+    pronunciation: ree'-in-kahr-NAY'-shən
+    partOfSpeech: noun
+    definition: A rebirth or reappearance; a return to life in a new body or form
+    explanation: >-
+      reincarnation — a rebirth or reappearance. Believers in reincarnation maintain that
+      one's soul persists after it has fled the flesh, and eventually reappears in the
+      body of a newborn infant or animal, or in another form.
+    roots: [re-, in-into, carnis]
+    keywords:
+      - [rebirth, reborn, reappear*, return*, born again, new body, another body, new form, transmigration]
+
+  - word: to reincarnate
+    id: reincarnate
+    pronunciation: ree'-in-KAHR'-nayt
+    partOfSpeech: verb
+    definition: To bring (a soul) back in another bodily form
+    explanation: The verb is to reincarnate, to bring (a soul) back in another bodily form.
+    roots: [re-, in-into, carnis, -ate]
+    keywords:
+      - [bring back, return*, rebirth, reborn, born again, reappear*, revive]
+      - [body, bodily, form, flesh, life]
+
+  - word: incarnate
+    id: incarnate-adj
+    pronunciation: in-KAHR'-nət
+    partOfSpeech: adjective
+    definition: In the flesh
+    explanation: >-
+      incarnate — in the flesh. If we use this adjective to call someone "the devil
+      incarnate," we mean that here is the devil in the flesh. Or we may say that someone
+      is evil incarnate, that is, the personification of evil, evil invested with human
+      or bodily form.
+    roots: [in-into, carnis]
+    examples:
+      - the devil incarnate
+    keywords:
+      - [flesh, embodied, personifi*, bodily form, human form, in person]
+
+  - word: to incarnate
+    id: incarnate-verb
+    pronunciation: in-KAHR'-nayt
+    partOfSpeech: verb
+    definition: To embody, give bodily form to, or make real
+    explanation: The verb to incarnate is to embody, give bodily form to, or make real.
+    roots: [in-into, carnis, -ate]
+    keywords:
+      - [embod*, bodily form, make real, personif*, flesh, give form, give body]
+
+  # ---- 7. dark secrets -----------------------------------------------------------------
+  - word: surreptitious
+    pronunciation: sur'-əp-TISH'-əs
+    partOfSpeech: adjective
+    definition: Stealthy, sneaky, furtive, generally because of fear of detection
+    explanation: >-
+      Clandestine is a close synonym of surreptitious, which means stealthy, sneaky,
+      furtive, generally because of fear of detection. We may speak of either clandestine
+      or surreptitious meetings or arrangements; but usually only of clandestine plans and
+      only of surreptitious movements or actions.
+    roots: [-ous]
+    keywords:
+      - [stealth*, sneak*, furtive*, secret*, clandestine, covert*, hidden, underhand*, sly]
+
+  - word: surreptitiousness
+    pronunciation: sur'-əp-TISH'-əs-nəs
+    partOfSpeech: noun
+    definition: Stealthiness; secretiveness; furtiveness; sneakiness
+    explanation: Can you write the noun form of surreptitious?
+    roots: [-ous]
+    keywords:
+      - [stealth*, sneak*, furtive*, secre*, covert*, slyness]
+
+roots:
+  # 1. people are the craziest animals
+  - value: bovis
+    meaning: ox or cow
+    origin: Latin
+    note: Bovine is built on the Latin word for ox or cow, bovis, plus the suffix -ine, like, similar to, or characteristic of.
+    words: [bovine]
+  - value: -ine
+    meaning: like, similar to, characteristic of
+    note: Bovine is built on the Latin word for ox or cow, bovis, plus the suffix -ine, like, similar to, or characteristic of.
+    words: [bovine]
+    distractors: [adjective suffix, noun suffix, verb suffix]
+  - value: leo
+    meaning: lion
+    origin: Latin
+  - value: canis
+    meaning: dog
+    origin: Latin
+  - value: felis
+    meaning: cat
+    origin: Latin
+  - value: porcus
+    meaning: pig
+    origin: Latin
+    note: The word for meat from a pig — pork — derives, obviously, from porcus.
+  - value: vulpus
+    meaning: fox
+    origin: Latin
+  - value: ursus
+    meaning: bear
+    origin: Latin
+    note: >-
+      Ursa Major and Ursa Minor, the Great Bear and the Little Bear, are so labeled
+      because in formation they resemble the outlines of bears. The feminine name Ursula
+      is, by etymology, "a little bear."
+  - value: lupus
+    meaning: wolf
+    origin: Latin
+    note: The skin disease lupus was so named because it eats into the flesh, as a wolf might.
+  - value: equus
+    meaning: horse
+    origin: Latin
+  - value: piscis
+    meaning: fish
+    origin: Latin
+  # 2. you can't go home again
+  - value: nostos
+    meaning: a return
+    origin: Greek
+    note: Nostalgia, built on two Greek roots, nostos, a return, and algos, pain.
+    words: [nostalgia]
+  - value: algos
+    meaning: pain
+    origin: Greek
+    note: algos, pain (as in neuralgia, cardialgia, etc.)
+    words: [nostalgia]
+  # 3. soundings
+  - value: kakos
+    meaning: bad, harsh, ugly
+    origin: Greek
+    note: These words are built on the Greek roots kakos, bad, harsh, or ugly, and phone, sound.
+    words: [cacophony]
+  - value: phone
+    meaning: sound
+    origin: Greek
+    note: >-
+      Phone, sound, is found also in: telephone ("sound from afar"), euphony,
+      phonograph ("writer of sound"), saxophone, xylophone, phonetics, phonics.
+    words: [cacophony, euphony, euphonic, euphonious]
+  - value: xylon
+    meaning: wood
+    origin: Greek
+    note: xylophone — a musical instrument; etymologically, "sounds through wood" (Greek xylon, wood)
+  # 4. the flesh and all
+  - value: carnis
+    meaning: flesh
+    origin: Latin
+    note: Carnivorous combines carnis, flesh, and voro, to devour.
+    words: [carnivorous]
+  - value: voro
+    meaning: to devour
+    origin: Latin
+    note: Voro, to devour, is the origin of other words referring to eating habits.
+    words: [carnivorous]
+  - value: herba
+    meaning: herb
+    origin: Latin
+  # 5. "allness"
+  - value: omnis
+    meaning: all
+    origin: Latin
+    note: Latin omnis, all, is the origin of omnipotent, omniscient, omnipresent, omnibus.
+  - id: potens-potentis
+    value: potens, potentis
+    meaning: powerful
+    origin: Latin
+    note: Omnis plus Latin potens, potentis, powerful, as in potentate, a powerful ruler; impotent, powerless; potent, powerful; and potential.
+  - value: sciens
+    meaning: knowing
+    origin: Latin
+  - value: ubique
+    meaning: everywhere
+    origin: Latin
+    note: A synonym of omnipresent is ubiquitous, from Latin ubique, everywhere.
+  # 6. more flesh
+  - value: vale
+    meaning: farewell
+    origin: Latin
+    note: >-
+      carnival — originally the season of merrymaking just before Lent, when people took
+      a last fling before saying "Carne vale!" "Oh flesh, farewell!" (Latin vale,
+      farewell, goodbye).
+  - value: -al
+    meaning: adjective suffix
+    distractors: [noun suffix, verb suffix, like, similar to]
+  - value: re-
+    meaning: again, back
+    origin: Latin
+    distractors: [in, all, out]
+  - value: -ate
+    meaning: verb suffix
+    distractors: [noun suffix, adjective suffix, begin to]
+  # "in-" here means "in" (incarnate, reincarnation); a separate id keeps it apart from the
+  # negative prefix in- taught elsewhere.
+  - id: in-into
+    value: in-
+    meaning: in
+    origin: Latin
+    distractors: [again, back, out, all]
+  # 7. dark secrets
+  - value: clam
+    meaning: secretly
+    origin: Latin
+    note: Clandestine comes from Latin clam, secretly.
+    words: [clandestine]
+
+flow:
+  - topic: "1. people are the craziest animals"
+    roots: [bovis, -ine, leo, canis, felis, porcus, vulpus, ursus, lupus, equus, piscis]
+    words: [leonine, canine, feline, porcine, vulpine, ursine, lupine, equine, piscine]
+  - topic: "2. you can't go home again"
+    roots: [nostos, algos]
+    words: [nostalgic]
+  - topic: "3. soundings"
+    roots: [kakos, phone, xylon]
+    words: [cacophonous, phonetics, phonetic, phonetician]
+  - topic: "4. the flesh and all"
+    roots: [carnis, voro, herba]
+    words: [carnivore, herbivorous, herbivore, omnivorous, voracious, voracity]
+  - topic: '5. "allness"'
+    roots: [omnis, potens-potentis, sciens, ubique]
+    words: [omnipotent, impotent, impotence, omnipotence, omniscient, omniscience, omnipresent, omnipresence, ubiquitous, ubiquity, ubiquitousness, omnibus]
+  - topic: "6. more flesh"
+    roots: [vale, -al, re-, -ate, in-into]
+    words: [carnelian, carnal, carnality, carnage, reincarnation, reincarnate, incarnate-adj, incarnate-verb]
+  - topic: "7. dark secrets"
+    roots: [clam]
+    words: [surreptitious, surreptitiousness]
+  - exercise: etymology
+  - pronounce: [leonine, canine, feline, porcine, vulpine, ursine, lupine, equine, piscine, nostalgic]
+    heading: Can you pronounce the words? (I)
+  - pronounce: [cacophonous, phonetics, phonetic, phonetician, carnivore, herbivore, herbivorous, omnivorous, voracious, voracity, omnipotent, impotent, impotence, omnipotence]
+    heading: Can you pronounce the words? (II)
+  - pronounce: [omniscient, omniscience, omnipresent, omnipresence, ubiquitous, ubiquity, ubiquitousness, omnibus]
+    heading: Can you pronounce the words? (III)
+  - pronounce: [carnelian, carnal, carnality, carnage, reincarnation, reincarnate, incarnate-adj, incarnate-verb, surreptitious, surreptitiousness]
+    heading: Can you pronounce the words? (IV)
+  - exercise: work-1
+  - exercise: work-2
+  - exercise: work-3
+  - exercise: work-4
+  - exercise: understand-1
+  - exercise: understand-2
+  - exercise: recall-1
+  - exercise: recall-2
+  - exercise: recall-3
+  - exercise: recall-4
+  - exercise: recall-5
+  - exercise: review-words
+  - exercise: review-roots
+  - exercise: teasers
+
+exercises:
+  - id: etymology
+    type: roots
+    title: Review of etymology
+    items:
+      - [-ine, "like, similar to, characteristic of"]
+      - [leo, lion]
+      - [felis, cat]
+      - [porcus, pig]
+      - [canis, dog]
+      - [vulpus, fox]
+      - [ursus, bear]
+      - [lupus, wolf]
+      - [equus, horse]
+      - [piscis, fish]
+      - [nostos, a return]
+      - [algos, pain]
+      - [-ic, adjective suffix]
+      - [kakos, "bad, harsh, ugly"]
+      - [phone, sound]
+      - [xylon, wood]
+      - [carnis, flesh]
+      - [voro, to devour]
+      - [herba, herb]
+      - [omnis, all]
+      - [-ous, adjective suffix]
+      - ["potens, potentis", powerful]
+      - [sciens, knowing]
+      - [ubique, everywhere]
+      - [-ity, noun suffix]
+      - [vale, farewell]
+      - [-al, adjective suffix]
+      - [re-, "again, back"]
+      - [-ate, verb suffix]
+      - [in-, in]
+      - [clam, secretly]
+      - [-ent, adjective suffix]
+      - [-ence, noun suffix]
+
+  - id: work-1
+    type: match
+    title: Can you work with the words? (I)
+    pairs:
+      - [leonine, lionlike]
+      - [canine, doglike]
+      - [feline, catlike]
+      - [porcine, piglike]
+      - [vulpine, foxlike]
+      - [ursine, bearlike]
+      - [voracious, "greedy, devouring"]
+      - [omnipotent, all-powerful]
+      - [omniscient, all-knowing]
+      - [surreptitious, "stealthy, clandestine"]
+
+  - id: work-2
+    type: match
+    title: Can you work with the words? (II)
+    pairs:
+      - [nostalgic, homesick]
+      - [cacophonous, harsh-sounding]
+      - [herbivorous, grass-eating]
+      - [omnivorous, eating everything]
+      - [ubiquitous, found everywhere]
+      - [carnal, "lewd, lecherous, lubricious"]
+      - [incarnate-adj, in the flesh]
+
+  - id: work-3
+    type: match
+    title: Can you work with the words? (III)
+    pairs:
+      - [phonetics, science of speech sounds]
+      - [carnivore, meat-eater]
+      - [voracity, greediness]
+      - [omnipotence, infinite power]
+      - [omniscience, infinite wisdom]
+      - [omnipresence, universality]
+      - [omnibus, a collection of all things]
+      - [carnelian, a color]
+      - [carnality, "lechery, lasciviousness, lubricity"]
+      - [carnage, slaughter]
+      - [surreptitiousness, "furtiveness; stealth; sneakiness"]
+      - [reincarnation, a return to life in a new body or form]
+
+  - id: work-4
+    type: match
+    title: Can you work with the words? (IV)
+    pairs:
+      - [lupine, wolflike]
+      - [equine, horselike]
+      - [piscine, fishlike]
+      - [phonetician, expert in speech sounds]
+      - [impotent, powerless]
+      - [ubiquity, "occurrence, or existence, everywhere"]
+      - [reincarnate, bring back into a new body or form]
+      - [incarnate-verb, "embody; make real; put into bodily form"]
+
+  - id: understand-1
+    type: yesno
+    labels: [True, False]
+    title: Do you understand the words? (I)
+    items:
+      - [leonine, A person of leonine appearance looks like a tiger., false]
+      - [canine, Canine habits refers to the habits of dogs., true]
+      - [feline, Feline grace means catlike grace., true]
+      - [porcine, Porcine appearance means wolflike appearance., false]
+      - [vulpine, Vulpine craftiness means foxlike craftiness., true]
+      - [ursine, Ursine means bearlike., true]
+      - [nostalgic, Nostalgic feelings refer to a longing for past experiences., true]
+      - [cacophonous, Cacophonous music is pleasant and sweet., false]
+      - [carnivore, An elephant is a carnivore., false]
+      - [herbivorous, Deer are herbivorous., true]
+
+  - id: understand-2
+    type: yesno
+    labels: [True, False]
+    title: Do you understand the words? (II)
+    items:
+      - [omnivorous, An omnivorous reader does very little reading., false]
+      - [voracious, A voracious eater is gluttonous., true]
+      - [omnipotence, True omnipotence is unattainable by human beings., true]
+      - [omniscient, No one is omniscient., true]
+      - [omnipresent, Fear of economic ruin was practically omnipresent in the early nineteen-thirties., true]
+      - [ubiquitous, "When an airplane lands for refueling, the ubiquitous little red gasoline wagon comes rolling up.", true]
+      - [omnibus, An author's omnibus contains all his published writings., true]
+      - [carnelian, Carnelian is a deep blue color., false]
+      - [carnality, Carnality is much respected in a puritanical society., false]
+      - [carnage, There is considerable carnage in war., true]
+      - [surreptitious, A surreptitious glance is meant to be conspicuous., false]
+      - [incarnate-adj, A person who is evil incarnate is a vicious character., true]
+
+  - id: recall-1
+    type: recall
+    title: "Can you recall the words? I — adverbs"
+    items:
+      - [clandestinely, "secretly (two forms) — C…"]
+      - [surreptitiously, "secretly (two forms) — S…"]
+      - [cacophonously, in a harsh and noisy manner]
+      - [nostalgically, in a homesick manner]
+      - [voraciously, "in a greedy, devouring manner"]
+
+  - id: recall-2
+    type: recall
+    title: "Can you recall the words? II — nouns"
+    items:
+      - [voracity, greediness]
+      - [omnipotence, unlimited power]
+      - [omniscience, infinite knowledge]
+      - [omnibus, a gathering of all things]
+      - [carnality, lechery; indulgence in fleshly pleasures]
+      - [carnage, slaughter]
+      - [surreptitiousness, stealthiness; secretiveness]
+      - [cacophony, harsh sound]
+      - [phonetics, science of speech sounds]
+      - [reincarnation, a return to life in new form]
+
+  - id: recall-3
+    type: recall
+    title: "Can you recall the words? III — adjectives"
+    items:
+      - [leonine, lionlike]
+      - [canine, doglike]
+      - [feline, catlike]
+      - [bovine, cowlike]
+      - [vulpine, foxlike]
+      - [ursine, bearlike]
+      - [nostalgic, homesick]
+      - [cacophonous, grating in sound]
+      - [carnivorous, meat-eating]
+      - [herbivorous, grass-eating]
+      - [omnivorous, all-eating; indiscriminate]
+      - [voracious, devouring; greedy]
+      - [incarnate-adj, in the flesh]
+
+  - id: recall-4
+    type: recall
+    title: "Can you recall the words? IV — more adjectives"
+    items:
+      - [omnipotent, all-powerful]
+      - [omniscient, all-knowing]
+      - [omnipresent, present or existing everywhere]
+      - [ubiquitous, found everywhere]
+      - [carnal, "lewd, lascivious, lecherous"]
+      - [clandestine, secret]
+
+  - id: recall-5
+    type: recall
+    title: "Can you recall the words? V — final mop-up"
+    items:
+      - [lupine, wolflike]
+      - [equine, horselike]
+      - [piscine, fishlike]
+      - [phonetic, referring to speech sounds]
+      - [phonetician, expert in speech sounds]
+      - [impotent, powerless]
+      - [[ubiquity, ubiquitousness], "existence everywhere (U…)"]
+      - [omnipresence, "existence everywhere (O…)"]
+      - [reincarnate, to bring back into another body or form]
+      - [incarnate-verb, "to embody, make real, or put into bodily form"]
+
+  - id: review-words
+    type: choice
+    title: "Chapter review · A. Do you recognize the words?"
+    items:
+      - { question: "Utter want", options: [affluence, opulence, penury], answer: penury }
+      - { question: "Experienced secondhand", options: [ephemeral, vicarious, evanescent], answer: vicarious }
+      - { question: "Inoffensive circumlocution", options: [badinage, persiflage, euphemism], answer: euphemism }
+      - { question: "Homesick", options: [nostalgic, bromide, clandestine], answer: nostalgic }
+      - { question: "Meat-eating", options: [herbivorous, voracious, carnivorous], answer: carnivorous }
+      - { question: "Stingy", options: [indigent, parsimonious, opulent], answer: parsimonious }
+      - { question: "Extreme financial need", options: [destitution, affluence, parsimony], answer: destitution }
+      - { question: "Great and increasing wealth", options: [penuriousness, affluence, omnipresence], answer: affluence }
+      - { question: "Remaining for a short time", options: [euphemistic, evanescent, eulogistic], answer: evanescent }
+      - { question: "Sweet-sounding", options: [euphonious, cacophonous, euphoric], answer: euphonious }
+      - { question: "Praise glowingly", options: [evanesce, eulogize, reincarnate], answer: eulogize }
+      - { question: "Sense of physical well-being", options: [euthanasia, euphoria, persiflage], answer: euphoria }
+      - { question: "Hackneyed expression", options: [anodyne, badinage, cliche], answer: cliche }
+      - { question: "Catlike", options: [leonine, feline, canine], answer: feline }
+      - { question: "Bearlike", options: [vulpine, ursine, porcine], answer: ursine }
+      - { question: "All-knowing", options: [omnipotent, omniscient, omnipresent], answer: omniscient }
+      - { question: "Found everywhere", options: [ubiquitous, omnivorous, omnibus], answer: ubiquitous }
+      - { question: "Destruction", options: [carnage, carnality, reincarnation], answer: carnage }
+      - { question: "Stealthy", options: [voracious, surreptitious, incarnate], answer: surreptitious }
+
+  - id: review-roots
+    type: roots
+    title: "Chapter review · B. Can you recognize roots?"
+    items:
+      - [penuria, "want, neediness", penury]
+      - [fluo, to flow, affluent]
+      - [opulentus, wealthy, opulent]
+      - [ephemera, dayfly, ephemeral]
+      - [vanesco, to vanish, evanescent]
+      - [pheme, voice, euphemism]
+      - [phone, sound, phonetics]
+      - [logos, "word, speech", eulogy]
+      - [thanatos, death, euthanasia]
+      - [platys, "flat, broad", platitude]
+      - [odyne, pain, anodyne]
+      - [leo, lion, leonine]
+      - [felis, cat, feline]
+      - [porcus, pig, porcine]
+      - [canis, dog, canine]
+      - [vulpus, fox, vulpine]
+      - [lupus, wolf, lupine]
+      - [equus, horse, equine]
+      - [piscis, fish, piscine]
+      - [nostos, a return, nostalgia]
+      - [algos, pain, nostalgic]
+      - [kakos, "bad, harsh, ugly", cacophonous]
+      - [xylon, wood, xylophone]
+      - [carnis, flesh, carnivorous]
+      - [voro, to devour, omnivorous]
+      - [herba, herb, herbivorous]
+      - [omnis, all, omnipotent]
+      - ["potens, potentis", powerful, impotent]
+      - [sciens, knowing, omniscience]
+      - [ubique, everywhere, ubiquitous]
+      - [vale, farewell, carnival]
+      - [clam, secretly, clandestine]
+
+  # Teaser 8 and 9 questions are partly garbled in the scan:
+  # UNREADABLE: teaser 8 reads "Large, wild dcgg• ~ Ike area" (verb lost); teaser 9's
+  # opening line ("A … same years …, based on the Latin …") is unreadable — only "to make
+  # more effective or powerful; to augment the effect of another drug" survives.
+  # The terms below give what is legible; answers are the book's (Chapter 18).
+  - id: teasers
+    type: teaser
+    title: Teaser questions for the amateur etymologist
+    items:
+      - [Thanatopsis (a poem by William Cullen Bryant), '"View of Death."']
+      - [the study or science of death and dying, Thanatology.]
+      - [to say beforehand; to foretell (pro- + phes-), "Prophesy (PROF'-ə-sī)."]
+      - [the foretelling of such an occurrence (pro- + phec-), "Prophecy (PROF'-ə-see)."]
+      - [the person who foretells (pro- + phet-), "Prophet (PROF'-ət)."]
+      - [to foretell (Latin prefix and root), Predict.]
+      - [the act of foretelling (Latin prefix and root), Prediction.]
+      - - nostopathy
+        - >-
+          Nostopathy — "disease" (tensions, insecurities, conflicts) on returning home
+          after leaving the service. Some veterans could not face the freedom and
+          responsibilities of being on their own. The Army, Navy, or Air Force had fed
+          and clothed them and made decisions for them; now they had to readjust to
+          civilian life.
+      - [the killing of foxes, Vulpicide.]
+      - [the killing of wolves, Lupicide.]
+      - ["the killing of lions, tigers, and other cats", Felicide.]
+      - [the killing of bears, Ursicide.]
+      # The respelling of piscivorous is garbled in the scan ("({Y.l-SIV'~r-as)"); omitted.
+      - [fish-eating (adjective), Piscivorous.]
+      - [insect-eating (adjective), "Insectivorous (in'-sek-TIV'-ər-əs)."]
+      - [the songbirds of the Canary Islands (named after canis, dog), "Canaries, what else?"]
+      - ["a verb from potens, potentis: to make more effective or powerful; to augment the effect of another drug", "Potentiate (pə-TEN'-shee-ayt')."]

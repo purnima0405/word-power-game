@@ -1,0 +1,354 @@
+# Session 43 — Chapter 15, Origins and Related Words
+# Transcribed from the user's copy of Word Power Made Easy (pp. 460–465).
+#
+# Word list = the book's "Can you pronounce the words?" list for this session.
+# Definitions use the book's own wording (matching clues, recall clues, explanations).
+
+number: 43
+chapter: 15
+title: Origins and Related Words
+subtitle: "nervus, ergon, nego, caput, vegeto"
+intro: >-
+  When you are enervated, you feel as if your nerves have been ripped out — or so the
+  etymology of the word indicates.
+
+words:
+  # ---- 1. more than fatigue ------------------------------------------------------
+  - word: enervation
+    pronunciation: en'-ər-VAY'-shən
+    partOfSpeech: noun
+    definition: Utter exhaustion; mental, emotional, and physical drain
+    explanation: >-
+      Enervation is not just fatigue, but complete devitalization — physical, emotional,
+      mental — as if every ounce of the life force has been sapped out, as if the last
+      particle of energy has been drained away.
+    roots: [e-, nervus, -ion]
+    keywords:
+      - [exhaust*, fatigu*, tired*, weari*, drain*, devitaliz*, sapped, depleted, depletion, burnout, burn out, burned out, burnt out, worn out, prostrat*, debilitat*]
+
+  - word: synergism
+    pronunciation: SIN'-ər-jiz-əm
+    partOfSpeech: noun
+    definition: >-
+      Process by which two or more substances produce a greater effect than the sum of
+      the individual effects; a working together for greater effect
+    explanation: >-
+      Synergism — the prefix syn-, together or with, plus ergon — is the process by which
+      two or more substances or drugs, by working together, produce a greater effect in
+      combination than the sum total of their individual effects.
+    roots: [syn-, ergon]
+    keywords:
+      - [together, combin*, cooperat*, co-operat*, joint*, jointly, with each other, interact*]
+      - [greater, more, increas*, enhanc*, amplif*, multipl*, bigger, stronger, sum, boost*]
+
+  - word: synergy
+    pronunciation: SIN'-ər-jee
+    partOfSpeech: noun
+    definition: A working together for greater effect (an alternate form of synergism)
+    explanation: Synergy, by the way, is an alternate form of synergism.
+    roots: [syn-, ergon]
+    keywords:
+      - [together, combin*, cooperat*, co-operat*, joint*, jointly, with each other, interact*, synergism]
+      - [greater, more, increas*, enhanc*, amplif*, multipl*, bigger, stronger, sum, boost*, synergism]
+
+  - word: synergistic
+    pronunciation: sin'-ər-JIS'-tik
+    partOfSpeech: adjective
+    definition: Working together for greater effect
+    explanation: >-
+      Alcohol and barbiturates work synergistically — the effect of each is increased by
+      the other if the two are taken together.
+    roots: [syn-, ergon, -ic]
+    examples:
+      - >-
+        Alcohol and barbiturates work synergistically — the effect of each is increased by
+        the other if the two are taken together.
+    keywords:
+      - [together, combin*, cooperat*, co-operat*, joint*, jointly, with each other, interact*]
+      - [greater, more, increas*, enhanc*, amplif*, multipl*, bigger, stronger, sum, boost*]
+
+  # ---- 2. verbal punishment -------------------------------------------------------
+  - word: castigation
+    pronunciation: kas'-tə-GAY'-shən
+    partOfSpeech: noun
+    definition: Tongue-lashing; strong censure
+    explanation: >-
+      Castigate is derived from a Latin verb meaning to punish; in present-day usage, the
+      verb generally refers to verbal punishment, usually harsh and severe.
+    roots: [-ion]
+    keywords:
+      - [scold*, censur*, rebuk*, criticis*, criticiz*, reprimand*, tongue-lash*, lashing, berat*, punish*, chastis*, condemn*, upbraid*, telling off, dressing down, tirade]
+
+  # ---- 3. saying "No!" to oneself -------------------------------------------------
+  - word: self-abnegation
+    pronunciation: self-ab'-nə-GAY'-shən
+    partOfSpeech: noun
+    definition: Self-denial
+    explanation: >-
+      Abnegate is derived from Latin ab-, away (as in absent), plus nego, to deny —
+      self-abnegation, then, is self-denial.
+    roots: [ab-, nego, -ion]
+    keywords:
+      - [self-denial, self denial, deny*, denial, sacrific*, renounc*, renunciation, forgo*, forego*, giving up, abstain*, abstinen*, self-sacrific*]
+
+  - word: to negate
+    pronunciation: nə-GAYT'
+    partOfSpeech: verb
+    definition: Deny; render ineffective; nullify
+    explanation: >-
+      To negate is to deny the truth or existence of, as in "The atheist negates God"; or,
+      by extension, to destroy by working against.
+    roots: [nego]
+    examples:
+      - The atheist negates God.
+      - His indulgence in expensive hobbies negates all his wife's attempts to keep the family solvent.
+    keywords:
+      - [deny, denies, denying, nullif*, cancel*, invalidat*, ineffective, undo*, undoes, neutraliz*, destroy*, counteract*, contradict*, refut*, disprove*, reject*, wipe* out, void]
+
+  - word: negation
+    pronunciation: nə-GAY'-shən
+    partOfSpeech: noun
+    definition: Denial; destruction
+    roots: [nego, -ion]
+    keywords:
+      - [deni*, destruct*, destroy*, nullif*, cancel*, invalidat*, contradict*, refut*, reject*, opposite, absence]
+
+  # ---- 4. heads and headings ------------------------------------------------------
+  - word: to decapitate
+    pronunciation: dee-KAP'-ə-tayt'
+    partOfSpeech: verb
+    definition: To cut off the head of
+    explanation: >-
+      To decapitate is to chop off someone's head, a popular activity during the French
+      Revolution after the guillotine was invented.
+    roots: [de-, caput]
+    keywords:
+      - [behead*, head*, guillotin*, decapitat*]
+
+  - word: decapitation
+    pronunciation: dee-kap'-ə-TAY'-shən
+    partOfSpeech: noun
+    definition: A lopping off of one's head
+    roots: [de-, caput, -ion]
+    keywords:
+      - [behead*, head*, guillotin*, decapitat*]
+
+  - word: recapitulation
+    pronunciation: ree'-kə-pich'-ə-LAY'-shən
+    partOfSpeech: noun
+    definition: Summary; review of main points
+    explanation: >-
+      Latin capitulum is a little head, or, by extension, the heading, or title, of a
+      chapter. So when you recapitulate, you go through the chapter headings again (re-),
+      etymologically speaking, or you summarize or review the main points.
+    roots: [re-, capitulum, -ion]
+    keywords:
+      - [summar*, recap*, review*, restat*, repetition, repeat*, main point*, key point*, outline, rundown, résumé, resume, synopsis]
+
+  - word: recapitulatory
+    pronunciation: ree'-kə-PICH'-ə-lə-tawr'-ee
+    partOfSpeech: adjective
+    definition: For the purpose of summarizing or review
+    roots: [re-, capitulum, -ory]
+    keywords:
+      - [summar*, recap*, review*, restat*, repeat*, repetit*, main point*, key point*, outlin*]
+
+  - word: to capitulate
+    pronunciation: kə-PICH'-ə-layt'
+    partOfSpeech: verb
+    definition: To surrender; to give in
+    explanation: >-
+      When you capitulate, etymologically you arrange in headings, or, as the meaning of
+      the verb naturally evolved, you arrange conditions of surrender, as when an army
+      capitulates to the enemy forces under prearranged conditions; or, by further natural
+      extension, you stop resisting and give up.
+    roots: [capitulum]
+    examples:
+      - >-
+        He realized there was no longer any point in resisting her advances, so he
+        reluctantly capitulated.
+    keywords:
+      - [surrender*, give in, gives in, giving in, gave in, give up, gives up, giving up, gave up, yield*, submit*, cave in, caves in, stop* resist*, concede*, relent*, succumb*, back down, admit defeat]
+
+  - word: capitulation
+    pronunciation: kə-pich'-ə-LAY'-shən
+    partOfSpeech: noun
+    definition: Surrender
+    roots: [capitulum, -ion]
+    keywords:
+      - [surrender*, giving in, giving up, yield*, submission, submitting, conced*, concession, defeat, succumb*]
+
+roots:
+  # 1. more than fatigue
+  - value: e-
+    meaning: out
+    origin: Latin
+    note: Enervate is derived from e- (ex-), out, and Latin nervus, nerve.
+    words: [enervate]
+    distractors: [in, again, away]
+  - value: nervus
+    meaning: nerve
+    origin: Latin
+    note: Enervate is derived from e- (ex-), out, and Latin nervus, nerve.
+    words: [enervate]
+  - value: en-
+    meaning: in
+    origin: Greek
+    note: Energy is derived from the Greek prefix en-, in, plus the root ergon, work.
+    distractors: [out, again, away]
+  - value: ergon
+    meaning: work
+    origin: Greek
+    note: Erg is the term used in physics for a unit of work or energy.
+  - value: syn-
+    meaning: with, together
+    origin: Greek
+    note: Synergism — the prefix syn-, together or with, plus ergon.
+    distractors: [away, again, out]
+  - value: -ic
+    meaning: adjective suffix
+    distractors: [noun suffix, person who, again]
+  - value: -ion
+    meaning: noun suffix
+    distractors: [adjective suffix, verb suffix, person who]
+  # 3. saying "No!" to oneself
+  - value: ab-
+    meaning: away
+    origin: Latin
+    note: Abnegate is derived from Latin ab-, away (as in absent), plus nego, to deny.
+    words: [self-abnegate]
+    distractors: [in, again, together]
+  - value: nego
+    meaning: to deny
+    origin: Latin
+    note: >-
+      Nego itself is a contraction of Latin neg-, not, no, and aio, I say; to be
+      self-abnegating is to say "No!" to what you want.
+    words: [self-abnegate]
+  # 4. heads and headings
+  - value: caput, capitis
+    id: caput
+    meaning: head
+    origin: Latin
+    note: >-
+      Latin caput, capitis means head. The captain is the head of any group; the capital
+      is the "head city" of a state or nation.
+  - id: de-negative
+    value: de-
+    meaning: negative prefix
+    origin: Latin
+    distractors: [again, together, in]
+  - value: capitulum
+    meaning: little head, chapter heading
+    origin: Latin
+    note: >-
+      Latin capitulum is a little head, or, by extension, the heading, or title, of a
+      chapter.
+    words: [recapitulate]
+  - value: re-
+    meaning: again
+    origin: Latin
+    note: So when you recapitulate, you go through the chapter headings again (re-).
+    words: [recapitulate]
+    distractors: [away, out, together]
+  - value: -ory
+    meaning: adjective suffix
+    distractors: [noun suffix, verb suffix, person who]
+  # 5. mere vegetables
+  - value: vegeto
+    meaning: to live and grow
+    origin: Latin
+    note: >-
+      Vegetable is from Latin vegeto, to live and grow, which is what vegetables do — but
+      that's all they do.
+    words: [vegetate]
+
+flow:
+  - topic: "1. more than fatigue"
+    roots: [e-, nervus, en-, ergon, syn-, -ic, -ion]
+    words: [enervation, synergism, synergy, synergistic]
+  - topic: "2. verbal punishment"
+    words: [castigation]
+  - topic: "3. saying \"No!\" to oneself"
+    roots: [ab-, nego]
+    words: [self-abnegation, negate, negation]
+  - topic: "4. heads and headings"
+    roots: [caput, de-, capitulum, re-, -ory]
+    words: [decapitate, decapitation, recapitulation, recapitulatory, capitulate, capitulation]
+  # 5. mere vegetables — the book introduces "vegetation" here, but it is not in the
+  # session's pronunciation list, so only the root is taught.
+  - topic: "5. mere vegetables"
+    roots: [vegeto]
+    words: []
+  - exercise: etymology
+  - pronounce: [enervation, synergism, synergy, synergistic, castigation, self-abnegation, negate, negation, decapitate, decapitation, recapitulation, recapitulatory, capitulate, capitulation]
+    heading: Can you pronounce the words?
+  - exercise: work
+  - exercise: understand
+  - exercise: recall
+
+exercises:
+  - id: etymology
+    type: roots
+    title: Review of etymology
+    items:
+      - [e-, out, enervate]
+      - [nervus, nerve, enervate]
+      - [en-, in]
+      - [ergon, work, synergism]
+      - [syn-, "with, together", synergism]
+      - [-ic, adjective suffix, synergistic]
+      - [-ion, noun suffix, castigation]
+      - [ab-, away, self-abnegation]
+      - [nego, to deny, negate]
+      - ["caput, capitis", head, decapitate]
+      - [de-, negative prefix, decapitate]
+      - [capitulum, "little head, chapter heading", recapitulate]
+      - [re-, again, recapitulate]
+      - [-ory, adjective suffix, recapitulatory]
+      - [vegeto, to live and grow, vegetate]
+
+  # The printed key is damaged in the scan ("1-f, 2-h, 3-a, 4-e, 5-b, k, 7-d, 8-g");
+  # pairs below follow the book's clues, each of which fits exactly one word
+  # (2-g, 6-c, 8-h).
+  - id: work
+    type: match
+    title: Can you work with the words?
+    pairs:
+      - [enervation, "utter exhaustion; mental, emotional, and physical drain"]
+      - [synergism, a working together for greater effect]   # printed "synergism, synergy"
+      - [castigation, tongue-lashing]
+      - [self-abnegation, self-denial]
+      - [negation, "denial; destruction"]
+      - [decapitation, a lopping off of one's head]
+      - [recapitulation, "summary; review of main points"]
+      - [capitulation, surrender]
+
+  - id: understand
+    type: yesno
+    labels: [Same, Opposite]
+    title: Do you understand the words?
+    items:
+      - [enervation, enervating — refreshing, opposite]
+      - [synergistic, synergistic — neutralizing, opposite]
+      - [castigation, castigation — scolding, same]
+      - [self-abnegation, self-abnegation — egoism, opposite]
+      - [negate, negate — accept, opposite]
+      - [decapitate, decapitate — behead, same]
+      - [recapitulatory, recapitulatory — summarizing, same]
+      - [capitulate, capitulate — resist, opposite]
+
+  - id: recall
+    type: recall
+    title: Can you recall the words?
+    items:
+      - [capitulate, to give in]
+      - [synergistic, working together for greater effect (adj.)]
+      - [enervation, total fatigue]
+      - [recapitulatory, for the purpose of summarizing or review (adj.)]
+      - [self-abnegation, self-denial]
+      - [negate, "deny; render ineffective; nullify"]
+      - [[synergism, synergy], process by which two or more substances produce a greater effect than the sum of the individual effects]
+      - [decapitate, to cut off the head of]
+      - [castigation, strong censure]
+      - [capitulate, to surrender]

@@ -1,0 +1,614 @@
+# Session 33 — Chapter 12, Origins and Related Words
+# Transcribed from the user's copy of Word Power Made Easy (pp. 348–357).
+#
+# Word list = the book's two "Can you pronounce the words?" lists for this session.
+# Definitions use the book's own wording (matching clues, recall clues, explanations).
+# Explanations are short excerpts of the book's text.
+
+number: 33
+chapter: 12
+title: Origins and Related Words
+subtitle: "vivo, vita, ovum — and how to enjoy food"
+intro: >-
+  The Latin verb vivo, to live, and the noun vita, life, are the source of a number of
+  important English words.
+
+words:
+  # ---- 1. eat, drink, and be merry ------------------------------------------------
+  - word: conviviality
+    pronunciation: kən-viv'-ee-AL'-ə-tee
+    partOfSpeech: noun
+    definition: Good-fellowship; congeniality
+    explanation: >-
+      Convivo is the Latin verb to live together; from this, in Latin, was formed the noun
+      convivium, which meant a feast or banquet; and from convivium we get our English word
+      convivial.
+    roots: [vivo, -ity]
+    parts: [convivial, ity]
+    keywords:
+      - [good-fellowship, good fellowship, fellowship, congenial*, friendl*, sociab*, jovial*, conviv*, festiv*, merr*, companionship, geniality, cordiality]
+
+  # ---- 2. living it up --------------------------------------------------------------
+  - word: vivacious
+    pronunciation: vī-VAY'-shəs
+    partOfSpeech: adjective
+    definition: Full of the joy of living; animated; peppy
+    explanation: vivacious — full of the joy of living; animated; peppy — a vivacious personality.
+    roots: [vivo, -ous]
+    examples:
+      - a vivacious personality
+    keywords:
+      - [lively, liveli*, animat*, pep*, spirit*, energ*, bubbl*, sparkl*, vital*, joy of living, full of life, effervesc*, vivac*]
+
+  - word: vivacity
+    pronunciation: vī-VAS'-ə-tee
+    partOfSpeech: noun
+    definition: Liveliness, pep
+    roots: [vivo, -ity]
+    keywords:
+      - [liveli*, pep*, animation, spirit*, energ*, sparkl*, vitality, vigor*, joy of living, effervesc*, zest*]
+
+  - word: vivid
+    pronunciation: VIV'-id
+    partOfSpeech: adjective
+    definition: Possessing the freshness of life; strong; sharp
+    explanation: vivid — possessing the freshness of life; strong; sharp — a vivid imagination; a vivid color.
+    roots: [vivo]
+    examples:
+      - a vivid imagination
+      - a vivid color
+    keywords:
+      - [strong, sharp*, fresh*, bright*, intense*, brilliant*, clear, lifelike, striking*, lively, colorful, colourful]
+
+  - word: vividness
+    pronunciation: VIV'-id-nəs
+    partOfSpeech: noun
+    definition: Freshness of life; strength, sharpness
+    roots: [vivo, -ness]
+    parts: [vivid, ness]
+    keywords:
+      - [strength, sharpness, fresh*, bright*, intens*, brillian*, clarity, clear*, liveliness]
+
+  - word: revive
+    pronunciation: rə-VĪV'
+    partOfSpeech: verb
+    definition: To bring back to life
+    explanation: >-
+      revive — bring back to life. In the 1960s, men's fashions of the twenties were revived.
+    roots: [re-, vivo]
+    examples:
+      - In the 1960s, men's fashions of the twenties were revived.
+    keywords:
+      - [back, again, renew*, restor*, resuscitat*, reviv*, re-*]
+      - [life, alive, live, liv*, vigor*, consciousness]
+
+  - word: revival
+    pronunciation: rə-VĪ'-vəl
+    partOfSpeech: noun
+    definition: A bringing back to life; renewal
+    roots: [re-, vivo]
+    keywords:
+      - [back, again, renew*, restor*, resuscitat*, reviv*, comeback, come back, rebirth, resurgen*]
+
+  - word: vivisection
+    pronunciation: viv'-ə-SEK'-shən
+    partOfSpeech: noun
+    definition: Operating on a live animal; experimentation on live animals
+    explanation: >-
+      Sect- is from a Latin verb meaning to cut. Vivisection is the process of experimenting on
+      live animals to discover causes and cures of disease.
+    roots: [vivo, sectus]
+    keywords:
+      - [operat*, experiment*, cut*, dissect*, surg*, research*, test*]
+      - [live, living, alive]
+
+  - word: antivivisectionist
+    pronunciation: an'-tee (or tī)-viv'-ə-SEK'-shən-ist
+    partOfSpeech: noun
+    definition: One who is against experimentation on live animals
+    explanation: Antivivisectionists object to the procedure.
+    roots: [anti-, vivo, sectus, -ist]
+    parts: [anti, vivisection, ist]
+    keywords:
+      - [against, oppos*, object*, protest*, anti]
+      - [experiment*, operat*, vivisection, cut*, test*, research*]
+
+  - word: viviparous
+    pronunciation: vī-VIP'-ər-əs
+    partOfSpeech: adjective
+    definition: Producing live babies; bearing live young
+    explanation: >-
+      Human beings and most other mammals are viviparous. The combining root is Latin pareo,
+      to give birth.
+    roots: [vivo, pareo, -ous]
+    keywords:
+      - [live, living, alive]
+      - [bab*, young, offspring, birth*, bear*, produc*]
+
+  - word: oviparous
+    pronunciation: ō-VIP'-ər-əs
+    partOfSpeech: adjective
+    definition: Producing young from eggs; bearing young in eggs
+    explanation: >-
+      Most fish, fowl, and other lower forms of life are oviparous. In oviparous, the first two
+      syllables derive from Latin ovum, egg.
+    roots: [ovum, pareo, -ous]
+    keywords:
+      - [egg*]
+
+  - word: oval
+    pronunciation: Ō'-vəl
+    partOfSpeech: adjective
+    definition: Egg-shaped
+    explanation: Ovum, egg, is the source of oval and ovoid, egg-shaped.
+    roots: [ovum]
+    keywords:
+      - [egg*, ellip*, oblong]
+
+  - word: ovoid
+    pronunciation: Ō'-voyd'
+    partOfSpeech: adjective
+    definition: Egg-shaped
+    roots: [ovum]
+    keywords:
+      - [egg*, ellip*, oblong]
+
+  - word: ovary
+    pronunciation: Ō'-və-ree
+    partOfSpeech: noun
+    definition: The female organ from which the egg is released
+    explanation: ovulate, to release an egg from the ovary
+    roots: [ovum]
+    keywords:
+      - [egg*, ova, ovum]
+      - [organ, gland, female*, wom*, releas*, produc*]
+
+  - word: ovarian
+    pronunciation: ō-VAIR'-ee-ən
+    partOfSpeech: adjective
+    definition: Referring to the ovary
+    explanation: The adjective form of ovary is ovarian.
+    roots: [ovum]
+    keywords:
+      - [ovary, ovaries, egg*]
+
+  - word: ovulate
+    pronunciation: Ō'-vyə-layt'
+    partOfSpeech: verb
+    definition: To release an egg from the ovary
+    roots: [ovum, -ate]
+    keywords:
+      - [releas*, produc*, discharg*, shed*, let out]
+      - [egg*, ova, ovum]
+
+  - word: ovulation
+    pronunciation: ō-vyə-LAY'-shən
+    partOfSpeech: noun
+    definition: The process of releasing an egg from the ovary
+    roots: [ovum, -ation]
+    keywords:
+      - [releas*, produc*, discharg*, shed*]
+      - [egg*, ova, ovum]
+
+  # ---- 3. more about life ---------------------------------------------------------
+  - word: vital
+    pronunciation: VĪ'-təl
+    partOfSpeech: adjective
+    definition: Essential to life; crucial; of utmost importance
+    explanation: >-
+      vital — essential to life; of crucial importance — a vital matter; also full of life,
+      strength, vigor, etc.
+    roots: [vita]
+    examples:
+      - a vital matter
+    keywords:
+      - [essential*, crucial*, important*, importance, necessary, critical*, indispensab*, key, vital*, fundamental*, life, full of life]
+
+  - word: vitality
+    pronunciation: vī-TAL'-ə-tee
+    partOfSpeech: noun
+    definition: Strength, vigor
+    roots: [vita, -ity]
+    parts: [vital, ity]
+    keywords:
+      - [strength, vigor*, vigour*, energ*, liveli*, life, pep*, stamina, vivacity, spirit*]
+
+  - word: vitalize
+    pronunciation: VĪ'-tə-līz'
+    partOfSpeech: verb
+    definition: To give life to; breathe life into
+    roots: [vita, -ize]
+    parts: [vital, ize]
+    keywords:
+      - [give, giv*, breath*, put, bring, add*, infus*, energiz*, invigorat*, animat*, enliven*]
+      - [life, vigor*, energy, strength]
+
+  - word: vitalization
+    pronunciation: vī'-tə-lə-ZAY'-shən
+    partOfSpeech: noun
+    definition: The act of giving life to
+    roots: [vita, -ize, -ation]
+    keywords:
+      - [giv*, breath*, put*, bring*, infus*, energiz*, invigorat*, animat*, enliven*]
+      - [life, vigor*, energy, strength]
+
+  - word: revitalize
+    pronunciation: ree-VĪ'-tə-līz'
+    partOfSpeech: verb
+    definition: To bring renewed life or vigor to; give new life to
+    explanation: >-
+      Revitalize is constructed from the prefix re-, again, back, the root vita, and the verb
+      suffix.
+    roots: [re-, vita, -ize]
+    parts: [re, vitalize]
+    keywords:
+      - [new, renew*, again, back, restor*, re-*, rejuvenat*, reinvigorat*, revive]
+      - [life, vigor*, energy, strength, revive]
+
+  - word: revitalization
+    pronunciation: ree-vī'-tə-lə-ZAY'-shən
+    partOfSpeech: noun
+    definition: The act of bringing renewed life or vigor to
+    roots: [re-, vita, -ize, -ation]
+    parts: [re, vitalization]
+    keywords:
+      - [new, renew*, again, back, restor*, rejuvenat*, reinvigorat*, reviv*]
+      - [life, vigor*, energy, strength, reviv*]
+
+  - word: devitalize
+    pronunciation: dee-VĪ'-tə-līz'
+    partOfSpeech: verb
+    definition: To rob of life or strength; to remove life or vigor from
+    explanation: >-
+      The prefix de- has a number of meanings, one of which is essentially negative, as in
+      defrost, decompose, declassify, etc.
+    roots: [de-, vita, -ize]
+    parts: [de, vitalize]
+    keywords:
+      - [rob*, remov*, tak*, drain*, sap*, depriv*, strip*, weaken*, deplet*]
+      - [life, vigor*, energy, strength, vitality, weaken*]
+
+  - word: devitalization
+    pronunciation: dee-vī'-tə-lə-ZAY'-shən
+    partOfSpeech: noun
+    definition: The act of robbing of life or strength
+    roots: [de-, vita, -ize, -ation]
+    parts: [de, vitalization]
+    keywords:
+      - [rob*, remov*, tak*, drain*, sap*, depriv*, strip*, weaken*, deplet*]
+      - [life, vigor*, energy, strength, vitality, weaken*]
+
+  - word: vitamin
+    pronunciation: VĪ'-tə-min
+    partOfSpeech: noun
+    definition: Nutritional element necessary for life
+    explanation: >-
+      Vitamin — one of the many nutritional elements on which life is dependent.
+    roots: [vita]
+    keywords:
+      - [nutri*, element*, substance*, food*, diet*, compound*]
+
+  # ---- 4. French life ---------------------------------------------------------------
+  - word: joie de vivre
+    pronunciation: zhwahd'-VEEV'
+    partOfSpeech: noun
+    definition: Joy of living; effervescence
+    explanation: >-
+      Literally joy of living, this phrase describes an immense delight in being alive, an
+      effervescent keenness for all the daily activities that human beings indulge in.
+    roots: [vivo]
+    keywords:
+      - [joy*, delight*, enjoy*, love, zest*, effervesc*, keenness, happiness, glad*, exuberan*, enthusias*]
+      - [liv*, life, alive, being alive]
+
+  - word: ennui
+    pronunciation: AHN'-wee
+    partOfSpeech: noun
+    definition: Boredom; discontent; tedium
+    explanation: >-
+      Ennui is a feeling of boredom, discontent, or weariness resulting sometimes from having
+      a jaded, oversophisticated appetite, sometimes from just finding all of life tedious and
+      unappetizing.
+    keywords:
+      - [bore*, boredom, tedium, tedious*, weari*, listless*, discontent*, jaded*, dull*, apath*, lassitude, world-weari*]
+
+  - word: bon vivant
+    pronunciation: BONG' vee-VAHNG'
+    partOfSpeech: noun
+    definition: A "high liver"; one who lives luxuriously
+    explanation: >-
+      A bon vivant is a person who lives luxuriously, especially in respect to rich food, good
+      liquor, expensive theater parties, operas, and other accouterments of upper-class life.
+      Bon vivant means, literally, a good liver; actually, a high liver.
+    roots: [bon, vivo]
+    keywords:
+      - [high liv*, liv* high, luxur*, good liv*, live* well, rich*, lavish*, extravagan*, high life, good life, indulg*, epicure*, fine food, man about town, playboy]
+
+  # ---- 5. food and how to enjoy it ---------------------------------------------------
+  - word: gourmand
+    pronunciation: GOOR'-mənd
+    partOfSpeech: noun
+    definition: One who gets a sensual enjoyment from good food
+    explanation: >-
+      The gourmand enjoys food with a sensual pleasure. They like to eat, but the eating must
+      be good.
+    keywords:
+      - [enjoy*, love*, relish*, pleasure*, delight*, likes, fond*, sensual*, appreciat*, devour*]
+      - [food*, eat*, meal*, dine, dining, cuisine]
+
+  - word: gourmet
+    pronunciation: goor-MAY'
+    partOfSpeech: noun
+    definition: One who is a connoisseur of good food
+    explanation: >-
+      A gourmet has also a keen interest in food and liquor, but is much more fastidious, is
+      more of a connoisseur, has a most discerning palate for delicate tastes, flavors, and
+      differences. Gourmet is always a complimentary term.
+    keywords:
+      - [connoisseur*, expert*, discern*, fastidious*, refined, judge*, appreciat*, discriminat*, epicure*, taste*, palate]
+      - [food*, eat*, cuisine, dish*, drink*, wine*, dining, meal*]
+
+  - word: gormandize
+    pronunciation: GAWR'-mən-dīz'
+    partOfSpeech: verb
+    definition: To stuff oneself like a pig; to eat greedily
+    explanation: >-
+      The verb form, gormandize, however, has suffered a degeneration in meaning — it signifies
+      to stuff oneself like a pig.
+    roots: [-ize]
+    keywords:
+      - [stuff*, gorg*, greed*, pig*, gobbl*, glutton*, wolf*, devour*, overeat*, over-eat*, cram*, binge*, gluttoniz*]
+
+  - word: glutton
+    pronunciation: GLUT'-ən
+    partOfSpeech: noun
+    definition: One who eats like a pig; one who eats greedily; one who is greedy (as for punishment, etc.)
+    explanation: >-
+      The person who eats voraciously, with no discernment whatever, but merely for the
+      purpose of stuffing himself, is called a glutton — obviously a highly derogatory term.
+    keywords:
+      - [greed*, pig*, voracious*, stuff*, gorg*, overeat*, over-eat*, insatiab*, gobbl*, devour*, excess*, too much]
+
+  - word: gluttonous
+    pronunciation: GLUT'-ə-nəs
+    partOfSpeech: adjective
+    definition: Piggish; greedy
+    explanation: >-
+      The adjective gluttonous is about the strongest epithet you can apply to someone whose
+      voracious eating habits you find repulsive.
+    roots: [-ous]
+    parts: [glutton, ous]
+    keywords:
+      - [greed*, pig*, voracious*, insatiab*, ravenous*, gorg*, stuff*, overeat*, over-eat*, excess*, gluttony]
+
+  - word: gluttonize
+    pronunciation: GLUT'-ə-nīz'
+    partOfSpeech: verb
+    definition: To stuff oneself like a pig; to eat greedily
+    explanation: The verb gluttonize is stronger than gormandize.
+    roots: [-ize]
+    keywords:
+      - [stuff*, gorg*, greed*, pig*, gobbl*, glutton*, wolf*, devour*, overeat*, over-eat*, cram*, binge*, gormandiz*]
+
+roots:
+  - value: vivo
+    meaning: to live
+    origin: Latin
+    note: The Latin verb vivo, to live, and the noun vita, life, are the source of a number of important English words.
+    words: [convivial]
+    distractors: [to look, to believe, egg]
+  - value: re-
+    meaning: again, back
+    origin: Latin
+    note: The prefix re-, again, back.
+    distractors: [against, negative prefix, before]
+  - value: sectus
+    meaning: cut
+    origin: Latin
+    note: Sect- is from a Latin verb meaning to cut.
+    distractors: [to live, egg, to give birth, produce]
+  - value: anti-
+    meaning: against
+    origin: Greek
+    distractors: [again, back, negative prefix, good]
+  - value: pareo
+    meaning: to give birth, produce
+    origin: Latin
+    note: The combining root in both these adjectives is Latin pareo, to give birth (parent comes from the same root).
+    distractors: [egg, to live, cut]
+  - value: ovum
+    meaning: egg
+    origin: Latin
+    note: In oviparous, the first two syllables derive from Latin ovum, egg.
+    distractors: [life, to give birth, produce, good]
+  - value: -ate
+    meaning: verb suffix
+    distractors: [adjective suffix, negative prefix, noun suffix]
+  - value: vita
+    meaning: life
+    origin: Latin
+    note: Latin vita, life.
+    distractors: [to live, egg, good]
+  - value: -ize
+    meaning: verb suffix
+    distractors: [adjective suffix, noun suffix, negative prefix]
+  - value: -ation
+    meaning: noun suffix added to verbs ending in -ize
+    distractors: [verb suffix, adjective suffix, negative prefix]
+  - id: de-negative
+    value: de-
+    meaning: negative prefix
+    origin: Latin
+    note: The prefix de- has a number of meanings, one of which is essentially negative, as in defrost, decompose, declassify, etc.
+    distractors: [again, back, against, good]
+  - value: bon
+    meaning: good
+    origin: French
+    note: Bon vivant means, literally, a good liver.
+    distractors: [life, to live, egg]
+  - value: -ness
+    meaning: noun suffix
+    note: You can, as you know, also add -ness to any adjective to form a noun.
+    distractors: [verb suffix, adjective suffix, negative prefix]
+
+flow:
+  - topic: "1. eat, drink, and be merry"
+    roots: [vivo]
+    words: [conviviality]
+  - topic: "2. living it up"
+    roots: [-ness, re-, sectus, anti-, pareo, ovum, -ate]
+    words: [vivacious, vivacity, vivid, vividness, revive, revival, vivisection, antivivisectionist, viviparous, oviparous, oval, ovoid, ovary, ovarian, ovulate, ovulation]
+  - topic: "3. more about life"
+    roots: [vita, -ize, -ation, de-]
+    words: [vital, vitality, vitalize, vitalization, revitalize, revitalization, devitalize, devitalization, vitamin]
+  - topic: "4. French life"
+    roots: [bon]
+    words: [joie de vivre, ennui, bon vivant]
+  - topic: "5. food and how to enjoy it"
+    words: [gourmand, gourmet, gormandize, glutton, gluttonous, gluttonize]
+  - exercise: etymology
+  - pronounce: [conviviality, vivacious, vivacity, vivid, vividness, revive, revival, vivisection, antivivisectionist, viviparous, oviparous, oval, ovoid, ovary, ovarian, ovulate, ovulation]
+    heading: Can you pronounce the words? (I)
+  - pronounce: [vital, vitality, vitalize, vitalization, revitalize, revitalization, devitalize, devitalization, joie de vivre, ennui, bon vivant, gourmand, gourmet, gormandize, glutton, gluttonous, gluttonize, vitamin]
+    heading: Can you pronounce the words? (II)
+  - exercise: work-1
+  - exercise: work-2
+  - exercise: work-3
+  - exercise: understand-1
+  - exercise: understand-2
+  - exercise: understand-3
+  - exercise: recall
+
+exercises:
+  # The scan prints items 6 and 7 with their meanings swapped ("pareo egg", "ovum to give
+  # birth, produce"); the text and the chapter review (B) give pareo = to give birth, ovum = egg.
+  - id: etymology
+    type: roots
+    title: Review of etymology
+    items:
+      - [vivo, to live]
+      - [-ous, adjective suffix]
+      - [re-, "again, back"]
+      - [sectus, cut]
+      - [anti-, against]
+      - [pareo, "to give birth, produce"]
+      - [ovum, egg]
+      - [vita, life]
+      - [-ize, verb suffix]
+      - [-ation, noun suffix added to verbs ending in -ize]
+      - [de-, negative prefix]
+      - [bon, good]
+      - [-ate, verb suffix]
+
+  # Printed key "1-e, 2-g, 3-d, 4-a, 5-e, 6-b, 7-f" repeats e; vivid = c (strong, sharp)
+  # is the only remaining clue.
+  - id: work-1
+    type: match
+    title: Can you work with the words? (I)
+    pairs:
+      - [oval, egg-shaped]
+      - [revitalize, give new life to]
+      - [gluttonous, piggish; greedy]
+      - [vivacious, peppy]
+      - [vivid, "strong, sharp"]
+      - [viviparous, bearing live young]
+      - [oviparous, bearing young in eggs]
+
+  # Printed key gives "6-c", a duplicate of 2-c; joie de vivre = e (effervescence; joy of
+  # living) is the only remaining clue.
+  - id: work-2
+    type: match
+    title: Can you work with the words? (II)
+    pairs:
+      - [conviviality, congeniality]
+      - [vivisection, experimentation on live animals]
+      - [antivivisectionist, one who is against experimentation on live animals]
+      - [ovulation, release of the egg]
+      - [vitality, "strength, vigor"]
+      - [joie de vivre, effervescence; joy of living]
+      - [ennui, boredom]
+      - [bon vivant, a "high liver"]
+      - [gourmand, one who enjoys food]
+      - [gourmet, one who is a connoisseur of good food]
+      - [glutton, "one who eats greedily; one who is greedy (as for punishment, etc.)"]
+
+  - id: work-3
+    type: match
+    title: Can you work with the words? (III)
+    pairs:
+      - [revive, bring back to life]
+      - [vital, "important, crucial"]
+      - [vitalize, breathe life into]
+      - [devitalize, rob of life or strength]
+      - [gluttonize, stuff oneself like a pig]
+      - [vitamin, nutritional element necessary for life]
+
+  - id: understand-1
+    type: yesno
+    labels: [Same, Opposite]
+    title: Do you understand the words? (I)
+    items:
+      - [conviviality, conviviality — asceticism, opposite]
+      - [vivacious, vivacious — apathetic, opposite]
+      - [vivid, vivid — dull, opposite]
+      - [revive, revive — kill, opposite]
+      - [revitalize, revitalize — rejuvenate, same]
+      - [ennui, ennui — boredom, same]
+      - [bon vivant, "bon vivant — \"man about town\"", same]
+      - [gormandize, gormandize — starve, opposite]
+      - [glutton, glutton — ascetic, opposite]
+      - [joie de vivre, joie de vivre — boredom, opposite]
+
+  - id: understand-2
+    type: yesno
+    labels: [Same, Opposite]
+    title: Do you understand the words? (II)
+    items:
+      - [vivacity, vivacity — liveliness, same]
+      - [revival, revival — renewal, same]
+      - [vivisection, vivisection — experimentation on corpses, opposite]
+      - [ovulation, ovulation — egg-releasing, same]
+      - [devitalize, devitalize — reinvigorate, opposite]
+      - [vitality, vitality — fatigue, opposite]
+      - [gluttonous, gluttonous — greedy, same]
+      - [gourmand, gourmand — ascetic, opposite]
+      - [ovoid, ovoid — egg-shaped, same]
+
+  - id: understand-3
+    type: yesno
+    labels: [True, False]
+    title: Do you understand the words? (III)
+    items:
+      - [viviparous, Humans are viviparous., true]
+      - [oviparous, Cows are oviparous., false]
+      - [ovulation, Ovulation takes places in females only when they are married., false]
+      - [antivivisectionist, An antivivisectionist believes in experimenting on live animals., false]
+      - [vitamin, Vitamins are essential to good health., true]
+      - [bon vivant, A bon vivant lives like a hermit., false]
+      - [gourmet, A gourmet stuffs himself with food., false]
+      - [ennui, It is normal for young children to be overwhelmed with ennui., false]
+      - [joie de vivre, People who are keenly alive possess joie de vivre., true]
+
+  - id: recall
+    type: recall
+    title: Can you recall the words?
+    items:
+      - [oviparous, bearing young by eggs (adj.)]
+      - [viviparous, bearing live young (adj.)]
+      - [conviviality, good-fellowship]
+      - [vivisection, operating on live animals]
+      - [antivivisectionist, one who is opposed to such an activity]
+      - [ovulation, the process of releasing an egg from the ovary]
+      - [devitalize, to remove life or vigor from]
+      - [joie de vivre, joy of living]
+      - [glutton, one who eats like a pig]
+      - [bon vivant, a "high liver"]
+      - [gourmet, one who is a connoisseur of good food]
+      - [gourmand, one who gets a sensual enjoyment from good food]
+      - [[gluttonize, gormandize], to stuff oneself like a pig; to eat greedily]
+      - [ennui, boredom; discontent; tedium]
+      - [[vivacity, vivaciousness, vitality], "liveliness, pep"]
+      - [[oval, ovoid], egg-shaped]
+      - [[revitalize, revive], to bring renewed life or vigor to]
+      - [ovarian, referring to the ovary (adj.)]
+      - [vital, essential to life; crucial; of utmost importance]

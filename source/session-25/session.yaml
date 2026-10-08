@@ -1,0 +1,384 @@
+# Session 25 — Chapter 10, Origins and Related Words
+# Transcribed from the user's copy of Word Power Made Easy (pp. 246–253).
+# Book excerpts are kept short (one or two sentences per entry).
+#
+# Word list = the book's "Can you pronounce the words?" list for this session.
+
+number: 25
+chapter: 10
+title: Origins and Related Words
+subtitle: "taceo and loquor — keeping silent and speaking"
+intro: >-
+  Taciturn is from a Latin verb taceo, to be silent; loquacious derives from
+  Latin loquor, to speak.
+
+words:
+  # ---- 1. about keeping one's mouth shut -----------------------------------------
+  - word: taciturnity
+    pronunciation: tas-ə-TURN'-ə-tee
+    partOfSpeech: noun
+    definition: Unwillingness to engage in conversation
+    explanation: >-
+      Taciturn is from a Latin verb taceo, to be silent; no other word indicates
+      the permanent, habitual, and temperamental disinclination to talk implied by
+      taciturn.
+    roots: [taceo, -ity]
+    keywords:
+      - [silen*, quiet*, unwilling* to talk, disinclin*, uncommunicative*, reticen*, reserve*, not talk*, unwilling* to engage, taciturn*, wordless*]
+
+  # ---- 2. better left unsaid -----------------------------------------------------
+  - word: tacit
+    pronunciation: TAS'-it
+    partOfSpeech: adjective
+    definition: Unspoken; understood though not actually expressed
+    explanation: >-
+      Anything tacit, then, is unspoken, unsaid, not verbalized. We speak of a
+      tacit agreement, arrangement, acceptance, rejection, assent, refusal, etc. A
+      person is never called tacit.
+    roots: [taceo]
+    examples:
+      - It is tacitly understood by all concerned that the word will remain forever unspoken.
+    keywords:
+      - [unspoken, unsaid, unstated, not said, not spoken, not verbalized, not expressed, unexpressed, implied, implicit, understood, silent, without words, unvoiced]
+
+  - word: tacitness
+    pronunciation: TAS'-it-nəs
+    partOfSpeech: noun
+    definition: State of being understood though not actually expressed
+    explanation: The noun is tacitness.
+    roots: [taceo, -ness]
+    parts: [tacit, ness]
+    keywords:
+      - [unspoken, unsaid, unstated, not said, not spoken, not expressed, unexpressed, implied, implicit, understood, without words]
+
+  - word: reticent
+    pronunciation: RET'-ə-sənt
+    partOfSpeech: adjective
+    definition: Preferring to keep silent, whether out of shyness, embarrassment, or fear of revealing what should not be revealed
+    explanation: >-
+      Someone is reticent who prefers to keep silent, whether out of shyness,
+      embarrassment, or fear of revealing what should not be revealed.
+    roots: [re-, taceo, -ent]
+    keywords:
+      - [silen*, quiet*, reserved, reluctan*, unwilling*, shy*, secretive, close-mouthed, tight-lipped, restrain*, hold* back, keep* to themselves, keep* silent, not reveal*, not disclos*, guarded]
+
+  - word: reticence
+    pronunciation: RET'-ə-səns
+    partOfSpeech: noun
+    definition: Unwillingness to talk, or disclose, out of fear, shyness, reserve, etc.; reluctance to express one's feelings or thoughts
+    roots: [re-, taceo, "-ence, -ency"]
+    keywords:
+      - [silen*, quiet*, reserve*, reluctan*, unwilling*, shy*, secretive*, restrain*, holding back, not reveal*, not disclos*, guarded*]
+
+  - word: reticency
+    pronunciation: RET'-ə-sən-see
+    partOfSpeech: noun
+    definition: Reticence; reluctance to express one's feelings or thoughts
+    roots: [re-, taceo, "-ence, -ency"]
+    keywords:
+      - [silen*, quiet*, reserve*, reluctan*, unwilling*, shy*, secretive*, restrain*, holding back, not reveal*, not disclos*, guarded*]
+
+  # ---- 3. talk, talk, talk! ------------------------------------------------------
+  - word: loquaciousness
+    pronunciation: lō-KWAY'-shəs-nəs
+    partOfSpeech: noun
+    definition: Talkativeness
+    explanation: The noun is loquacity, or, of course, loquaciousness.
+    roots: [loquor, -ness]
+    parts: [loquacious, ness]
+    keywords:
+      - [talkative*, talk* a lot, talking too much, chattiness, gabbiness, much talk, garrulity, volubility]
+
+  - word: loquacity
+    pronunciation: lō-KWAS'-ə-tee
+    partOfSpeech: noun
+    definition: Talkativeness
+    explanation: >-
+      Loquacious people love to talk. The noun is loquacity, or, of course,
+      loquaciousness. The word derives from Latin loquor, to speak.
+    roots: [loquor, -ity]
+    keywords:
+      - [talkative*, talk* a lot, talking too much, chattiness, gabbiness, much talk, garrulity, volubility]
+
+  - word: soliloquy
+    pronunciation: sə-LIL'-ə-kwee
+    partOfSpeech: noun
+    definition: A speech to oneself, especially in a play
+    explanation: >-
+      Soliloquy — a speech to oneself (loquor plus solus, alone), or,
+      etymologically, a speech when alone.
+    roots: [solus, loquor]
+    keywords:
+      - [speech, talk*, speak*, monolog*, utteranc*, thinking aloud, think* aloud, thoughts aloud]
+      - [oneself, himself, herself, themselves, yourself, alone, self, aloud, to one*]
+
+  - word: soliloquist
+    pronunciation: sə-LIL'-ə-kwist
+    partOfSpeech: noun
+    definition: One who speaks a soliloquy; one who talks to himself
+    explanation: >-
+      The term soliloquy is commonly applied to utterances made in a play by
+      characters who are speaking their thoughts aloud so the audience won't have
+      to guess. The soliloquist may be alone.
+    roots: [solus, loquor, -ist]
+    keywords:
+      - [speak*, talk*, utter*, monolog*, think* aloud, thoughts aloud, speech]
+      - [oneself, himself, herself, themselves, yourself, alone, self, aloud, to one*]
+
+  - word: to soliloquize
+    pronunciation: sə-LIL'-ə-kwīz'
+    partOfSpeech: verb
+    definition: To speak to oneself
+    explanation: The verb is to soliloquize.
+    roots: [solus, loquor, -ize]
+    keywords:
+      - [speak*, talk*, utter*, monolog*, think* aloud, thoughts aloud]
+      - [oneself, himself, herself, themselves, yourself, alone, self, aloud, to one*]
+
+  - word: ventriloquist
+    pronunciation: ven-TRIL'-ə-kwist
+    partOfSpeech: noun
+    definition: One who can throw his voice
+    explanation: >-
+      A ventriloquist is one who can throw his voice. A listener thinks the sound
+      is coming from some source other than the person speaking.
+    roots: ["venter, ventris", loquor, -ist]
+    keywords:
+      - [throw*, project*, cast*, throws, dummy, puppet*, belly]
+      - [voice*, sound*, speak*, talk*, dummy, puppet*]
+
+  - word: ventriloquism
+    pronunciation: ven-TRIL'-ə-kwiz-əm
+    partOfSpeech: noun
+    definition: Art of throwing one's voice
+    explanation: >-
+      The combining root is Latin venter, ventris, belly; etymologically,
+      ventriloquism is the art of "speaking from the belly."
+    roots: ["venter, ventris", loquor, -ism]
+    keywords:
+      - [throw*, project*, cast*, belly, dummy, puppet*]
+      - [voice*, sound*, speak*, talk*, dummy, puppet*]
+
+  - word: ventriloquistic
+    pronunciation: ven-tril'-ə-KWIS'-tik
+    partOfSpeech: adjective
+    definition: Pertaining to the art of throwing one's voice
+    explanation: The adjective is ventriloquistic.
+    roots: ["venter, ventris", loquor, -ic]
+    keywords:
+      - [throw*, project*, cast*, belly, dummy, puppet*, ventriloquis*]
+      - [voice*, sound*, speak*, talk*, dummy, puppet*, ventriloquis*]
+
+  - word: to ventriloquize
+    pronunciation: ven-TRIL'-ə-kwīz'
+    partOfSpeech: verb
+    definition: To throw one's voice
+    roots: ["venter, ventris", loquor, -ize]
+    keywords:
+      - [throw*, project*, cast*, belly]
+      - [voice*, sound*, speak*, talk*]
+
+  - word: colloquial
+    pronunciation: kə-LŌ'-kwee-əl
+    partOfSpeech: adjective
+    definition: Suitable for informal conversation
+    explanation: >-
+      Colloquial combines loquor, to speak, with the prefix con-. Colloquial
+      patterns are perfectly correct — they are simply informal, and suitable to
+      everyday conversation.
+    roots: [con-, loquor, -al]
+    keywords:
+      - [informal*, conversational*, conversation*, everyday, casual*, spoken, ordinary speech, everyday speech, not formal, familiar]
+
+  - word: colloquialism
+    pronunciation: kə-LŌ'-kwee-ə-liz-əm
+    partOfSpeech: noun
+    definition: Informal expression used in everyday conversation
+    explanation: >-
+      A colloquialism, therefore, is a conversational-style expression, like "He
+      hasn't got any" or "Who are you going with?"
+    roots: [con-, loquor, -al, -ism]
+    parts: [colloquial, ism]
+    examples:
+      - Colloquial English is the English you and I talk on everyday occasions — it is not slangy, vulgar, or illiterate.
+    keywords:
+      - [expression*, phrase*, word*, idiom*, saying*, usage, term*]
+      - [informal*, conversation*, everyday, casual*, spoken, colloquial*, not formal, familiar]
+
+  - word: circumlocution
+    pronunciation: sur'-kəm-lō-KYŌŌ'-shən
+    partOfSpeech: noun
+    definition: A talking around; an indirect, roundabout expression
+    explanation: >-
+      A circumlocution is, etymologically, a "talking around" (circum-, around).
+    roots: [circum-, loquor]
+    keywords:
+      - [roundabout, round about, indirect*, around, evasive*, circuitous*, talking around, beat* around the bush, beat* about the bush, wordy, not direct*, periphras*]
+
+  - word: circumlocutory
+    pronunciation: sur'-kəm-LOK'-yə-tawr'-ee
+    partOfSpeech: adjective
+    definition: Referring to an indirect, roundabout style of expression
+    explanation: >-
+      Any way of expressing an idea that is roundabout or indirect is
+      circumlocutory — you are now familiar with the common adjective suffix -ory.
+    roots: [circum-, loquor, -ory]
+    keywords:
+      - [roundabout, round about, indirect*, around, evasive*, circuitous*, beat* around the bush, beat* about the bush, not direct*, periphras*]
+
+roots:
+  # 1. about keeping one's mouth shut
+  - value: taceo
+    meaning: to be silent
+    origin: Latin
+    note: Taciturn is from a Latin verb taceo, to be silent.
+    words: [taciturn]
+    distractors: [to speak, to roll, alone]
+  # 2. better left unsaid
+  - value: -ness
+    meaning: noun suffix
+    note: You can transform any adjective into a noun by adding -ness.
+    distractors: [adjective suffix, verb suffix, again]
+  - value: re-
+    meaning: again
+    origin: Latin
+    note: Changing the a of the root taceo to i, and adding the prefix re-, again, and the adjective suffix -ent, we can construct the English word reticent.
+    distractors: [alone, around, with, together]
+  - value: -ent
+    meaning: adjective suffix
+    note: The adjective suffix -ent.
+    distractors: [noun suffix, verb suffix, again]
+  - value: "-ence, -ency"
+    meaning: noun suffix
+    note: We have frequently made nouns out of -ent adjectives.
+    distractors: [adjective suffix, verb suffix, again]
+  # 3. talk, talk, talk!
+  - value: loquor
+    meaning: to speak
+    origin: Latin
+    note: The word derives from Latin loquor, to speak.
+    words: [loquacious]
+    distractors: [to be silent, to roll, to chatter]
+  - value: solus
+    meaning: alone
+    origin: Latin
+    note: Soliloquy — a speech to oneself (loquor plus solus, alone).
+    distractors: [belly, to speak, around]
+  - value: -ize
+    meaning: verb suffix
+    note: The verb is to soliloquize.
+    distractors: [noun suffix, adjective suffix, alone]
+  - value: venter, ventris
+    meaning: belly
+    origin: Latin
+    note: The combining root is Latin venter, ventris, belly.
+    distractors: [alone, voice, mind]
+  - value: -ic
+    meaning: adjective suffix
+    note: The adjective is ventriloquistic.
+    distractors: [noun suffix, verb suffix, person who]
+  - value: con-
+    meaning: with, together
+    origin: Latin
+    note: Con- is spelled col- before a root starting with l; cor- before a root starting with r; com- before a root starting with m, p, or b.
+    distractors: [around, again, alone]
+  - value: -al
+    meaning: adjective suffix
+    note: Colloquial combines loquor, to speak, with the prefix con-.
+    distractors: [noun suffix, verb suffix, person who]
+  - value: -ism
+    meaning: noun suffix
+    note: A colloquialism, therefore, is a conversational-style expression.
+    distractors: [adjective suffix, verb suffix, person who]
+  - value: circum-
+    meaning: around
+    origin: Latin
+    note: A circumlocution is, etymologically, a "talking around" (circum-, around).
+    distractors: [with, together, again, alone]
+  - value: -ory
+    meaning: adjective suffix
+    note: You are now familiar with the common adjective suffix -ory.
+    distractors: [noun suffix, verb suffix, person who]
+
+flow:
+  - topic: "1. about keeping one's mouth shut"
+    roots: [taceo, -ity]
+    words: [taciturnity]
+  - topic: "2. better left unsaid"
+    roots: [-ness, re-, -ent, "-ence, -ency"]
+    words: [tacit, tacitness, reticent, reticence, reticency]
+  - topic: "3. talk, talk, talk!"
+    roots: [loquor, solus, -ist, -ize, "venter, ventris", -ic, con-, -al, -ism, circum-, -ory]
+    words: [loquaciousness, loquacity, soliloquy, soliloquist, soliloquize, ventriloquist, ventriloquism, ventriloquistic, ventriloquize, colloquial, colloquialism, circumlocution, circumlocutory]
+  - exercise: etymology
+  - pronounce: [taciturnity, tacit, tacitness, reticent, reticence, reticency, loquaciousness, loquacity, soliloquy, soliloquist, soliloquize, ventriloquist, ventriloquism, ventriloquistic, ventriloquize, colloquial, colloquialism, circumlocution, circumlocutory]
+    heading: Can you pronounce the words?
+  - exercise: work
+  - exercise: understand
+  - exercise: recall
+
+exercises:
+  - id: etymology
+    type: roots
+    title: Review of etymology
+    items:
+      - [taceo, to be silent]
+      - [-ity, noun suffix]
+      - [-ness, noun suffix]
+      - [-ent, adjective suffix]
+      - ["-ence, -ency", noun suffix]
+      - [re-, again]
+      - [loquor, to speak]
+      - [solus, alone]
+      - [-ist, one who]
+      - [-ize, verb suffix]
+      - ["venter, ventris", belly]
+      - [-ic, adjective suffix]
+      - [-ous, adjective suffix]
+      - ["con-, col-, com-, cor-", "with, together"]
+      - [-al, adjective suffix]
+      - [-ism, noun suffix]
+
+  # The printed key reads "1-d,2-t3-a, …"; "2-t" is an OCR error for 2-f
+  # (tacitness = state of being understood though not actually expressed).
+  - id: work
+    type: match
+    title: Can you work with the words?
+    pairs:
+      - [taciturnity, unwillingness to engage in conversation]
+      - [tacitness, state of being understood though not actually expressed]
+      - [reticence, "unwillingness to talk, or disclose, out of fear, shyness, reserve, etc."]
+      - [loquacity, talkativeness]
+      - [soliloquy, "talking, or a speech, \"to oneself\""]
+      - [ventriloquism, art of throwing one's voice]
+      - [colloquialism, informal expression used in everyday conversation]
+      - [circumlocution, a talking around; method of talking indirectly or in a roundabout way]
+
+  - id: understand
+    type: yesno
+    labels: [True, False]
+    title: Do you understand the words?
+    items:
+      - [tacit, A tacit understanding is put into words., false]
+      - [reticent, Inhibited people are seldom reticent about expressing anger., false]
+      - [soliloquist, A soliloquist expresses his thoughts aloud., true]
+      - [ventriloquistic, A ventriloquistic performance on stage involves a dummy who appears to be talking., true]
+      - [colloquial, A colloquial style of writing is ungrammatical., false]
+      - [circumlocutory, Circumlocutory speech is direct and forthright., false]
+      - [loquaciousness, Inarticulate people are generally given to loquaciousness., false]
+      - [soliloquy, A soliloquy is a dialogue., false]
+
+  - id: recall
+    type: recall
+    title: Can you recall the words?
+    items:
+      - [soliloquize, to speak to oneself]
+      - [ventriloquize, to throw one's voice]
+      - [taciturnity, unwillingness to engage in conversation]
+      - [tacit, unspoken]
+      - [circumlocutory, "referring to an indirect, roundabout style of expression (adj.)"]
+      - [colloquial, suitable for informal conversation]
+      - [[loquaciousness, loquacity], talkativeness]
+      - [[reticence, reticency], reluctance to express one's feelings or thoughts]
+      - [soliloquy, "a speech to oneself, especially in a play"]
+      - [circumlocution, "an indirect, roundabout expression"]

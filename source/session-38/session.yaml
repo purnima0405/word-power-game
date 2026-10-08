@@ -1,0 +1,206 @@
+# Session 38 — Chapter 13, How to Check Your Progress: Comprehensive Test II
+# Transcribed from the user's copy of Word Power Made Easy (pp. 392–398).
+# A review: no new words. The book's test covers Chapters 9–12 (Sessions 19–37).
+
+number: 38
+chapter: 13
+kind: review
+covers: [19, 37]
+title: Comprehensive Test II
+subtitle: Sessions 19–37
+intro: >-
+  Let us pause now for another checkup of the success of your study. Take the test cold
+  if you feel that all the material is at your fingertips; or spend a little time
+  reviewing Chapters 9, 10, 11, and 12 if you believe such review is necessary.
+
+scale:
+  outOf: 120
+  bands:
+    - { min: 100, text: "Masterly work; you are ready to move right along." }
+    - { min: 80, text: "Good work; this review was useful to you." }
+    - { min: 65, text: "Average work; you're getting a good deal out of your study, but perhaps you should review thoroughly after each session." }
+    - { min: 50, text: "Barely acceptable; work harder." }
+    - { min: 35, text: "Poor; further review is suggested before you go on." }
+    - { min: 0, text: "You can do much better if you really try." }
+
+flow:
+  - exercise: etymology
+  - exercise: more-etymology
+  - exercise: same-or-opposite
+  - exercise: matching
+  - exercise: more-matching
+  - exercise: recall
+  - generate: meaning
+    count: 5
+  - generate: root
+    count: 4
+  - generate: family
+    count: 3
+  - generate: odd-one-out
+    count: 3
+  - generate: complete-family
+    count: 3
+  - generate: build
+    count: 3
+  - generate: context
+    count: 3
+  - generate: recall
+    count: 5
+  - generate: challenge
+    count: 10
+
+exercises:
+  - id: etymology
+    type: roots
+    title: "Comprehensive Test II · I. Etymology"
+    items:
+      - ["scribo, scriptus", to write, proscribe]
+      - ["aequus (equ-)", equal, equivocal]
+      - [malus, "bad, evil", malign]
+      - ["dico, dictus", to say or tell, malediction]
+      - [volo, to wish, malevolent]
+      - [facio, to do or make, malefactor]
+      - ["bonus, bene", "good, well", benevolent]
+      - [fides, faith, infidelity]
+      - [dono, to give, condone]
+      - ["nox, noctis", night, equinox]
+      - [equus, horse, equestrian]
+      - [libra, "balance, pound", equilibrium]
+      - [taceo, to be silent, taciturn]
+      - [loquor, to speak, loquacious]
+      - [solus, alone, soliloquy]
+      - ["venter, ventris", belly, ventral]
+      - [magnus, "big, large, great", magniloquence]
+      - [verbum, word, verbatim]
+      - ["volvo, volutus", to roll, voluble]
+      - [animus, mind, pusillanimous]
+      - [dorsum, back, endorse]
+      - ["vox, vocis", voice, vocal]
+      - [fero, to bear or carry, vociferous]
+      - [ambulo, to walk, somnambulist]
+      - [somnus, sleep, somnolent]
+
+  - id: more-etymology
+    type: roots
+    title: "Comprehensive Test II · II. More etymology"
+    items:
+      - [phanein, to show, sycophant]
+      - [vir, "man, male", virago]
+      - ["pater, patris", father, patricide]
+      - [onyma, name, synonym]
+      - [homos, the same, homonym]
+      - [phone, sound, homophone]
+      - [archein, to rule, matriarch]
+      - ["mater, matris", mother, matron]
+      - ["caedo (-cide)", "to kill, killing", suicide]
+      - [homo, person, homicide]
+      - [uxor, wife, uxorious]
+      - [maritus, husband, mariticide]
+      - [pyros, fire, pyromania]
+      - [theos, God, atheist]
+      - [vivo, to live, viviparous]
+      - [credo, to believe, credulous]
+      - [pungo, to pierce sharply, pungency]
+      - [unus, one, unanimous]
+      - [trepido, to tremble, intrepid]
+      - [scintilla, spark, scintillate]
+      - [urbs, city, urbanity]
+      - ["rus, ruris", country (countryside), "rural, rustic"]
+      - [gnosis, knowledge, prognosis]
+      - [pan, all, pantheism]
+      - [omnis, all, omniscient]
+
+  - id: same-or-opposite
+    type: yesno
+    labels: [Same, Opposite]
+    title: "Comprehensive Test II · III. Same or opposite?"
+    instructions: Do these two words mean the same thing, or the opposite?
+    items:
+      - [disparage, "disparage — praise", opposite]
+      - [proscribe, "proscribe — prohibit", same]
+      - [placate, "placate — irritate", opposite]
+      - [taciturn, "taciturn — talkative", opposite]
+      - [cogent, "cogent — brilliant", same]
+      - [atheistic, "atheistic — religious", opposite]
+      - [convivial, "convivial — unfriendly", opposite]
+      - [ingenuous, "ingenuous — naive", same]
+      - [perspicacious, "perspicacious — keen-minded", same]
+      - [intrepid, "intrepid — fearful", opposite]
+      - [malign, "malign — praise", opposite]
+      - [inarticulate, "inarticulate — verbal", opposite]
+      - [verbose, "verbose — laconic", opposite]
+      - [tyro, "tyro — virtuoso", opposite]
+      - [megalomania, "megalomania — modesty", opposite]
+      - [satyriasis, "satyriasis — nymphomania", opposite]
+      - [claustrophobia, "claustrophobia — agoraphobia", opposite]
+      - [indefatigability, "indefatigability — tirelessness", same]
+      - [credulous, "credulous — skeptical", opposite]
+      - [animosity, "animosity — hostility", same]
+
+  - id: matching
+    type: match
+    title: "Comprehensive Test II · IV. Matching"
+    instructions: Match each description to the person.
+    pairs:
+      - [lecher, is lewd and lustful]
+      - [sycophant, caters to the rich]
+      - [virtuoso, is an accomplished musician]
+      - [iconoclast, sneers at traditions]
+      - [matriarch, "is the mother-ruler of a family, tribe, or nation"]
+      - [kleptomaniac, has an irresistible urge to steal]
+      - [chauvinist, is excessively patriotic]
+      - [termagant, is a loud-mouthed woman]
+      - [tyro, is a beginner]
+      - [dilettante, is a dabbler]
+
+  # The printed key for item 5 is damaged ("5-~"); stoic is the only remaining option and fits the clue.
+  - id: more-matching
+    type: match
+    title: "Comprehensive Test II · V. More matching"
+    instructions: Match each description to the person.
+    pairs:
+      - [agnostic, does not know whether or not God exists]
+      - [malefactor, is a criminal]
+      - [gourmet, is a connoisseur of good food]
+      - [incendiary, sets fires for revenge]
+      - [stoic, meets adversity or pain without flinching]
+      - [somnambulist, walks in his sleep]
+      - [dipsomaniac, is obsessively addicted to drink]
+      - [hypochondriac, has imaginary ailments]
+      - [pyromaniac, compulsively sets fires]
+      - [nymphomaniac, is a woman who is sexually insatiable]
+
+  - id: recall
+    type: recall
+    title: "Comprehensive Test II · VI. Recall a word"
+    items:
+      - [obviate, to make unnecessary]
+      - [adulate, to flatter fulsomely]
+      - [malign, to spread slander about]
+      - [laconic, economical in speech]
+      - [banal, trite and hackneyed]
+      - [verbatim, word for word]
+      - [genocide, killing of masses of people]
+      - [patrimony, inheritance from one's father]
+      - [polytheism, belief in many gods]
+      - [militant, a person aggressively fighting for a cause]
+      - [bona fide, sincere; valid; in good faith]
+      - [garrulous, babbling ceaselessly about trivia (adj.)]
+      - [soliloquize, "to speak to oneself, as in a play"]
+      - [magnum opus, masterpiece]
+      - [magnanimous, unselfish; not revengeful]
+      - [ambulatory, able to walk after being bedridden]
+      - [insomnia, inability to fall asleep]
+      - [acrophobia, morbid fear of heights]
+      - [fratricide, the killing of one's brother]
+      - [antonymous, opposite in meaning (adj.)]
+      - [joie de vivre, "\"joy of life\""]
+      - [devitalize, to rob of life or vigor]
+      - [naivete, "inexperience, unsophistication"]
+      - [punctilious, scrupulously careful in the observance of proper procedure]
+      - [perspicuous, "clear, understandable (of style or language)"]
+      - [circumspect, "wary, cautious, watchful"]
+      - [retrospect, a backward look]
+      - [unanimous, all of one mind (adj.)]
+      - [stoical, "uncomplaining in face of pain, misfortune, or emotional difficulties (adj.)"]
+      - [interurban, between cities (adj.)]

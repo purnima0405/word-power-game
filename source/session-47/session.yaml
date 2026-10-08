@@ -1,0 +1,203 @@
+# Session 47 — Chapter 17, How to Check Your Progress: Comprehensive Test III
+# Transcribed from the user's copy of Word Power Made Easy (pp. 497–503).
+# A review: no new words. The book's test covers Chapters 14–16 (Sessions 39–46).
+
+number: 47
+chapter: 17
+kind: review
+covers: [39, 46]
+title: Comprehensive Test III
+subtitle: Sessions 39–46 · the final review
+intro: >-
+  Record your score, as well as your scores from Chapters 8 and 13. You will then have a
+  comparison chart of all three achievement tests.
+
+scale:
+  outOf: 120
+  bands:
+    - { min: 100, text: "Masterly" }
+    - { min: 80, text: "Good" }
+    - { min: 65, text: "Average" }
+    - { min: 50, text: "Barely acceptable" }
+    - { min: 35, text: "Poor" }
+    - { min: 0, text: "Terrible!" }
+
+flow:
+  - exercise: etymology
+  - exercise: more-etymology
+  - exercise: same-or-opposite
+  - exercise: matching
+  - exercise: more-matching
+  - exercise: recall
+  - generate: meaning
+    count: 5
+  - generate: root
+    count: 4
+  - generate: family
+    count: 3
+  - generate: odd-one-out
+    count: 3
+  - generate: complete-family
+    count: 3
+  - generate: build
+    count: 3
+  - generate: context
+    count: 3
+  - generate: recall
+    count: 5
+  - generate: challenge
+    count: 10
+
+exercises:
+  - id: etymology
+    type: roots
+    title: "Comprehensive Test III · I. Etymology"
+    items:
+      - [fluo, to flow, affluent]
+      - [pheme, voice, euphemism]
+      - [platys, "flat, broad", platitude]
+      - [felis, cat, feline]
+      - [piscis, fish, piscine]
+      - [nostos, a return, nostalgia]
+      - [kakos, "harsh, bad, ugly", cacophony]
+      - [carnis, flesh, carnivorous]
+      - [voro, to devour, voracious]
+      - [omnis, all, omnivorous]
+      - ["potens, potentis", powerful, impotent]
+      - [ubique, everywhere, ubiquity]
+      - [lupus, wolf, lupine]
+      - [doleo, "to suffer, grieve", dolorous]
+      - [porcus, pig, porcine]
+      - [thanatos, death, euthanasia]
+      - [canis, dog, canine]
+      - [vulpus, fox, vulpine]
+      - [algos, pain, nostalgic]
+      - [odyne, pain, anodyne]
+      - [logos, "word, speech", eulogy]
+      - ["sciens, scientis", knowing, omniscient]
+      - [ursus, bear, ursine]
+      - [phone, sound, euphonious]
+      - [penuria, "want, neediness", penury]
+
+  - id: more-etymology
+    type: roots
+    title: "Comprehensive Test III · II. More etymology"
+    items:
+      - [nervus, nerve, enervate]
+      - [ergon, work, energy]
+      - [nego, to deny, negation]
+      - ["caput, capitis", head, decapitate]
+      - [capitulum, "little head, chapter heading", recapitulate]
+      - [vegeto, to live and grow, vegetate]
+      - [simulo, to copy, simulate]
+      - [similis, "like, similar", similarity]
+      - [levis, light, alleviate]
+      - [intimus, innermost, intimate (v.)]
+      - [miser, wretched, commiserate]
+      - [vacillo, to swing back and forth, vacillate]
+      - [ambi-, both, ambivalent]
+      - [oscillum, a swing, oscillate]
+      - ["sequor, secutus", to follow, obsequious]
+      - [queror, to complain, querulous]
+      - [cilium, eyelid, supercilious]
+      - [super-, above, superior]
+      - [strepo, to make a noise, obstreperous]
+      - [pecus, cattle, impecunious]
+      - [equus, horse, equine]
+      - ["caballus (caval-)", (inferior) horse, cavalier]
+      - ["loquor, locutus", to speak, circumlocution]
+      - [cado, to fall, decadence]
+      - [vanesco, to vanish, evanescent]
+
+  # The printed key for item 17 is damaged ("17~;"); carnage and slaughter are synonyms.
+  - id: same-or-opposite
+    type: yesno
+    labels: [Same, Opposite]
+    title: "Comprehensive Test III · III. Same or opposite?"
+    instructions: Do these two words mean the same thing, or the opposite?
+    items:
+      - [penury, "penury — affluence", opposite]
+      - [vicarious, "vicarious — secondhand", same]
+      - [ephemeral, "ephemeral — evanescent", same]
+      - [badinage, "badinage — persiflage", same]
+      - [cacophony, "cacophony — euphony", opposite]
+      - [clandestine, "clandestine — surreptitious", same]
+      - [parsimonious, "parsimonious — extravagant", opposite]
+      - [indigent, "indigent — opulent", opposite]
+      - [destitute, "destitute — impecunious", same]
+      - [euphemistic, "euphemistic — indirect", same]
+      - [cliché, "cliché — bromide", same]
+      - [platitudinous, "platitudinous — original", opposite]
+      - [voracious, "voracious — gluttonous", same]
+      - [omniscient, "omniscient — ignorant", opposite]
+      - [omnipresent, "omnipresent — ubiquitous", same]
+      - [carnal, "carnal — libidinous", same]
+      - [carnage, "carnage — slaughter", same]
+      - [enervated, "enervated — exhilarated", opposite]
+      - [castigate, "castigate — condone", opposite]
+      - [simulate, "simulate — pretend", same]
+
+  - id: matching
+    type: match
+    title: "Comprehensive Test III · IV. Matching"
+    pairs:
+      - [alleviating, soothing]
+      - [cavalier, highhanded]
+      - [vacillating, constantly changing one's mind]
+      - [obsequious, excessively polite or servile]
+      - [querulous, nagging; complaining]
+      - [obstreperous, noisy]
+      - [innocuous, harmless]
+      - [cadaverous, "gaunt, corpselike"]
+      - [dolorous, sad]
+      - [noxious, poisonous]
+
+  - id: more-matching
+    type: match
+    title: "Comprehensive Test III · V. More matching"
+    pairs:
+      - [condolence, expression of sympathy]
+      - [decadent, morally deteriorating]
+      - [levity, joking]
+      - [levitation, a rising into the air]
+      - [surreptitious, stealthy; secret]
+      - [cacophony, harsh sound]
+      - [reincarnation, a return to life in a new form]
+      - [omnivorous, devouring all; eating everything]
+      - [impotence, powerlessness]
+      - [bovine, cowlike; phlegmatic; stolid]
+
+  - id: recall
+    type: recall
+    title: "Comprehensive Test III · VI. Recall a word"
+    items:
+      - [leonine, lionlike]
+      - [canine, doglike]
+      - [feline, catlike]
+      - [porcine, piglike]
+      - [vulpine, foxlike]
+      - [ursine, bearlike]
+      - [equine, horselike]
+      - [omnipotent, all-powerful]
+      - [incarnate, in the flesh]
+      - [vegetate, to stagnate]
+      - [clandestine, secret]
+      - [carnivorous, meat-eating (adj.)]
+      - [ephemeral, lasting a very short time]
+      - [[penurious, parsimonious], stingy; tight-fisted]
+      - [ambivalent, feeling contradictory ways at the same time (adj.)]
+      - [eulogy, speech of praise]
+      - [euphoria, "a feeling of well-being, both physical and emotional"]
+      - [anodyne, statement intended to allay pain or anxiety]
+      - [euthanasia, mercy death]
+      - [phonetics, science of speech sounds]
+      - [omnipotent, all-powerful]
+      - [capitulate, to give in; to stop resisting]
+      - [[synergism, synergy], a working together for greater effect]
+      - [decapitate, to behead]
+      - [pecuniary, "relating to, pertaining to, or involving money (adj.)"]
+      - [innocuous, harmless]
+      - [bibulous, tending to drink a lot (adj.)]
+      - [[condole, commiserate], "to express sympathy; to share suffering, pain, or grief (with)"]
+      - [supercilious, snobbish; contemptuous; haughty; arrogant]
+      - [cavalry, mounted soldiers]
