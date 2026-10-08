@@ -1,4 +1,7 @@
+import { computeMastery, type Tally } from '../config/mastery';
 import type { ScoreCategory, SessionPlan } from './steps';
+
+export type { Tally };
 
 /** One recorded answer, keyed by step key. `correct` is first-try correctness. */
 export interface AnswerRecord {
@@ -8,6 +11,8 @@ export interface AnswerRecord {
 }
 
 export interface SessionResult {
+  /** Absent on results saved before reviews existed — treat as 'lesson'. */
+  kind?: 'lesson' | 'review';
   wordsLearned: number;
   totalWords: number;
   rootsUnderstood: number;
@@ -16,30 +21,21 @@ export interface SessionResult {
   practice: Tally;
   recall: Tally;
   challenge: Tally;
+  roots?: Tally;
+  family?: Tally;
+  context?: Tally;
+  /** Lessons: weighted mastery. Reviews: overall retention (share answered correctly). */
   mastery: number;
   weakWordIds: string[];
 }
 
-export interface Tally {
-  correct: number;
-  total: number;
-}
-
-const WEIGHTS: Record<Exclude<ScoreCategory, 'root'>, number> = {
-  meaning: 0.2,
-  practice: 0.15,
-  recall: 0.25,
-  challenge: 0.4,
-};
-
 export function scoreSession(plan: SessionPlan, answers: Record<string, AnswerRecord>): SessionResult {
-  const tallies: Record<ScoreCategory, Tally> = {
-    meaning: { correct: 0, total: 0 },
-    root: { correct: 0, total: 0 },
-    practice: { correct: 0, total: 0 },
-    recall: { correct: 0, total: 0 },
-    challenge: { correct: 0, total: 0 },
-  };
+  const tallies = Object.fromEntries(
+    (['meaning', 'root', 'family', 'context', 'practice', 'recall', 'challenge'] as ScoreCategory[]).map((c) => [
+      c,
+      { correct: 0, total: 0 },
+    ]),
+  ) as Record<ScoreCategory, Tally>;
   const weak = new Set<string>();
 
   for (const step of plan.steps) {
@@ -51,17 +47,16 @@ export function scoreSession(plan: SessionPlan, answers: Record<string, AnswerRe
     a?.missedWordIds.forEach((id) => weak.add(id));
   }
 
-  const ratio = (t: Tally) => (t.total ? t.correct / t.total : 1);
-  let weighted = 0;
-  let weightSum = 0;
-  for (const [cat, w] of Object.entries(WEIGHTS) as [keyof typeof WEIGHTS, number][]) {
-    if (!tallies[cat].total) continue;
-    weighted += ratio(tallies[cat]) * w;
-    weightSum += w;
-  }
-
+  const isReview = plan.session.kind === 'review';
+  const all = Object.values(tallies).reduce((acc, t) => ({ correct: acc.correct + t.correct, total: acc.total + t.total }), {
+    correct: 0,
+    total: 0,
+  });
   const discovered = new Set(plan.discoveryOrder);
+  const wordOrder = isReview ? plan.reviewWordIds : plan.session.wordIds;
+
   return {
+    kind: isReview ? 'review' : 'lesson',
     wordsLearned: plan.session.wordIds.filter((id) => discovered.has(id)).length,
     totalWords: plan.session.wordIds.length,
     rootsUnderstood: tallies.root.correct,
@@ -70,8 +65,13 @@ export function scoreSession(plan: SessionPlan, answers: Record<string, AnswerRe
     practice: tallies.practice,
     recall: tallies.recall,
     challenge: tallies.challenge,
-    mastery: Math.round((weightSum ? weighted / weightSum : 1) * 100),
+    roots: tallies.root,
+    family: tallies.family,
+    context: tallies.context,
+    mastery: isReview
+      ? Math.round((all.total ? all.correct / all.total : 1) * 100)
+      : computeMastery({ meaning: tallies.meaning, practice: tallies.practice, recall: tallies.recall, challenge: tallies.challenge }),
     // Keep the book's order for the review list.
-    weakWordIds: plan.session.wordIds.filter((id) => weak.has(id)),
+    weakWordIds: wordOrder.filter((id) => weak.has(id)),
   };
 }

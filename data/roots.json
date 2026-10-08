@@ -45,5 +45,393 @@
       "before",
       "against"
     ]
+  },
+  {
+    "id": "verto",
+    "value": "verto",
+    "meaning": "to turn",
+    "origin": "Latin",
+    "note": "Introvert, extrovert, and ambivert are built on the Latin verb verto, to turn.",
+    "sessionId": "s03",
+    "wordIds": [
+      "introvert",
+      "extrovert",
+      "ambivert"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "intro-prefix",
+    "value": "intro-",
+    "meaning": "inside",
+    "origin": "Latin",
+    "note": "If your thoughts are constantly turned inward (intro-), you are an introvert.",
+    "sessionId": "s03",
+    "wordIds": [
+      "introvert"
+    ],
+    "distractors": [
+      "against",
+      "before",
+      "many"
+    ]
+  },
+  {
+    "id": "extro-prefix",
+    "value": "extro-",
+    "meaning": "outside",
+    "origin": "Latin",
+    "note": "Thoughts turned outward (extro-) make an extrovert.",
+    "sessionId": "s03",
+    "wordIds": [
+      "extrovert"
+    ],
+    "distractors": [
+      "against",
+      "before",
+      "many"
+    ]
+  },
+  {
+    "id": "ambi-prefix",
+    "value": "ambi-",
+    "meaning": "both",
+    "origin": "Latin",
+    "note": "The prefix ambi-, both — thoughts turned in both directions make an ambivert.",
+    "sessionId": "s03",
+    "wordIds": [
+      "ambivert",
+      "ambidextrous",
+      "ambidexterity"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "dexter",
+    "value": "dexter",
+    "meaning": "right hand",
+    "origin": "Latin",
+    "note": "Dexter is the Latin word for right hand — the right hand being traditionally the more skillful one.",
+    "sessionId": "s03",
+    "wordIds": [
+      "ambidextrous",
+      "ambidexterity",
+      "dexterous",
+      "dexterity"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "sinister",
+    "value": "sinister",
+    "meaning": "left hand",
+    "origin": "Latin",
+    "note": "The Latin word for the left hand is sinister.",
+    "sessionId": "s03",
+    "wordIds": [
+      "sinister"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "gauche",
+    "value": "gauche",
+    "meaning": "left hand",
+    "origin": "French",
+    "note": "The French word for the left hand is gauche.",
+    "sessionId": "s03",
+    "wordIds": [
+      "gauche",
+      "gaucherie"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "droit",
+    "value": "droit",
+    "meaning": "right hand",
+    "origin": "French",
+    "note": "The French word for the right hand is droit.",
+    "sessionId": "s03",
+    "wordIds": [
+      "adroit",
+      "adroitness"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "misein",
+    "value": "misein",
+    "meaning": "to hate",
+    "origin": "Greek",
+    "note": "Misanthrope, misogynist, and misogamist are built on the Greek root misein, to hate.",
+    "sessionId": "s03",
+    "wordIds": [
+      "misanthrope",
+      "misogynist",
+      "misogamist",
+      "misanthropist",
+      "misanthropy",
+      "misanthropic",
+      "misogyny",
+      "misogynous",
+      "misogynistic",
+      "misogamy",
+      "misogamous"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "anthropos",
+    "value": "anthropos",
+    "meaning": "mankind",
+    "origin": "Greek",
+    "sessionId": "s03",
+    "wordIds": [
+      "misanthrope",
+      "anthropology",
+      "anthropologist",
+      "anthropological",
+      "philanthropist",
+      "philanthropy",
+      "philanthropic",
+      "misanthropist",
+      "misanthropy",
+      "misanthropic"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "gyne",
+    "value": "gyne",
+    "meaning": "woman",
+    "origin": "Greek",
+    "sessionId": "s03",
+    "wordIds": [
+      "misogynist",
+      "gynecologist",
+      "gynecology",
+      "gynecological",
+      "polygynist",
+      "polygyny",
+      "polygynous",
+      "misogyny",
+      "misogynous",
+      "misogynistic"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "gamos",
+    "value": "gamos",
+    "meaning": "marriage",
+    "origin": "Greek",
+    "sessionId": "s03",
+    "wordIds": [
+      "misogamist",
+      "monogamist",
+      "monogamy",
+      "monogamous",
+      "bigamist",
+      "bigamy",
+      "bigamous",
+      "polygamist",
+      "polygamy",
+      "polygamous",
+      "misogamy",
+      "misogamous"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "monos",
+    "value": "monos",
+    "meaning": "one",
+    "origin": "Greek",
+    "note": "As we will discover later, monos means one.",
+    "sessionId": "s03",
+    "wordIds": [
+      "monogamist",
+      "monogamy",
+      "monogamous"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "bi-prefix",
+    "value": "bi-",
+    "meaning": "two",
+    "origin": "Latin",
+    "sessionId": "s03",
+    "wordIds": [
+      "bigamist",
+      "bigamy",
+      "bigamous"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "polys",
+    "value": "polys",
+    "meaning": "many",
+    "origin": "Greek",
+    "sessionId": "s03",
+    "wordIds": [
+      "polygamist",
+      "polygamy",
+      "polygamous",
+      "polygynist",
+      "polygyny",
+      "polygynous",
+      "polyandrist",
+      "polyandry",
+      "polyandrous"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "andros",
+    "value": "andros",
+    "meaning": "male",
+    "origin": "Greek",
+    "sessionId": "s03",
+    "wordIds": [
+      "polyandrist",
+      "polyandry",
+      "polyandrous"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "suffix-ist",
+    "value": "-ist",
+    "meaning": "person who",
+    "note": "-ist is a common suffix for a person.",
+    "sessionId": "s03",
+    "wordIds": [
+      "egoist",
+      "egotist",
+      "altruist",
+      "misogynist",
+      "misogamist",
+      "anthropologist",
+      "philanthropist",
+      "gynecologist",
+      "monogamist",
+      "bigamist",
+      "polygamist",
+      "polygynist",
+      "polyandrist",
+      "misanthropist"
+    ],
+    "distractors": [
+      "quality or condition",
+      "adjective suffix",
+      "against"
+    ]
+  },
+  {
+    "id": "suffix-y",
+    "value": "-y",
+    "meaning": "practice, custom, etc.",
+    "note": "-y is a common suffix for a practice, attitude, etc.",
+    "sessionId": "s03",
+    "wordIds": [
+      "anthropology",
+      "philanthropy",
+      "gynecology",
+      "monogamy",
+      "bigamy",
+      "polygamy",
+      "polygyny",
+      "polyandry",
+      "misanthropy",
+      "misogyny",
+      "misogamy"
+    ],
+    "distractors": [
+      "person who",
+      "adjective suffix",
+      "against"
+    ]
+  },
+  {
+    "id": "suffix-ous",
+    "value": "-ous",
+    "meaning": "adjective suffix",
+    "note": "The ending -ous is a common adjective suffix (famous, dangerous, perilous, etc.).",
+    "sessionId": "s03",
+    "wordIds": [
+      "ambidextrous",
+      "dexterous",
+      "monogamous",
+      "bigamous",
+      "polygamous",
+      "polygynous",
+      "polyandrous",
+      "misogynous",
+      "misogamous"
+    ],
+    "distractors": [
+      "person who",
+      "practice, custom, etc.",
+      "against"
+    ]
+  },
+  {
+    "id": "suffix-ity",
+    "value": "-ity",
+    "meaning": "quality, condition, etc.",
+    "note": "-ity is a common noun suffix (vanity, quality, simplicity, etc.).",
+    "sessionId": "s03",
+    "wordIds": [
+      "ambidexterity",
+      "dexterity"
+    ],
+    "distractors": [
+      "person who",
+      "adjective suffix",
+      "against"
+    ]
+  },
+  {
+    "id": "asketes",
+    "value": "asketes",
+    "meaning": "monk or hermit",
+    "origin": "Greek",
+    "note": "Ascetic is from the Greek word asketes, monk or hermit.",
+    "sessionId": "s03",
+    "wordIds": [
+      "ascetic",
+      "asceticism"
+    ],
+    "distractors": [
+      "mankind",
+      "marriage",
+      "against"
+    ]
+  },
+  {
+    "id": "centrum",
+    "value": "centrum",
+    "meaning": "center",
+    "origin": "Latin",
+    "sessionId": "s03",
+    "wordIds": [
+      "egocentric"
+    ],
+    "distractors": []
+  },
+  {
+    "id": "mania",
+    "value": "mania",
+    "meaning": "madness",
+    "origin": "Greek",
+    "sessionId": "s03",
+    "wordIds": [
+      "egomaniac",
+      "egomaniacal"
+    ],
+    "distractors": []
   }
 ]

@@ -1,0 +1,766 @@
+# Session 3 — Chapter 3, Origins and Related Words (continued)
+# Transcribed from the user's copy of Word Power Made Easy (pp. 39–50).
+# Teaser answers transcribed from Chapter 18 (pp. 504–505).
+#
+# Word list = the book's two "Can you pronounce the words?" lists for this session.
+# Definitions use the book's own wording (matching clues, recall clues, explanations).
+
+number: 3
+chapter: 3
+title: Origins and Related Words
+subtitle: "verto, misein, anthropos, gyne, gamos — and friendly suffixes"
+intro: >-
+  Introvert, extrovert, ambivert; misanthrope, misogynist, misogamist; ascetic —
+  each is built on roots that open the door to dozens of other words.
+
+words:
+  # ---- 1. depends how you turn -------------------------------------------------
+  - word: ambidextrous
+    pronunciation: am'-bə-DEKS'-trəs
+    partOfSpeech: adjective
+    definition: Able to use both hands with equal skill
+    explanation: >-
+      The prefix ambi-, both, is also found in ambidextrous, able to use both hands with
+      equal skill. Dexter is actually the Latin word for right hand — in the ambidextrous
+      person, both hands are right hands, so to speak.
+    roots: [ambi-, dexter, -ous]
+    keywords:
+      - [both hand*, two hand*, either hand*, both, either]
+
+  - word: ambidexterity
+    pronunciation: am'-bə-deks-TAIR'-ə-tee
+    partOfSpeech: noun
+    definition: Skill in the use of both hands
+    explanation: The noun is ambidexterity.
+    roots: [ambi-, dexter, -ity]
+    keywords:
+      - [both hand*, two hand*, either hand*, both, either]
+
+  - word: dexterous
+    pronunciation: DEKS'-tər-əs
+    partOfSpeech: adjective
+    definition: Skillful
+    explanation: >-
+      Dexterous means skillful. The ending -ous is a common adjective suffix (famous,
+      dangerous, perilous, etc.). (Spelling caution: the letter following the t- in
+      ambidextrous is -r, but in dexterous the next letter is -e.)
+    roots: [dexter, -ous]
+    keywords:
+      - [skill*, adept, deft, nimble, handy, clever, able, capable, expert, good with]
+
+  - word: dexterity
+    pronunciation: deks-TAIR'-ə-tee
+    partOfSpeech: noun
+    definition: Skill
+    explanation: The noun dexterity is skill; -ity is a common noun suffix (vanity, quality, simplicity, etc.).
+    roots: [dexter, -ity]
+    keywords:
+      - [skill*, adept*, deft*, nimbl*, ability, expertise, cleverness, facility]
+
+  - word: sinister
+    pronunciation: SIN'-ə-stər
+    partOfSpeech: adjective
+    definition: Threatening, evil, or dangerous
+    explanation: >-
+      The Latin word for the left hand is sinister. This same word, in English, means
+      threatening, evil, or dangerous — a further commentary on our early suspiciousness
+      of left-handed persons.
+    roots: [sinister]
+    keywords:
+      - [threat*, evil, danger*, menac*, ominous, wicked, bad, malevolent, scary, frighten*, dark]
+
+  - word: gauche
+    pronunciation: GŌSH
+    partOfSpeech: adjective
+    definition: Awkward, clumsy — generally socially rather than physically; tactless
+    explanation: >-
+      The French word for the left hand is gauche. Call someone gauche and you imply
+      clumsiness, generally social rather than physical. A gauche remark is tactless; a
+      gauche offer of sympathy is so bumbling as to be embarrassing. The gauche person is
+      totally without finesse.
+    roots: [gauche]
+    examples:
+      - A gauche remark is tactless.
+    keywords:
+      - [awkward*, clums*, tactless*, bumbling, inept, unsophisticat*, crude, graceless, embarrassing]
+
+  - word: gaucherie
+    pronunciation: GŌ'-shə-ree
+    partOfSpeech: noun
+    definition: An awkward, clumsy, tactless, embarrassing way of saying things or of handling situations
+    explanation: >-
+      Gaucherie is an awkward, clumsy, tactless, embarrassing way of saying things or of
+      handling situations. Adroitness is quite the opposite of gaucherie.
+    roots: [gauche]
+    keywords:
+      - [awkward*, clums*, tactless*, bumbling, inept*, embarrass*, gaffe, blunder*]
+
+  - word: adroit
+    pronunciation: ə-DROYT'
+    partOfSpeech: adjective
+    definition: Skillful, especially mentally; quick-witted
+    explanation: >-
+      The French word for the right hand is droit, which we have used in building our
+      English word adroit. Adroit, like dexterous, means skillful, but especially in the
+      exercise of the mental faculties. The adroit person is quick-witted, can get out of
+      difficult spots cleverly, can handle situations ingeniously.
+    roots: [droit]
+    keywords:
+      - [skill*, clever*, quick-witted, quick witted, quick, ingenious*, deft, adept, smart, resourceful, nimble]
+
+  - word: adroitness
+    pronunciation: ə-DROYT'-nəs
+    partOfSpeech: noun
+    definition: Skill, cleverness
+    explanation: Adroitness is, then, quite the opposite of gaucherie.
+    roots: [droit]
+    keywords:
+      - [skill*, clever*, quick-witted*, ingenuity, ingenious*, deftness, finesse, adept*]
+
+  # ---- 2. love, hate, and marriage ------------------------------------------------
+  - word: anthropology
+    pronunciation: an'-thrə-POL'-ə-jee
+    partOfSpeech: noun
+    definition: The study of the development of the human race
+    explanation: Anthropos, mankind, is also found in anthropology, the study of the development of the human race.
+    roots: [anthropos, -y]
+    keywords:
+      - [study, science, studying]
+      - [human*, mankind, people, man, humankind, race, culture*, societ*]
+
+  - word: anthropologist
+    pronunciation: an'-thrə-POL'-ə-jist
+    partOfSpeech: noun
+    definition: A student of the development of mankind
+    roots: [anthropos, -ist]
+    keywords:
+      - [stud*, scien*, expert, scholar, research*]
+      - [human*, mankind, people, man, humankind, race, culture*, societ*]
+
+  - word: anthropological
+    pronunciation: an'-thrə-pə-LOJ'-ə-kəl
+    partOfSpeech: adjective
+    definition: Pertaining to the study of the development of the human race
+    roots: [anthropos]
+    keywords:
+      - [stud*, scien*, anthropology]
+      - [human*, mankind, people, man, humankind, race, culture*, societ*, anthropology]
+
+  - word: philanthropist
+    pronunciation: fə-LAN'-thrə-pist
+    partOfSpeech: noun
+    definition: One who loves mankind and shows it by charitable works
+    explanation: >-
+      A philanthropist is one who loves mankind and shows such love by making substantial
+      financial contributions to charitable organizations or by donating time and energy to
+      helping those in need.
+    roots: [anthropos, -ist]
+    keywords:
+      - [lov*, charit*, donat*, giv*, help*, generous*, benefact*, contribut*, gifts]
+
+  - word: philanthropy
+    pronunciation: fə-LAN'-thrə-pee
+    partOfSpeech: noun
+    definition: Love of mankind
+    roots: [anthropos, -y]
+    keywords:
+      - [lov*, charit*, donat*, giv*, help*, generos*, benevolen*, goodwill]
+
+  - word: philanthropic
+    pronunciation: fil'-ən-THROP'-ik
+    partOfSpeech: adjective
+    definition: Loving mankind; charitable
+    roots: [anthropos]
+    keywords:
+      - [lov*, charit*, donat*, giv*, help*, generous*, benevolent]
+
+  - word: gynecologist
+    pronunciation: gīn' (or jin' or jīn')-ə-KOL'-ə-jist
+    partOfSpeech: noun
+    definition: A doctor specializing in female disorders
+    explanation: The root gyne, woman, is also found in gynecologist, the medical specialist who treats female disorders.
+    roots: [gyne, -ist]
+    keywords:
+      - [doctor*, physician*, specialist*, medic*, treats, surgeon*]
+      - [wom*, female*, women's]
+
+  - word: gynecology
+    pronunciation: gīn' (or jin' or jīn')-ə-KOL'-ə-jee
+    partOfSpeech: noun
+    definition: The study of female ailments
+    roots: [gyne, -y]
+    keywords:
+      - [stud*, medic*, specialt*, science, treat*, ailment*, disorder*, disease*, health]
+      - [wom*, female*, women's]
+
+  - word: gynecological
+    pronunciation: gīn' (or jin' or jīn')-ə-kə-LOJ'-ə-kəl
+    partOfSpeech: adjective
+    definition: Pertaining to the study and treatment of female ailments
+    roots: [gyne]
+    keywords:
+      - [stud*, medic*, specialt*, science, treat*, ailment*, disorder*, disease*, health, gynecology]
+      - [wom*, female*, women's, gynecology]
+
+  - word: monogamist
+    pronunciation: mə-NOG'-ə-mist
+    partOfSpeech: noun
+    definition: One who practices monogamy — only one marriage at a time
+    roots: [monos, gamos, -ist]
+    keywords:
+      - [one, single, only]
+      - [marri*, spouse*, wife, husband, partner*, wed*]
+
+  - word: monogamy
+    pronunciation: mə-NOG'-ə-mee
+    partOfSpeech: noun
+    definition: The custom of only one marriage at a time
+    explanation: So monogamy is the custom of only one marriage (at a time).
+    roots: [monos, gamos, -y]
+    keywords:
+      - [one, single, only]
+      - [marri*, spouse*, wife, husband, partner*, wed*]
+
+  - word: monogamous
+    pronunciation: mə-NOG'-ə-məs
+    partOfSpeech: adjective
+    definition: Having only one marriage (at a time)
+    roots: [monos, gamos, -ous]
+    keywords:
+      - [one, single, only]
+      - [marri*, spouse*, wife, husband, partner*, wed*]
+
+  - word: bigamist
+    pronunciation: BIG'-ə-mist
+    partOfSpeech: noun
+    definition: One who unlawfully contracts another marriage without divorcing a current legal spouse
+    roots: [bi-, gamos, -ist]
+    keywords:
+      - [two, second, another, more than one, both]
+      - [marri*, spouse*, wives, husbands, wife, husband, wed*]
+
+  - word: bigamy
+    pronunciation: BIG'-ə-mee
+    partOfSpeech: noun
+    definition: The unlawful state of having more than one spouse
+    explanation: >-
+      Bigamy is, by etymology, two marriages — in actuality, the unlawful act of
+      contracting another marriage without divorcing one's current legal spouse.
+    roots: [bi-, gamos, -y]
+    keywords:
+      - [two, second, another, more than one, multiple, plural*]
+      - [marri*, spouse*, wives, husbands, wife, husband, wed*]
+
+  - word: bigamous
+    pronunciation: BIG'-ə-məs
+    partOfSpeech: adjective
+    definition: Unlawfully having more than one spouse
+    roots: [bi-, gamos, -ous]
+    keywords:
+      - [two, second, another, more than one, multiple, plural*]
+      - [marri*, spouse*, wives, husbands, wife, husband, wed*]
+
+  - word: polygamist
+    pronunciation: pə-LIG'-ə-mist
+    partOfSpeech: noun
+    definition: One who practices polygamy — plural marriage
+    roots: [polys, gamos, -ist]
+    keywords:
+      - [many, several, multiple, plural*, more than one]
+      - [marri*, spouse*, wives, husbands, wed*]
+
+  - word: polygamy
+    pronunciation: pə-LIG'-ə-mee
+    partOfSpeech: noun
+    definition: Plural marriage; in current usage, the custom in which one man has many wives
+    explanation: >-
+      Polygamy, by derivation many marriages, and therefore etymologically denoting plural
+      marriage for either males or females, in current usage generally refers to the custom
+      in which the man has as many wives as he can afford financially and/or emotionally.
+    roots: [polys, gamos, -y]
+    keywords:
+      - [many, several, multiple, plural*, more than one]
+      - [marri*, spouse*, wives, husbands, wed*]
+
+  - word: polygamous
+    pronunciation: pə-LIG'-ə-məs
+    partOfSpeech: adjective
+    definition: Practicing plural marriage
+    roots: [polys, gamos, -ous]
+    keywords:
+      - [many, several, multiple, plural*, more than one]
+      - [marri*, spouse*, wives, husbands, wed*]
+
+  - word: polygynist
+    pronunciation: pə-LIJ'-ə-nist
+    partOfSpeech: noun
+    definition: A male with a plurality of wives
+    roots: [polys, gyne, -ist]
+    keywords:
+      - [many, several, multiple, plural*, more than one]
+      - [wives, wife, women, woman]
+
+  - word: polygyny
+    pronunciation: pə-LIJ'-ə-nee
+    partOfSpeech: noun
+    definition: The custom in which a man has many wives
+    explanation: >-
+      The correct, but rarely used, term for this custom is polygyny — polys, many, plus
+      gyne, woman.
+    roots: [polys, gyne, -y]
+    keywords:
+      - [many, several, multiple, plural*, more than one]
+      - [wives, wife, women, woman]
+
+  - word: polygynous
+    pronunciation: pə-LIJ'-ə-nəs
+    partOfSpeech: adjective
+    definition: Having a plurality of wives
+    roots: [polys, gyne, -ous]
+    keywords:
+      - [many, several, multiple, plural*, more than one]
+      - [wives, wife, women, woman]
+
+  - word: polyandrist
+    pronunciation: pol'-ee-AN'-drist
+    partOfSpeech: noun
+    definition: A female with a plurality of husbands
+    roots: [polys, andros, -ist]
+    keywords:
+      - [many, several, multiple, plural*, two or more, more than one]
+      - [husband*, men, man, male*]
+
+  - word: polyandry
+    pronunciation: pol'-ee-AN'-dree
+    partOfSpeech: noun
+    definition: The custom in which a woman has two or more husbands
+    explanation: >-
+      What if a woman has two or more husbands, a form of marriage practiced in the
+      Himalaya Mountains of Tibet? That custom is called polyandry, from polys plus Greek
+      andros, male.
+    roots: [polys, andros, -y]
+    keywords:
+      - [many, several, multiple, plural*, two or more, more than one]
+      - [husband*, men, man, male*]
+
+  - word: polyandrous
+    pronunciation: pol'-ee-AN'-drəs
+    partOfSpeech: adjective
+    definition: Having a plurality of husbands
+    roots: [polys, andros, -ous]
+    keywords:
+      - [many, several, multiple, plural*, two or more, more than one]
+      - [husband*, men, man, male*]
+
+  # ---- 3. making friends with suffixes --------------------------------------------
+  - word: misanthropist
+    pronunciation: mis-AN'-thrə-pist
+    partOfSpeech: noun
+    definition: One who hates the human race
+    explanation: >-
+      Misanthrope, misogynist, and misogamist are built on the Greek root misein, to hate.
+      The misanthrope (or misanthropist) hates mankind (Greek anthropos, mankind).
+    roots: [misein, anthropos, -ist]
+    parts: [misanthrop, ist]
+    keywords:
+      - [hat*, dislik*, despis*, loath*, detest*, contempt*]
+      - [human*, mankind, people, humankind, everyone, person*, others]
+
+  - word: misanthropy
+    pronunciation: mis-AN'-thrə-pee
+    partOfSpeech: noun
+    definition: Hatred of mankind
+    roots: [misein, anthropos, -y]
+    parts: [misanthrop, y]
+    keywords:
+      - [hat*, dislik*, despis*, loath*, detest*, contempt*]
+      - [human*, mankind, people, humankind, everyone, person*, others]
+
+  - word: misanthropic
+    pronunciation: mis'-ən-THROP'-ik
+    partOfSpeech: adjective
+    definition: Hating mankind
+    roots: [misein, anthropos]
+    parts: [misanthrop, ic]
+    keywords:
+      - [hat*, dislik*, despis*, loath*, detest*, contempt*]
+      - [human*, mankind, people, humankind, everyone, person*, others]
+
+  - word: misogyny
+    pronunciation: mə-SOJ'-ə-nee
+    partOfSpeech: noun
+    definition: Hatred of women
+    roots: [misein, gyne, -y]
+    parts: [misogyn, y]
+    keywords:
+      - [hat*, dislik*, despis*, loath*, detest*, contempt*]
+      - [wom*, female*]
+
+  - word: misogynous
+    pronunciation: mə-SOJ'-ə-nəs
+    partOfSpeech: adjective
+    definition: Hating women
+    roots: [misein, gyne, -ous]
+    parts: [misogyn, ous]
+    keywords:
+      - [hat*, dislik*, despis*, loath*, detest*, contempt*]
+      - [wom*, female*]
+
+  - word: misogynistic
+    pronunciation: mə-soj'-ə-NIS'-tik
+    partOfSpeech: adjective
+    definition: Hating women
+    roots: [misein, gyne]
+    parts: [misogynist, ic]
+    keywords:
+      - [hat*, dislik*, despis*, loath*, detest*, contempt*]
+      - [wom*, female*]
+
+  - word: misogamy
+    pronunciation: mə-SOG'-ə-mee
+    partOfSpeech: noun
+    definition: Hatred of marriage
+    roots: [misein, gamos, -y]
+    parts: [misogam, y]
+    keywords:
+      - [hat*, dislik*, despis*, loath*, detest*, contempt*, avoid*, against]
+      - [marri*, marry, wedlock, matrimony, wedding*]
+
+  - word: misogamous
+    pronunciation: mə-SOG'-ə-məs
+    partOfSpeech: adjective
+    definition: Pertaining to hatred of marriage
+    roots: [misein, gamos, -ous]
+    parts: [misogam, ous]
+    keywords:
+      - [hat*, dislik*, despis*, loath*, detest*, contempt*, avoid*, against]
+      - [marri*, marry, wedlock, matrimony, wedding*]
+
+  # ---- 4. living alone and liking it ------------------------------------------------
+  - word: asceticism
+    pronunciation: ə-SET'-ə-siz-əm
+    partOfSpeech: noun
+    definition: The philosophy of living austerely; devotion to a lonely and austere life
+    explanation: >-
+      Ascetic is from the Greek word asketes, monk or hermit. That person is an ascetic who
+      leads an existence, voluntarily of course, that compares in austerity, simplicity, and
+      rigorous hardship with the life of a monk. The practice is asceticism.
+    roots: [asketes]
+    keywords:
+      - [austere*, austerity, self-denial, self denial, deni*, abstain*, abstinen*, simpl*, plain, lonely, solitary, monk*, hermit*, frugal*, spartan, harsh*, strict*, without pleasure*]
+
+roots:
+  # 1. depends how you turn
+  - value: verto
+    meaning: to turn
+    origin: Latin
+    note: Introvert, extrovert, and ambivert are built on the Latin verb verto, to turn.
+    words: [introvert, extrovert, ambivert]
+  - value: intro-
+    meaning: inside
+    origin: Latin
+    note: If your thoughts are constantly turned inward (intro-), you are an introvert.
+    words: [introvert]
+    distractors: [against, before, many]
+  - value: extro-
+    meaning: outside
+    origin: Latin
+    note: Thoughts turned outward (extro-) make an extrovert.
+    words: [extrovert]
+    distractors: [against, before, many]
+  - value: ambi-
+    meaning: both
+    origin: Latin
+    note: The prefix ambi-, both — thoughts turned in both directions make an ambivert.
+    words: [ambivert]
+  - value: dexter
+    meaning: right hand
+    origin: Latin
+    note: Dexter is the Latin word for right hand — the right hand being traditionally the more skillful one.
+  - value: sinister
+    meaning: left hand
+    origin: Latin
+    note: The Latin word for the left hand is sinister.
+  - value: gauche
+    meaning: left hand
+    origin: French
+    note: The French word for the left hand is gauche.
+  - value: droit
+    meaning: right hand
+    origin: French
+    note: The French word for the right hand is droit.
+  # 2. love, hate, and marriage
+  - value: misein
+    meaning: to hate
+    origin: Greek
+    note: Misanthrope, misogynist, and misogamist are built on the Greek root misein, to hate.
+    words: [misanthrope, misogynist, misogamist]
+  - value: anthropos
+    meaning: mankind
+    origin: Greek
+    words: [misanthrope]
+  - value: gyne
+    meaning: woman
+    origin: Greek
+    words: [misogynist]
+  - value: gamos
+    meaning: marriage
+    origin: Greek
+    words: [misogamist]
+  - value: monos
+    meaning: one
+    origin: Greek
+    note: As we will discover later, monos means one.
+  - value: bi-
+    meaning: two
+    origin: Latin
+  - value: polys
+    meaning: many
+    origin: Greek
+  - value: andros
+    meaning: male
+    origin: Greek
+  # 3. making friends with suffixes
+  - value: -ist
+    meaning: person who
+    note: -ist is a common suffix for a person.
+    words: [egoist, egotist, altruist, misogynist, misogamist]
+    distractors: [quality or condition, adjective suffix, against]
+  - value: -y
+    meaning: practice, custom, etc.
+    note: -y is a common suffix for a practice, attitude, etc.
+    distractors: [person who, adjective suffix, against]
+  - value: -ous
+    meaning: adjective suffix
+    note: The ending -ous is a common adjective suffix (famous, dangerous, perilous, etc.).
+    distractors: [person who, "practice, custom, etc.", against]
+  - value: -ity
+    meaning: quality, condition, etc.
+    note: -ity is a common noun suffix (vanity, quality, simplicity, etc.).
+    distractors: [person who, adjective suffix, against]
+  # 4. living alone and liking it
+  - value: asketes
+    meaning: monk or hermit
+    origin: Greek
+    note: Ascetic is from the Greek word asketes, monk or hermit.
+    words: [ascetic]
+    distractors: [mankind, marriage, against]
+  # Listed in the chapter's Review of Etymology for words from Session 2.
+  - value: centrum
+    meaning: center
+    origin: Latin
+    words: [egocentric]
+  - value: mania
+    meaning: madness
+    origin: Greek
+    words: [egomaniac, egomaniacal]
+
+flow:
+  - topic: "1. depends how you turn"
+    roots: [verto, ambi-, dexter, sinister, gauche, droit]
+    words: [ambidextrous, ambidexterity, dexterous, dexterity, sinister, gauche, gaucherie, adroit, adroitness]
+  - topic: "2. love, hate, and marriage"
+    roots: [misein, anthropos, gyne, gamos, monos, bi-, polys, andros]
+    words: [anthropology, anthropologist, anthropological, philanthropist, philanthropy, philanthropic, gynecologist, gynecology, gynecological, monogamist, monogamy, monogamous, bigamist, bigamy, bigamous, polygamist, polygamy, polygamous, polygynist, polygyny, polygynous, polyandrist, polyandry, polyandrous]
+  - topic: "3. making friends with suffixes"
+    roots: [-ist, -y, -ous, -ity]
+    words: [misanthropist, misanthropy, misanthropic, misogyny, misogynous, misogynistic, misogamy, misogamous]
+  - topic: "4. living alone and liking it"
+    roots: [asketes]
+    words: [asceticism]
+  - exercise: etymology
+  - pronounce: [ambidextrous, ambidexterity, dexterous, dexterity, sinister, gauche, gaucherie, adroit, adroitness, anthropology, anthropologist, anthropological, philanthropist, philanthropy, philanthropic, gynecologist, gynecology, gynecological, monogamist, monogamy, monogamous]
+    heading: Can you pronounce the words? (I)
+  - pronounce: [bigamist, bigamy, bigamous, polygamist, polygamy, polygamous, polygynist, polygyny, polygynous, polyandrist, polyandry, polyandrous, misanthropist, misanthropy, misanthropic, misogyny, misogynous, misogynistic, misogamy, misogamous, asceticism]
+    heading: Can you pronounce the words? (II)
+  - exercise: work-1
+  - exercise: work-2
+  - exercise: work-3
+  - exercise: work-4
+  - exercise: understand
+  - exercise: recall
+  - exercise: review-words
+  - exercise: review-roots
+  - exercise: teasers
+
+exercises:
+  - id: etymology
+    type: roots
+    title: Review of etymology
+    instructions: Stop for a moment to review the roots, prefixes, and suffixes you have studied.
+    items:
+      - [ego, "self, I"]
+      - [alter, other]
+      - [intro-, inside]
+      - [extro-, outside]
+      - [verto, turn]
+      - [ambi-, both]
+      - [misein, hate]
+      - [anthropos, mankind]
+      - [gyne, woman]
+      - [gamos, marriage]
+      - [asketes, monk]
+      - [centrum, center]
+      - [mania, madness]
+      - [dexter, right hand]
+      - [sinister, left hand]
+      - [gauche, left hand]
+      - [droit, right hand]
+      - [monos, one]
+      - [bi-, two]
+      - [polys, many]
+      - [andros, male]
+      - [-ist, person who (noun suffix)]
+      - [-y, "practice, custom, etc. (noun suffix)"]
+      - [-ous, adjective suffix]
+      - [-ity, "quality, condition, etc. (noun suffix)"]
+
+  # The printed keys for work-1 to work-3 are damaged in the scan ("1-e, 2-e, …");
+  # pairs below follow the book's clues, each of which fits exactly one word.
+  - id: work-1
+    type: match
+    title: Can you work with the words? (I)
+    instructions: See how successfully you can match words and meanings!
+    pairs:
+      - [ambidextrous, capable of using both hands with equal skill]
+      - [dexterous, skillful]
+      - [sinister, "evil, threatening"]
+      - [gauche, awkward]
+      - [misanthropic, hating mankind]
+
+  - id: work-2
+    type: match
+    title: Can you work with the words? (II)
+    pairs:
+      - [anthropology, study of human development]
+      - [gynecology, study of female ailments]
+      - [monogamy, system of only one marriage]
+      - [bigamy, illegal plurality of marriages]
+      - [misogyny, hatred of women]
+
+  - id: work-3
+    type: match
+    title: Can you work with the words? (III)
+    pairs:
+      - [polygamy, custom in which one man has many wives]
+      - [misogamy, hatred of marriage]
+      - [asceticism, devotion to a lonely and austere life]
+      - [philanthropy, love of mankind]
+      - [adroitness, "skill, cleverness"]
+
+  - id: work-4
+    type: match
+    title: Can you work with the words? (IV)
+    pairs:
+      - [polygynist, male with a plurality of wives]
+      - [polyandrist, female with a plurality of husbands]
+      - [anthropologist, student of the development of mankind]
+      - [gynecologist, women's doctor]
+      - [philanthropist, one who engages in charitable works]
+
+  - id: understand
+    type: yesno
+    title: Do you understand the words?
+    items:
+      - [ambidextrous, Can ambidextrous people use either the left or right hand equally well?, yes]
+      - [dexterous, Should a surgeon be manually dexterous?, yes]
+      - [sinister, Is a sinister-looking person frightening?, yes]
+      - [gaucherie, Is gaucherie a social asset?, no]
+      - [adroit, Is an adroit speaker likely to be a successful lawyer?, yes]
+      - [anthropology, Is a student of anthropology interested in primitive tribes?, yes]
+      - [gynecologist, Does a gynecologist have more male than female patients?, no]
+      - [monogamy, Is monogamy the custom in Western countries?, yes]
+      - [misogamist, Is a misogamist likely to show tendencies toward polygamy?, no]
+      - [bigamist, Is a bigamist breaking the law?, yes]
+      - [philanthropist, Is a philanthropist generally altruistic?, yes]
+      - [misanthropist, Does a misanthropist enjoy human relationships?, no]
+      - [misogynist, Does a misogynist enjoy female companionship?, no]
+      - [misogamous, Are unmarried people necessarily misogamous?, no]
+      - [misogynous, Are bachelors necessarily misogynous?, no]
+      - [asceticism, Is asceticism compatible with luxurious living and the pursuit of pleasure?, no]
+      - [polyandrist, Does a polyandrist have more than one husband?, yes]
+
+  - id: recall
+    type: recall
+    title: Can you recall the words?
+    items:
+      - [asceticism, philosophy of living austerely]
+      - [misogyny, hatred of women]
+      - [misogamy, hatred of marriage]
+      - [misanthropy, hatred of mankind]
+      - [dexterous, skillful]
+      - [gauche, awkward]
+      - [sinister, "evil, threatening"]
+      - [[misogynous, misogynistic], describing hatred of women (adj.)]
+      - [adroitness, skill]
+      - [misogamous, pertaining to hatred of marriage (adj.)]
+      - [misanthropic, pertaining to hatred of mankind (adj.)]
+      - [[polygamy, polyandry, polygyny], social custom of plural marriage]
+      - [bigamy, unlawful state of having more than one spouse]
+      - [gynecologist, doctor specializing in female disorders]
+      - [monogamy, custom of one marriage at a time]
+      - [[misanthropist, misanthrope], one who hates the human race]
+      - [ambidextrous, able to use both hands with equal skill]
+      - [anthropology, study of mankind]
+      - [philanthropist, one who loves mankind]
+      - [ambidexterity, skill in the use of both hands]
+
+  - id: review-words
+    type: choice
+    title: "Chapter review · A. Do you recognize the words?"
+    items:
+      - { question: "Puts selfish desires first", options: [egoist, egotist, altruist], answer: egoist }
+      - { question: "Is self-analytical", options: [extrovert, introvert, ambivert], answer: introvert }
+      - { question: "Hates women", options: [misogamist, misanthrope, misogynist], answer: misogynist }
+      - { question: "One's other self", options: [altercation, alter ego, alteration], answer: alter ego }
+      - { question: "Awkward, clumsy", options: [adroit, dexterous, gauche], answer: gauche }
+      - { question: "Plural marriage as a custom", options: [bigamy, polygamy, monogamy], answer: polygamy }
+      - { question: "Study of human development", options: [asceticism, philanthropy, anthropology], answer: anthropology }
+      - { question: "Plurality of husbands as a custom", options: [misogyny, polygyny, polyandry], answer: polyandry }
+
+  - id: review-roots
+    type: roots
+    title: "Chapter review · B. Can you recognize roots?"
+    items:
+      - [ego, self, egoist]
+      - [alter, other, alternative]
+      - [verto, to turn, introvert]
+      - [misein, to hate, misogynist]
+      - [anthropos, mankind, anthropologist]
+      - [gyne, woman, gynecologist]
+      - [gamos, marriage, bigamy]
+      - [centrum, center, egocentric]
+      - [dexter, right hand, dexterous]
+      - [droit, right hand, adroit]
+      - [monos, one, monogamy]
+      - [andros, male, polyandry]
+
+  - id: teasers
+    type: teaser
+    title: Teaser questions for the amateur etymologist
+    instructions: Recognizing the roots on which they are constructed, could you figure out the meanings?
+    items:
+      - - anthropocentric
+        - >-
+          Anthropocentric, an adjective built on anthropos, mankind; Greek kentron, center, and
+          the adjective suffix -ic, describes thinking, assumptions, reasoning, etc. that see
+          mankind as the central fact, or ultimate aim, of the universe.
+      - - andromania
+        - >-
+          Andromania, a combination of andros, man (male), plus mania, madness, signifies an
+          obsession with males. Person: andromaniac, one who is mad about men.
+      - - gynandrous
+        - >-
+          Gynandrous, combining gyne, woman, with andros, man (male), describes plants in which
+          the male and female organs are united in the same column; or people who physically
+          have both male and female sexual organs; or (a more recent meaning) people who
+          exhibit, or are willing to own up to, the male and female emotional characteristics
+          that everyone possesses.
+      - - monomania
+        - >-
+          Monomania, combining monos, one, and mania, madness, is an obsession with one thing,
+          or obsessiveness in one area. Person: monomaniac.
+      - - misandrist
+        - >-
+          A misandrist, combining misein, to hate, with andros, man (male), hates men.
+          Noun: misandry. Adjective: misandrous.

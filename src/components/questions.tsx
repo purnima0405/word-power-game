@@ -29,6 +29,8 @@ export function QuestionView(props: QuestionProps) {
       return <TypeMeaningQuestion {...props} question={q} />;
     case 'type-word':
       return <TypeWordQuestion {...props} question={q} />;
+    case 'reveal':
+      return <RevealQuestion {...props} question={q} />;
   }
 }
 
@@ -50,7 +52,7 @@ function ContinueBar({ onClick, label = 'Continue', children }: { onClick: () =>
 function ChoiceQuestion({ question: q, onComplete, continueLabel }: QuestionProps<Of<'choice'>>) {
   const [picked, setPicked] = useState<string | null>(null);
   const correct = picked === q.answerId;
-  const sentence = q.variant === 'context' || q.variant === 'reverse';
+  const sentence = q.variant === 'context' || q.variant === 'reverse' || q.variant === 'book' || q.variant === 'odd-one-out';
 
   return (
     <div>
@@ -65,6 +67,16 @@ function ChoiceQuestion({ question: q, onComplete, continueLabel }: QuestionProp
         >
           {q.focus}
         </p>
+      )}
+      {q.chips && (
+        <div className="mt-4 flex flex-wrap items-center gap-2">
+          {q.chips.map((c) => (
+            <span key={c} className="rounded-lg bg-accent-soft px-3 py-1.5 text-[15px] font-medium text-accent-strong">
+              {c}
+            </span>
+          ))}
+          <span className="rounded-lg border-2 border-dashed border-line-strong px-3 py-1 text-[15px] text-muted/60">?</span>
+        </div>
       )}
       <div className="mt-7 grid gap-2.5" role="list">
         {q.options.map((o, i) => {
@@ -101,7 +113,7 @@ function ChoiceQuestion({ question: q, onComplete, continueLabel }: QuestionProp
       {picked !== null && (
         <div className="mt-6">
           <Feedback correct={correct} title={q.reveal.title}>
-            {q.reveal.body}
+            {q.reveal.body || undefined}
           </Feedback>
           <ContinueBar label={continueLabel} onClick={() => onComplete(record(q, correct))} />
         </div>
@@ -115,10 +127,11 @@ function ChoiceQuestion({ question: q, onComplete, continueLabel }: QuestionProp
 function YesNoQuestion({ question: q, onComplete, continueLabel }: QuestionProps<Of<'yesno'>>) {
   const [answer, setAnswer] = useState<boolean | null>(null);
   const correct = answer === q.answer;
-  const word = content.word(q.wordIds[0]);
+  const word = q.wordIds.length ? content.word(q.wordIds[0]) : undefined;
+  const [yes, no] = q.labels ?? ['Yes', 'No'];
   return (
     <div>
-      <Eyebrow>Yes or no?</Eyebrow>
+      <Eyebrow>{yes} or {no.toLowerCase()}?</Eyebrow>
       <p className="mt-3 font-serif text-2xl leading-snug tracking-tight sm:text-3xl">{q.prompt}</p>
       <div className="mt-8 grid grid-cols-2 gap-3">
         {[true, false].map((v) => {
@@ -136,15 +149,21 @@ function YesNoQuestion({ question: q, onComplete, continueLabel }: QuestionProps
                 state === 'dim' && 'border-line bg-card opacity-45',
               )}
             >
-              {v ? 'Yes' : 'No'}
+              {v ? yes : no}
             </button>
           );
         })}
       </div>
       {answer !== null && (
         <div className="mt-6">
-          <Feedback correct={correct} title={word.word}>
-            The answer is <strong className="font-semibold text-ink">{q.answer ? 'yes' : 'no'}</strong>. {word.word} — {lower(word.definition)}.
+          <Feedback correct={correct} title={word?.word}>
+            The answer is <strong className="font-semibold text-ink">{(q.answer ? yes : no).toLowerCase()}</strong>.
+            {word && (
+              <>
+                {' '}
+                {word.word} — {lower(word.definition)}.
+              </>
+            )}
           </Feedback>
           <ContinueBar label={continueLabel} onClick={() => onComplete(record(q, correct))} />
         </div>
@@ -160,6 +179,7 @@ const lower = (s: string) => s.charAt(0).toLowerCase() + s.slice(1);
 function MatchQuestion({ question: q, onComplete, continueLabel }: QuestionProps<Of<'match'>>) {
   const right = useMemo(() => shuffle(q.pairs, Math.random), [q]);
   const [matched, setMatched] = useState<Set<string>>(new Set());
+  const wordOf = (key: string) => q.pairs.find((p) => p.key === key)?.wordId;
   const [left, setLeft] = useState<string | null>(null);
   const [rightSel, setRightSel] = useState<string | null>(null);
   const [wrongFlash, setWrongFlash] = useState<string[]>([]);
@@ -207,15 +227,15 @@ function MatchQuestion({ question: q, onComplete, continueLabel }: QuestionProps
         <div className="space-y-2.5">
           {q.pairs.map((p) => (
             <button
-              key={p.wordId}
-              onClick={() => pickLeft(p.wordId)}
-              disabled={matched.has(p.wordId)}
-              aria-pressed={left === p.wordId}
-              className={cx(tile(left === p.wordId, matched.has(p.wordId), wrongFlash.includes(`l:${p.wordId}`)), 'font-semibold')}
+              key={p.key}
+              onClick={() => pickLeft(p.key)}
+              disabled={matched.has(p.key)}
+              aria-pressed={left === p.key}
+              className={cx(tile(left === p.key, matched.has(p.key), wrongFlash.includes(`l:${p.key}`)), 'font-semibold')}
             >
               <span className="flex items-center justify-between gap-2">
                 {p.left}
-                {matched.has(p.wordId) && <Check className="h-4 w-4 shrink-0 text-good" />}
+                {matched.has(p.key) && <Check className="h-4 w-4 shrink-0 text-good" />}
               </span>
             </button>
           ))}
@@ -223,11 +243,11 @@ function MatchQuestion({ question: q, onComplete, continueLabel }: QuestionProps
         <div className="space-y-2.5">
           {right.map((p) => (
             <button
-              key={p.wordId}
-              onClick={() => pickRight(p.wordId)}
-              disabled={matched.has(p.wordId)}
-              aria-pressed={rightSel === p.wordId}
-              className={tile(rightSel === p.wordId, matched.has(p.wordId), wrongFlash.includes(`r:${p.wordId}`))}
+              key={p.key}
+              onClick={() => pickRight(p.key)}
+              disabled={matched.has(p.key)}
+              aria-pressed={rightSel === p.key}
+              className={tile(rightSel === p.key, matched.has(p.key), wrongFlash.includes(`r:${p.key}`))}
             >
               {p.right}
             </button>
@@ -237,11 +257,13 @@ function MatchQuestion({ question: q, onComplete, continueLabel }: QuestionProps
       {done && (
         <div className="mt-6">
           <Feedback correct={missed.size === 0} label={missed.size === 0 ? 'All matched — no slips' : `All matched · ${missed.size} slip${missed.size > 1 ? 's' : ''}`}>
-            {missed.size > 0 && <>Worth another look: {[...missed].map((id) => content.word(id).word).join(', ')}.</>}
+            {missed.size > 0 && <>Worth another look: {q.pairs.filter((p) => missed.has(p.key)).map((p) => p.left).join(', ')}.</>}
           </Feedback>
           <ContinueBar
             label={continueLabel}
-            onClick={() => onComplete({ correct: missed.size === 0, missedWordIds: [...missed] })}
+            onClick={() =>
+              onComplete({ correct: missed.size === 0, missedWordIds: [...missed].map(wordOf).filter((id): id is string => !!id) })
+            }
           />
         </div>
       )}
@@ -387,8 +409,8 @@ function TypeMeaningQuestion({ question: q, onComplete, continueLabel }: Questio
 // ---- The book's recall: produce (and spell) the word -----------------------------------
 
 function TypeWordQuestion({ question: q, onComplete, continueLabel }: QuestionProps<Of<'type-word'>>) {
-  const word = content.word(q.wordId);
-  const target = headword(word);
+  const word = q.wordId ? content.word(q.wordId) : undefined;
+  const target = q.answers[0];
   const [text, setText] = useState('');
   const [tries, setTries] = useState(0);
   const [state, setState] = useState<'idle' | 'close' | 'correct' | 'wrong'>('idle');
@@ -397,7 +419,8 @@ function TypeWordQuestion({ question: q, onComplete, continueLabel }: QuestionPr
   const submit = (e: FormEvent) => {
     e.preventDefault();
     if (!text.trim() || finished) return;
-    const r = checkSpelling(text, target);
+    const results = q.answers.map((ans) => checkSpelling(text, ans));
+    const r = results.includes('correct') ? 'correct' : results.includes('close') ? 'close' : 'wrong';
     const n = tries + 1;
     setTries(n);
     if (r === 'correct') setState('correct');
@@ -444,11 +467,44 @@ function TypeWordQuestion({ question: q, onComplete, continueLabel }: QuestionPr
       </form>
       {finished && (
         <div className="mt-6">
-          <Feedback correct={state === 'correct'} title={word.word} label={state === 'correct' && tries > 1 ? 'Correct on the second try' : undefined}>
-            {word.pronunciation && <span className="mr-2 text-muted">{word.pronunciation}</span>}
-            {word.definition}
+          <Feedback
+            correct={state === 'correct'}
+            title={q.answers.join(' · or ')}
+            label={state === 'correct' && tries > 1 ? 'Correct on the second try' : undefined}
+          >
+            {word?.pronunciation && <span className="mr-2 text-muted">{word.pronunciation}</span>}
+            {word?.definition}
           </Feedback>
           <ContinueBar label={continueLabel} onClick={() => onComplete(record(q, state === 'correct' && tries === 1))} />
+        </div>
+      )}
+    </div>
+  );
+}
+
+// ---- Teaser: think, reveal, self-assess ------------------------------------------------
+
+function RevealQuestion({ question: q, onComplete, continueLabel }: QuestionProps<Of<'reveal'>>) {
+  const [shown, setShown] = useState(false);
+  return (
+    <div>
+      <Eyebrow>{q.prompt}</Eyebrow>
+      <p className="mt-3 font-serif text-4xl font-semibold tracking-tight sm:text-5xl">{q.term}</p>
+      <p className="mt-4 text-[15px] leading-relaxed text-muted">Work it out from the roots you know, then check the book's answer.</p>
+      {!shown ? (
+        <Button className="mt-8 w-full sm:w-auto sm:min-w-52" onClick={() => setShown(true)}>
+          Show the book's answer
+        </Button>
+      ) : (
+        <div className="animate-rise mt-6">
+          <div className="rounded-2xl border border-line bg-card p-5 text-[15px] leading-relaxed text-ink-soft">{q.answer}</div>
+          <p className="mt-6 text-sm font-medium">Did you work it out?</p>
+          <div className="mt-3 grid grid-cols-2 gap-3">
+            <Button variant="secondary" onClick={() => onComplete({ correct: false, missedWordIds: [] })}>
+              Not quite
+            </Button>
+            <Button onClick={() => onComplete({ correct: true, missedWordIds: [] })}>{continueLabel === 'Finish' ? 'Yes — finish' : 'Yes, I had it'}</Button>
+          </div>
         </div>
       )}
     </div>

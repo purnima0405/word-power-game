@@ -902,5 +902,1988 @@
         "soul mate"
       ]
     ]
+  },
+  {
+    "id": "ambidextrous",
+    "word": "ambidextrous",
+    "sessionId": "s03",
+    "pronunciation": "am'-bə-DEKS'-trəs",
+    "partOfSpeech": "adjective",
+    "definition": "Able to use both hands with equal skill",
+    "explanation": "The prefix ambi-, both, is also found in ambidextrous, able to use both hands with equal skill. Dexter is actually the Latin word for right hand — in the ambidextrous person, both hands are right hands, so to speak.",
+    "roots": [
+      "ambi-prefix",
+      "dexter",
+      "suffix-ous"
+    ],
+    "relatedWords": [
+      "ambivert",
+      "ambidexterity",
+      "dexterous",
+      "dexterity",
+      "monogamous",
+      "bigamous",
+      "polygamous",
+      "polygynous",
+      "polyandrous",
+      "misogynous",
+      "misogamous"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "both hand*",
+        "two hand*",
+        "either hand*",
+        "both",
+        "either"
+      ]
+    ]
+  },
+  {
+    "id": "ambidexterity",
+    "word": "ambidexterity",
+    "sessionId": "s03",
+    "pronunciation": "am'-bə-deks-TAIR'-ə-tee",
+    "partOfSpeech": "noun",
+    "definition": "Skill in the use of both hands",
+    "explanation": "The noun is ambidexterity.",
+    "roots": [
+      "ambi-prefix",
+      "dexter",
+      "suffix-ity"
+    ],
+    "relatedWords": [
+      "ambivert",
+      "ambidextrous",
+      "dexterous",
+      "dexterity"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "both hand*",
+        "two hand*",
+        "either hand*",
+        "both",
+        "either"
+      ]
+    ]
+  },
+  {
+    "id": "dexterous",
+    "word": "dexterous",
+    "sessionId": "s03",
+    "pronunciation": "DEKS'-tər-əs",
+    "partOfSpeech": "adjective",
+    "definition": "Skillful",
+    "explanation": "Dexterous means skillful. The ending -ous is a common adjective suffix (famous, dangerous, perilous, etc.). (Spelling caution: the letter following the t- in ambidextrous is -r, but in dexterous the next letter is -e.)",
+    "roots": [
+      "dexter",
+      "suffix-ous"
+    ],
+    "relatedWords": [
+      "ambidextrous",
+      "ambidexterity",
+      "dexterity",
+      "monogamous",
+      "bigamous",
+      "polygamous",
+      "polygynous",
+      "polyandrous",
+      "misogynous",
+      "misogamous"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "skill*",
+        "adept",
+        "deft",
+        "nimble",
+        "handy",
+        "clever",
+        "able",
+        "capable",
+        "expert",
+        "good with"
+      ]
+    ]
+  },
+  {
+    "id": "dexterity",
+    "word": "dexterity",
+    "sessionId": "s03",
+    "pronunciation": "deks-TAIR'-ə-tee",
+    "partOfSpeech": "noun",
+    "definition": "Skill",
+    "explanation": "The noun dexterity is skill; -ity is a common noun suffix (vanity, quality, simplicity, etc.).",
+    "roots": [
+      "dexter",
+      "suffix-ity"
+    ],
+    "relatedWords": [
+      "ambidextrous",
+      "ambidexterity",
+      "dexterous"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "skill*",
+        "adept*",
+        "deft*",
+        "nimbl*",
+        "ability",
+        "expertise",
+        "cleverness",
+        "facility"
+      ]
+    ]
+  },
+  {
+    "id": "sinister",
+    "word": "sinister",
+    "sessionId": "s03",
+    "pronunciation": "SIN'-ə-stər",
+    "partOfSpeech": "adjective",
+    "definition": "Threatening, evil, or dangerous",
+    "explanation": "The Latin word for the left hand is sinister. This same word, in English, means threatening, evil, or dangerous — a further commentary on our early suspiciousness of left-handed persons.",
+    "roots": [
+      "sinister"
+    ],
+    "relatedWords": [],
+    "examples": [],
+    "keywords": [
+      [
+        "threat*",
+        "evil",
+        "danger*",
+        "menac*",
+        "ominous",
+        "wicked",
+        "bad",
+        "malevolent",
+        "scary",
+        "frighten*",
+        "dark"
+      ]
+    ]
+  },
+  {
+    "id": "gauche",
+    "word": "gauche",
+    "sessionId": "s03",
+    "pronunciation": "GŌSH",
+    "partOfSpeech": "adjective",
+    "definition": "Awkward, clumsy — generally socially rather than physically; tactless",
+    "explanation": "The French word for the left hand is gauche. Call someone gauche and you imply clumsiness, generally social rather than physical. A gauche remark is tactless; a gauche offer of sympathy is so bumbling as to be embarrassing. The gauche person is totally without finesse.",
+    "roots": [
+      "gauche"
+    ],
+    "relatedWords": [
+      "gaucherie"
+    ],
+    "examples": [
+      "A gauche remark is tactless."
+    ],
+    "keywords": [
+      [
+        "awkward*",
+        "clums*",
+        "tactless*",
+        "bumbling",
+        "inept",
+        "unsophisticat*",
+        "crude",
+        "graceless",
+        "embarrassing"
+      ]
+    ]
+  },
+  {
+    "id": "gaucherie",
+    "word": "gaucherie",
+    "sessionId": "s03",
+    "pronunciation": "GŌ'-shə-ree",
+    "partOfSpeech": "noun",
+    "definition": "An awkward, clumsy, tactless, embarrassing way of saying things or of handling situations",
+    "explanation": "Gaucherie is an awkward, clumsy, tactless, embarrassing way of saying things or of handling situations. Adroitness is quite the opposite of gaucherie.",
+    "roots": [
+      "gauche"
+    ],
+    "relatedWords": [
+      "gauche"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "awkward*",
+        "clums*",
+        "tactless*",
+        "bumbling",
+        "inept*",
+        "embarrass*",
+        "gaffe",
+        "blunder*"
+      ]
+    ]
+  },
+  {
+    "id": "adroit",
+    "word": "adroit",
+    "sessionId": "s03",
+    "pronunciation": "ə-DROYT'",
+    "partOfSpeech": "adjective",
+    "definition": "Skillful, especially mentally; quick-witted",
+    "explanation": "The French word for the right hand is droit, which we have used in building our English word adroit. Adroit, like dexterous, means skillful, but especially in the exercise of the mental faculties. The adroit person is quick-witted, can get out of difficult spots cleverly, can handle situations ingeniously.",
+    "roots": [
+      "droit"
+    ],
+    "relatedWords": [
+      "adroitness"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "skill*",
+        "clever*",
+        "quick-witted",
+        "quick witted",
+        "quick",
+        "ingenious*",
+        "deft",
+        "adept",
+        "smart",
+        "resourceful",
+        "nimble"
+      ]
+    ]
+  },
+  {
+    "id": "adroitness",
+    "word": "adroitness",
+    "sessionId": "s03",
+    "pronunciation": "ə-DROYT'-nəs",
+    "partOfSpeech": "noun",
+    "definition": "Skill, cleverness",
+    "explanation": "Adroitness is, then, quite the opposite of gaucherie.",
+    "roots": [
+      "droit"
+    ],
+    "relatedWords": [
+      "adroit"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "skill*",
+        "clever*",
+        "quick-witted*",
+        "ingenuity",
+        "ingenious*",
+        "deftness",
+        "finesse",
+        "adept*"
+      ]
+    ]
+  },
+  {
+    "id": "anthropology",
+    "word": "anthropology",
+    "sessionId": "s03",
+    "pronunciation": "an'-thrə-POL'-ə-jee",
+    "partOfSpeech": "noun",
+    "definition": "The study of the development of the human race",
+    "explanation": "Anthropos, mankind, is also found in anthropology, the study of the development of the human race.",
+    "roots": [
+      "anthropos",
+      "suffix-y"
+    ],
+    "relatedWords": [
+      "misanthrope",
+      "anthropologist",
+      "anthropological",
+      "philanthropist",
+      "philanthropy",
+      "philanthropic",
+      "misanthropist",
+      "misanthropy",
+      "misanthropic",
+      "gynecology",
+      "monogamy",
+      "bigamy",
+      "polygamy",
+      "polygyny",
+      "polyandry",
+      "misogyny",
+      "misogamy"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "study",
+        "science",
+        "studying"
+      ],
+      [
+        "human*",
+        "mankind",
+        "people",
+        "man",
+        "humankind",
+        "race",
+        "culture*",
+        "societ*"
+      ]
+    ]
+  },
+  {
+    "id": "anthropologist",
+    "word": "anthropologist",
+    "sessionId": "s03",
+    "pronunciation": "an'-thrə-POL'-ə-jist",
+    "partOfSpeech": "noun",
+    "definition": "A student of the development of mankind",
+    "roots": [
+      "anthropos",
+      "suffix-ist"
+    ],
+    "relatedWords": [
+      "misanthrope",
+      "anthropology",
+      "anthropological",
+      "philanthropist",
+      "philanthropy",
+      "philanthropic",
+      "misanthropist",
+      "misanthropy",
+      "misanthropic",
+      "egoist",
+      "egotist",
+      "altruist",
+      "misogynist",
+      "misogamist",
+      "gynecologist",
+      "monogamist",
+      "bigamist",
+      "polygamist",
+      "polygynist",
+      "polyandrist"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "stud*",
+        "scien*",
+        "expert",
+        "scholar",
+        "research*"
+      ],
+      [
+        "human*",
+        "mankind",
+        "people",
+        "man",
+        "humankind",
+        "race",
+        "culture*",
+        "societ*"
+      ]
+    ]
+  },
+  {
+    "id": "anthropological",
+    "word": "anthropological",
+    "sessionId": "s03",
+    "pronunciation": "an'-thrə-pə-LOJ'-ə-kəl",
+    "partOfSpeech": "adjective",
+    "definition": "Pertaining to the study of the development of the human race",
+    "roots": [
+      "anthropos"
+    ],
+    "relatedWords": [
+      "misanthrope",
+      "anthropology",
+      "anthropologist",
+      "philanthropist",
+      "philanthropy",
+      "philanthropic",
+      "misanthropist",
+      "misanthropy",
+      "misanthropic"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "stud*",
+        "scien*",
+        "anthropology"
+      ],
+      [
+        "human*",
+        "mankind",
+        "people",
+        "man",
+        "humankind",
+        "race",
+        "culture*",
+        "societ*",
+        "anthropology"
+      ]
+    ]
+  },
+  {
+    "id": "philanthropist",
+    "word": "philanthropist",
+    "sessionId": "s03",
+    "pronunciation": "fə-LAN'-thrə-pist",
+    "partOfSpeech": "noun",
+    "definition": "One who loves mankind and shows it by charitable works",
+    "explanation": "A philanthropist is one who loves mankind and shows such love by making substantial financial contributions to charitable organizations or by donating time and energy to helping those in need.",
+    "roots": [
+      "anthropos",
+      "suffix-ist"
+    ],
+    "relatedWords": [
+      "misanthrope",
+      "anthropology",
+      "anthropologist",
+      "anthropological",
+      "philanthropy",
+      "philanthropic",
+      "misanthropist",
+      "misanthropy",
+      "misanthropic",
+      "egoist",
+      "egotist",
+      "altruist",
+      "misogynist",
+      "misogamist",
+      "gynecologist",
+      "monogamist",
+      "bigamist",
+      "polygamist",
+      "polygynist",
+      "polyandrist"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "lov*",
+        "charit*",
+        "donat*",
+        "giv*",
+        "help*",
+        "generous*",
+        "benefact*",
+        "contribut*",
+        "gifts"
+      ]
+    ]
+  },
+  {
+    "id": "philanthropy",
+    "word": "philanthropy",
+    "sessionId": "s03",
+    "pronunciation": "fə-LAN'-thrə-pee",
+    "partOfSpeech": "noun",
+    "definition": "Love of mankind",
+    "roots": [
+      "anthropos",
+      "suffix-y"
+    ],
+    "relatedWords": [
+      "misanthrope",
+      "anthropology",
+      "anthropologist",
+      "anthropological",
+      "philanthropist",
+      "philanthropic",
+      "misanthropist",
+      "misanthropy",
+      "misanthropic",
+      "gynecology",
+      "monogamy",
+      "bigamy",
+      "polygamy",
+      "polygyny",
+      "polyandry",
+      "misogyny",
+      "misogamy"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "lov*",
+        "charit*",
+        "donat*",
+        "giv*",
+        "help*",
+        "generos*",
+        "benevolen*",
+        "goodwill"
+      ]
+    ]
+  },
+  {
+    "id": "philanthropic",
+    "word": "philanthropic",
+    "sessionId": "s03",
+    "pronunciation": "fil'-ən-THROP'-ik",
+    "partOfSpeech": "adjective",
+    "definition": "Loving mankind; charitable",
+    "roots": [
+      "anthropos"
+    ],
+    "relatedWords": [
+      "misanthrope",
+      "anthropology",
+      "anthropologist",
+      "anthropological",
+      "philanthropist",
+      "philanthropy",
+      "misanthropist",
+      "misanthropy",
+      "misanthropic"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "lov*",
+        "charit*",
+        "donat*",
+        "giv*",
+        "help*",
+        "generous*",
+        "benevolent"
+      ]
+    ]
+  },
+  {
+    "id": "gynecologist",
+    "word": "gynecologist",
+    "sessionId": "s03",
+    "pronunciation": "gīn' (or jin' or jīn')-ə-KOL'-ə-jist",
+    "partOfSpeech": "noun",
+    "definition": "A doctor specializing in female disorders",
+    "explanation": "The root gyne, woman, is also found in gynecologist, the medical specialist who treats female disorders.",
+    "roots": [
+      "gyne",
+      "suffix-ist"
+    ],
+    "relatedWords": [
+      "misogynist",
+      "gynecology",
+      "gynecological",
+      "polygynist",
+      "polygyny",
+      "polygynous",
+      "misogyny",
+      "misogynous",
+      "misogynistic",
+      "egoist",
+      "egotist",
+      "altruist",
+      "misogamist",
+      "anthropologist",
+      "philanthropist",
+      "monogamist",
+      "bigamist",
+      "polygamist",
+      "polyandrist",
+      "misanthropist"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "doctor*",
+        "physician*",
+        "specialist*",
+        "medic*",
+        "treats",
+        "surgeon*"
+      ],
+      [
+        "wom*",
+        "female*",
+        "women's"
+      ]
+    ]
+  },
+  {
+    "id": "gynecology",
+    "word": "gynecology",
+    "sessionId": "s03",
+    "pronunciation": "gīn' (or jin' or jīn')-ə-KOL'-ə-jee",
+    "partOfSpeech": "noun",
+    "definition": "The study of female ailments",
+    "roots": [
+      "gyne",
+      "suffix-y"
+    ],
+    "relatedWords": [
+      "misogynist",
+      "gynecologist",
+      "gynecological",
+      "polygynist",
+      "polygyny",
+      "polygynous",
+      "misogyny",
+      "misogynous",
+      "misogynistic",
+      "anthropology",
+      "philanthropy",
+      "monogamy",
+      "bigamy",
+      "polygamy",
+      "polyandry",
+      "misanthropy",
+      "misogamy"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "stud*",
+        "medic*",
+        "specialt*",
+        "science",
+        "treat*",
+        "ailment*",
+        "disorder*",
+        "disease*",
+        "health"
+      ],
+      [
+        "wom*",
+        "female*",
+        "women's"
+      ]
+    ]
+  },
+  {
+    "id": "gynecological",
+    "word": "gynecological",
+    "sessionId": "s03",
+    "pronunciation": "gīn' (or jin' or jīn')-ə-kə-LOJ'-ə-kəl",
+    "partOfSpeech": "adjective",
+    "definition": "Pertaining to the study and treatment of female ailments",
+    "roots": [
+      "gyne"
+    ],
+    "relatedWords": [
+      "misogynist",
+      "gynecologist",
+      "gynecology",
+      "polygynist",
+      "polygyny",
+      "polygynous",
+      "misogyny",
+      "misogynous",
+      "misogynistic"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "stud*",
+        "medic*",
+        "specialt*",
+        "science",
+        "treat*",
+        "ailment*",
+        "disorder*",
+        "disease*",
+        "health",
+        "gynecology"
+      ],
+      [
+        "wom*",
+        "female*",
+        "women's",
+        "gynecology"
+      ]
+    ]
+  },
+  {
+    "id": "monogamist",
+    "word": "monogamist",
+    "sessionId": "s03",
+    "pronunciation": "mə-NOG'-ə-mist",
+    "partOfSpeech": "noun",
+    "definition": "One who practices monogamy — only one marriage at a time",
+    "roots": [
+      "monos",
+      "gamos",
+      "suffix-ist"
+    ],
+    "relatedWords": [
+      "monogamy",
+      "monogamous",
+      "misogamist",
+      "bigamist",
+      "bigamy",
+      "bigamous",
+      "polygamist",
+      "polygamy",
+      "polygamous",
+      "misogamy",
+      "misogamous",
+      "egoist",
+      "egotist",
+      "altruist",
+      "misogynist",
+      "anthropologist",
+      "philanthropist",
+      "gynecologist",
+      "polygynist",
+      "polyandrist",
+      "misanthropist"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "one",
+        "single",
+        "only"
+      ],
+      [
+        "marri*",
+        "spouse*",
+        "wife",
+        "husband",
+        "partner*",
+        "wed*"
+      ]
+    ]
+  },
+  {
+    "id": "monogamy",
+    "word": "monogamy",
+    "sessionId": "s03",
+    "pronunciation": "mə-NOG'-ə-mee",
+    "partOfSpeech": "noun",
+    "definition": "The custom of only one marriage at a time",
+    "explanation": "So monogamy is the custom of only one marriage (at a time).",
+    "roots": [
+      "monos",
+      "gamos",
+      "suffix-y"
+    ],
+    "relatedWords": [
+      "monogamist",
+      "monogamous",
+      "misogamist",
+      "bigamist",
+      "bigamy",
+      "bigamous",
+      "polygamist",
+      "polygamy",
+      "polygamous",
+      "misogamy",
+      "misogamous",
+      "anthropology",
+      "philanthropy",
+      "gynecology",
+      "polygyny",
+      "polyandry",
+      "misanthropy",
+      "misogyny"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "one",
+        "single",
+        "only"
+      ],
+      [
+        "marri*",
+        "spouse*",
+        "wife",
+        "husband",
+        "partner*",
+        "wed*"
+      ]
+    ]
+  },
+  {
+    "id": "monogamous",
+    "word": "monogamous",
+    "sessionId": "s03",
+    "pronunciation": "mə-NOG'-ə-məs",
+    "partOfSpeech": "adjective",
+    "definition": "Having only one marriage (at a time)",
+    "roots": [
+      "monos",
+      "gamos",
+      "suffix-ous"
+    ],
+    "relatedWords": [
+      "monogamist",
+      "monogamy",
+      "misogamist",
+      "bigamist",
+      "bigamy",
+      "bigamous",
+      "polygamist",
+      "polygamy",
+      "polygamous",
+      "misogamy",
+      "misogamous",
+      "ambidextrous",
+      "dexterous",
+      "polygynous",
+      "polyandrous",
+      "misogynous"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "one",
+        "single",
+        "only"
+      ],
+      [
+        "marri*",
+        "spouse*",
+        "wife",
+        "husband",
+        "partner*",
+        "wed*"
+      ]
+    ]
+  },
+  {
+    "id": "bigamist",
+    "word": "bigamist",
+    "sessionId": "s03",
+    "pronunciation": "BIG'-ə-mist",
+    "partOfSpeech": "noun",
+    "definition": "One who unlawfully contracts another marriage without divorcing a current legal spouse",
+    "roots": [
+      "bi-prefix",
+      "gamos",
+      "suffix-ist"
+    ],
+    "relatedWords": [
+      "bigamy",
+      "bigamous",
+      "misogamist",
+      "monogamist",
+      "monogamy",
+      "monogamous",
+      "polygamist",
+      "polygamy",
+      "polygamous",
+      "misogamy",
+      "misogamous",
+      "egoist",
+      "egotist",
+      "altruist",
+      "misogynist",
+      "anthropologist",
+      "philanthropist",
+      "gynecologist",
+      "polygynist",
+      "polyandrist",
+      "misanthropist"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "two",
+        "second",
+        "another",
+        "more than one",
+        "both"
+      ],
+      [
+        "marri*",
+        "spouse*",
+        "wives",
+        "husbands",
+        "wife",
+        "husband",
+        "wed*"
+      ]
+    ]
+  },
+  {
+    "id": "bigamy",
+    "word": "bigamy",
+    "sessionId": "s03",
+    "pronunciation": "BIG'-ə-mee",
+    "partOfSpeech": "noun",
+    "definition": "The unlawful state of having more than one spouse",
+    "explanation": "Bigamy is, by etymology, two marriages — in actuality, the unlawful act of contracting another marriage without divorcing one's current legal spouse.",
+    "roots": [
+      "bi-prefix",
+      "gamos",
+      "suffix-y"
+    ],
+    "relatedWords": [
+      "bigamist",
+      "bigamous",
+      "misogamist",
+      "monogamist",
+      "monogamy",
+      "monogamous",
+      "polygamist",
+      "polygamy",
+      "polygamous",
+      "misogamy",
+      "misogamous",
+      "anthropology",
+      "philanthropy",
+      "gynecology",
+      "polygyny",
+      "polyandry",
+      "misanthropy",
+      "misogyny"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "two",
+        "second",
+        "another",
+        "more than one",
+        "multiple",
+        "plural*"
+      ],
+      [
+        "marri*",
+        "spouse*",
+        "wives",
+        "husbands",
+        "wife",
+        "husband",
+        "wed*"
+      ]
+    ]
+  },
+  {
+    "id": "bigamous",
+    "word": "bigamous",
+    "sessionId": "s03",
+    "pronunciation": "BIG'-ə-məs",
+    "partOfSpeech": "adjective",
+    "definition": "Unlawfully having more than one spouse",
+    "roots": [
+      "bi-prefix",
+      "gamos",
+      "suffix-ous"
+    ],
+    "relatedWords": [
+      "bigamist",
+      "bigamy",
+      "misogamist",
+      "monogamist",
+      "monogamy",
+      "monogamous",
+      "polygamist",
+      "polygamy",
+      "polygamous",
+      "misogamy",
+      "misogamous",
+      "ambidextrous",
+      "dexterous",
+      "polygynous",
+      "polyandrous",
+      "misogynous"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "two",
+        "second",
+        "another",
+        "more than one",
+        "multiple",
+        "plural*"
+      ],
+      [
+        "marri*",
+        "spouse*",
+        "wives",
+        "husbands",
+        "wife",
+        "husband",
+        "wed*"
+      ]
+    ]
+  },
+  {
+    "id": "polygamist",
+    "word": "polygamist",
+    "sessionId": "s03",
+    "pronunciation": "pə-LIG'-ə-mist",
+    "partOfSpeech": "noun",
+    "definition": "One who practices polygamy — plural marriage",
+    "roots": [
+      "polys",
+      "gamos",
+      "suffix-ist"
+    ],
+    "relatedWords": [
+      "polygamy",
+      "polygamous",
+      "polygynist",
+      "polygyny",
+      "polygynous",
+      "polyandrist",
+      "polyandry",
+      "polyandrous",
+      "misogamist",
+      "monogamist",
+      "monogamy",
+      "monogamous",
+      "bigamist",
+      "bigamy",
+      "bigamous",
+      "misogamy",
+      "misogamous",
+      "egoist",
+      "egotist",
+      "altruist",
+      "misogynist",
+      "anthropologist",
+      "philanthropist",
+      "gynecologist",
+      "misanthropist"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "many",
+        "several",
+        "multiple",
+        "plural*",
+        "more than one"
+      ],
+      [
+        "marri*",
+        "spouse*",
+        "wives",
+        "husbands",
+        "wed*"
+      ]
+    ]
+  },
+  {
+    "id": "polygamy",
+    "word": "polygamy",
+    "sessionId": "s03",
+    "pronunciation": "pə-LIG'-ə-mee",
+    "partOfSpeech": "noun",
+    "definition": "Plural marriage; in current usage, the custom in which one man has many wives",
+    "explanation": "Polygamy, by derivation many marriages, and therefore etymologically denoting plural marriage for either males or females, in current usage generally refers to the custom in which the man has as many wives as he can afford financially and/or emotionally.",
+    "roots": [
+      "polys",
+      "gamos",
+      "suffix-y"
+    ],
+    "relatedWords": [
+      "polygamist",
+      "polygamous",
+      "polygynist",
+      "polygyny",
+      "polygynous",
+      "polyandrist",
+      "polyandry",
+      "polyandrous",
+      "misogamist",
+      "monogamist",
+      "monogamy",
+      "monogamous",
+      "bigamist",
+      "bigamy",
+      "bigamous",
+      "misogamy",
+      "misogamous",
+      "anthropology",
+      "philanthropy",
+      "gynecology",
+      "misanthropy",
+      "misogyny"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "many",
+        "several",
+        "multiple",
+        "plural*",
+        "more than one"
+      ],
+      [
+        "marri*",
+        "spouse*",
+        "wives",
+        "husbands",
+        "wed*"
+      ]
+    ]
+  },
+  {
+    "id": "polygamous",
+    "word": "polygamous",
+    "sessionId": "s03",
+    "pronunciation": "pə-LIG'-ə-məs",
+    "partOfSpeech": "adjective",
+    "definition": "Practicing plural marriage",
+    "roots": [
+      "polys",
+      "gamos",
+      "suffix-ous"
+    ],
+    "relatedWords": [
+      "polygamist",
+      "polygamy",
+      "polygynist",
+      "polygyny",
+      "polygynous",
+      "polyandrist",
+      "polyandry",
+      "polyandrous",
+      "misogamist",
+      "monogamist",
+      "monogamy",
+      "monogamous",
+      "bigamist",
+      "bigamy",
+      "bigamous",
+      "misogamy",
+      "misogamous",
+      "ambidextrous",
+      "dexterous",
+      "misogynous"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "many",
+        "several",
+        "multiple",
+        "plural*",
+        "more than one"
+      ],
+      [
+        "marri*",
+        "spouse*",
+        "wives",
+        "husbands",
+        "wed*"
+      ]
+    ]
+  },
+  {
+    "id": "polygynist",
+    "word": "polygynist",
+    "sessionId": "s03",
+    "pronunciation": "pə-LIJ'-ə-nist",
+    "partOfSpeech": "noun",
+    "definition": "A male with a plurality of wives",
+    "roots": [
+      "polys",
+      "gyne",
+      "suffix-ist"
+    ],
+    "relatedWords": [
+      "polygamist",
+      "polygamy",
+      "polygamous",
+      "polygyny",
+      "polygynous",
+      "polyandrist",
+      "polyandry",
+      "polyandrous",
+      "misogynist",
+      "gynecologist",
+      "gynecology",
+      "gynecological",
+      "misogyny",
+      "misogynous",
+      "misogynistic",
+      "egoist",
+      "egotist",
+      "altruist",
+      "misogamist",
+      "anthropologist",
+      "philanthropist",
+      "monogamist",
+      "bigamist",
+      "misanthropist"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "many",
+        "several",
+        "multiple",
+        "plural*",
+        "more than one"
+      ],
+      [
+        "wives",
+        "wife",
+        "women",
+        "woman"
+      ]
+    ]
+  },
+  {
+    "id": "polygyny",
+    "word": "polygyny",
+    "sessionId": "s03",
+    "pronunciation": "pə-LIJ'-ə-nee",
+    "partOfSpeech": "noun",
+    "definition": "The custom in which a man has many wives",
+    "explanation": "The correct, but rarely used, term for this custom is polygyny — polys, many, plus gyne, woman.",
+    "roots": [
+      "polys",
+      "gyne",
+      "suffix-y"
+    ],
+    "relatedWords": [
+      "polygamist",
+      "polygamy",
+      "polygamous",
+      "polygynist",
+      "polygynous",
+      "polyandrist",
+      "polyandry",
+      "polyandrous",
+      "misogynist",
+      "gynecologist",
+      "gynecology",
+      "gynecological",
+      "misogyny",
+      "misogynous",
+      "misogynistic",
+      "anthropology",
+      "philanthropy",
+      "monogamy",
+      "bigamy",
+      "misanthropy",
+      "misogamy"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "many",
+        "several",
+        "multiple",
+        "plural*",
+        "more than one"
+      ],
+      [
+        "wives",
+        "wife",
+        "women",
+        "woman"
+      ]
+    ]
+  },
+  {
+    "id": "polygynous",
+    "word": "polygynous",
+    "sessionId": "s03",
+    "pronunciation": "pə-LIJ'-ə-nəs",
+    "partOfSpeech": "adjective",
+    "definition": "Having a plurality of wives",
+    "roots": [
+      "polys",
+      "gyne",
+      "suffix-ous"
+    ],
+    "relatedWords": [
+      "polygamist",
+      "polygamy",
+      "polygamous",
+      "polygynist",
+      "polygyny",
+      "polyandrist",
+      "polyandry",
+      "polyandrous",
+      "misogynist",
+      "gynecologist",
+      "gynecology",
+      "gynecological",
+      "misogyny",
+      "misogynous",
+      "misogynistic",
+      "ambidextrous",
+      "dexterous",
+      "monogamous",
+      "bigamous",
+      "misogamous"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "many",
+        "several",
+        "multiple",
+        "plural*",
+        "more than one"
+      ],
+      [
+        "wives",
+        "wife",
+        "women",
+        "woman"
+      ]
+    ]
+  },
+  {
+    "id": "polyandrist",
+    "word": "polyandrist",
+    "sessionId": "s03",
+    "pronunciation": "pol'-ee-AN'-drist",
+    "partOfSpeech": "noun",
+    "definition": "A female with a plurality of husbands",
+    "roots": [
+      "polys",
+      "andros",
+      "suffix-ist"
+    ],
+    "relatedWords": [
+      "polygamist",
+      "polygamy",
+      "polygamous",
+      "polygynist",
+      "polygyny",
+      "polygynous",
+      "polyandry",
+      "polyandrous",
+      "egoist",
+      "egotist",
+      "altruist",
+      "misogynist",
+      "misogamist",
+      "anthropologist",
+      "philanthropist",
+      "gynecologist",
+      "monogamist",
+      "bigamist",
+      "misanthropist"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "many",
+        "several",
+        "multiple",
+        "plural*",
+        "two or more",
+        "more than one"
+      ],
+      [
+        "husband*",
+        "men",
+        "man",
+        "male*"
+      ]
+    ]
+  },
+  {
+    "id": "polyandry",
+    "word": "polyandry",
+    "sessionId": "s03",
+    "pronunciation": "pol'-ee-AN'-dree",
+    "partOfSpeech": "noun",
+    "definition": "The custom in which a woman has two or more husbands",
+    "explanation": "What if a woman has two or more husbands, a form of marriage practiced in the Himalaya Mountains of Tibet? That custom is called polyandry, from polys plus Greek andros, male.",
+    "roots": [
+      "polys",
+      "andros",
+      "suffix-y"
+    ],
+    "relatedWords": [
+      "polygamist",
+      "polygamy",
+      "polygamous",
+      "polygynist",
+      "polygyny",
+      "polygynous",
+      "polyandrist",
+      "polyandrous",
+      "anthropology",
+      "philanthropy",
+      "gynecology",
+      "monogamy",
+      "bigamy",
+      "misanthropy",
+      "misogyny",
+      "misogamy"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "many",
+        "several",
+        "multiple",
+        "plural*",
+        "two or more",
+        "more than one"
+      ],
+      [
+        "husband*",
+        "men",
+        "man",
+        "male*"
+      ]
+    ]
+  },
+  {
+    "id": "polyandrous",
+    "word": "polyandrous",
+    "sessionId": "s03",
+    "pronunciation": "pol'-ee-AN'-drəs",
+    "partOfSpeech": "adjective",
+    "definition": "Having a plurality of husbands",
+    "roots": [
+      "polys",
+      "andros",
+      "suffix-ous"
+    ],
+    "relatedWords": [
+      "polygamist",
+      "polygamy",
+      "polygamous",
+      "polygynist",
+      "polygyny",
+      "polygynous",
+      "polyandrist",
+      "polyandry",
+      "ambidextrous",
+      "dexterous",
+      "monogamous",
+      "bigamous",
+      "misogynous",
+      "misogamous"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "many",
+        "several",
+        "multiple",
+        "plural*",
+        "two or more",
+        "more than one"
+      ],
+      [
+        "husband*",
+        "men",
+        "man",
+        "male*"
+      ]
+    ]
+  },
+  {
+    "id": "misanthropist",
+    "word": "misanthropist",
+    "sessionId": "s03",
+    "pronunciation": "mis-AN'-thrə-pist",
+    "partOfSpeech": "noun",
+    "definition": "One who hates the human race",
+    "explanation": "Misanthrope, misogynist, and misogamist are built on the Greek root misein, to hate. The misanthrope (or misanthropist) hates mankind (Greek anthropos, mankind).",
+    "roots": [
+      "misein",
+      "anthropos",
+      "suffix-ist"
+    ],
+    "parts": [
+      "misanthrop",
+      "ist"
+    ],
+    "relatedWords": [
+      "misanthrope",
+      "misogynist",
+      "misogamist",
+      "misanthropy",
+      "misanthropic",
+      "misogyny",
+      "misogynous",
+      "misogynistic",
+      "misogamy",
+      "misogamous",
+      "anthropology",
+      "anthropologist",
+      "anthropological",
+      "philanthropist",
+      "philanthropy",
+      "philanthropic",
+      "egoist",
+      "egotist",
+      "altruist",
+      "gynecologist",
+      "monogamist",
+      "bigamist",
+      "polygamist",
+      "polygynist",
+      "polyandrist"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "hat*",
+        "dislik*",
+        "despis*",
+        "loath*",
+        "detest*",
+        "contempt*"
+      ],
+      [
+        "human*",
+        "mankind",
+        "people",
+        "humankind",
+        "everyone",
+        "person*",
+        "others"
+      ]
+    ]
+  },
+  {
+    "id": "misanthropy",
+    "word": "misanthropy",
+    "sessionId": "s03",
+    "pronunciation": "mis-AN'-thrə-pee",
+    "partOfSpeech": "noun",
+    "definition": "Hatred of mankind",
+    "roots": [
+      "misein",
+      "anthropos",
+      "suffix-y"
+    ],
+    "parts": [
+      "misanthrop",
+      "y"
+    ],
+    "relatedWords": [
+      "misanthrope",
+      "misogynist",
+      "misogamist",
+      "misanthropist",
+      "misanthropic",
+      "misogyny",
+      "misogynous",
+      "misogynistic",
+      "misogamy",
+      "misogamous",
+      "anthropology",
+      "anthropologist",
+      "anthropological",
+      "philanthropist",
+      "philanthropy",
+      "philanthropic",
+      "gynecology",
+      "monogamy",
+      "bigamy",
+      "polygamy",
+      "polygyny",
+      "polyandry"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "hat*",
+        "dislik*",
+        "despis*",
+        "loath*",
+        "detest*",
+        "contempt*"
+      ],
+      [
+        "human*",
+        "mankind",
+        "people",
+        "humankind",
+        "everyone",
+        "person*",
+        "others"
+      ]
+    ]
+  },
+  {
+    "id": "misanthropic",
+    "word": "misanthropic",
+    "sessionId": "s03",
+    "pronunciation": "mis'-ən-THROP'-ik",
+    "partOfSpeech": "adjective",
+    "definition": "Hating mankind",
+    "roots": [
+      "misein",
+      "anthropos"
+    ],
+    "parts": [
+      "misanthrop",
+      "ic"
+    ],
+    "relatedWords": [
+      "misanthrope",
+      "misogynist",
+      "misogamist",
+      "misanthropist",
+      "misanthropy",
+      "misogyny",
+      "misogynous",
+      "misogynistic",
+      "misogamy",
+      "misogamous",
+      "anthropology",
+      "anthropologist",
+      "anthropological",
+      "philanthropist",
+      "philanthropy",
+      "philanthropic"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "hat*",
+        "dislik*",
+        "despis*",
+        "loath*",
+        "detest*",
+        "contempt*"
+      ],
+      [
+        "human*",
+        "mankind",
+        "people",
+        "humankind",
+        "everyone",
+        "person*",
+        "others"
+      ]
+    ]
+  },
+  {
+    "id": "misogyny",
+    "word": "misogyny",
+    "sessionId": "s03",
+    "pronunciation": "mə-SOJ'-ə-nee",
+    "partOfSpeech": "noun",
+    "definition": "Hatred of women",
+    "roots": [
+      "misein",
+      "gyne",
+      "suffix-y"
+    ],
+    "parts": [
+      "misogyn",
+      "y"
+    ],
+    "relatedWords": [
+      "misanthrope",
+      "misogynist",
+      "misogamist",
+      "misanthropist",
+      "misanthropy",
+      "misanthropic",
+      "misogynous",
+      "misogynistic",
+      "misogamy",
+      "misogamous",
+      "gynecologist",
+      "gynecology",
+      "gynecological",
+      "polygynist",
+      "polygyny",
+      "polygynous",
+      "anthropology",
+      "philanthropy",
+      "monogamy",
+      "bigamy",
+      "polygamy",
+      "polyandry"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "hat*",
+        "dislik*",
+        "despis*",
+        "loath*",
+        "detest*",
+        "contempt*"
+      ],
+      [
+        "wom*",
+        "female*"
+      ]
+    ]
+  },
+  {
+    "id": "misogynous",
+    "word": "misogynous",
+    "sessionId": "s03",
+    "pronunciation": "mə-SOJ'-ə-nəs",
+    "partOfSpeech": "adjective",
+    "definition": "Hating women",
+    "roots": [
+      "misein",
+      "gyne",
+      "suffix-ous"
+    ],
+    "parts": [
+      "misogyn",
+      "ous"
+    ],
+    "relatedWords": [
+      "misanthrope",
+      "misogynist",
+      "misogamist",
+      "misanthropist",
+      "misanthropy",
+      "misanthropic",
+      "misogyny",
+      "misogynistic",
+      "misogamy",
+      "misogamous",
+      "gynecologist",
+      "gynecology",
+      "gynecological",
+      "polygynist",
+      "polygyny",
+      "polygynous",
+      "ambidextrous",
+      "dexterous",
+      "monogamous",
+      "bigamous",
+      "polygamous",
+      "polyandrous"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "hat*",
+        "dislik*",
+        "despis*",
+        "loath*",
+        "detest*",
+        "contempt*"
+      ],
+      [
+        "wom*",
+        "female*"
+      ]
+    ]
+  },
+  {
+    "id": "misogynistic",
+    "word": "misogynistic",
+    "sessionId": "s03",
+    "pronunciation": "mə-soj'-ə-NIS'-tik",
+    "partOfSpeech": "adjective",
+    "definition": "Hating women",
+    "roots": [
+      "misein",
+      "gyne"
+    ],
+    "parts": [
+      "misogynist",
+      "ic"
+    ],
+    "relatedWords": [
+      "misanthrope",
+      "misogynist",
+      "misogamist",
+      "misanthropist",
+      "misanthropy",
+      "misanthropic",
+      "misogyny",
+      "misogynous",
+      "misogamy",
+      "misogamous",
+      "gynecologist",
+      "gynecology",
+      "gynecological",
+      "polygynist",
+      "polygyny",
+      "polygynous"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "hat*",
+        "dislik*",
+        "despis*",
+        "loath*",
+        "detest*",
+        "contempt*"
+      ],
+      [
+        "wom*",
+        "female*"
+      ]
+    ]
+  },
+  {
+    "id": "misogamy",
+    "word": "misogamy",
+    "sessionId": "s03",
+    "pronunciation": "mə-SOG'-ə-mee",
+    "partOfSpeech": "noun",
+    "definition": "Hatred of marriage",
+    "roots": [
+      "misein",
+      "gamos",
+      "suffix-y"
+    ],
+    "parts": [
+      "misogam",
+      "y"
+    ],
+    "relatedWords": [
+      "misanthrope",
+      "misogynist",
+      "misogamist",
+      "misanthropist",
+      "misanthropy",
+      "misanthropic",
+      "misogyny",
+      "misogynous",
+      "misogynistic",
+      "misogamous",
+      "monogamist",
+      "monogamy",
+      "monogamous",
+      "bigamist",
+      "bigamy",
+      "bigamous",
+      "polygamist",
+      "polygamy",
+      "polygamous",
+      "anthropology",
+      "philanthropy",
+      "gynecology",
+      "polygyny",
+      "polyandry"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "hat*",
+        "dislik*",
+        "despis*",
+        "loath*",
+        "detest*",
+        "contempt*",
+        "avoid*",
+        "against"
+      ],
+      [
+        "marri*",
+        "marry",
+        "wedlock",
+        "matrimony",
+        "wedding*"
+      ]
+    ]
+  },
+  {
+    "id": "misogamous",
+    "word": "misogamous",
+    "sessionId": "s03",
+    "pronunciation": "mə-SOG'-ə-məs",
+    "partOfSpeech": "adjective",
+    "definition": "Pertaining to hatred of marriage",
+    "roots": [
+      "misein",
+      "gamos",
+      "suffix-ous"
+    ],
+    "parts": [
+      "misogam",
+      "ous"
+    ],
+    "relatedWords": [
+      "misanthrope",
+      "misogynist",
+      "misogamist",
+      "misanthropist",
+      "misanthropy",
+      "misanthropic",
+      "misogyny",
+      "misogynous",
+      "misogynistic",
+      "misogamy",
+      "monogamist",
+      "monogamy",
+      "monogamous",
+      "bigamist",
+      "bigamy",
+      "bigamous",
+      "polygamist",
+      "polygamy",
+      "polygamous",
+      "ambidextrous",
+      "dexterous",
+      "polygynous",
+      "polyandrous"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "hat*",
+        "dislik*",
+        "despis*",
+        "loath*",
+        "detest*",
+        "contempt*",
+        "avoid*",
+        "against"
+      ],
+      [
+        "marri*",
+        "marry",
+        "wedlock",
+        "matrimony",
+        "wedding*"
+      ]
+    ]
+  },
+  {
+    "id": "asceticism",
+    "word": "asceticism",
+    "sessionId": "s03",
+    "pronunciation": "ə-SET'-ə-siz-əm",
+    "partOfSpeech": "noun",
+    "definition": "The philosophy of living austerely; devotion to a lonely and austere life",
+    "explanation": "Ascetic is from the Greek word asketes, monk or hermit. That person is an ascetic who leads an existence, voluntarily of course, that compares in austerity, simplicity, and rigorous hardship with the life of a monk. The practice is asceticism.",
+    "roots": [
+      "asketes"
+    ],
+    "relatedWords": [
+      "ascetic"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "austere*",
+        "austerity",
+        "self-denial",
+        "self denial",
+        "deni*",
+        "abstain*",
+        "abstinen*",
+        "simpl*",
+        "plain",
+        "lonely",
+        "solitary",
+        "monk*",
+        "hermit*",
+        "frugal*",
+        "spartan",
+        "harsh*",
+        "strict*",
+        "without pleasure*"
+      ]
+    ]
   }
 ]

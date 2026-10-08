@@ -156,7 +156,7 @@
     {
       "number": 3,
       "chapter": 3,
-      "imported": false,
+      "imported": true,
       "kind": "lesson"
     },
     {

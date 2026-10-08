@@ -32,11 +32,15 @@ describe('journey', () => {
     expect(unlockedWordIds(p)).toEqual(content.sessionByNumber(1)!.wordIds);
   });
 
-  it('an unlocked but unimported session is reported as unavailable', () => {
-    completeSession('s01', result);
-    completeSession('s02', result);
-    expect(sessionStatus(progressStore.get(), 3)).toBe('unavailable');
-    expect(currentSessionNumber(progressStore.get())).toBe(3);
+  it('after the last imported session, the next one is unavailable (or the book is finished)', () => {
+    content.sessions.forEach((s) => completeSession(s.id, result));
+    const next = content.sessions.length + 1;
+    if (next <= content.totalSessions) {
+      expect(sessionStatus(progressStore.get(), next)).toBe('unavailable');
+      expect(currentSessionNumber(progressStore.get())).toBe(next);
+    } else {
+      expect(content.sessions.every((s) => sessionStatus(progressStore.get(), s.number) === 'completed')).toBe(true);
+    }
   });
 
   it('replaying keeps the best mastery and never re-locks', () => {

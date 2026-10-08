@@ -19,7 +19,7 @@ interface QBase {
 export type Question =
   | (QBase & {
       kind: 'choice';
-      variant: 'meaning' | 'reverse' | 'root' | 'family' | 'context';
+      variant: 'meaning' | 'reverse' | 'root' | 'family' | 'context' | 'book' | 'odd-one-out' | 'complete-family';
       prompt: string;
       /** Large display text (word, root or sentence). */
       focus?: string;
@@ -27,9 +27,16 @@ export type Question =
       answerId: string;
       reveal: { title: string; body: string };
       rootId?: string;
+      /** Extra context shown above the options, e.g. the rest of a word family. */
+      chips?: string[];
     })
-  | (QBase & { kind: 'yesno'; prompt: string; answer: boolean; source?: string })
-  | (QBase & { kind: 'match'; prompt: string; pairs: { wordId: string; left: string; right: string }[]; source?: string })
+  | (QBase & { kind: 'yesno'; prompt: string; answer: boolean; labels?: [string, string]; source?: string })
+  | (QBase & {
+      kind: 'match';
+      prompt: string;
+      pairs: { key: string; wordId?: string; left: string; right: string }[];
+      source?: string;
+    })
   | (QBase & {
       kind: 'build';
       prompt: string;
@@ -39,7 +46,9 @@ export type Question =
       options: string[];
     })
   | (QBase & { kind: 'type-meaning'; wordId: string })
-  | (QBase & { kind: 'type-word'; clue: string; wordId: string; source?: string });
+  | (QBase & { kind: 'type-word'; clue: string; answers: string[]; wordId?: string; source?: string })
+  /** Self-assessed: think, reveal the book's answer, then say whether you had it. */
+  | (QBase & { kind: 'reveal'; prompt: string; term: string; answer: string; source?: string });
 
 export type QuestionKind = Question['kind'];
 
@@ -88,7 +97,10 @@ export function meaningQuestion(word: Word, pool: Word[], rng: Rng, id = `meanin
 
 export function reverseQuestion(word: Word, pool: Word[], rng: Rng, id = `reverse:${word.id}`): Question {
   const distractors = sample(
-    distinctBy(pool.filter((w) => headword(w) !== headword(word)), (w) => headword(w)),
+    distinctBy(
+      pool.filter((w) => headword(w) !== headword(word) && w.definition !== word.definition),
+      (w) => headword(w),
+    ),
     3,
     rng,
   );
@@ -163,7 +175,7 @@ export function contextQuestion(word: Word, pool: Word[], rng: Rng): Question | 
   if (!examples.length) return null;
   const sentence = sample(examples, 1, rng)[0];
   const wrong = sample(
-    distinctBy(pool.filter((w) => headword(w) !== headword(word)), (w) => headword(w)),
+    distinctBy(pool.filter((w) => headword(w) !== headword(word) && w.definition !== word.definition), (w) => headword(w)),
     3,
     rng,
   );
@@ -206,46 +218,151 @@ export function buildQuestion(word: Word, pool: Word[], rng: Rng, c: Content = c
 }
 
 export function matchQuestion(words: Word[], rng: Rng, id: string, pool: Word[] = words): Question {
-  const pairs = shuffle(words, rng).map((w) => ({ wordId: w.id, left: displayWord(w, pool), right: w.definition }));
+  const pairs = shuffle(words, rng).map((w) => ({ key: w.id, wordId: w.id, left: displayWord(w, pool), right: w.definition }));
   return { id, kind: 'match', wordIds: words.map((w) => w.id), prompt: 'Match each word to its meaning.', pairs };
 }
 
 /** The book's own exercises, turned into one or more questions. */
-export function exerciseQuestions(ex: Exercise, c: Content = content, chunk = 5): Question[] {
-  const pool = c.wordsThrough(c.session(ex.sessionId)!.number);
-  if (ex.type === 'match') {
-    const rounds: Question[] = [];
-    for (let i = 0; i < ex.pairs.length; i += chunk) {
-      const slice = ex.pairs.slice(i, i + chunk);
-      rounds.push({
-        id: `${ex.id}:${i / chunk}`,
-        kind: 'match',
+export function exerciseQuestions(ex: Exercise, rng: Rng, c: Content = content, chunk = 5): Question[] {
+  const session = c.session(ex.sessionId)!;
+  const pool = c.wordsThrough(session.number);
+  const ids = (wordId?: string) => (wordId ? [wordId] : []);
+  switch (ex.type) {
+    case 'match': {
+      const rounds: Question[] = [];
+      for (let i = 0; i < ex.pairs.length; i += chunk) {
+        const slice = ex.pairs.slice(i, i + chunk);
+        rounds.push({
+          id: `${ex.id}:${i / chunk}`,
+          kind: 'match',
+          source: ex.title,
+          wordIds: slice.flatMap((p) => ids(p.wordId)),
+          prompt: ex.instructions ?? 'Match each word to its meaning.',
+          pairs: slice.map((p, j) => ({
+            key: `${i + j}`,
+            wordId: p.wordId,
+            left: p.wordId ? displayWord(c.word(p.wordId), pool) : p.word,
+            right: p.clue,
+          })),
+        });
+      }
+      return rounds;
+    }
+    case 'yesno':
+      return ex.items.map((it, i) => ({
+        id: `${ex.id}:${i}`,
+        kind: 'yesno',
         source: ex.title,
-        wordIds: slice.map((p) => p.wordId),
-        prompt: ex.instructions ?? 'Match each word to its meaning.',
-        pairs: slice.map((p) => ({ wordId: p.wordId, left: displayWord(c.word(p.wordId), pool), right: p.clue })),
+        wordIds: ids(it.wordId),
+        prompt: it.question,
+        answer: it.answer,
+        labels: ex.labels,
+      }));
+    case 'recall':
+      return ex.items.map((it, i) => ({
+        id: `${ex.id}:${i}`,
+        kind: 'type-word',
+        source: ex.title,
+        wordIds: ids(it.wordId),
+        clue: it.clue,
+        answers: it.answers,
+        wordId: it.wordId,
+      }));
+    case 'choice':
+      return ex.items.map((it, i) => {
+        const word = it.wordId ? c.word(it.wordId) : undefined;
+        return {
+          id: `${ex.id}:${i}`,
+          kind: 'choice',
+          variant: 'book',
+          wordIds: ids(it.wordId),
+          prompt: ex.instructions ?? 'Choose the best answer.',
+          focus: it.question,
+          options: it.options.map((o) => ({ id: o, label: o })),
+          answerId: it.answer,
+          reveal: { title: it.answer, body: word?.definition ?? '' },
+        } satisfies Question;
+      });
+    case 'roots': {
+      const meanings = distinctBy(ex.items.map((it) => it.meaning), (m) => m.toLowerCase());
+      return ex.items.map((it, i) => {
+        const wrong = sample(
+          meanings.filter((m) => m.toLowerCase() !== it.meaning.toLowerCase()),
+          3,
+          rng,
+        );
+        return {
+          id: `${ex.id}:${i}`,
+          kind: 'choice',
+          variant: 'root',
+          rootId: it.rootId,
+          wordIds: [],
+          prompt: 'What does this root mean?',
+          focus: it.root,
+          options: shuffle([it.meaning, ...wrong], rng).map((m) => ({ id: m, label: m })),
+          answerId: it.meaning,
+          reveal: { title: `${it.root} = ${it.meaning}`, body: it.example ? `As in ${it.example}.` : '' },
+        } satisfies Question;
       });
     }
-    return rounds;
+    case 'teaser':
+      return ex.items.map((it, i) => ({
+        id: `${ex.id}:${i}`,
+        kind: 'reveal',
+        source: ex.title,
+        wordIds: [],
+        prompt: ex.instructions ?? 'Recognizing the roots, can you figure out the meaning?',
+        term: it.term,
+        answer: it.answer,
+      }));
   }
-  if (ex.type === 'yesno') {
-    return ex.items.map((it, i) => ({
-      id: `${ex.id}:${i}`,
-      kind: 'yesno',
-      source: ex.title,
-      wordIds: [it.wordId],
-      prompt: it.question,
-      answer: it.answer,
-    }));
-  }
-  return ex.items.map((it, i) => ({
-    id: `${ex.id}:${i}`,
-    kind: 'type-word',
-    source: ex.title,
-    wordIds: [it.wordId],
-    clue: it.clue,
-    wordId: it.wordId,
-  }));
+}
+
+/** "Which of these is NOT built on the same root?" — three family members, one outsider. */
+export function oddOneOutQuestion(root: Root, family: Word[], pool: Word[], rng: Rng): Question | null {
+  const insiders = distinctBy(family.filter((w) => pool.some((p) => p.id === w.id)), (w) => headword(w));
+  const outsiders = pool.filter((w) => !w.roots.includes(root.id) && !family.some((f) => f.id === w.id));
+  if (insiders.length < 3 || !outsiders.length) return null;
+  const odd = sample(outsiders, 1, rng)[0];
+  const three = sample(insiders, 3, rng);
+  return {
+    id: `odd:${root.id}:${odd.id}`,
+    kind: 'choice',
+    variant: 'odd-one-out',
+    rootId: root.id,
+    wordIds: [odd.id, ...three.map((w) => w.id)],
+    prompt: 'Odd one out',
+    focus: 'Which word is not built on the same root as the others?',
+    options: shuffle([odd, ...three], rng).map((w) => ({ id: w.id, label: w.word })),
+    answerId: odd.id,
+    reveal: { title: odd.word, body: `The others share ${root.value.toUpperCase()} (${root.meaning}).` },
+  };
+}
+
+/** Root + part of its family shown; pick the member that completes it. */
+export function completeFamilyQuestion(root: Root, family: Word[], pool: Word[], rng: Rng): Question | null {
+  const members = distinctBy(family.filter((w) => pool.some((p) => p.id === w.id)), (w) => headword(w));
+  const outsiders = distinctBy(
+    pool.filter((w) => !w.roots.includes(root.id) && !family.some((f) => f.id === w.id)),
+    (w) => headword(w),
+  );
+  if (members.length < 3 || outsiders.length < 3) return null;
+  const shuffled = shuffle(members, rng);
+  const missing = shuffled[0];
+  const shown = shuffled.slice(1, 4);
+  return {
+    id: `complete:${root.id}:${missing.id}`,
+    kind: 'choice',
+    variant: 'complete-family',
+    rootId: root.id,
+    wordIds: [missing.id],
+    prompt: 'Complete the family',
+    focus: `${root.value.toUpperCase()} · ${root.meaning}`,
+    chips: shown.map((w) => w.word),
+    options: shuffle([missing, ...sample(outsiders, 3, rng)], rng).map((w) => ({ id: w.id, label: w.word })),
+    answerId: missing.id,
+    reveal: { title: missing.word, body: missing.definition },
+  };
 }
 
 /**
@@ -268,12 +385,12 @@ export function buildChallenge(pool: Word[], rng: Rng, count = 10, c: Content = 
     words.map((w) => meaningQuestion(w, pool, rng, `ch-meaning:${w.id}`)),
     words.map((w) => reverseQuestion(w, pool, rng, `ch-reverse:${w.id}`)),
     shuffle(
-      exercises.filter((e) => e.type === 'yesno').flatMap((e) => exerciseQuestions(e, c)),
+      exercises.filter((e) => e.type === 'yesno' || e.type === 'choice').flatMap((e) => exerciseQuestions(e, rng, c)),
       rng,
     ),
     words.map((w) => ({ id: `ch-type:${w.id}`, kind: 'type-meaning' as const, wordIds: [w.id], wordId: w.id })),
     shuffle(
-      exercises.filter((e) => e.type === 'recall').flatMap((e) => exerciseQuestions(e, c)),
+      exercises.filter((e) => e.type === 'recall').flatMap((e) => exerciseQuestions(e, rng, c)),
       rng,
     ),
     roots.map((r) => rootQuestion(r, knownRoots, rng, `ch-root:${r.id}`)),

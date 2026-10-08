@@ -35,6 +35,10 @@ export interface Session {
   id: string;
   number: number;
   chapter: number;
+  /** 'review' = a comprehensive test: no new vocabulary, only earlier sessions. */
+  kind: 'lesson' | 'review';
+  /** For reviews: the session range being tested, e.g. [1, 17]. */
+  covers?: [number, number];
   title: string;
   subtitle?: string;
   /** Short framing shown on the intro screen (from the book). */
@@ -49,9 +53,25 @@ export interface Session {
 
 export type Section =
   | { kind: 'ideas'; heading?: string; wordIds: string[] }
-  | { kind: 'root'; rootId: string; wordIds: string[] }
+  /** One of the book's numbered headings: the roots it explains, then the words built on them. */
+  | { kind: 'topic'; heading?: string; rootIds: string[]; wordIds: string[] }
+  /** Words introduced without an idea or a root. */
+  | { kind: 'words'; heading?: string; wordIds: string[] }
   | { kind: 'pronounce'; heading?: string; wordIds: string[] }
-  | { kind: 'exercise'; exerciseId: string };
+  | { kind: 'exercise'; exerciseId: string }
+  /** Review sessions only: app-generated questions over the covered sessions. */
+  | { kind: 'generate'; mode: GenerateMode; count: number };
+
+export type GenerateMode =
+  | 'meaning'
+  | 'root'
+  | 'family'
+  | 'odd-one-out'
+  | 'complete-family'
+  | 'build'
+  | 'context'
+  | 'recall'
+  | 'challenge';
 
 export interface Word {
   id: string;
@@ -89,7 +109,13 @@ export interface Root {
   distractors: string[];
 }
 
-export type Exercise = MatchExercise | YesNoExercise | RecallExercise;
+export type Exercise =
+  | MatchExercise
+  | YesNoExercise
+  | RecallExercise
+  | ChoiceExercise
+  | RootsExercise
+  | TeaserExercise;
 
 interface ExerciseBase {
   id: string;
@@ -99,19 +125,46 @@ interface ExerciseBase {
   instructions?: string;
 }
 
+/*
+ * Exercise items carry `wordId` when the item is about a word the app knows;
+ * the book sometimes tests forms it never lists for pronunciation, in which
+ * case only the text is kept.
+ */
+
 export interface MatchExercise extends ExerciseBase {
   type: 'match';
-  pairs: { wordId: string; clue: string }[];
+  pairs: { wordId?: string; word: string; clue: string }[];
 }
 
 export interface YesNoExercise extends ExerciseBase {
   type: 'yesno';
-  items: { question: string; answer: boolean; wordId: string }[];
+  /** Button labels; defaults to Yes / No. The first label means `answer: true`. */
+  labels?: [string, string];
+  items: { question: string; answer: boolean; wordId?: string }[];
 }
 
 export interface RecallExercise extends ExerciseBase {
   type: 'recall';
-  items: { clue: string; wordId: string }[];
+  /** `answers` lists every spelling the book's key accepts; the first is shown. */
+  items: { clue: string; answers: string[]; wordId?: string }[];
+}
+
+/** The book's "(a) … (b) … (c) …" questions. */
+export interface ChoiceExercise extends ExerciseBase {
+  type: 'choice';
+  items: { question: string; options: string[]; answer: string; wordId?: string }[];
+}
+
+/** "Can you recognize roots?" / "Review of etymology": root → meaning. */
+export interface RootsExercise extends ExerciseBase {
+  type: 'roots';
+  items: { root: string; meaning: string; example?: string; rootId?: string }[];
+}
+
+/** "Teaser questions for the amateur etymologist" — self-assessed, answered from the book. */
+export interface TeaserExercise extends ExerciseBase {
+  type: 'teaser';
+  items: { term: string; answer: string }[];
 }
 
 export interface ContentBundle {

@@ -2,48 +2,58 @@
   {
     "id": "s01-work",
     "sessionId": "s01",
-    "type": "match",
     "title": "Can you work with the words?",
     "instructions": "Match each personality with the appropriate characteristic, action, or attitude.",
+    "type": "match",
     "pairs": [
       {
         "wordId": "egoist",
+        "word": "egoist",
         "clue": "believes in self-advancement"
       },
       {
         "wordId": "egotist",
+        "word": "egotist",
         "clue": "talks about accomplishments"
       },
       {
         "wordId": "altruist",
+        "word": "altruist",
         "clue": "is interested in the welfare of others"
       },
       {
         "wordId": "introvert",
+        "word": "introvert",
         "clue": "turns thoughts inward"
       },
       {
         "wordId": "extrovert",
+        "word": "extrovert",
         "clue": "turns thoughts outward"
       },
       {
         "wordId": "ambivert",
+        "word": "ambivert",
         "clue": "turns thoughts both inward and outward"
       },
       {
         "wordId": "misanthrope",
+        "word": "misanthrope",
         "clue": "hates people"
       },
       {
         "wordId": "misogynist",
+        "word": "misogynist",
         "clue": "hates women"
       },
       {
         "wordId": "misogamist",
+        "word": "misogamist",
         "clue": "hates marriage"
       },
       {
         "wordId": "ascetic",
+        "word": "ascetic",
         "clue": "does not pursue pleasures of the flesh"
       }
     ]
@@ -51,9 +61,9 @@
   {
     "id": "s01-understand",
     "sessionId": "s01",
-    "type": "yesno",
     "title": "Do you understand the words?",
     "instructions": "Answer quickly, without looking back at any definitions.",
+    "type": "yesno",
     "items": [
       {
         "wordId": "egoist",
@@ -110,81 +120,117 @@
   {
     "id": "s01-recall",
     "sessionId": "s01",
-    "type": "recall",
     "title": "Can you recall the words?",
     "instructions": "Recall each word without looking back — and spell it correctly.",
+    "type": "recall",
     "items": [
       {
-        "wordId": "ascetic",
-        "clue": "Who lives a lonely, austere life?"
+        "clue": "Who lives a lonely, austere life?",
+        "answers": [
+          "ascetic"
+        ],
+        "wordId": "ascetic"
       },
       {
-        "wordId": "extrovert",
-        "clue": "Whose interests are turned outward?"
+        "clue": "Whose interests are turned outward?",
+        "answers": [
+          "extrovert"
+        ],
+        "wordId": "extrovert"
       },
       {
-        "wordId": "egoist",
-        "clue": "Who is supremely selfish?"
+        "clue": "Who is supremely selfish?",
+        "answers": [
+          "egoist"
+        ],
+        "wordId": "egoist"
       },
       {
-        "wordId": "misanthrope",
-        "clue": "Who hates people?"
+        "clue": "Who hates people?",
+        "answers": [
+          "misanthrope"
+        ],
+        "wordId": "misanthrope"
       },
       {
-        "wordId": "ambivert",
-        "clue": "Whose interests are turned both inward and outward?"
+        "clue": "Whose interests are turned both inward and outward?",
+        "answers": [
+          "ambivert"
+        ],
+        "wordId": "ambivert"
       },
       {
-        "wordId": "egotist",
-        "clue": "Who is incredibly conceited?"
+        "clue": "Who is incredibly conceited?",
+        "answers": [
+          "egotist"
+        ],
+        "wordId": "egotist"
       },
       {
-        "wordId": "altruist",
-        "clue": "Who is more interested in the welfare of others than in their own?"
+        "clue": "Who is more interested in the welfare of others than in their own?",
+        "answers": [
+          "altruist"
+        ],
+        "wordId": "altruist"
       },
       {
-        "wordId": "misogynist",
-        "clue": "Who hates women?"
+        "clue": "Who hates women?",
+        "answers": [
+          "misogynist"
+        ],
+        "wordId": "misogynist"
       },
       {
-        "wordId": "introvert",
-        "clue": "Whose interests are turned inward?"
+        "clue": "Whose interests are turned inward?",
+        "answers": [
+          "introvert"
+        ],
+        "wordId": "introvert"
       },
       {
-        "wordId": "misogamist",
-        "clue": "Who hates marriage?"
+        "clue": "Who hates marriage?",
+        "answers": [
+          "misogamist"
+        ],
+        "wordId": "misogamist"
       }
     ]
   },
   {
     "id": "s02-work-1",
     "sessionId": "s02",
-    "type": "match",
     "title": "Can you work with the words?",
     "instructions": "Match definitions to words.",
+    "type": "match",
     "pairs": [
       {
         "wordId": "ego",
+        "word": "ego",
         "clue": "one's concept of oneself"
       },
       {
         "wordId": "egocentric",
+        "word": "egocentric",
         "clue": "one who is excessively fixated on their own desires, needs, etc."
       },
       {
         "wordId": "altruism",
+        "word": "altruism",
         "clue": "philosophy of putting another's welfare above one's own"
       },
       {
         "wordId": "alternate-verb",
+        "word": "to alternate",
         "clue": "to take one, skip one, etc."
       },
       {
         "wordId": "alter",
+        "word": "to alter",
         "clue": "to change"
       },
       {
         "wordId": "altercation",
+        "word": "altercation",
         "clue": "argument"
       }
     ]
@@ -192,32 +238,38 @@
   {
     "id": "s02-work-2",
     "sessionId": "s02",
-    "type": "match",
     "title": "Can you work with the words?",
     "instructions": "Match definitions to words.",
+    "type": "match",
     "pairs": [
       {
         "wordId": "egomaniacal",
+        "word": "egomaniacal",
         "clue": "morbidly, obsessively wrapped up in oneself"
       },
       {
         "wordId": "altruistic",
+        "word": "altruistic",
         "clue": "interested in the welfare of others"
       },
       {
         "wordId": "alternative",
+        "word": "alternative",
         "clue": "a choice"
       },
       {
         "wordId": "alteration",
+        "word": "alteration",
         "clue": "a change"
       },
       {
         "wordId": "alter-ego",
+        "word": "alter ego",
         "clue": "one's other self"
       },
       {
         "wordId": "alternate-adj",
+        "word": "alternate",
         "clue": "other possible"
       }
     ]
@@ -225,9 +277,9 @@
   {
     "id": "s02-understand",
     "sessionId": "s02",
-    "type": "yesno",
     "title": "Do you understand the words?",
     "instructions": "If you have begun to understand these thirteen words, you will be able to respond to the following questions.",
+    "type": "yesno",
     "items": [
       {
         "wordId": "ego",
@@ -289,41 +341,774 @@
   {
     "id": "s02-recall",
     "sessionId": "s02",
-    "type": "recall",
     "title": "Can you recall the words?",
     "instructions": "Summon each word from your mind when a brief definition is offered. Check your spelling.",
+    "type": "recall",
     "items": [
       {
-        "wordId": "alter-ego",
-        "clue": "one's other self"
+        "clue": "one's other self",
+        "answers": [
+          "alter ego"
+        ],
+        "wordId": "alter-ego"
       },
       {
-        "wordId": "alter",
-        "clue": "to change"
+        "clue": "to change",
+        "answers": [
+          "alter"
+        ],
+        "wordId": "alter"
       },
       {
-        "wordId": "altercation",
-        "clue": "a heated dispute"
+        "clue": "a heated dispute",
+        "answers": [
+          "altercation"
+        ],
+        "wordId": "altercation"
       },
       {
-        "wordId": "egomaniacal",
-        "clue": "excessively, morbidly obsessed with one's own needs, desires, or ambitions"
+        "clue": "excessively, morbidly obsessed with one's own needs, desires, or ambitions",
+        "answers": [
+          "egomaniacal"
+        ],
+        "wordId": "egomaniacal"
       },
       {
-        "wordId": "altruistic",
-        "clue": "unselfish; more interested in the welfare of others than in one's own"
+        "clue": "unselfish; more interested in the welfare of others than in one's own",
+        "answers": [
+          "altruistic"
+        ],
+        "wordId": "altruistic"
       },
       {
-        "wordId": "egocentric",
-        "clue": "utterly involved with oneself; self-centered"
+        "clue": "utterly involved with oneself; self-centered",
+        "answers": [
+          "egocentric"
+        ],
+        "wordId": "egocentric"
       },
       {
-        "wordId": "alternative",
-        "clue": "a choice"
+        "clue": "a choice",
+        "answers": [
+          "alternative"
+        ],
+        "wordId": "alternative"
       },
       {
-        "wordId": "alternate-adj",
-        "clue": "one who substitutes for another"
+        "clue": "one who substitutes for another",
+        "answers": [
+          "alternate"
+        ],
+        "wordId": "alternate-adj"
+      }
+    ]
+  },
+  {
+    "id": "s03-etymology",
+    "sessionId": "s03",
+    "title": "Review of etymology",
+    "instructions": "Stop for a moment to review the roots, prefixes, and suffixes you have studied.",
+    "type": "roots",
+    "items": [
+      {
+        "root": "ego",
+        "meaning": "self, I",
+        "rootId": "ego"
+      },
+      {
+        "root": "alter",
+        "meaning": "other",
+        "rootId": "alter"
+      },
+      {
+        "root": "intro-",
+        "meaning": "inside",
+        "rootId": "intro-prefix"
+      },
+      {
+        "root": "extro-",
+        "meaning": "outside",
+        "rootId": "extro-prefix"
+      },
+      {
+        "root": "verto",
+        "meaning": "turn",
+        "rootId": "verto"
+      },
+      {
+        "root": "ambi-",
+        "meaning": "both",
+        "rootId": "ambi-prefix"
+      },
+      {
+        "root": "misein",
+        "meaning": "hate",
+        "rootId": "misein"
+      },
+      {
+        "root": "anthropos",
+        "meaning": "mankind",
+        "rootId": "anthropos"
+      },
+      {
+        "root": "gyne",
+        "meaning": "woman",
+        "rootId": "gyne"
+      },
+      {
+        "root": "gamos",
+        "meaning": "marriage",
+        "rootId": "gamos"
+      },
+      {
+        "root": "asketes",
+        "meaning": "monk",
+        "rootId": "asketes"
+      },
+      {
+        "root": "centrum",
+        "meaning": "center",
+        "rootId": "centrum"
+      },
+      {
+        "root": "mania",
+        "meaning": "madness",
+        "rootId": "mania"
+      },
+      {
+        "root": "dexter",
+        "meaning": "right hand",
+        "rootId": "dexter"
+      },
+      {
+        "root": "sinister",
+        "meaning": "left hand",
+        "rootId": "sinister"
+      },
+      {
+        "root": "gauche",
+        "meaning": "left hand",
+        "rootId": "gauche"
+      },
+      {
+        "root": "droit",
+        "meaning": "right hand",
+        "rootId": "droit"
+      },
+      {
+        "root": "monos",
+        "meaning": "one",
+        "rootId": "monos"
+      },
+      {
+        "root": "bi-",
+        "meaning": "two",
+        "rootId": "bi-prefix"
+      },
+      {
+        "root": "polys",
+        "meaning": "many",
+        "rootId": "polys"
+      },
+      {
+        "root": "andros",
+        "meaning": "male",
+        "rootId": "andros"
+      },
+      {
+        "root": "-ist",
+        "meaning": "person who (noun suffix)",
+        "rootId": "suffix-ist"
+      },
+      {
+        "root": "-y",
+        "meaning": "practice, custom, etc. (noun suffix)",
+        "rootId": "suffix-y"
+      },
+      {
+        "root": "-ous",
+        "meaning": "adjective suffix",
+        "rootId": "suffix-ous"
+      },
+      {
+        "root": "-ity",
+        "meaning": "quality, condition, etc. (noun suffix)",
+        "rootId": "suffix-ity"
+      }
+    ]
+  },
+  {
+    "id": "s03-work-1",
+    "sessionId": "s03",
+    "title": "Can you work with the words? (I)",
+    "instructions": "See how successfully you can match words and meanings!",
+    "type": "match",
+    "pairs": [
+      {
+        "wordId": "ambidextrous",
+        "word": "ambidextrous",
+        "clue": "capable of using both hands with equal skill"
+      },
+      {
+        "wordId": "dexterous",
+        "word": "dexterous",
+        "clue": "skillful"
+      },
+      {
+        "wordId": "sinister",
+        "word": "sinister",
+        "clue": "evil, threatening"
+      },
+      {
+        "wordId": "gauche",
+        "word": "gauche",
+        "clue": "awkward"
+      },
+      {
+        "wordId": "misanthropic",
+        "word": "misanthropic",
+        "clue": "hating mankind"
+      }
+    ]
+  },
+  {
+    "id": "s03-work-2",
+    "sessionId": "s03",
+    "title": "Can you work with the words? (II)",
+    "type": "match",
+    "pairs": [
+      {
+        "wordId": "anthropology",
+        "word": "anthropology",
+        "clue": "study of human development"
+      },
+      {
+        "wordId": "gynecology",
+        "word": "gynecology",
+        "clue": "study of female ailments"
+      },
+      {
+        "wordId": "monogamy",
+        "word": "monogamy",
+        "clue": "system of only one marriage"
+      },
+      {
+        "wordId": "bigamy",
+        "word": "bigamy",
+        "clue": "illegal plurality of marriages"
+      },
+      {
+        "wordId": "misogyny",
+        "word": "misogyny",
+        "clue": "hatred of women"
+      }
+    ]
+  },
+  {
+    "id": "s03-work-3",
+    "sessionId": "s03",
+    "title": "Can you work with the words? (III)",
+    "type": "match",
+    "pairs": [
+      {
+        "wordId": "polygamy",
+        "word": "polygamy",
+        "clue": "custom in which one man has many wives"
+      },
+      {
+        "wordId": "misogamy",
+        "word": "misogamy",
+        "clue": "hatred of marriage"
+      },
+      {
+        "wordId": "asceticism",
+        "word": "asceticism",
+        "clue": "devotion to a lonely and austere life"
+      },
+      {
+        "wordId": "philanthropy",
+        "word": "philanthropy",
+        "clue": "love of mankind"
+      },
+      {
+        "wordId": "adroitness",
+        "word": "adroitness",
+        "clue": "skill, cleverness"
+      }
+    ]
+  },
+  {
+    "id": "s03-work-4",
+    "sessionId": "s03",
+    "title": "Can you work with the words? (IV)",
+    "type": "match",
+    "pairs": [
+      {
+        "wordId": "polygynist",
+        "word": "polygynist",
+        "clue": "male with a plurality of wives"
+      },
+      {
+        "wordId": "polyandrist",
+        "word": "polyandrist",
+        "clue": "female with a plurality of husbands"
+      },
+      {
+        "wordId": "anthropologist",
+        "word": "anthropologist",
+        "clue": "student of the development of mankind"
+      },
+      {
+        "wordId": "gynecologist",
+        "word": "gynecologist",
+        "clue": "women's doctor"
+      },
+      {
+        "wordId": "philanthropist",
+        "word": "philanthropist",
+        "clue": "one who engages in charitable works"
+      }
+    ]
+  },
+  {
+    "id": "s03-understand",
+    "sessionId": "s03",
+    "title": "Do you understand the words?",
+    "type": "yesno",
+    "items": [
+      {
+        "wordId": "ambidextrous",
+        "question": "Can ambidextrous people use either the left or right hand equally well?",
+        "answer": true
+      },
+      {
+        "wordId": "dexterous",
+        "question": "Should a surgeon be manually dexterous?",
+        "answer": true
+      },
+      {
+        "wordId": "sinister",
+        "question": "Is a sinister-looking person frightening?",
+        "answer": true
+      },
+      {
+        "wordId": "gaucherie",
+        "question": "Is gaucherie a social asset?",
+        "answer": false
+      },
+      {
+        "wordId": "adroit",
+        "question": "Is an adroit speaker likely to be a successful lawyer?",
+        "answer": true
+      },
+      {
+        "wordId": "anthropology",
+        "question": "Is a student of anthropology interested in primitive tribes?",
+        "answer": true
+      },
+      {
+        "wordId": "gynecologist",
+        "question": "Does a gynecologist have more male than female patients?",
+        "answer": false
+      },
+      {
+        "wordId": "monogamy",
+        "question": "Is monogamy the custom in Western countries?",
+        "answer": true
+      },
+      {
+        "wordId": "misogamist",
+        "question": "Is a misogamist likely to show tendencies toward polygamy?",
+        "answer": false
+      },
+      {
+        "wordId": "bigamist",
+        "question": "Is a bigamist breaking the law?",
+        "answer": true
+      },
+      {
+        "wordId": "philanthropist",
+        "question": "Is a philanthropist generally altruistic?",
+        "answer": true
+      },
+      {
+        "wordId": "misanthropist",
+        "question": "Does a misanthropist enjoy human relationships?",
+        "answer": false
+      },
+      {
+        "wordId": "misogynist",
+        "question": "Does a misogynist enjoy female companionship?",
+        "answer": false
+      },
+      {
+        "wordId": "misogamous",
+        "question": "Are unmarried people necessarily misogamous?",
+        "answer": false
+      },
+      {
+        "wordId": "misogynous",
+        "question": "Are bachelors necessarily misogynous?",
+        "answer": false
+      },
+      {
+        "wordId": "asceticism",
+        "question": "Is asceticism compatible with luxurious living and the pursuit of pleasure?",
+        "answer": false
+      },
+      {
+        "wordId": "polyandrist",
+        "question": "Does a polyandrist have more than one husband?",
+        "answer": true
+      }
+    ]
+  },
+  {
+    "id": "s03-recall",
+    "sessionId": "s03",
+    "title": "Can you recall the words?",
+    "type": "recall",
+    "items": [
+      {
+        "clue": "philosophy of living austerely",
+        "answers": [
+          "asceticism"
+        ],
+        "wordId": "asceticism"
+      },
+      {
+        "clue": "hatred of women",
+        "answers": [
+          "misogyny"
+        ],
+        "wordId": "misogyny"
+      },
+      {
+        "clue": "hatred of marriage",
+        "answers": [
+          "misogamy"
+        ],
+        "wordId": "misogamy"
+      },
+      {
+        "clue": "hatred of mankind",
+        "answers": [
+          "misanthropy"
+        ],
+        "wordId": "misanthropy"
+      },
+      {
+        "clue": "skillful",
+        "answers": [
+          "dexterous"
+        ],
+        "wordId": "dexterous"
+      },
+      {
+        "clue": "awkward",
+        "answers": [
+          "gauche"
+        ],
+        "wordId": "gauche"
+      },
+      {
+        "clue": "evil, threatening",
+        "answers": [
+          "sinister"
+        ],
+        "wordId": "sinister"
+      },
+      {
+        "clue": "describing hatred of women (adj.)",
+        "answers": [
+          "misogynous",
+          "misogynistic"
+        ],
+        "wordId": "misogynous"
+      },
+      {
+        "clue": "skill",
+        "answers": [
+          "adroitness"
+        ],
+        "wordId": "adroitness"
+      },
+      {
+        "clue": "pertaining to hatred of marriage (adj.)",
+        "answers": [
+          "misogamous"
+        ],
+        "wordId": "misogamous"
+      },
+      {
+        "clue": "pertaining to hatred of mankind (adj.)",
+        "answers": [
+          "misanthropic"
+        ],
+        "wordId": "misanthropic"
+      },
+      {
+        "clue": "social custom of plural marriage",
+        "answers": [
+          "polygamy",
+          "polyandry",
+          "polygyny"
+        ],
+        "wordId": "polygamy"
+      },
+      {
+        "clue": "unlawful state of having more than one spouse",
+        "answers": [
+          "bigamy"
+        ],
+        "wordId": "bigamy"
+      },
+      {
+        "clue": "doctor specializing in female disorders",
+        "answers": [
+          "gynecologist"
+        ],
+        "wordId": "gynecologist"
+      },
+      {
+        "clue": "custom of one marriage at a time",
+        "answers": [
+          "monogamy"
+        ],
+        "wordId": "monogamy"
+      },
+      {
+        "clue": "one who hates the human race",
+        "answers": [
+          "misanthropist",
+          "misanthrope"
+        ],
+        "wordId": "misanthropist"
+      },
+      {
+        "clue": "able to use both hands with equal skill",
+        "answers": [
+          "ambidextrous"
+        ],
+        "wordId": "ambidextrous"
+      },
+      {
+        "clue": "study of mankind",
+        "answers": [
+          "anthropology"
+        ],
+        "wordId": "anthropology"
+      },
+      {
+        "clue": "one who loves mankind",
+        "answers": [
+          "philanthropist"
+        ],
+        "wordId": "philanthropist"
+      },
+      {
+        "clue": "skill in the use of both hands",
+        "answers": [
+          "ambidexterity"
+        ],
+        "wordId": "ambidexterity"
+      }
+    ]
+  },
+  {
+    "id": "s03-review-words",
+    "sessionId": "s03",
+    "title": "Chapter review · A. Do you recognize the words?",
+    "type": "choice",
+    "items": [
+      {
+        "question": "Puts selfish desires first",
+        "options": [
+          "egoist",
+          "egotist",
+          "altruist"
+        ],
+        "answer": "egoist",
+        "wordId": "egoist"
+      },
+      {
+        "question": "Is self-analytical",
+        "options": [
+          "extrovert",
+          "introvert",
+          "ambivert"
+        ],
+        "answer": "introvert",
+        "wordId": "introvert"
+      },
+      {
+        "question": "Hates women",
+        "options": [
+          "misogamist",
+          "misanthrope",
+          "misogynist"
+        ],
+        "answer": "misogynist",
+        "wordId": "misogynist"
+      },
+      {
+        "question": "One's other self",
+        "options": [
+          "altercation",
+          "alter ego",
+          "alteration"
+        ],
+        "answer": "alter ego",
+        "wordId": "alter-ego"
+      },
+      {
+        "question": "Awkward, clumsy",
+        "options": [
+          "adroit",
+          "dexterous",
+          "gauche"
+        ],
+        "answer": "gauche",
+        "wordId": "gauche"
+      },
+      {
+        "question": "Plural marriage as a custom",
+        "options": [
+          "bigamy",
+          "polygamy",
+          "monogamy"
+        ],
+        "answer": "polygamy",
+        "wordId": "polygamy"
+      },
+      {
+        "question": "Study of human development",
+        "options": [
+          "asceticism",
+          "philanthropy",
+          "anthropology"
+        ],
+        "answer": "anthropology",
+        "wordId": "anthropology"
+      },
+      {
+        "question": "Plurality of husbands as a custom",
+        "options": [
+          "misogyny",
+          "polygyny",
+          "polyandry"
+        ],
+        "answer": "polyandry",
+        "wordId": "polyandry"
+      }
+    ]
+  },
+  {
+    "id": "s03-review-roots",
+    "sessionId": "s03",
+    "title": "Chapter review · B. Can you recognize roots?",
+    "type": "roots",
+    "items": [
+      {
+        "root": "ego",
+        "meaning": "self",
+        "example": "egoist",
+        "rootId": "ego"
+      },
+      {
+        "root": "alter",
+        "meaning": "other",
+        "example": "alternative",
+        "rootId": "alter"
+      },
+      {
+        "root": "verto",
+        "meaning": "to turn",
+        "example": "introvert",
+        "rootId": "verto"
+      },
+      {
+        "root": "misein",
+        "meaning": "to hate",
+        "example": "misogynist",
+        "rootId": "misein"
+      },
+      {
+        "root": "anthropos",
+        "meaning": "mankind",
+        "example": "anthropologist",
+        "rootId": "anthropos"
+      },
+      {
+        "root": "gyne",
+        "meaning": "woman",
+        "example": "gynecologist",
+        "rootId": "gyne"
+      },
+      {
+        "root": "gamos",
+        "meaning": "marriage",
+        "example": "bigamy",
+        "rootId": "gamos"
+      },
+      {
+        "root": "centrum",
+        "meaning": "center",
+        "example": "egocentric",
+        "rootId": "centrum"
+      },
+      {
+        "root": "dexter",
+        "meaning": "right hand",
+        "example": "dexterous",
+        "rootId": "dexter"
+      },
+      {
+        "root": "droit",
+        "meaning": "right hand",
+        "example": "adroit",
+        "rootId": "droit"
+      },
+      {
+        "root": "monos",
+        "meaning": "one",
+        "example": "monogamy",
+        "rootId": "monos"
+      },
+      {
+        "root": "andros",
+        "meaning": "male",
+        "example": "polyandry",
+        "rootId": "andros"
+      }
+    ]
+  },
+  {
+    "id": "s03-teasers",
+    "sessionId": "s03",
+    "title": "Teaser questions for the amateur etymologist",
+    "instructions": "Recognizing the roots on which they are constructed, could you figure out the meanings?",
+    "type": "teaser",
+    "items": [
+      {
+        "term": "anthropocentric",
+        "answer": "Anthropocentric, an adjective built on anthropos, mankind; Greek kentron, center, and the adjective suffix -ic, describes thinking, assumptions, reasoning, etc. that see mankind as the central fact, or ultimate aim, of the universe."
+      },
+      {
+        "term": "andromania",
+        "answer": "Andromania, a combination of andros, man (male), plus mania, madness, signifies an obsession with males. Person: andromaniac, one who is mad about men."
+      },
+      {
+        "term": "gynandrous",
+        "answer": "Gynandrous, combining gyne, woman, with andros, man (male), describes plants in which the male and female organs are united in the same column; or people who physically have both male and female sexual organs; or (a more recent meaning) people who exhibit, or are willing to own up to, the male and female emotional characteristics that everyone possesses."
+      },
+      {
+        "term": "monomania",
+        "answer": "Monomania, combining monos, one, and mania, madness, is an obsession with one thing, or obsessiveness in one area. Person: monomaniac."
+      },
+      {
+        "term": "misandrist",
+        "answer": "A misandrist, combining misein, to hate, with andros, man (male), hates men. Noun: misandry. Adjective: misandrous."
       }
     ]
   }

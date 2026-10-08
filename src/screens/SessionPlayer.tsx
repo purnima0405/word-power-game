@@ -113,25 +113,22 @@ function positionLabel(plan: SessionPlan, index: number) {
     const i = plan.discoveryOrder.indexOf(wordId);
     if (i >= 0) return `Word ${i + 1} of ${plan.discoveryOrder.length}`;
   }
-  if (step.phase === 'Roots' && 'rootId' in step) {
-    const roots = plan.session.sections.filter((s) => s.kind === 'root');
-    const i = roots.findIndex((s) => s.kind === 'root' && s.rootId === step.rootId);
-    return `Root ${i + 1} of ${roots.length}`;
+  const rootId =
+    step.type === 'family' ? step.rootId : step.type === 'question' && step.question.kind === 'choice' && !step.source ? step.question.rootId : undefined;
+  if (step.phase === 'Roots' && rootId) {
+    const i = plan.rootOrder.indexOf(rootId);
+    if (i >= 0) return `Root ${i + 1} of ${plan.rootOrder.length}`;
   }
-  if (step.type === 'question' && step.question.kind === 'choice' && step.question.rootId && step.phase === 'Roots') {
-    const roots = plan.session.sections.filter((s) => s.kind === 'root');
-    const i = roots.findIndex((s) => s.kind === 'root' && s.rootId === (step.question as { rootId?: string }).rootId);
-    return `Root ${i + 1} of ${roots.length}`;
-  }
-  if (step.phase === 'Challenge' && step.type === 'question') {
-    const qs = plan.steps.filter((s) => s.type === 'question' && s.phase === 'Challenge');
+  if (step.type === 'topic') return 'New topic';
+  if (step.type === 'question' && (step.phase === 'Challenge' || plan.session.kind === 'review')) {
+    const qs = plan.steps.filter((s) => s.type === 'question' && (plan.session.kind === 'review' || s.phase === 'Challenge'));
     return `Question ${qs.indexOf(step) + 1} of ${qs.length}`;
   }
   if (step.type === 'question' && step.source) return 'From the book';
   return step.phase === 'Practice' ? 'Practice' : step.phase;
 }
 
-const PHASES = ['Discover', 'Roots', 'Practice', 'Recall', 'Challenge'] as const;
+const PHASES = ['Discover', 'Roots', 'Practice', 'Recall', 'Review', 'Challenge'] as const;
 
 function PlayerHeader({ plan, index }: { plan: SessionPlan; index: number }) {
   const step = plan.steps[index];
@@ -173,7 +170,21 @@ function StepView({ step, plan, onNext }: { step: Step; plan: SessionPlan; onNex
   const session = plan.session;
   switch (step.type) {
     case 'intro':
-      return <IntroStep plan={plan} onStart={() => onNext()} />;
+      return session.kind === 'review' ? (
+        <ReviewIntro plan={plan} onStart={() => onNext()} />
+      ) : (
+        <IntroStep plan={plan} onStart={() => onNext()} />
+      );
+    case 'topic':
+      return (
+        <div className="py-10 sm:py-16">
+          <Eyebrow>Session {session.number} · Origins and related words</Eyebrow>
+          <h2 className="mt-4 font-serif text-4xl font-semibold italic leading-tight tracking-tight sm:text-5xl">{step.heading}</h2>
+          <Button className="mt-10 w-full sm:w-auto sm:min-w-52" onClick={() => onNext()}>
+            Continue
+          </Button>
+        </div>
+      );
     case 'idea': {
       const word = content.word(step.wordId);
       const i = plan.discoveryOrder.indexOf(step.wordId);
@@ -294,7 +305,7 @@ function IntroStep({ plan, onStart }: { plan: SessionPlan; onStart: () => void }
   const chapter = content.chapter(s.chapter);
   const nWords = s.wordIds.length;
   const nRoots = content.rootsUsedBy(s).length;
-  const nFamilies = s.sections.filter((x) => x.kind === 'root').length;
+  const nFamilies = content.rootsUsedBy(s).filter((r) => content.familyOf(r.id, s.number).length >= 3).length;
   const stats = [
     { n: nWords, label: nWords === 1 ? 'new word' : 'new words' },
     nRoots ? { n: nRoots, label: nRoots === 1 ? 'root' : 'roots' } : null,
@@ -343,6 +354,36 @@ function IntroStep({ plan, onStart }: { plan: SessionPlan; onStart: () => void }
 
       <Button className="mt-10 w-full sm:w-auto sm:min-w-60" onClick={onStart}>
         Start session <Arrow />
+      </Button>
+    </div>
+  );
+}
+
+function ReviewIntro({ plan, onStart }: { plan: SessionPlan; onStart: () => void }) {
+  const s = plan.session;
+  const [from, to] = s.covers!;
+  const questions = plan.steps.filter((x) => x.type === 'question').length;
+  return (
+    <div className="pt-4">
+      <Eyebrow className="text-accent">Comprehensive Review</Eyebrow>
+      <h1 className="mt-4 font-serif text-5xl font-semibold tracking-tight sm:text-6xl">{s.title}</h1>
+      <p className="mt-4 text-lg leading-relaxed text-ink-soft">
+        You've completed Sessions {from}–{to}. Let's see what you remember.
+      </p>
+      {s.intro && <p className="mt-6 font-serif text-[18px] leading-[1.65] text-ink-soft">{s.intro}</p>}
+      <div className="mt-8 flex flex-wrap gap-3">
+        <div className="min-w-28 rounded-2xl border border-line bg-card px-4 py-3">
+          <p className="font-serif text-3xl font-semibold">{plan.reviewWordIds.length}</p>
+          <p className="text-sm text-muted">words covered</p>
+        </div>
+        <div className="min-w-28 rounded-2xl border border-line bg-card px-4 py-3">
+          <p className="font-serif text-3xl font-semibold">{questions}</p>
+          <p className="text-sm text-muted">questions</p>
+        </div>
+      </div>
+      <p className="mt-4 text-sm text-muted">No new words — only what you've already learned. Estimated time · {estimateMinutes(plan)}</p>
+      <Button className="mt-10 w-full sm:w-auto sm:min-w-60" onClick={onStart}>
+        Start review <Arrow />
       </Button>
     </div>
   );

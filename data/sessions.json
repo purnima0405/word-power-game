@@ -3,6 +3,7 @@
     "id": "s01",
     "number": 1,
     "chapter": 3,
+    "kind": "lesson",
     "title": "Personality Types",
     "subtitle": "Ten ideas, ten words",
     "intro": "Every human being is, in one way or another, unique. Let us examine ten personality types — and, of course, we begin not with the words, but with the ideas.",
@@ -87,13 +88,16 @@
     "id": "s02",
     "number": 2,
     "chapter": 3,
+    "kind": "lesson",
     "title": "Origins and Related Words",
     "subtitle": "ego, I · alter, other",
     "intro": "Every word in the English language has a history — and these ten are no exception. Digging into egoist, egotist, and altruist puts us in touch with two important Latin roots, and with many other words allied to our basic ten.",
     "sections": [
       {
-        "kind": "root",
-        "rootId": "ego",
+        "kind": "topic",
+        "rootIds": [
+          "ego"
+        ],
         "wordIds": [
           "ego",
           "egocentric",
@@ -102,8 +106,10 @@
         ]
       },
       {
-        "kind": "root",
-        "rootId": "alter",
+        "kind": "topic",
+        "rootIds": [
+          "alter"
+        ],
         "wordIds": [
           "altruism",
           "altruistic",
@@ -175,6 +181,285 @@
       "s02-work-2",
       "s02-understand",
       "s02-recall"
+    ]
+  },
+  {
+    "id": "s03",
+    "number": 3,
+    "chapter": 3,
+    "kind": "lesson",
+    "title": "Origins and Related Words",
+    "subtitle": "verto, misein, anthropos, gyne, gamos — and friendly suffixes",
+    "intro": "Introvert, extrovert, ambivert; misanthrope, misogynist, misogamist; ascetic — each is built on roots that open the door to dozens of other words.",
+    "sections": [
+      {
+        "kind": "topic",
+        "heading": "1. depends how you turn",
+        "rootIds": [
+          "verto",
+          "ambi-prefix",
+          "dexter",
+          "sinister",
+          "gauche",
+          "droit"
+        ],
+        "wordIds": [
+          "ambidextrous",
+          "ambidexterity",
+          "dexterous",
+          "dexterity",
+          "sinister",
+          "gauche",
+          "gaucherie",
+          "adroit",
+          "adroitness"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "2. love, hate, and marriage",
+        "rootIds": [
+          "misein",
+          "anthropos",
+          "gyne",
+          "gamos",
+          "monos",
+          "bi-prefix",
+          "polys",
+          "andros"
+        ],
+        "wordIds": [
+          "anthropology",
+          "anthropologist",
+          "anthropological",
+          "philanthropist",
+          "philanthropy",
+          "philanthropic",
+          "gynecologist",
+          "gynecology",
+          "gynecological",
+          "monogamist",
+          "monogamy",
+          "monogamous",
+          "bigamist",
+          "bigamy",
+          "bigamous",
+          "polygamist",
+          "polygamy",
+          "polygamous",
+          "polygynist",
+          "polygyny",
+          "polygynous",
+          "polyandrist",
+          "polyandry",
+          "polyandrous"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "3. making friends with suffixes",
+        "rootIds": [
+          "suffix-ist",
+          "suffix-y",
+          "suffix-ous",
+          "suffix-ity"
+        ],
+        "wordIds": [
+          "misanthropist",
+          "misanthropy",
+          "misanthropic",
+          "misogyny",
+          "misogynous",
+          "misogynistic",
+          "misogamy",
+          "misogamous"
+        ]
+      },
+      {
+        "kind": "topic",
+        "heading": "4. living alone and liking it",
+        "rootIds": [
+          "asketes"
+        ],
+        "wordIds": [
+          "asceticism"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s03-etymology"
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (I)",
+        "wordIds": [
+          "ambidextrous",
+          "ambidexterity",
+          "dexterous",
+          "dexterity",
+          "sinister",
+          "gauche",
+          "gaucherie",
+          "adroit",
+          "adroitness",
+          "anthropology",
+          "anthropologist",
+          "anthropological",
+          "philanthropist",
+          "philanthropy",
+          "philanthropic",
+          "gynecologist",
+          "gynecology",
+          "gynecological",
+          "monogamist",
+          "monogamy",
+          "monogamous"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "heading": "Can you pronounce the words? (II)",
+        "wordIds": [
+          "bigamist",
+          "bigamy",
+          "bigamous",
+          "polygamist",
+          "polygamy",
+          "polygamous",
+          "polygynist",
+          "polygyny",
+          "polygynous",
+          "polyandrist",
+          "polyandry",
+          "polyandrous",
+          "misanthropist",
+          "misanthropy",
+          "misanthropic",
+          "misogyny",
+          "misogynous",
+          "misogynistic",
+          "misogamy",
+          "misogamous",
+          "asceticism"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s03-work-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s03-work-2"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s03-work-3"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s03-work-4"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s03-understand"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s03-recall"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s03-review-words"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s03-review-roots"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s03-teasers"
+      }
+    ],
+    "wordIds": [
+      "ambidextrous",
+      "ambidexterity",
+      "dexterous",
+      "dexterity",
+      "sinister",
+      "gauche",
+      "gaucherie",
+      "adroit",
+      "adroitness",
+      "anthropology",
+      "anthropologist",
+      "anthropological",
+      "philanthropist",
+      "philanthropy",
+      "philanthropic",
+      "gynecologist",
+      "gynecology",
+      "gynecological",
+      "monogamist",
+      "monogamy",
+      "monogamous",
+      "bigamist",
+      "bigamy",
+      "bigamous",
+      "polygamist",
+      "polygamy",
+      "polygamous",
+      "polygynist",
+      "polygyny",
+      "polygynous",
+      "polyandrist",
+      "polyandry",
+      "polyandrous",
+      "misanthropist",
+      "misanthropy",
+      "misanthropic",
+      "misogyny",
+      "misogynous",
+      "misogynistic",
+      "misogamy",
+      "misogamous",
+      "asceticism"
+    ],
+    "rootIds": [
+      "verto",
+      "intro-prefix",
+      "extro-prefix",
+      "ambi-prefix",
+      "dexter",
+      "sinister",
+      "gauche",
+      "droit",
+      "misein",
+      "anthropos",
+      "gyne",
+      "gamos",
+      "monos",
+      "bi-prefix",
+      "polys",
+      "andros",
+      "suffix-ist",
+      "suffix-y",
+      "suffix-ous",
+      "suffix-ity",
+      "asketes",
+      "centrum",
+      "mania"
+    ],
+    "exerciseIds": [
+      "s03-etymology",
+      "s03-work-1",
+      "s03-work-2",
+      "s03-work-3",
+      "s03-work-4",
+      "s03-understand",
+      "s03-recall",
+      "s03-review-words",
+      "s03-review-roots",
+      "s03-teasers"
     ]
   }
 ]

@@ -13,16 +13,19 @@
  *
  * Usage:  npm run ingest            (also runs automatically before dev/build)
  *         npm run ingest -- --check (validate only, write nothing)
+ *         npm run ingest -- --check --partial (validate even with gaps)
  */
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { parse } from 'yaml';
-import { buildContent, type RawBook, type RawSession } from './build-content.ts';
+import { assertContiguous, buildContent, type RawBook, type RawSession } from './build-content.ts';
 
 const root = resolve(import.meta.dirname, '..');
 const sourceDir = join(root, 'source');
 const dataDir = join(root, 'data');
 const checkOnly = process.argv.includes('--check');
+// --partial: validate sessions even when earlier ones are missing (used while importing).
+const partial = process.argv.includes('--partial');
 
 const rawBook = parse(readFileSync(join(sourceDir, 'book.yaml'), 'utf8')) as RawBook;
 
@@ -43,6 +46,8 @@ const rawSessions: RawSession[] = sessionDirs.map((dir) => {
 
 try {
   const { bundle, warnings } = buildContent(rawBook, rawSessions);
+  if (!partial) assertContiguous(bundle);
+  if (partial && !checkOnly) throw new Error('--partial is only allowed with --check');
   warnings.forEach((w) => console.warn(`  ⚠ ${w}`));
 
   if (!checkOnly) {

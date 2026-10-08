@@ -6,6 +6,7 @@ import type {
   Book,
   ContentBundle,
   Exercise,
+  GenerateMode,
   Root,
   Section,
   Session,
@@ -40,33 +41,59 @@ interface RawRoot {
   meaning: string;
   origin?: string;
   note?: string;
-  words: string[];
+  words?: string[];
   distractors?: string[];
 }
 
 type RawFlowItem =
   | { ideas: string[]; heading?: string }
-  | { root: string; words: string[] }
+  | { root: string; words: string[]; heading?: string }
+  | { topic: string; roots?: string[]; words: string[] }
+  | { words: string[]; heading?: string }
   | { pronounce: string[]; heading?: string }
-  | { exercise: string };
+  | { exercise: string }
+  | { generate: GenerateMode; count?: number };
 
+type WordRef = string | null;
 type RawExercise =
-  | { id: string; type: 'match'; title: string; instructions?: string; pairs: [string, string][] }
-  | { id: string; type: 'yesno'; title: string; instructions?: string; items: [string, string, string | boolean][] }
-  | { id: string; type: 'recall'; title: string; instructions?: string; items: [string, string][] };
+  | { id: string; type: 'match'; title: string; instructions?: string; pairs: [WordRef, string][] }
+  | {
+      id: string;
+      type: 'yesno';
+      title: string;
+      instructions?: string;
+      labels?: [string, string];
+      items: [WordRef, string, string | boolean][];
+    }
+  | { id: string; type: 'recall'; title: string; instructions?: string; items: [string | string[], string][] }
+  | {
+      id: string;
+      type: 'choice';
+      title: string;
+      instructions?: string;
+      items: { question: string; options: string[]; answer: string; word?: string }[];
+    }
+  | { id: string; type: 'roots'; title: string; instructions?: string; items: (string | null)[][] }
+  | { id: string; type: 'teaser'; title: string; instructions?: string; items: [string, string][] };
 
 export interface RawSession {
   number: number;
   chapter: number;
+  kind?: 'lesson' | 'review';
+  covers?: [number, number];
   title: string;
   subtitle?: string;
   intro?: string;
   teaser?: { prompt: string; items: string[] };
-  words: RawWord[];
+  words?: RawWord[];
   roots?: RawRoot[];
   flow: RawFlowItem[];
   exercises?: RawExercise[];
 }
+
+const GENERATE_MODES: GenerateMode[] = [
+  'meaning', 'root', 'family', 'odd-one-out', 'complete-family', 'build', 'context', 'recall', 'challenge',
+];
 
 export const slug = (s: string) =>
   s
@@ -75,7 +102,24 @@ export const slug = (s: string) =>
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-|-$/g, '');
 
+/** Root ids keep a leading/trailing hyphen so "-ist" (suffix) and "bi-" (prefix) stay distinct. */
+export const rootSlug = (s: string) => {
+  const t = s.trim().toLowerCase();
+  const body = slug(t);
+  return `${t.startsWith('-') ? 'suffix-' : ''}${body}${t.endsWith('-') ? '-prefix' : ''}`;
+};
+
 export const sessionId = (n: number) => `s${String(n).padStart(2, '0')}`;
+
+const asYes = (v: string | boolean, labels?: [string, string]) => {
+  if (typeof v === 'boolean') return v;
+  const t = String(v).trim().toLowerCase();
+  if (labels && t === labels[0].toLowerCase()) return true;
+  if (labels && t === labels[1].toLowerCase()) return false;
+  if (['yes', 'true', 'same'].includes(t)) return true;
+  if (['no', 'false', 'opposite'].includes(t)) return false;
+  throw new Error(`cannot read "${v}" as an answer`);
+};
 
 export function buildContent(rawBook: RawBook, rawSessions: RawSession[]) {
   const warnings: string[] = [];
@@ -103,6 +147,18 @@ export function buildContent(rawBook: RawBook, rawSessions: RawSession[]) {
     outline,
   };
 
+  const sorted = [...rawSessions].sort((a, b) => a.number - b.number);
+
+  // Every word's home session, so a reference to a *later* word can be reported clearly.
+  const homeOf = new Map<string, number>();
+  for (const raw of sorted) {
+    for (const w of raw.words ?? []) {
+      for (const key of [w.id ?? slug(w.word), w.word.toLowerCase(), slug(w.word)]) {
+        if (!homeOf.has(key)) homeOf.set(key, raw.number);
+      }
+    }
+  }
+
   // ---- Sessions -----------------------------------------------------------
   const words: Word[] = [];
   const roots: Root[] = [];
@@ -114,7 +170,6 @@ export function buildContent(rawBook: RawBook, rawSessions: RawSession[]) {
   const wordRef = new Map<string, Word>();
   const rootRef = new Map<string, Root>();
 
-  const sorted = [...rawSessions].sort((a, b) => a.number - b.number);
   for (const raw of sorted) {
     const sid = sessionId(raw.number);
     const where = `Session ${raw.number}`;
@@ -122,11 +177,29 @@ export function buildContent(rawBook: RawBook, rawSessions: RawSession[]) {
     if (!entry) throw new Error(`${where}: not in book.yaml outline`);
     if (entry.chapter !== raw.chapter) throw new Error(`${where}: chapter ${raw.chapter} does not match outline (${entry.chapter})`);
     entry.imported = true;
+    const kind = raw.kind ?? 'lesson';
+    if (kind === 'review') {
+      if (entry.kind !== 'test') throw new Error(`${where}: only comprehensive-test sessions may be "kind: review"`);
+      if (raw.words?.length) throw new Error(`${where}: a review must not introduce new words`);
+      if (!raw.covers || raw.covers[1] >= raw.number) throw new Error(`${where}: "covers" must be a range of earlier sessions`);
+    }
 
-    // Roots first (words reference them).
-    const sessionRoots: Root[] = (raw.roots ?? []).map((r) => {
-      const id = r.id ?? slug(r.value);
-      if (rootRef.has(id)) throw new Error(`${where}: root "${id}" is already defined in an earlier session`);
+    // Roots first (words reference them). A root revisited by a later session
+    // keeps its original home and simply gains family members.
+    const sessionRootIds: string[] = [];
+    const rawRootTargets: [RawRoot, Root][] = [];
+    for (const r of raw.roots ?? []) {
+      const id = r.id ?? rootSlug(r.value);
+      const existing = rootRef.get(id);
+      if (existing) {
+        if (existing.sessionId === sid) throw new Error(`${where}: root "${id}" is defined twice`);
+        if (normalizeMeaning(existing.meaning) !== normalizeMeaning(r.meaning)) {
+          warnings.push(`${where}: root "${id}" was "${existing.meaning}" in an earlier session, here "${r.meaning}" (kept the earlier meaning)`);
+        }
+        for (const d of r.distractors ?? []) if (!existing.distractors.includes(d)) existing.distractors.push(d);
+        rawRootTargets.push([r, existing]);
+        continue;
+      }
       const root: Root = {
         id,
         value: r.value,
@@ -138,12 +211,13 @@ export function buildContent(rawBook: RawBook, rawSessions: RawSession[]) {
         distractors: r.distractors ?? [],
       };
       rootRef.set(id, root);
-      return root;
-    });
+      sessionRootIds.push(id);
+      rawRootTargets.push([r, root]);
+    }
 
-    const sessionWords: Word[] = raw.words.map((w) => {
+    const sessionWords: Word[] = (raw.words ?? []).map((w) => {
       const id = w.id ?? slug(w.word);
-      if (wordRef.has(id)) throw new Error(`${where}: word id "${id}" is not unique`);
+      if (wordRef.has(id)) throw new Error(`${where}: word id "${id}" is already used (Session ${homeOf.get(id)}); give this word an explicit id`);
       if (!w.definition) throw new Error(`${where}: "${w.word}" has no definition`);
       const keywords = (w.keywords ?? []).map((g) => g.map((k) => String(k).toLowerCase()));
       if (!keywords.length || keywords.some((g) => !g.length)) {
@@ -165,30 +239,52 @@ export function buildContent(rawBook: RawBook, rawSessions: RawSession[]) {
         keywords,
       };
       wordRef.set(id, word);
-      wordRef.set(w.word.toLowerCase(), word);
+      if (!wordRef.has(w.word.toLowerCase())) wordRef.set(w.word.toLowerCase(), word);
       return word;
     });
 
+    const findWord = (ref: string) =>
+      wordRef.get(ref) ?? wordRef.get(ref.toLowerCase()) ?? wordRef.get(slug(ref));
+    const futureError = (ref: string, ctx: string) => {
+      const later = homeOf.get(ref) ?? homeOf.get(ref.toLowerCase()) ?? homeOf.get(slug(ref));
+      return new Error(
+        later && later > raw.number
+          ? `${where}: ${ctx} refers to "${ref}", which is taught later (Session ${later})`
+          : `${where}: ${ctx} refers to "${ref}", which is not in this or an earlier session`,
+      );
+    };
     const resolveWord = (ref: string, ctx: string) => {
-      const w = wordRef.get(ref) ?? wordRef.get(String(ref).toLowerCase()) ?? wordRef.get(slug(String(ref)));
-      if (!w) throw new Error(`${where}: ${ctx} refers to "${ref}", which is not in this or an earlier session`);
+      const w = findWord(String(ref));
+      if (!w) throw futureError(String(ref), ctx);
       return w;
     };
+    /** Exercise answers may be plain text, but never a word from a later session. */
+    const optionalWord = (ref: string | null | undefined, ctx: string): Word | undefined => {
+      if (ref === null || ref === undefined || ref === '') return undefined;
+      const w = findWord(String(ref));
+      if (w) return w;
+      const later = homeOf.get(String(ref).toLowerCase()) ?? homeOf.get(slug(String(ref)));
+      if (later && later > raw.number) throw futureError(String(ref), ctx);
+      return undefined;
+    };
     const resolveRoot = (ref: string, ctx: string) => {
-      const r = rootRef.get(ref) ?? rootRef.get(slug(ref));
+      const r = rootRef.get(ref) ?? rootRef.get(rootSlug(ref)) ?? rootRef.get(slug(ref));
       if (!r) throw new Error(`${where}: ${ctx} refers to root "${ref}", which is not in this or an earlier session`);
       return r;
     };
 
     // Word ↔ root links.
-    raw.words.forEach((w, i) => {
+    (raw.words ?? []).forEach((w, i) => {
       const word = sessionWords[i];
       word.roots = (w.roots ?? []).map((r) => resolveRoot(r, `"${w.word}".roots`).id);
       word.relatedWords = (w.related ?? []).map((r) => resolveWord(r, `"${w.word}".related`).id);
     });
-    (raw.roots ?? []).forEach((r, i) => {
-      sessionRoots[i].wordIds = r.words.map((ref) => resolveWord(ref, `root "${r.value}"`).id);
-    });
+    for (const [r, root] of rawRootTargets) {
+      for (const ref of r.words ?? []) {
+        const id = resolveWord(ref, `root "${r.value}"`).id;
+        if (!root.wordIds.includes(id)) root.wordIds.push(id);
+      }
+    }
     for (const word of sessionWords) {
       for (const rid of word.roots) {
         const root = rootRef.get(rid)!;
@@ -210,21 +306,71 @@ export function buildContent(rawBook: RawBook, rawSessions: RawSession[]) {
     const exById = new Map<string, Exercise>();
     for (const e of raw.exercises ?? []) {
       const id = `${sid}-${e.id}`;
+      const ctx = `exercise "${e.id}"`;
       if (exById.has(e.id)) throw new Error(`${where}: duplicate exercise id "${e.id}"`);
+      const base = { id, sessionId: sid, title: e.title, instructions: e.instructions };
       let ex: Exercise;
       if (e.type === 'match') {
-        ex = { id, sessionId: sid, type: 'match', title: e.title, instructions: e.instructions,
-          pairs: e.pairs.map(([w, clue]) => ({ wordId: resolveWord(w, `exercise "${e.id}"`).id, clue })) };
+        ex = {
+          ...base,
+          type: 'match',
+          pairs: e.pairs.map(([w, clue]) => {
+            const word = optionalWord(w, ctx);
+            if (!word) warnings.push(`${where}: ${ctx} pairs "${w}" with no known word`);
+            return { wordId: word?.id, word: word ? word.word : String(w), clue: String(clue) };
+          }),
+        };
       } else if (e.type === 'yesno') {
-        ex = { id, sessionId: sid, type: 'yesno', title: e.title, instructions: e.instructions,
-          items: e.items.map(([w, question, a]) => ({
-            wordId: resolveWord(w, `exercise "${e.id}"`).id,
-            question,
-            answer: a === true || String(a).toLowerCase() === 'yes',
-          })) };
+        ex = {
+          ...base,
+          type: 'yesno',
+          labels: e.labels,
+          items: e.items.map(([w, question, a]) => {
+            try {
+              return { wordId: optionalWord(w, ctx)?.id, question: String(question), answer: asYes(a, e.labels) };
+            } catch (err) {
+              throw new Error(`${where}: ${ctx}: ${(err as Error).message}`);
+            }
+          }),
+        };
       } else if (e.type === 'recall') {
-        ex = { id, sessionId: sid, type: 'recall', title: e.title, instructions: e.instructions,
-          items: e.items.map(([w, clue]) => ({ wordId: resolveWord(w, `exercise "${e.id}"`).id, clue })) };
+        ex = {
+          ...base,
+          type: 'recall',
+          items: e.items.map(([ans, clue]) => {
+            const answers = (Array.isArray(ans) ? ans : String(ans).split('|')).map((a) => String(a).trim());
+            const word = answers.map((a) => optionalWord(a, ctx)).find(Boolean);
+            const answerTexts = answers.map((a) => optionalWord(a, ctx)?.word.replace(/^to\s+/i, '') ?? a);
+            return { clue: String(clue), answers: answerTexts, wordId: word?.id };
+          }),
+        };
+      } else if (e.type === 'choice') {
+        ex = {
+          ...base,
+          type: 'choice',
+          items: e.items.map((it) => {
+            if (!it.options.includes(it.answer)) throw new Error(`${where}: ${ctx}: answer "${it.answer}" is not one of the options`);
+            it.options.forEach((o) => optionalWord(o, ctx));
+            return {
+              question: it.question,
+              options: it.options.map(String),
+              answer: String(it.answer),
+              wordId: optionalWord(it.word ?? it.answer, ctx)?.id,
+            };
+          }),
+        };
+      } else if (e.type === 'roots') {
+        ex = {
+          ...base,
+          type: 'roots',
+          items: e.items.map(([root, meaning, example]) => {
+            const r = rootRef.get(rootSlug(String(root))) ?? rootRef.get(String(root));
+            if (example) optionalWord(example, ctx);
+            return { root: String(root), meaning: String(meaning), example: example ? String(example) : undefined, rootId: r?.id };
+          }),
+        };
+      } else if (e.type === 'teaser') {
+        ex = { ...base, type: 'teaser', items: e.items.map(([term, answer]) => ({ term: String(term), answer: String(answer) })) };
       } else {
         throw new Error(`${where}: exercise "${(e as { id: string }).id}" has unknown type`);
       }
@@ -234,31 +380,47 @@ export function buildContent(rawBook: RawBook, rawSessions: RawSession[]) {
 
     // Flow → sections, in the book's order.
     const introduced = new Set<string>();
-    const sections: Section[] = raw.flow.map((item, i) => {
+    const sections: Section[] = raw.flow.map((item, i): Section => {
       const ctx = `flow[${i}]`;
-      if ('ideas' in item) {
-        const ids = item.ideas.map((w) => resolveWord(w, ctx).id);
-        ids.forEach((id) => introduced.add(id));
-        return { kind: 'ideas', heading: item.heading, wordIds: ids };
+      const introduce = (refs: string[]) => {
+        const ids = refs.map((w) => resolveWord(w, ctx).id);
+        for (const id of ids) {
+          if (wordRef.get(id)!.sessionId !== sid) throw new Error(`${where}: ${ctx} introduces "${id}", which belongs to an earlier session`);
+          introduced.add(id);
+        }
+        return ids;
+      };
+      if ('ideas' in item) return { kind: 'ideas', heading: item.heading, wordIds: introduce(item.ideas) };
+      if ('topic' in item) {
+        return {
+          kind: 'topic',
+          heading: item.topic,
+          rootIds: (item.roots ?? []).map((r) => resolveRoot(r, ctx).id),
+          wordIds: introduce(item.words ?? []),
+        };
       }
       if ('root' in item) {
-        const ids = item.words.map((w) => resolveWord(w, ctx).id);
-        ids.forEach((id) => introduced.add(id));
-        return { kind: 'root', rootId: resolveRoot(item.root, ctx).id, wordIds: ids };
+        return { kind: 'topic', heading: item.heading, rootIds: [resolveRoot(item.root, ctx).id], wordIds: introduce(item.words) };
       }
       if ('pronounce' in item) {
         return { kind: 'pronounce', heading: item.heading, wordIds: item.pronounce.map((w) => resolveWord(w, ctx).id) };
       }
+      if ('words' in item) return { kind: 'words', heading: item.heading, wordIds: introduce(item.words) };
       if ('exercise' in item) {
         const ex = exById.get(item.exercise);
         if (!ex) throw new Error(`${where}: ${ctx} refers to unknown exercise "${item.exercise}"`);
         return { kind: 'exercise', exerciseId: ex.id };
       }
-      throw new Error(`${where}: ${ctx} is not one of ideas / root / pronounce / exercise`);
+      if ('generate' in item) {
+        if (kind !== 'review') throw new Error(`${where}: ${ctx}: "generate" is only for review sessions`);
+        if (!GENERATE_MODES.includes(item.generate)) throw new Error(`${where}: ${ctx}: unknown generate mode "${item.generate}"`);
+        return { kind: 'generate', mode: item.generate, count: item.count ?? 5 };
+      }
+      throw new Error(`${where}: ${ctx} is not one of ideas / topic / words / pronounce / exercise / generate`);
     });
 
     for (const w of sessionWords) {
-      if (!introduced.has(w.id)) throw new Error(`${where}: "${w.word}" is never introduced in the flow (add it to an ideas/root section)`);
+      if (!introduced.has(w.id)) throw new Error(`${where}: "${w.word}" is never introduced in the flow (add it to an ideas/topic/words section)`);
       if (w.parts) {
         const joined = w.parts.join('').replace(/\s+/g, '').toLowerCase();
         const target = w.word.replace(/^to\s+/, '').replace(/\s+/g, '').toLowerCase();
@@ -272,27 +434,33 @@ export function buildContent(rawBook: RawBook, rawSessions: RawSession[]) {
     }
 
     words.push(...sessionWords);
-    roots.push(...sessionRoots);
+    roots.push(...sessionRootIds.map((id) => rootRef.get(id)!));
     sessions.push({
       id: sid,
       number: raw.number,
       chapter: raw.chapter,
+      kind,
+      covers: raw.covers,
       title: raw.title,
       subtitle: raw.subtitle,
       intro: raw.intro,
       teaser: raw.teaser,
       sections,
       wordIds: sessionWords.map((w) => w.id),
-      rootIds: sessionRoots.map((r) => r.id),
+      rootIds: sessionRootIds,
       exerciseIds: [...exById.values()].map((e) => e.id),
     });
   }
 
-  // Sessions must be imported contiguously from Session 1 — the journey cannot skip.
-  sessions.forEach((s, i) => {
-    if (s.number !== i + 1) throw new Error(`Session ${i + 1} is missing; sessions must be imported in order without gaps`);
-  });
-
   const bundle: ContentBundle = { book, sessions, words, roots, exercises };
   return { bundle, warnings };
 }
+
+/** Sessions must be imported contiguously from Session 1 — the journey cannot skip. */
+export function assertContiguous(bundle: ContentBundle) {
+  bundle.sessions.forEach((s, i) => {
+    if (s.number !== i + 1) throw new Error(`Session ${i + 1} is missing; sessions must be imported in order without gaps`);
+  });
+}
+
+const normalizeMeaning = (m: string) => m.toLowerCase().replace(/^to /, '').replace(/[^a-z]/g, '');

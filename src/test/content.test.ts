@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { parse } from 'yaml';
-import { buildContent, type RawBook, type RawSession } from '../../scripts/build-content';
+import { assertContiguous, buildContent, type RawBook, type RawSession } from '../../scripts/build-content';
 
 const root = resolve(__dirname, '../..');
 const book = parse(readFileSync(resolve(root, 'source/book.yaml'), 'utf8')) as RawBook;
@@ -30,11 +30,18 @@ describe('content ingestion', () => {
   it('rejects a reference to a word from a later session', () => {
     const s1 = load(1);
     s1.exercises![0] = { id: 'work', type: 'match', title: 'x', pairs: [['egocentric', 'self-centered']] } as never;
-    expect(() => buildContent(book, [s1, load(2)])).toThrow(/egocentric.*not in this or an earlier session/);
+    expect(() => buildContent(book, [s1, load(2)])).toThrow(/egocentric.*taught later \(Session 2\)/);
   });
 
   it('rejects gaps in the session sequence', () => {
-    expect(() => buildContent(book, [load(2)])).toThrow();
+    const s3 = { ...load(1), number: 3, words: [], roots: [], flow: [], exercises: [] };
+    const { bundle } = buildContent(book, [load(1), s3]);
+    expect(() => assertContiguous(bundle)).toThrow(/Session 2 is missing/);
+  });
+
+  it('a review may not introduce words', () => {
+    const review = { number: 18, chapter: 8, kind: 'review', covers: [1, 17], title: 'T', words: load(1).words, flow: [] } as RawSession;
+    expect(() => buildContent(book, [review])).toThrow(/must not introduce new words/);
   });
 
   it('rejects a word that is never introduced in the flow', () => {
