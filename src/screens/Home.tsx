@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { content } from '../content';
 import { Arrow, ButtonLink, Card, Eyebrow, ProgressBar } from '../components/ui';
 import { planSession } from '../engine/steps';
+import { SKILL_LABELS, skillProfile, weakSkills } from '../engine/skills';
 import {
   completedSessionNumbers,
   currentSessionNumber,
@@ -24,6 +25,7 @@ export function Home() {
   }, [session, run]);
   const allDone = session && progress.sessions[session.id]?.completed;
   const weak = weakWordIds(progress).length;
+  const focus = weakSkills(skillProfile(progress))[0];
   const completed = completedSessionNumbers(progress);
   const unlocked = unlockedWordIds(progress).length;
   const overall = overallProgress(progress);
@@ -75,9 +77,15 @@ export function Home() {
         <Tile
           to="/review"
           title="Review"
-          value={weak ? `${weak} word${weak === 1 ? '' : 's'}` : 'All clear'}
-          body={weak ? 'need practice' : 'No weak words right now'}
-          action={weak ? 'Review' : undefined}
+          value={weak ? `${weak} word${weak === 1 ? '' : 's'}` : focus ? SKILL_LABELS[focus].name : 'All clear'}
+          body={
+            weak
+              ? `need practice${focus ? ` · focus: ${SKILL_LABELS[focus].name.toLowerCase()}` : ''}`
+              : focus
+                ? 'is your weakest skill'
+                : 'No weak words right now'
+          }
+          action={weak || focus ? 'Review' : undefined}
         />
         <Tile
           to="/play"

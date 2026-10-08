@@ -13,7 +13,7 @@
  *
  * Usage:  npm run ingest            (also runs automatically before dev/build)
  *         npm run ingest -- --check (validate only, write nothing)
- *         npm run ingest -- --check --partial (validate even with gaps)
+ *         npm run ingest -- --check --partial [--sessions 4-6] (validate with gaps / one range)
  */
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
@@ -26,13 +26,18 @@ const dataDir = join(root, 'data');
 const checkOnly = process.argv.includes('--check');
 // --partial: validate sessions even when earlier ones are missing (used while importing).
 const partial = process.argv.includes('--partial');
+// --sessions 4-6: with --partial, validate only Sessions 1–3 plus this range (lets chapters be checked independently).
+const rangeArg = process.argv.includes('--sessions') ? process.argv[process.argv.indexOf('--sessions') + 1] : null;
+const [rangeFrom, rangeTo] = rangeArg ? rangeArg.split('-').map(Number) : [0, Infinity];
+const inRange = (n: number) => !rangeArg || n <= 3 || (n >= rangeFrom && n <= (rangeTo ?? rangeFrom));
 
 const rawBook = parse(readFileSync(join(sourceDir, 'book.yaml'), 'utf8')) as RawBook;
 
 const sessionDirs = readdirSync(sourceDir, { withFileTypes: true })
   .filter((d) => d.isDirectory() && /^session-\d+$/.test(d.name))
   .map((d) => d.name)
-  .sort((a, b) => Number(a.split('-')[1]) - Number(b.split('-')[1]));
+  .sort((a, b) => Number(a.split('-')[1]) - Number(b.split('-')[1]))
+  .filter((d) => inRange(Number(d.split('-')[1])));
 
 const rawSessions: RawSession[] = sessionDirs.map((dir) => {
   const file = join(sourceDir, dir, 'session.yaml');

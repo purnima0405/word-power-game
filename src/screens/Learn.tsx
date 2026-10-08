@@ -1,6 +1,8 @@
 import { Link } from 'react-router-dom';
 import { content } from '../content';
 import { Check, Eyebrow, Lock, ProgressBar, cx } from '../components/ui';
+import { masteryLevel } from '../config/mastery';
+import { levelColor } from './SessionResults';
 import { completedSessionNumbers, currentSessionNumber, overallProgress, sessionStatus, useProgress } from '../state/progress';
 
 /** The whole book, in order. */
@@ -49,13 +51,17 @@ export function Learn() {
                     <span className="min-w-0 flex-1">
                       <span className={cx('block font-medium', !playable && 'text-muted')}>
                         Session {n}
-                        {outline.kind === 'test' && <span className="ml-2 text-xs font-normal text-muted">Comprehensive test</span>}
+                        {outline.kind === 'test' && <span className="ml-2 text-xs font-normal text-accent">Comprehensive Review</span>}
                       </span>
                       <span className="block truncate text-sm text-muted">
                         {s ? s.title : status === 'unavailable' ? 'Unlocked · content not imported yet' : 'Locked'}
                       </span>
                     </span>
-                    {status === 'completed' && best !== undefined && <span className="text-sm tabular-nums text-muted">{best}%</span>}
+                    {status === 'completed' && best !== undefined && (
+                      <span className="text-right text-sm tabular-nums text-muted">
+                        {best}%<span className={cx('ml-1.5 hidden sm:inline', levelColor(masteryLevel(best).id))}>{masteryLevel(best).label}</span>
+                      </span>
+                    )}
                     {isCurrent && playable && (
                       <span className="rounded-full bg-accent px-2.5 py-1 text-xs font-semibold text-white">{inRun ? 'Resume' : 'Start'}</span>
                     )}
