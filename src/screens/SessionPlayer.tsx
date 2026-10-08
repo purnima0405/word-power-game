@@ -312,8 +312,9 @@ function IntroStep({ plan, onStart }: { plan: SessionPlan; onStart: () => void }
   const nWords = s.wordIds.length;
   const nRoots = content.rootsUsedBy(s).length;
   const nFamilies = content.rootsUsedBy(s).filter((r) => content.familyOf(r.id, s.number).length >= 3).length;
+  const drillItems = plan.steps.filter((x) => x.type === 'question' && x.source).length;
   const stats = [
-    { n: nWords, label: nWords === 1 ? 'new word' : 'new words' },
+    nWords ? { n: nWords, label: nWords === 1 ? 'new word' : 'new words' } : { n: drillItems, label: 'drill questions from the book' },
     nRoots ? { n: nRoots, label: nRoots === 1 ? 'root' : 'roots' } : null,
     nFamilies ? { n: nFamilies, label: nFamilies === 1 ? 'word family' : 'word families' } : null,
   ].filter((x): x is { n: number; label: string } => !!x);
@@ -331,7 +332,9 @@ function IntroStep({ plan, onStart }: { plan: SessionPlan; onStart: () => void }
       {s.intro && <p className="mt-6 font-serif text-[18px] leading-[1.65] text-ink-soft">{s.intro}</p>}
 
       <div className="mt-8">
-        <p className="text-sm font-medium text-muted">Today's session will introduce</p>
+        <p className="text-sm font-medium text-muted">
+          {nWords ? "Today's session will introduce" : 'A drill session — no new words, practice on the whole chapter'}
+        </p>
         <div className="mt-3 flex flex-wrap gap-3">
           {stats.map((x) => (
             <div key={x.label} className="min-w-28 rounded-2xl border border-line bg-card px-4 py-3">

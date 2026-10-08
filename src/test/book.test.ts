@@ -35,9 +35,18 @@ describe('the whole book', () => {
           expect(k >= from && k <= to).toBe(true);
         }
       }
-    } else {
+    } else if (session.wordIds.length) {
       // Every word the session teaches is discovered in it.
       expect(new Set(plan.discoveryOrder)).toEqual(new Set(session.wordIds));
+    }
+  });
+
+  it('every yes/no label is display text (YAML must not turn True/False into booleans)', () => {
+    for (const s of content.sessions) {
+      for (const id of s.exerciseIds) {
+        const ex = content.exercise(id);
+        if (ex.type === 'yesno' && ex.labels) for (const l of ex.labels) expect(typeof l).toBe('string');
+      }
     }
   });
 

@@ -62,7 +62,7 @@ type RawExercise =
       type: 'yesno';
       title: string;
       instructions?: string;
-      labels?: [string, string];
+      labels?: [string | boolean, string | boolean];
       items: [WordRef, string, string | boolean][];
     }
   | { id: string; type: 'recall'; title: string; instructions?: string; items: [string | string[], string][] }
@@ -111,6 +111,8 @@ export const rootSlug = (s: string) => {
 };
 
 export const sessionId = (n: number) => `s${String(n).padStart(2, '0')}`;
+
+const labelText = (v: unknown) => (v === true ? 'True' : v === false ? 'False' : String(v));
 
 const asYes = (v: string | boolean, labels?: [string, string]) => {
   if (typeof v === 'boolean') return v;
@@ -362,13 +364,15 @@ export function buildContent(rawBook: RawBook, rawSessions: RawSession[]) {
           }),
         };
       } else if (e.type === 'yesno') {
+        // YAML reads `[True, False]` as booleans; labels are always display text.
+        const labels = e.labels ? ([labelText(e.labels[0]), labelText(e.labels[1])] as [string, string]) : undefined;
         ex = {
           ...base,
           type: 'yesno',
-          labels: e.labels,
+          labels,
           items: e.items.map(([w, question, a]) => {
             try {
-              return { wordId: optionalWord(w, ctx)?.id, question: String(question), answer: asYes(a, e.labels) };
+              return { wordId: optionalWord(w, ctx)?.id, question: String(question), answer: asYes(a, labels) };
             } catch (err) {
               throw new Error(`${where}: ${ctx}: ${(err as Error).message}`);
             }

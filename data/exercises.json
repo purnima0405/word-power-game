@@ -1823,8 +1823,8 @@
     "title": "Do you understand the words?",
     "type": "yesno",
     "labels": [
-      true,
-      false
+      "True",
+      "False"
     ],
     "items": [
       {
@@ -2294,8 +2294,8 @@
     "title": "Do you understand the words?",
     "type": "yesno",
     "labels": [
-      true,
-      false
+      "True",
+      "False"
     ],
     "items": [
       {
@@ -2525,8 +2525,8 @@
     "title": "Do you understand the words?",
     "type": "yesno",
     "labels": [
-      true,
-      false
+      "True",
+      "False"
     ],
     "items": [
       {
@@ -2879,8 +2879,8 @@
     "title": "Do you understand the words?",
     "type": "yesno",
     "labels": [
-      true,
-      false
+      "True",
+      "False"
     ],
     "items": [
       {
@@ -3240,8 +3240,8 @@
     "title": "Do you understand the words?",
     "type": "yesno",
     "labels": [
-      true,
-      false
+      "True",
+      "False"
     ],
     "items": [
       {
@@ -9748,8 +9748,8 @@
     "title": "Do you understand the words?",
     "type": "yesno",
     "labels": [
-      true,
-      false
+      "True",
+      "False"
     ],
     "items": [
       {
@@ -14173,8 +14173,8 @@
     "title": "Do you understand the words? (I)",
     "type": "yesno",
     "labels": [
-      true,
-      false
+      "True",
+      "False"
     ],
     "items": [
       {
@@ -14711,8 +14711,8 @@
     "title": "Do you understand the words? (III)",
     "type": "yesno",
     "labels": [
-      true,
-      false
+      "True",
+      "False"
     ],
     "items": [
       {
@@ -19387,8 +19387,8 @@
     "title": "Do you understand the words? (I)",
     "type": "yesno",
     "labels": [
-      true,
-      false
+      "True",
+      "False"
     ],
     "items": [
       {
@@ -19449,8 +19449,8 @@
     "title": "Do you understand the words? (II)",
     "type": "yesno",
     "labels": [
-      true,
-      false
+      "True",
+      "False"
     ],
     "items": [
       {

@@ -61,7 +61,10 @@ export function planSession(session: Session, seed: number, c: Content = content
 
 function planLesson(session: Session, seed: number, c: Content): SessionPlan {
   const rng = createRng(`${session.id}:${seed}`);
-  const pool = c.wordsOf(session);
+  // A drill session (e.g. the book's Session 37) teaches no new words: its pool is
+  // the words its exercises test, all from earlier sessions.
+  const drill = session.wordIds.length === 0;
+  const pool = drill ? exerciseWords(session, c) : c.wordsOf(session);
   const knownRoots = c.sessions.filter((s) => s.number <= session.number).flatMap((s) => c.rootsOf(s));
   const steps: Step[] = [{ key: 'intro', type: 'intro', phase: 'Discover' }];
   const discoveryOrder: string[] = [];
@@ -81,6 +84,8 @@ function planLesson(session: Session, seed: number, c: Content): SessionPlan {
   const insertPractice = () => {
     if (practiceInserted) return;
     practiceInserted = true;
+    // Drill sessions are made of the book's own tests; no per-word practice block.
+    if (drill) return;
     const builds = pool.map((w) => buildQuestion(w, pool, rng, c)).filter((x): x is Question => !!x);
     const contexts = shuffle(pool, rng)
       .map((w) => contextQuestion(w, pool, rng))
@@ -142,16 +147,32 @@ function planLesson(session: Session, seed: number, c: Content): SessionPlan {
   }
   insertPractice();
 
-  steps.push({
-    key: 'banner:challenge',
-    type: 'banner',
-    phase: 'Challenge',
-    title: `Session ${session.number} Challenge`,
-    body: 'Ten questions on everything in this session. Mixed, and only from this session.',
-  });
-  buildChallenge(pool, rng, 10, c).forEach((x, i) => q('Challenge', 'challenge', { ...x, id: `challenge:${i}:${x.id}` }));
+  const challenge = buildChallenge(pool, rng, 10, c);
+  if (challenge.length) {
+    steps.push({
+      key: 'banner:challenge',
+      type: 'banner',
+      phase: 'Challenge',
+      title: `Session ${session.number} Challenge`,
+      body: drill
+        ? 'Ten questions on the words these drills cover.'
+        : 'Ten questions on everything in this session. Mixed, and only from this session.',
+    });
+    challenge.forEach((x, i) => q('Challenge', 'challenge', { ...x, id: `challenge:${i}:${x.id}` }));
+  }
 
   return { session, steps, discoveryOrder, rootOrder, reviewWordIds: [] };
+}
+
+/** Words a session's exercises refer to, in book order. */
+function exerciseWords(session: Session, c: Content): Word[] {
+  const ids = new Set<string>();
+  for (const id of session.exerciseIds) {
+    const ex = c.exercise(id);
+    const items: { wordId?: string }[] = ex.type === 'match' ? ex.pairs : ex.type === 'roots' || ex.type === 'teaser' ? [] : ex.items;
+    items.forEach((it) => it.wordId && ids.add(it.wordId));
+  }
+  return c.sessions.flatMap((s) => s.wordIds).filter((id) => ids.has(id)).map((id) => c.word(id));
 }
 
 // ---- Comprehensive reviews -----------------------------------------------------------

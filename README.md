@@ -110,14 +110,55 @@ Comprehensive tests (Sessions 18, 38, 47) use `kind: review` and `covers: [from,
 `complete-family`, `build`, `context`, `recall`, `challenge`, each with a `count`).
 
 Validate while you work: `npm run ingest -- --check --partial --sessions 4-6`.
+`npm run ingest -- --through 18` writes data for Sessions 1–18 only (useful while later chapters are in progress).
 Then run `npm run ingest`. The session is unlocked when the previous one is complete.
+
+## Content status
+
+All 47 sessions of the book are imported, in order (17 chapters; Chapters 1–2 are the book's
+introduction and have no sessions). Sessions 18, 38 and 47 are the book's Comprehensive Tests,
+played as **Comprehensive Reviews**. The ten "Brief Intermissions" (grammar and usage quizzes) sit
+outside the numbered sessions and are not part of the journey.
+
+Where the scanned answer keys are damaged, the correct answer was reconstructed from meaning;
+every such place carries a YAML comment in `source/`. Search for `UNSUPPORTED` / `UNREADABLE`
+to see the few book items that could not be represented.
+
+The book occasionally lists a word again in a later session; the later entry is linked to the
+first (`revisitOf`) and counted once. A book exercise that asks for a word the book only lists
+later keeps the answer as plain text, so it never unlocks that word early.
+
+## Mastery (`src/config/mastery.ts`)
+
+All scoring rules live in one file:
+
+```ts
+export const MASTERY_WEIGHTS = { meaning: 0.2, practice: 0.15, recall: 0.25, challenge: 0.4 };
+export const MASTERY_LEVELS = [ { id: 'mastered', min: 80, label: 'Strong' },
+                                { id: 'learning', min: 65, label: 'Learning' },
+                                { id: 'review',   min: 0,  label: 'Needs review' } ];
+export const WEAK_SKILL_BELOW = 0.65;
+```
+
+Change a number there and every screen follows. Comprehensive reviews report *overall retention*
+(share of questions answered correctly), per-category scores, and the book's own verdict from its
+scoring scale (out of 120).
+
+## Review
+
+Review looks at **skills** as well as words. Each completed session records how the learner did on
+meaning checks, practice, recall and the challenge. If one skill is below `WEAK_SKILL_BELOW`
+(e.g. recall at 45% while meaning is at 95%), Review focuses on that skill: recall practice means
+typed answers, meaning practice means recognition questions, and so on — using missed words first,
+then words from the sessions where that skill was weak. Two correct Review answers in a row clear a
+weak word. Review never changes the learner's place in the book.
 
 ## The session engine (`src/engine/steps.ts`)
 
 For every session it walks the book's `flow` in order:
 
 1. **Intro** — what's coming, estimated time, and the book's teaser preview.
-2. **Discovery** — `ideas` sections show the idea first, then reveal the word; `root` sections run a root quiz, then the interactive word family, then each word. Every word is followed by an immediate meaning check.
+2. **Discovery** — `ideas` sections show the idea first, then reveal the word; `topic` sections show the book's heading, quiz each root, open the interactive word family (when it has 3+ members), then each word. Every word is followed by an immediate meaning check.
 3. **The book's exercises**, in the book's order (pronunciation, matching, yes/no).
 4. **App practice** — word builder (only from `parts`), context questions (only from the book's examples), then typed recall of every word's meaning.
 5. **The book's recall test** — type the word, spelled correctly.
