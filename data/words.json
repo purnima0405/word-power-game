@@ -1,0 +1,906 @@
+[
+  {
+    "id": "egoist",
+    "word": "egoist",
+    "sessionId": "s01",
+    "pronunciation": "EE'-gō-ist",
+    "partOfSpeech": "noun",
+    "definition": "One interested solely in their own welfare",
+    "idea": {
+      "title": "me first",
+      "text": "Your attitude to life is simple, direct, and aboveboard — every decision you make is based on the answer to one question: \"What's in it for me?\" If your selfishness, greed, and ruthless desire for self-advancement hurt other people, that's too bad."
+    },
+    "roots": [],
+    "relatedWords": [],
+    "examples": [],
+    "keywords": [
+      [
+        "selfish*",
+        "self-interest*",
+        "self interest*",
+        "own welfare",
+        "own interest*",
+        "self-advancement",
+        "self advancement",
+        "what's in it for me",
+        "greed*",
+        "self-centred",
+        "self-centered",
+        "only themselves",
+        "only himself",
+        "only herself",
+        "only oneself",
+        "only cares",
+        "own benefit",
+        "own gain",
+        "own good"
+      ]
+    ]
+  },
+  {
+    "id": "egotist",
+    "word": "egotist",
+    "sessionId": "s01",
+    "pronunciation": "EE'-gō-tist",
+    "partOfSpeech": "noun",
+    "definition": "One who constantly talks about themselves; conceited and boastful",
+    "idea": {
+      "title": "the height of conceit",
+      "text": "\"Have you heard about all the money I'm making? Let me give you my opinion — I know, because I'm an expert at practically everything!\" You are boastful to the point of being obnoxious — you have only one string to your conversational violin, namely, yourself."
+    },
+    "roots": [],
+    "relatedWords": [],
+    "examples": [],
+    "keywords": [
+      [
+        "conceit*",
+        "boast*",
+        "brag*",
+        "talk*",
+        "vain",
+        "vanity",
+        "arrogan*",
+        "show-off",
+        "show off",
+        "full of themselves",
+        "full of himself",
+        "full of herself",
+        "self-important*",
+        "self-praise",
+        "about themselves",
+        "about himself",
+        "about herself",
+        "about oneself"
+      ]
+    ]
+  },
+  {
+    "id": "altruist",
+    "word": "altruist",
+    "sessionId": "s01",
+    "pronunciation": "AL'-trōō-ist",
+    "partOfSpeech": "noun",
+    "definition": "One who dedicates their life to helping others",
+    "idea": {
+      "title": "let me help you",
+      "text": "You have discovered the secret of true happiness — concerning yourself with the welfare of others. Never mind your own interests; how's the next fellow getting along?"
+    },
+    "roots": [],
+    "relatedWords": [],
+    "examples": [],
+    "keywords": [
+      [
+        "help*",
+        "other*",
+        "unselfish*",
+        "selfless*",
+        "welfare",
+        "benefit*",
+        "serv*",
+        "charit*",
+        "giv*",
+        "kind*",
+        "humanitarian"
+      ]
+    ]
+  },
+  {
+    "id": "introvert",
+    "word": "introvert",
+    "sessionId": "s01",
+    "pronunciation": "IN'-trə-vurt'",
+    "partOfSpeech": "noun",
+    "definition": "One whose thoughts and interests are turned inward",
+    "idea": {
+      "title": "leave me alone",
+      "text": "You minutely examine your every thought, feeling, and action. You may seem unsocial, yet your greatest desire is to be liked and accepted. You may be shy and quiet, and you prefer solitude, or at most the company of one person, to a crowd."
+    },
+    "roots": [],
+    "relatedWords": [],
+    "examples": [],
+    "keywords": [
+      [
+        "inward*",
+        "inside",
+        "inner",
+        "internal*",
+        "within",
+        "shy*",
+        "withdrawn",
+        "reserved",
+        "quiet*",
+        "solitude",
+        "solitary",
+        "alone",
+        "introspect*",
+        "keeps to themselves",
+        "keeps to himself",
+        "keeps to herself",
+        "unsocial",
+        "private"
+      ]
+    ]
+  },
+  {
+    "id": "extrovert",
+    "word": "extrovert",
+    "sessionId": "s01",
+    "pronunciation": "EKS'-trə-vurt'",
+    "partOfSpeech": "noun",
+    "definition": "One whose thoughts and interests are turned outward",
+    "idea": {
+      "title": "let's do it together",
+      "text": "You can always become sincerely, vitally interested in other people's problems. You're the life of the party. You are usually happy, generally full of high spirits; you love to be with people — lots of people. Your thoughts, your interests, your whole personality are turned outward."
+    },
+    "roots": [],
+    "relatedWords": [],
+    "examples": [],
+    "keywords": [
+      [
+        "outward*",
+        "outgoing",
+        "outside",
+        "external*",
+        "social*",
+        "sociable",
+        "people",
+        "others",
+        "gregarious",
+        "party",
+        "friendly",
+        "crowd*",
+        "company"
+      ]
+    ]
+  },
+  {
+    "id": "ambivert",
+    "word": "ambivert",
+    "sessionId": "s01",
+    "pronunciation": "AM'-bə-vurt'",
+    "partOfSpeech": "noun",
+    "definition": "One whose thoughts turn both inward and outward",
+    "idea": {
+      "title": "neither extreme",
+      "text": "You have both introverted and extroverted tendencies — at different times and on different occasions. Your interests are turned, in about equal proportions, both inward and outward. Indeed, your personality is like that of most people."
+    },
+    "roots": [],
+    "relatedWords": [],
+    "examples": [],
+    "keywords": [
+      [
+        "both",
+        "mix*",
+        "balance*",
+        "between",
+        "either",
+        "sometimes",
+        "equal*",
+        "neither",
+        "middle",
+        "combination"
+      ]
+    ]
+  },
+  {
+    "id": "misanthrope",
+    "word": "misanthrope",
+    "sessionId": "s01",
+    "pronunciation": "MIS'-ən-thrōp'",
+    "partOfSpeech": "noun",
+    "definition": "One who hates humanity",
+    "idea": {
+      "title": "people are no damn good",
+      "text": "Cynical, embittered, suspicious, you hate everyone. The perfectibility of the human race? \"Nonsense!\" The stupidity, the meanness, and the crookedness of most mortals — that is your favorite theme."
+    },
+    "roots": [],
+    "relatedWords": [],
+    "examples": [],
+    "keywords": [
+      [
+        "hat*",
+        "dislik*",
+        "despis*",
+        "loath*",
+        "detest*",
+        "contempt*",
+        "distrust*",
+        "misanthrop*",
+        "can't stand",
+        "cannot stand"
+      ],
+      [
+        "people",
+        "humanity",
+        "mankind",
+        "humankind",
+        "human*",
+        "everyone",
+        "everybody",
+        "person*",
+        "others",
+        "society"
+      ]
+    ]
+  },
+  {
+    "id": "misogynist",
+    "word": "misogynist",
+    "sessionId": "s01",
+    "pronunciation": "mə-SOJ'-ə-nist",
+    "partOfSpeech": "noun",
+    "definition": "One who hates women",
+    "idea": {
+      "title": "women are no damn good",
+      "text": "Sometime in your dim past, you were crossed, scorned, or deeply wounded by a woman. So now you have a carefully constructed defense against further hurt — you hate all women."
+    },
+    "roots": [],
+    "relatedWords": [],
+    "examples": [],
+    "keywords": [
+      [
+        "hat*",
+        "dislik*",
+        "despis*",
+        "loath*",
+        "detest*",
+        "contempt*",
+        "distrust*",
+        "can't stand",
+        "cannot stand"
+      ],
+      [
+        "women",
+        "woman",
+        "female*",
+        "womankind"
+      ]
+    ]
+  },
+  {
+    "id": "misogamist",
+    "word": "misogamist",
+    "sessionId": "s01",
+    "pronunciation": "mə-SOG'-ə-mist",
+    "partOfSpeech": "noun",
+    "definition": "One who hates marriage",
+    "idea": {
+      "title": "\"marriage is an institution — and who wants to live in an institution?\"",
+      "text": "You will not make the ultimate legal commitment. Members of the opposite sex are great as lovers or roommates, but not as lawfully wedded spouses. The ties that bind are too binding for you."
+    },
+    "roots": [],
+    "relatedWords": [],
+    "examples": [],
+    "keywords": [
+      [
+        "hat*",
+        "dislik*",
+        "despis*",
+        "loath*",
+        "detest*",
+        "avoid*",
+        "against",
+        "oppos*",
+        "refus*",
+        "won't",
+        "will not",
+        "contempt*"
+      ],
+      [
+        "marriag*",
+        "marry",
+        "marri*",
+        "wedlock",
+        "matrimony",
+        "wedding*",
+        "wed",
+        "spouse*"
+      ]
+    ]
+  },
+  {
+    "id": "ascetic",
+    "word": "ascetic",
+    "sessionId": "s01",
+    "pronunciation": "ə-SET'-ik",
+    "partOfSpeech": "noun",
+    "definition": "One who leads a lonely, austere existence of self-denial",
+    "idea": {
+      "title": "\"…the thousand natural shocks that flesh is heir to\"",
+      "text": "Self-denial, austerity, lonely contemplation — these are the characteristics of the good life, so you claim. The simplest food, and the least amount of it, combined with abstinence from fleshly, earthly pleasures, will eventually lead to spiritual perfection."
+    },
+    "roots": [],
+    "relatedWords": [],
+    "examples": [],
+    "keywords": [
+      [
+        "austere",
+        "austerity",
+        "self-denial",
+        "self denial",
+        "deni*",
+        "abstain*",
+        "abstinen*",
+        "simpl*",
+        "plain",
+        "lonely",
+        "solitary",
+        "pleasure*",
+        "luxur*",
+        "disciplin*",
+        "frugal",
+        "spartan",
+        "monk*",
+        "harsh",
+        "strict*",
+        "renounc*",
+        "without comfort*"
+      ]
+    ]
+  },
+  {
+    "id": "ego",
+    "word": "ego",
+    "sessionId": "s02",
+    "pronunciation": "EE'-gō",
+    "partOfSpeech": "noun",
+    "definition": "One's concept of oneself",
+    "explanation": "Egoist and egotist are built on the same Latin root — the pronoun ego, meaning I. Ego has been taken over from Latin as an important English word, and is commonly used to denote one's concept of oneself.",
+    "roots": [
+      "ego"
+    ],
+    "relatedWords": [
+      "egoist",
+      "egotist",
+      "egocentric",
+      "egomaniac",
+      "egomaniacal",
+      "alter-ego"
+    ],
+    "examples": [
+      "What do you think your constant criticisms do to my ego?"
+    ],
+    "keywords": [
+      [
+        "self*",
+        "oneself",
+        "identity",
+        "self-image",
+        "self-esteem",
+        "self-concept",
+        "self-worth",
+        "pride",
+        "sense of who",
+        "i",
+        "me",
+        "myself"
+      ]
+    ]
+  },
+  {
+    "id": "egocentric",
+    "word": "egocentric",
+    "sessionId": "s02",
+    "pronunciation": "ee'-gō-SEN'-trik",
+    "partOfSpeech": "noun, adjective",
+    "definition": "Utterly involved with oneself; self-centered",
+    "explanation": "If you are an egocentric, you consider yourself the center of the universe — you are an extreme form of the egoist. Egocentric is both a noun and an adjective.",
+    "roots": [
+      "ego"
+    ],
+    "parts": [
+      "ego",
+      "centric"
+    ],
+    "relatedWords": [
+      "egoist",
+      "egotist",
+      "ego",
+      "egomaniac",
+      "egomaniacal",
+      "alter-ego"
+    ],
+    "examples": [
+      "What an egocentric her new roommate is!",
+      "He is the most egocentric person I have ever met!"
+    ],
+    "keywords": [
+      [
+        "self-centered",
+        "self-centred",
+        "self centered",
+        "self centred",
+        "self-involved",
+        "self-absorbed",
+        "center of the universe",
+        "centre of the universe",
+        "center of everything",
+        "centre of everything",
+        "selfish*",
+        "only themselves",
+        "only himself",
+        "only herself",
+        "involved with oneself",
+        "wrapped up"
+      ]
+    ]
+  },
+  {
+    "id": "egomaniac",
+    "word": "egomaniac",
+    "sessionId": "s02",
+    "pronunciation": "ee'-gō-MAY'-nee-ak",
+    "partOfSpeech": "noun",
+    "definition": "One who is excessively fixated on their own desires, needs, and interests",
+    "explanation": "If you are an egomaniac, you carry egoism to such an extreme that your needs, desires, and interests have become a morbid obsession, a mania. The egoist is obnoxious, the egocentric intolerable, and the egomaniac dangerous and slightly mad.",
+    "roots": [
+      "ego"
+    ],
+    "parts": [
+      "ego",
+      "maniac"
+    ],
+    "relatedWords": [
+      "egoist",
+      "egotist",
+      "ego",
+      "egocentric",
+      "egomaniacal",
+      "alter-ego"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "obsess*",
+        "fixat*",
+        "mania*",
+        "morbid*",
+        "extreme*",
+        "excessive*",
+        "mad*",
+        "crazy"
+      ],
+      [
+        "self*",
+        "own",
+        "oneself",
+        "ego*",
+        "themselves",
+        "himself",
+        "herself"
+      ]
+    ]
+  },
+  {
+    "id": "egomaniacal",
+    "word": "egomaniacal",
+    "sessionId": "s02",
+    "pronunciation": "ee'-gō-mə-NĪ'-ə-kəl",
+    "partOfSpeech": "adjective",
+    "definition": "Excessively, morbidly obsessed with one's own needs, desires, or ambitions",
+    "explanation": "To derive the adjective form of egomaniac, add -al, a common adjective suffix.",
+    "roots": [
+      "ego"
+    ],
+    "parts": [
+      "egomaniac",
+      "al"
+    ],
+    "relatedWords": [
+      "egoist",
+      "egotist",
+      "ego",
+      "egocentric",
+      "egomaniac",
+      "alter-ego"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "obsess*",
+        "fixat*",
+        "mania*",
+        "morbid*",
+        "extreme*",
+        "excessive*",
+        "wrapped up"
+      ],
+      [
+        "self*",
+        "own",
+        "oneself",
+        "ego*",
+        "themselves",
+        "himself",
+        "herself"
+      ]
+    ]
+  },
+  {
+    "id": "altruism",
+    "word": "altruism",
+    "sessionId": "s02",
+    "pronunciation": "AL'-trōō-iz-əm",
+    "partOfSpeech": "noun",
+    "definition": "The philosophy of putting another's welfare above one's own",
+    "explanation": "Altruism, the philosophy practiced by altruists, comes from one of the variant spellings of Latin alter, other.",
+    "roots": [
+      "alter"
+    ],
+    "relatedWords": [
+      "altruist",
+      "altruistic",
+      "alternate-verb",
+      "alternate-adj",
+      "alternative",
+      "alteration",
+      "alter",
+      "altercation",
+      "alter-ego"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "other*",
+        "unselfish*",
+        "selfless*",
+        "help*",
+        "welfare",
+        "benefit*",
+        "serv*",
+        "charit*",
+        "giv*"
+      ]
+    ]
+  },
+  {
+    "id": "altruistic",
+    "word": "altruistic",
+    "sessionId": "s02",
+    "pronunciation": "al'-trōō-IS'-tik",
+    "partOfSpeech": "adjective",
+    "definition": "Unselfish; more interested in the welfare of others than in one's own",
+    "explanation": "Altruistic actions look toward the benefit of others.",
+    "roots": [
+      "alter"
+    ],
+    "relatedWords": [
+      "altruist",
+      "altruism",
+      "alternate-verb",
+      "alternate-adj",
+      "alternative",
+      "alteration",
+      "alter",
+      "altercation",
+      "alter-ego"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "other*",
+        "unselfish*",
+        "selfless*",
+        "help*",
+        "welfare",
+        "benefit*",
+        "serv*",
+        "charit*",
+        "giv*",
+        "generous*"
+      ]
+    ]
+  },
+  {
+    "id": "alternate-verb",
+    "word": "to alternate",
+    "sessionId": "s02",
+    "pronunciation": "AWL'-tər-nayt'",
+    "partOfSpeech": "verb",
+    "definition": "To take one, skip one; to take turns",
+    "explanation": "If you alternate, you skip one and take the other, so to speak.",
+    "roots": [
+      "alter"
+    ],
+    "relatedWords": [
+      "altruist",
+      "altruism",
+      "altruistic",
+      "alternate-adj",
+      "alternative",
+      "alteration",
+      "alter",
+      "altercation",
+      "alter-ego"
+    ],
+    "examples": [
+      "If you alternate, you skip one and take the other."
+    ],
+    "keywords": [
+      [
+        "skip*",
+        "turn*",
+        "every other",
+        "back and forth",
+        "switch*",
+        "swap*",
+        "rotat*",
+        "interchang*",
+        "take one",
+        "one after the other",
+        "one then the other"
+      ]
+    ]
+  },
+  {
+    "id": "alternate-adj",
+    "word": "alternate",
+    "sessionId": "s02",
+    "pronunciation": "AWL'-tər-nət",
+    "partOfSpeech": "adjective, noun",
+    "definition": "Other possible; every other (adj.) — one who substitutes for another (n.)",
+    "explanation": "You may play golf on alternate Saturdays. An alternate in a debate, contest, or convention is the other person who will take over if the original choice is unable to attend.",
+    "roots": [
+      "alter"
+    ],
+    "relatedWords": [
+      "altruist",
+      "altruism",
+      "altruistic",
+      "alternate-verb",
+      "alternative",
+      "alteration",
+      "alter",
+      "altercation",
+      "alter-ego"
+    ],
+    "examples": [
+      "You play golf on alternate Saturdays.",
+      "An alternate in a debate is the other person who will take over if the original choice is unable to attend."
+    ],
+    "keywords": [
+      [
+        "substitut*",
+        "replace*",
+        "stand-in",
+        "stand in",
+        "backup",
+        "back-up",
+        "back up",
+        "reserve",
+        "other possible",
+        "every other",
+        "other option",
+        "instead",
+        "deputy",
+        "fill in",
+        "take over"
+      ]
+    ]
+  },
+  {
+    "id": "alternative",
+    "word": "alternative",
+    "sessionId": "s02",
+    "pronunciation": "awl-TUR'-nə-tiv",
+    "partOfSpeech": "noun",
+    "definition": "A choice",
+    "explanation": "If you have no alternative, you have no other choice.",
+    "roots": [
+      "alter"
+    ],
+    "relatedWords": [
+      "altruist",
+      "altruism",
+      "altruistic",
+      "alternate-verb",
+      "alternate-adj",
+      "alteration",
+      "alter",
+      "altercation",
+      "alter-ego"
+    ],
+    "examples": [
+      "If you have no alternative, you have no other choice."
+    ],
+    "keywords": [
+      [
+        "choice*",
+        "choos*",
+        "option*",
+        "other possibilit*",
+        "possibilit*",
+        "instead",
+        "another way"
+      ]
+    ]
+  },
+  {
+    "id": "alteration",
+    "word": "alteration",
+    "sessionId": "s02",
+    "pronunciation": "awl'-tə-RAY'-shən",
+    "partOfSpeech": "noun",
+    "definition": "A change",
+    "explanation": "An alteration is of course a change — a making into something other.",
+    "roots": [
+      "alter"
+    ],
+    "relatedWords": [
+      "altruist",
+      "altruism",
+      "altruistic",
+      "alternate-verb",
+      "alternate-adj",
+      "alternative",
+      "alter",
+      "altercation",
+      "alter-ego"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "chang*",
+        "modif*",
+        "adjust*",
+        "revis*",
+        "amend*",
+        "different",
+        "something other"
+      ]
+    ]
+  },
+  {
+    "id": "alter",
+    "word": "to alter",
+    "sessionId": "s02",
+    "pronunciation": "AWL'-tər",
+    "partOfSpeech": "verb",
+    "definition": "To change",
+    "explanation": "When you alter your plans, you make other plans.",
+    "roots": [
+      "alter"
+    ],
+    "relatedWords": [
+      "altruist",
+      "altruism",
+      "altruistic",
+      "alternate-verb",
+      "alternate-adj",
+      "alternative",
+      "alteration",
+      "altercation",
+      "alter-ego"
+    ],
+    "examples": [
+      "When you alter your plans, you make other plans."
+    ],
+    "keywords": [
+      [
+        "chang*",
+        "modif*",
+        "adjust*",
+        "revis*",
+        "amend*",
+        "different",
+        "other"
+      ]
+    ]
+  },
+  {
+    "id": "altercation",
+    "word": "altercation",
+    "sessionId": "s02",
+    "pronunciation": "awl'-tər-KAY'-shən",
+    "partOfSpeech": "noun",
+    "definition": "A heated verbal dispute",
+    "explanation": "When you have an altercation with someone, you have a violent disagreement, a \"fight\" with words — because you have other ideas, plans, or opinions than the person on the other side. Altercation is stronger than quarrel or dispute: the sentiment is more heated, and the disagreement likely angry or hot-tempered.",
+    "roots": [
+      "alter"
+    ],
+    "relatedWords": [
+      "altruist",
+      "altruism",
+      "altruistic",
+      "alternate-verb",
+      "alternate-adj",
+      "alternative",
+      "alteration",
+      "alter",
+      "alter-ego"
+    ],
+    "examples": [
+      "When you have an altercation with someone, you have a violent disagreement, a \"fight\" with words."
+    ],
+    "keywords": [
+      [
+        "argu*",
+        "disput*",
+        "quarrel*",
+        "fight*",
+        "disagree*",
+        "row",
+        "squabbl*",
+        "clash*",
+        "spat",
+        "shouting"
+      ]
+    ]
+  },
+  {
+    "id": "alter-ego",
+    "word": "alter ego",
+    "sessionId": "s02",
+    "pronunciation": "AWL'-tər EE'-gō",
+    "partOfSpeech": "noun",
+    "definition": "One's other self",
+    "explanation": "Alter ego combines alter, other, with ego, I, self — someone with whom you are so close that you both think alike and react similarly; almost mirror images of each other. Any such friend is your other I, your other self, your alter ego.",
+    "roots": [
+      "alter",
+      "ego"
+    ],
+    "parts": [
+      "alter",
+      "ego"
+    ],
+    "relatedWords": [
+      "altruist",
+      "altruism",
+      "altruistic",
+      "alternate-verb",
+      "alternate-adj",
+      "alternative",
+      "alteration",
+      "alter",
+      "altercation",
+      "egoist",
+      "egotist",
+      "ego",
+      "egocentric",
+      "egomaniac",
+      "egomaniacal"
+    ],
+    "examples": [],
+    "keywords": [
+      [
+        "other self",
+        "second self",
+        "other i",
+        "other me",
+        "another self",
+        "mirror",
+        "twin",
+        "double",
+        "kindred",
+        "alike",
+        "like you",
+        "like oneself",
+        "similar",
+        "close friend",
+        "best friend",
+        "soulmate",
+        "soul mate"
+      ]
+    ]
+  }
+]

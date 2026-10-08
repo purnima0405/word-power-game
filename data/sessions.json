@@ -1,0 +1,180 @@
+[
+  {
+    "id": "s01",
+    "number": 1,
+    "chapter": 3,
+    "title": "Personality Types",
+    "subtitle": "Ten ideas, ten words",
+    "intro": "Every human being is, in one way or another, unique. Let us examine ten personality types — and, of course, we begin not with the words, but with the ideas.",
+    "teaser": {
+      "prompt": "What word best describes your personality if you…",
+      "items": [
+        "are interested solely in your own welfare?",
+        "constantly talk about yourself?",
+        "dedicate your life to helping others?",
+        "turn your mind inward?",
+        "turn your mind outward?",
+        "hate humanity?",
+        "hate women?",
+        "hate marriage?",
+        "lead a lonely, austere existence?"
+      ]
+    },
+    "sections": [
+      {
+        "kind": "ideas",
+        "wordIds": [
+          "egoist",
+          "egotist",
+          "altruist",
+          "introvert",
+          "extrovert",
+          "ambivert",
+          "misanthrope",
+          "misogynist",
+          "misogamist",
+          "ascetic"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "wordIds": [
+          "egoist",
+          "egotist",
+          "altruist",
+          "introvert",
+          "extrovert",
+          "ambivert",
+          "misanthrope",
+          "misogynist",
+          "misogamist",
+          "ascetic"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s01-work"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s01-understand"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s01-recall"
+      }
+    ],
+    "wordIds": [
+      "egoist",
+      "egotist",
+      "altruist",
+      "introvert",
+      "extrovert",
+      "ambivert",
+      "misanthrope",
+      "misogynist",
+      "misogamist",
+      "ascetic"
+    ],
+    "rootIds": [],
+    "exerciseIds": [
+      "s01-work",
+      "s01-understand",
+      "s01-recall"
+    ]
+  },
+  {
+    "id": "s02",
+    "number": 2,
+    "chapter": 3,
+    "title": "Origins and Related Words",
+    "subtitle": "ego, I · alter, other",
+    "intro": "Every word in the English language has a history — and these ten are no exception. Digging into egoist, egotist, and altruist puts us in touch with two important Latin roots, and with many other words allied to our basic ten.",
+    "sections": [
+      {
+        "kind": "root",
+        "rootId": "ego",
+        "wordIds": [
+          "ego",
+          "egocentric",
+          "egomaniac",
+          "egomaniacal"
+        ]
+      },
+      {
+        "kind": "root",
+        "rootId": "alter",
+        "wordIds": [
+          "altruism",
+          "altruistic",
+          "alternate-verb",
+          "alternate-adj",
+          "alternative",
+          "alteration",
+          "alter",
+          "altercation",
+          "alter-ego"
+        ]
+      },
+      {
+        "kind": "pronounce",
+        "wordIds": [
+          "ego",
+          "egocentric",
+          "egomaniac",
+          "egomaniacal",
+          "altruism",
+          "altruistic",
+          "alternate-verb",
+          "alternate-adj",
+          "alternative",
+          "alteration",
+          "alter",
+          "altercation",
+          "alter-ego"
+        ]
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s02-work-1"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s02-work-2"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s02-understand"
+      },
+      {
+        "kind": "exercise",
+        "exerciseId": "s02-recall"
+      }
+    ],
+    "wordIds": [
+      "ego",
+      "egocentric",
+      "egomaniac",
+      "egomaniacal",
+      "altruism",
+      "altruistic",
+      "alternate-verb",
+      "alternate-adj",
+      "alternative",
+      "alteration",
+      "alter",
+      "altercation",
+      "alter-ego"
+    ],
+    "rootIds": [
+      "ego",
+      "alter"
+    ],
+    "exerciseIds": [
+      "s02-work-1",
+      "s02-work-2",
+      "s02-understand",
+      "s02-recall"
+    ]
+  }
+]

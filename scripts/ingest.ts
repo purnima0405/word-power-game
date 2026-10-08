@@ -1,0 +1,66 @@
+/**
+ * Content ingestion: source/  →  data/
+ *
+ *   source/book.yaml               book outline (chapters + session ranges)
+ *   source/session-NN/session.yaml one file per imported session
+ *
+ * produces
+ *
+ *   data/book.json  data/sessions.json  data/words.json  data/roots.json  data/exercises.json
+ *
+ * The script is strict: it fails on anything that would break the book's
+ * sequence (e.g. an exercise referring to a word from a later session).
+ *
+ * Usage:  npm run ingest            (also runs automatically before dev/build)
+ *         npm run ingest -- --check (validate only, write nothing)
+ */
+import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { join, resolve } from 'node:path';
+import { parse } from 'yaml';
+import { buildContent, type RawBook, type RawSession } from './build-content.ts';
+
+const root = resolve(import.meta.dirname, '..');
+const sourceDir = join(root, 'source');
+const dataDir = join(root, 'data');
+const checkOnly = process.argv.includes('--check');
+
+const rawBook = parse(readFileSync(join(sourceDir, 'book.yaml'), 'utf8')) as RawBook;
+
+const sessionDirs = readdirSync(sourceDir, { withFileTypes: true })
+  .filter((d) => d.isDirectory() && /^session-\d+$/.test(d.name))
+  .map((d) => d.name)
+  .sort((a, b) => Number(a.split('-')[1]) - Number(b.split('-')[1]));
+
+const rawSessions: RawSession[] = sessionDirs.map((dir) => {
+  const file = join(sourceDir, dir, 'session.yaml');
+  if (!existsSync(file)) throw new Error(`${dir}: missing session.yaml`);
+  const raw = parse(readFileSync(file, 'utf8')) as RawSession;
+  if (raw.number !== Number(dir.split('-')[1])) {
+    throw new Error(`${dir}: "number: ${raw.number}" does not match folder name`);
+  }
+  return raw;
+});
+
+try {
+  const { bundle, warnings } = buildContent(rawBook, rawSessions);
+  warnings.forEach((w) => console.warn(`  ⚠ ${w}`));
+
+  if (!checkOnly) {
+    mkdirSync(dataDir, { recursive: true });
+    const write = (name: string, value: unknown) =>
+      writeFileSync(join(dataDir, name), JSON.stringify(value, null, 2) + '\n');
+    write('book.json', bundle.book);
+    write('sessions.json', bundle.sessions);
+    write('words.json', bundle.words);
+    write('roots.json', bundle.roots);
+    write('exercises.json', bundle.exercises);
+  }
+
+  console.log(
+    `✓ ${checkOnly ? 'Validated' : 'Ingested'} ${bundle.sessions.length} of ${bundle.book.outline.length} sessions · ` +
+      `${bundle.words.length} words · ${bundle.roots.length} roots · ${bundle.exercises.length} exercises`,
+  );
+} catch (err) {
+  console.error(`✗ Ingest failed: ${(err as Error).message}`);
+  process.exit(1);
+}

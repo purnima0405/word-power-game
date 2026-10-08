@@ -1,0 +1,330 @@
+[
+  {
+    "id": "s01-work",
+    "sessionId": "s01",
+    "type": "match",
+    "title": "Can you work with the words?",
+    "instructions": "Match each personality with the appropriate characteristic, action, or attitude.",
+    "pairs": [
+      {
+        "wordId": "egoist",
+        "clue": "believes in self-advancement"
+      },
+      {
+        "wordId": "egotist",
+        "clue": "talks about accomplishments"
+      },
+      {
+        "wordId": "altruist",
+        "clue": "is interested in the welfare of others"
+      },
+      {
+        "wordId": "introvert",
+        "clue": "turns thoughts inward"
+      },
+      {
+        "wordId": "extrovert",
+        "clue": "turns thoughts outward"
+      },
+      {
+        "wordId": "ambivert",
+        "clue": "turns thoughts both inward and outward"
+      },
+      {
+        "wordId": "misanthrope",
+        "clue": "hates people"
+      },
+      {
+        "wordId": "misogynist",
+        "clue": "hates women"
+      },
+      {
+        "wordId": "misogamist",
+        "clue": "hates marriage"
+      },
+      {
+        "wordId": "ascetic",
+        "clue": "does not pursue pleasures of the flesh"
+      }
+    ]
+  },
+  {
+    "id": "s01-understand",
+    "sessionId": "s01",
+    "type": "yesno",
+    "title": "Do you understand the words?",
+    "instructions": "Answer quickly, without looking back at any definitions.",
+    "items": [
+      {
+        "wordId": "egoist",
+        "question": "Is an egoist selfish?",
+        "answer": true
+      },
+      {
+        "wordId": "egotist",
+        "question": "Is modesty one of the characteristics of the egotist?",
+        "answer": false
+      },
+      {
+        "wordId": "altruist",
+        "question": "Is an altruist selfish?",
+        "answer": false
+      },
+      {
+        "wordId": "introvert",
+        "question": "Does an introvert pay much attention to themselves?",
+        "answer": true
+      },
+      {
+        "wordId": "extrovert",
+        "question": "Does an extrovert prefer solitude to companionship?",
+        "answer": false
+      },
+      {
+        "wordId": "ambivert",
+        "question": "Are most normal people ambiverts?",
+        "answer": true
+      },
+      {
+        "wordId": "misanthrope",
+        "question": "Does a misanthrope like people?",
+        "answer": false
+      },
+      {
+        "wordId": "misogynist",
+        "question": "Does a misogynist enjoy the company of women?",
+        "answer": false
+      },
+      {
+        "wordId": "ascetic",
+        "question": "Does an ascetic lead a life of luxury?",
+        "answer": false
+      },
+      {
+        "wordId": "misogamist",
+        "question": "Does a misogamist try to avoid marriage?",
+        "answer": true
+      }
+    ]
+  },
+  {
+    "id": "s01-recall",
+    "sessionId": "s01",
+    "type": "recall",
+    "title": "Can you recall the words?",
+    "instructions": "Recall each word without looking back — and spell it correctly.",
+    "items": [
+      {
+        "wordId": "ascetic",
+        "clue": "Who lives a lonely, austere life?"
+      },
+      {
+        "wordId": "extrovert",
+        "clue": "Whose interests are turned outward?"
+      },
+      {
+        "wordId": "egoist",
+        "clue": "Who is supremely selfish?"
+      },
+      {
+        "wordId": "misanthrope",
+        "clue": "Who hates people?"
+      },
+      {
+        "wordId": "ambivert",
+        "clue": "Whose interests are turned both inward and outward?"
+      },
+      {
+        "wordId": "egotist",
+        "clue": "Who is incredibly conceited?"
+      },
+      {
+        "wordId": "altruist",
+        "clue": "Who is more interested in the welfare of others than in their own?"
+      },
+      {
+        "wordId": "misogynist",
+        "clue": "Who hates women?"
+      },
+      {
+        "wordId": "introvert",
+        "clue": "Whose interests are turned inward?"
+      },
+      {
+        "wordId": "misogamist",
+        "clue": "Who hates marriage?"
+      }
+    ]
+  },
+  {
+    "id": "s02-work-1",
+    "sessionId": "s02",
+    "type": "match",
+    "title": "Can you work with the words?",
+    "instructions": "Match definitions to words.",
+    "pairs": [
+      {
+        "wordId": "ego",
+        "clue": "one's concept of oneself"
+      },
+      {
+        "wordId": "egocentric",
+        "clue": "one who is excessively fixated on their own desires, needs, etc."
+      },
+      {
+        "wordId": "altruism",
+        "clue": "philosophy of putting another's welfare above one's own"
+      },
+      {
+        "wordId": "alternate-verb",
+        "clue": "to take one, skip one, etc."
+      },
+      {
+        "wordId": "alter",
+        "clue": "to change"
+      },
+      {
+        "wordId": "altercation",
+        "clue": "argument"
+      }
+    ]
+  },
+  {
+    "id": "s02-work-2",
+    "sessionId": "s02",
+    "type": "match",
+    "title": "Can you work with the words?",
+    "instructions": "Match definitions to words.",
+    "pairs": [
+      {
+        "wordId": "egomaniacal",
+        "clue": "morbidly, obsessively wrapped up in oneself"
+      },
+      {
+        "wordId": "altruistic",
+        "clue": "interested in the welfare of others"
+      },
+      {
+        "wordId": "alternative",
+        "clue": "a choice"
+      },
+      {
+        "wordId": "alteration",
+        "clue": "a change"
+      },
+      {
+        "wordId": "alter-ego",
+        "clue": "one's other self"
+      },
+      {
+        "wordId": "alternate-adj",
+        "clue": "other possible"
+      }
+    ]
+  },
+  {
+    "id": "s02-understand",
+    "sessionId": "s02",
+    "type": "yesno",
+    "title": "Do you understand the words?",
+    "instructions": "If you have begun to understand these thirteen words, you will be able to respond to the following questions.",
+    "items": [
+      {
+        "wordId": "ego",
+        "question": "Is rejection usually a blow to one's ego?",
+        "answer": true
+      },
+      {
+        "wordId": "egocentric",
+        "question": "Are egocentric people easy to get along with?",
+        "answer": false
+      },
+      {
+        "wordId": "egomaniac",
+        "question": "Does an egomaniac have a normal personality?",
+        "answer": false
+      },
+      {
+        "wordId": "egomaniacal",
+        "question": "Are egomaniacal tendencies a sign of maturity?",
+        "answer": false
+      },
+      {
+        "wordId": "altruism",
+        "question": "Is altruism a characteristic of selfish people?",
+        "answer": false
+      },
+      {
+        "wordId": "altruistic",
+        "question": "Are altruistic tendencies common to egoists?",
+        "answer": false
+      },
+      {
+        "wordId": "alternate-adj",
+        "question": "Is an alternate plan necessarily inferior?",
+        "answer": false
+      },
+      {
+        "wordId": "alternative",
+        "question": "Does an alternative allow you some freedom of choice?",
+        "answer": true
+      },
+      {
+        "wordId": "alteration",
+        "question": "Does alteration imply keeping things the same?",
+        "answer": false
+      },
+      {
+        "wordId": "altercation",
+        "question": "Do excitable people often engage in altercations?",
+        "answer": true
+      },
+      {
+        "wordId": "alter-ego",
+        "question": "Is your alter ego usually quite similar to yourself?",
+        "answer": true
+      }
+    ]
+  },
+  {
+    "id": "s02-recall",
+    "sessionId": "s02",
+    "type": "recall",
+    "title": "Can you recall the words?",
+    "instructions": "Summon each word from your mind when a brief definition is offered. Check your spelling.",
+    "items": [
+      {
+        "wordId": "alter-ego",
+        "clue": "one's other self"
+      },
+      {
+        "wordId": "alter",
+        "clue": "to change"
+      },
+      {
+        "wordId": "altercation",
+        "clue": "a heated dispute"
+      },
+      {
+        "wordId": "egomaniacal",
+        "clue": "excessively, morbidly obsessed with one's own needs, desires, or ambitions"
+      },
+      {
+        "wordId": "altruistic",
+        "clue": "unselfish; more interested in the welfare of others than in one's own"
+      },
+      {
+        "wordId": "egocentric",
+        "clue": "utterly involved with oneself; self-centered"
+      },
+      {
+        "wordId": "alternative",
+        "clue": "a choice"
+      },
+      {
+        "wordId": "alternate-adj",
+        "clue": "one who substitutes for another"
+      }
+    ]
+  }
+]

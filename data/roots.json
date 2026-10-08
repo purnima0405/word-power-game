@@ -1,0 +1,49 @@
+[
+  {
+    "id": "ego",
+    "value": "ego",
+    "meaning": "I, self",
+    "origin": "Latin",
+    "note": "The Latin pronoun ego, meaning I.",
+    "sessionId": "s02",
+    "wordIds": [
+      "egoist",
+      "egotist",
+      "ego",
+      "egocentric",
+      "egomaniac",
+      "egomaniacal",
+      "alter-ego"
+    ],
+    "distractors": [
+      "against",
+      "around",
+      "many"
+    ]
+  },
+  {
+    "id": "alter",
+    "value": "alter",
+    "meaning": "other",
+    "origin": "Latin",
+    "note": "Altruism and altruist come from one of the variant spellings of Latin alter.",
+    "sessionId": "s02",
+    "wordIds": [
+      "altruist",
+      "altruism",
+      "altruistic",
+      "alternate-verb",
+      "alternate-adj",
+      "alternative",
+      "alteration",
+      "alter",
+      "altercation",
+      "alter-ego"
+    ],
+    "distractors": [
+      "turn",
+      "before",
+      "against"
+    ]
+  }
+]

@@ -1,0 +1,82 @@
+import { useState } from 'react';
+import { QuestionView } from './questions';
+import { ButtonLink, Card, Eyebrow, ProgressBar } from './ui';
+import type { Question } from '../engine/questions';
+import { recordWordResult } from '../state/progress';
+
+/** A standalone run of questions (Review, Quick Play). Never touches session progress. */
+export function Drill({
+  title,
+  context,
+  questions,
+  review,
+  onRestart,
+}: {
+  title: string;
+  /** e.g. "Only from Sessions 1–2" — always say where the questions come from. */
+  context: string;
+  questions: Question[];
+  review?: boolean;
+  onRestart: () => void;
+}) {
+  const [index, setIndex] = useState(0);
+  const [correct, setCorrect] = useState(0);
+  const done = index >= questions.length;
+
+  if (done) {
+    return (
+      <div className="mx-auto max-w-md pt-6 text-center">
+        <Eyebrow>{title}</Eyebrow>
+        <p className="mt-4 font-serif text-6xl font-semibold tabular-nums tracking-tight">
+          {correct}
+          <span className="text-muted/50">/{questions.length}</span>
+        </p>
+        <p className="mt-3 text-muted">
+          {correct === questions.length ? 'Flawless.' : correct >= questions.length * 0.7 ? 'Solid work.' : 'Every miss is one more look — that is how it sticks.'}
+        </p>
+        <div className="mt-10 flex flex-col gap-3">
+          <button onClick={onRestart} className="h-12 rounded-xl bg-accent font-semibold text-white transition hover:bg-accent-strong">
+            Play again
+          </button>
+          <ButtonLink to="/" variant="ghost" block>
+            Back to home
+          </ButtonLink>
+        </div>
+      </div>
+    );
+  }
+
+  const q = questions[index];
+  return (
+    <div className="mx-auto max-w-2xl">
+      <div className="mb-8">
+        <div className="flex items-baseline justify-between">
+          <Eyebrow>
+            {title} · {context}
+          </Eyebrow>
+          <span className="text-xs tabular-nums text-muted">
+            {index + 1} / {questions.length}
+          </span>
+        </div>
+        <ProgressBar value={index / questions.length} size="sm" className="mt-2.5" label={`${title} progress`} />
+      </div>
+      <Card className="border-0 bg-transparent p-0 sm:p-0">
+        <div key={`${index}:${q.id}`} className="animate-rise">
+          <QuestionView
+            question={q}
+            continueLabel={index === questions.length - 1 ? 'Finish' : 'Next'}
+            onComplete={(r) => {
+              const missed = new Set(r.missedWordIds);
+              const hit = q.wordIds.filter((id) => !missed.has(id));
+              if (hit.length) recordWordResult(hit, true, { review });
+              if (missed.size) recordWordResult([...missed], false, { review });
+              if (r.correct) setCorrect((c) => c + 1);
+              setIndex((i) => i + 1);
+              window.scrollTo({ top: 0 });
+            }}
+          />
+        </div>
+      </Card>
+    </div>
+  );
+}

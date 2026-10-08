@@ -1,0 +1,201 @@
+/**
+ * Learner progress, persisted in localStorage. Progress is only ever added to —
+ * replaying a session keeps the best mastery and never re-locks anything.
+ */
+import { useSyncExternalStore } from 'react';
+import { content, type Content } from '../content';
+import type { AnswerRecord, SessionResult } from '../engine/scoring';
+
+export const STORAGE_KEY = 'wpme.progress.v1';
+
+export interface WordProgress {
+  seen: boolean;
+  correct: number;
+  wrong: number;
+  /** Consecutive correct answers since the last miss. */
+  streak: number;
+  weak: boolean;
+}
+
+export interface SessionProgress {
+  completed: boolean;
+  bestMastery: number;
+  lastResult?: SessionResult;
+  completedAt?: string;
+  plays: number;
+}
+
+/** An in-flight play-through, so a session can be resumed after closing the tab. */
+export interface RunState {
+  sessionId: string;
+  seed: number;
+  stepIndex: number;
+  answers: Record<string, AnswerRecord>;
+  startedAt: string;
+}
+
+export interface Progress {
+  version: 1;
+  sessions: Record<string, SessionProgress>;
+  words: Record<string, WordProgress>;
+  /** In-flight play-throughs, one per session. */
+  runs: Record<string, RunState>;
+}
+
+const empty = (): Progress => ({ version: 1, sessions: {}, words: {}, runs: {} });
+
+function load(): Progress {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (!raw) return empty();
+    const parsed = JSON.parse(raw) as Progress;
+    return parsed.version === 1 ? { ...empty(), ...parsed } : empty();
+  } catch {
+    return empty();
+  }
+}
+
+let state: Progress = load();
+const listeners = new Set<() => void>();
+
+function commit(next: Progress) {
+  state = next;
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+  } catch {
+    /* storage unavailable (private mode) — progress lives for this tab only */
+  }
+  listeners.forEach((l) => l());
+}
+
+export const progressStore = {
+  get: () => state,
+  subscribe(listener: () => void) {
+    listeners.add(listener);
+    return () => listeners.delete(listener);
+  },
+  /** Test helper. */
+  reset(next: Progress = empty()) {
+    commit(next);
+  },
+};
+
+export function useProgress() {
+  return useSyncExternalStore(progressStore.subscribe, progressStore.get, progressStore.get);
+}
+
+const wordOr = (p: Progress, id: string): WordProgress =>
+  p.words[id] ?? { seen: false, correct: 0, wrong: 0, streak: 0, weak: false };
+
+// ---- mutations ---------------------------------------------------------------
+
+export function markSeen(wordIds: string[]) {
+  const words = { ...state.words };
+  let changed = false;
+  for (const id of wordIds) {
+    const w = wordOr(state, id);
+    if (!w.seen) {
+      words[id] = { ...w, seen: true };
+      changed = true;
+    }
+  }
+  if (changed) commit({ ...state, words });
+}
+
+/** Record an answer about words. Review mode clears weakness after two correct in a row. */
+export function recordWordResult(wordIds: string[], correct: boolean, opts: { review?: boolean } = {}) {
+  const words = { ...state.words };
+  for (const id of wordIds) {
+    const w = wordOr(state, id);
+    // While a word is weak, only Review answers count toward clearing it.
+    const streak = !correct ? 0 : w.weak && !opts.review ? w.streak : w.streak + 1;
+    words[id] = {
+      ...w,
+      seen: true,
+      correct: w.correct + (correct ? 1 : 0),
+      wrong: w.wrong + (correct ? 0 : 1),
+      streak,
+      weak: !correct ? true : opts.review && streak >= 2 ? false : w.weak,
+    };
+  }
+  commit({ ...state, words });
+}
+
+export function startRun(sessionId: string, seed: number): RunState {
+  const run = { sessionId, seed, stepIndex: 0, answers: {}, startedAt: new Date().toISOString() };
+  commit({ ...state, runs: { ...state.runs, [sessionId]: run } });
+  return run;
+}
+
+export function updateRun(sessionId: string, patch: Partial<Pick<RunState, 'stepIndex' | 'answers'>>) {
+  const run = state.runs[sessionId];
+  if (!run) return;
+  commit({ ...state, runs: { ...state.runs, [sessionId]: { ...run, ...patch } } });
+}
+
+export function abandonRun(sessionId: string) {
+  const { [sessionId]: _dropped, ...runs } = state.runs;
+  commit({ ...state, runs });
+}
+
+export function completeSession(sessionId: string, result: SessionResult) {
+  const prev = state.sessions[sessionId];
+  const { [sessionId]: _finished, ...runs } = state.runs;
+  commit({
+    ...state,
+    runs,
+    sessions: {
+      ...state.sessions,
+      [sessionId]: {
+        completed: true,
+        bestMastery: Math.max(prev?.bestMastery ?? 0, result.mastery),
+        lastResult: result,
+        completedAt: new Date().toISOString(),
+        plays: (prev?.plays ?? 0) + 1,
+      },
+    },
+  });
+}
+
+// ---- derived journey state ------------------------------------------------------
+
+export type SessionStatus = 'completed' | 'current' | 'locked' | 'unavailable';
+
+/** Session N unlocks when Session N−1 is complete. Unimported sessions are never playable. */
+export function sessionStatus(p: Progress, number: number, c: Content = content): SessionStatus {
+  const s = c.sessionByNumber(number);
+  if (s && p.sessions[s.id]?.completed) return 'completed';
+  const prev = number === 1 ? null : c.sessionByNumber(number - 1);
+  const prevDone = number === 1 || (prev ? !!p.sessions[prev.id]?.completed : false);
+  if (!prevDone) return 'locked';
+  return s ? 'current' : 'unavailable';
+}
+
+/** The session the learner should do next, or null if every imported session is complete. */
+export function currentSessionNumber(p: Progress, c: Content = content): number {
+  for (const o of c.book.outline) {
+    const st = sessionStatus(p, o.number, c);
+    if (st === 'current' || st === 'unavailable') return o.number;
+  }
+  return c.book.outline.length;
+}
+
+export function completedSessionNumbers(p: Progress, c: Content = content) {
+  return c.sessions.filter((s) => p.sessions[s.id]?.completed).map((s) => s.number);
+}
+
+/** Words the learner may see outside a session: completed sessions + words already discovered. */
+export function unlockedWordIds(p: Progress, c: Content = content) {
+  const done = new Set(completedSessionNumbers(p, c));
+  return c.sessions.flatMap((s) => (done.has(s.number) ? s.wordIds : s.wordIds.filter((id) => p.words[id]?.seen)));
+}
+
+export function weakWordIds(p: Progress, c: Content = content) {
+  const unlocked = new Set(unlockedWordIds(p, c));
+  return c.sessions.flatMap((s) => s.wordIds).filter((id) => unlocked.has(id) && p.words[id]?.weak);
+}
+
+/** Share of the whole book completed, by session count. */
+export function overallProgress(p: Progress, c: Content = content) {
+  return completedSessionNumbers(p, c).length / c.totalSessions;
+}

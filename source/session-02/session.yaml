@@ -1,0 +1,257 @@
+# Session 2 — Chapter 3, Origins and Related Words
+# Transcribed from the user's copy of Word Power Made Easy (pp. 33–38).
+
+number: 2
+chapter: 3
+title: Origins and Related Words
+subtitle: "ego, I · alter, other"
+intro: >-
+  Every word in the English language has a history — and these ten are no exception.
+  Digging into egoist, egotist, and altruist puts us in touch with two important Latin
+  roots, and with many other words allied to our basic ten.
+
+words:
+  - word: ego
+    pronunciation: EE'-gō
+    partOfSpeech: noun
+    definition: One's concept of oneself
+    explanation: >-
+      Egoist and egotist are built on the same Latin root — the pronoun ego, meaning I.
+      Ego has been taken over from Latin as an important English word, and is commonly
+      used to denote one's concept of oneself.
+    roots: [ego]
+    examples:
+      - What do you think your constant criticisms do to my ego?
+    keywords:
+      - [self*, oneself, identity, self-image, self-esteem, self-concept, self-worth, pride, sense of who, "i", me, myself]
+
+  - word: egocentric
+    pronunciation: ee'-gō-SEN'-trik
+    partOfSpeech: noun, adjective
+    definition: Utterly involved with oneself; self-centered
+    explanation: >-
+      If you are an egocentric, you consider yourself the center of the universe — you
+      are an extreme form of the egoist. Egocentric is both a noun and an adjective.
+    roots: [ego]
+    parts: [ego, centric]
+    examples:
+      - What an egocentric her new roommate is!
+      - He is the most egocentric person I have ever met!
+    keywords:
+      - [self-centered, self-centred, self centered, self centred, self-involved, self-absorbed, center of the universe, centre of the universe, center of everything, centre of everything, selfish*, only themselves, only himself, only herself, involved with oneself, wrapped up]
+
+  - word: egomaniac
+    pronunciation: ee'-gō-MAY'-nee-ak
+    partOfSpeech: noun
+    definition: One who is excessively fixated on their own desires, needs, and interests
+    explanation: >-
+      If you are an egomaniac, you carry egoism to such an extreme that your needs,
+      desires, and interests have become a morbid obsession, a mania. The egoist is
+      obnoxious, the egocentric intolerable, and the egomaniac dangerous and slightly mad.
+    roots: [ego]
+    parts: [ego, maniac]
+    keywords:
+      - [obsess*, fixat*, mania*, morbid*, extreme*, excessive*, mad*, crazy]
+      - [self*, own, oneself, ego*, themselves, himself, herself]
+
+  - word: egomaniacal
+    pronunciation: ee'-gō-mə-NĪ'-ə-kəl
+    partOfSpeech: adjective
+    definition: Excessively, morbidly obsessed with one's own needs, desires, or ambitions
+    explanation: >-
+      To derive the adjective form of egomaniac, add -al, a common adjective suffix.
+    roots: [ego]
+    parts: [egomaniac, al]
+    keywords:
+      - [obsess*, fixat*, mania*, morbid*, extreme*, excessive*, wrapped up]
+      - [self*, own, oneself, ego*, themselves, himself, herself]
+
+  - word: altruism
+    pronunciation: AL'-trōō-iz-əm
+    partOfSpeech: noun
+    definition: The philosophy of putting another's welfare above one's own
+    explanation: >-
+      Altruism, the philosophy practiced by altruists, comes from one of the variant
+      spellings of Latin alter, other.
+    roots: [alter]
+    keywords:
+      - [other*, unselfish*, selfless*, help*, welfare, benefit*, serv*, charit*, giv*]
+
+  - word: altruistic
+    pronunciation: al'-trōō-IS'-tik
+    partOfSpeech: adjective
+    definition: Unselfish; more interested in the welfare of others than in one's own
+    explanation: Altruistic actions look toward the benefit of others.
+    roots: [alter]
+    keywords:
+      - [other*, unselfish*, selfless*, help*, welfare, benefit*, serv*, charit*, giv*, generous*]
+
+  - id: alternate-verb
+    word: to alternate
+    pronunciation: AWL'-tər-nayt'
+    partOfSpeech: verb
+    definition: To take one, skip one; to take turns
+    explanation: >-
+      If you alternate, you skip one and take the other, so to speak.
+    roots: [alter]
+    examples:
+      - If you alternate, you skip one and take the other.
+    keywords:
+      - [skip*, turn*, every other, back and forth, switch*, swap*, rotat*, interchang*, take one, one after the other, one then the other]
+
+  - id: alternate-adj
+    word: alternate
+    pronunciation: AWL'-tər-nət
+    partOfSpeech: adjective, noun
+    definition: "Other possible; every other (adj.) — one who substitutes for another (n.)"
+    explanation: >-
+      You may play golf on alternate Saturdays. An alternate in a debate, contest, or
+      convention is the other person who will take over if the original choice is unable
+      to attend.
+    roots: [alter]
+    examples:
+      - You play golf on alternate Saturdays.
+      - An alternate in a debate is the other person who will take over if the original choice is unable to attend.
+    keywords:
+      - [substitut*, replace*, stand-in, stand in, backup, back-up, back up, reserve, other possible, every other, other option, instead, deputy, fill in, take over]
+
+  - word: alternative
+    pronunciation: awl-TUR'-nə-tiv
+    partOfSpeech: noun
+    definition: A choice
+    explanation: If you have no alternative, you have no other choice.
+    roots: [alter]
+    examples:
+      - If you have no alternative, you have no other choice.
+    keywords:
+      - [choice*, choos*, option*, other possibilit*, possibilit*, instead, another way]
+
+  - word: alteration
+    pronunciation: awl'-tə-RAY'-shən
+    partOfSpeech: noun
+    definition: A change
+    explanation: An alteration is of course a change — a making into something other.
+    roots: [alter]
+    keywords:
+      - [chang*, modif*, adjust*, revis*, amend*, different, something other]
+
+  - id: alter
+    word: to alter
+    pronunciation: AWL'-tər
+    partOfSpeech: verb
+    definition: To change
+    explanation: When you alter your plans, you make other plans.
+    roots: [alter]
+    examples:
+      - When you alter your plans, you make other plans.
+    keywords:
+      - [chang*, modif*, adjust*, revis*, amend*, different, other]
+
+  - word: altercation
+    pronunciation: awl'-tər-KAY'-shən
+    partOfSpeech: noun
+    definition: A heated verbal dispute
+    explanation: >-
+      When you have an altercation with someone, you have a violent disagreement, a
+      "fight" with words — because you have other ideas, plans, or opinions than the person
+      on the other side. Altercation is stronger than quarrel or dispute: the sentiment is
+      more heated, and the disagreement likely angry or hot-tempered.
+    roots: [alter]
+    examples:
+      - When you have an altercation with someone, you have a violent disagreement, a "fight" with words.
+    keywords:
+      - [argu*, disput*, quarrel*, fight*, disagree*, row, squabbl*, clash*, spat, shouting]
+
+  - word: alter ego
+    pronunciation: AWL'-tər EE'-gō
+    partOfSpeech: noun
+    definition: One's other self
+    explanation: >-
+      Alter ego combines alter, other, with ego, I, self — someone with whom you are so
+      close that you both think alike and react similarly; almost mirror images of each
+      other. Any such friend is your other I, your other self, your alter ego.
+    roots: [alter, ego]
+    parts: [alter, ego]
+    keywords:
+      - [other self, second self, other i, other me, another self, mirror, twin, double, kindred, alike, like you, like oneself, similar, close friend, best friend, soulmate, soul mate]
+
+roots:
+  - value: ego
+    meaning: I, self
+    origin: Latin
+    note: The Latin pronoun ego, meaning I.
+    words: [egoist, egotist, ego, egocentric, egomaniac, egomaniacal, alter ego]
+    distractors: [against, around, many]
+  - value: alter
+    meaning: other
+    origin: Latin
+    note: Altruism and altruist come from one of the variant spellings of Latin alter.
+    words: [altruist, altruism, altruistic, alternate-verb, alternate-adj, alternative, alteration, alter, altercation, alter ego]
+    distractors: [turn, before, against]
+
+flow:
+  - root: ego
+    words: [ego, egocentric, egomaniac, egomaniacal]
+  - root: alter
+    words: [altruism, altruistic, alternate-verb, alternate-adj, alternative, alteration, alter, altercation, alter ego]
+  - pronounce: [ego, egocentric, egomaniac, egomaniacal, altruism, altruistic, alternate-verb, alternate-adj, alternative, alteration, alter, altercation, alter ego]
+  - exercise: work-1
+  - exercise: work-2
+  - exercise: understand
+  - exercise: recall
+
+exercises:
+  - id: work-1
+    type: match
+    title: Can you work with the words?
+    instructions: Match definitions to words.
+    pairs:
+      - [ego, one's concept of oneself]
+      - [egocentric, "one who is excessively fixated on their own desires, needs, etc."]
+      - [altruism, philosophy of putting another's welfare above one's own]
+      - [alternate-verb, "to take one, skip one, etc."]
+      - [alter, to change]
+      - [altercation, argument]
+
+  - id: work-2
+    type: match
+    title: Can you work with the words?
+    instructions: Match definitions to words.
+    pairs:
+      - [egomaniacal, "morbidly, obsessively wrapped up in oneself"]
+      - [altruistic, interested in the welfare of others]
+      - [alternative, a choice]
+      - [alteration, a change]
+      - [alter ego, one's other self]
+      - [alternate-adj, other possible]
+
+  - id: understand
+    type: yesno
+    title: Do you understand the words?
+    instructions: If you have begun to understand these thirteen words, you will be able to respond to the following questions.
+    items:
+      - [ego, Is rejection usually a blow to one's ego?, yes]
+      - [egocentric, Are egocentric people easy to get along with?, no]
+      - [egomaniac, Does an egomaniac have a normal personality?, no]
+      - [egomaniacal, Are egomaniacal tendencies a sign of maturity?, no]
+      - [altruism, Is altruism a characteristic of selfish people?, no]
+      - [altruistic, Are altruistic tendencies common to egoists?, no]
+      - [alternate-adj, Is an alternate plan necessarily inferior?, no]
+      - [alternative, Does an alternative allow you some freedom of choice?, yes]
+      - [alteration, Does alteration imply keeping things the same?, no]
+      - [altercation, Do excitable people often engage in altercations?, yes]
+      - [alter ego, Is your alter ego usually quite similar to yourself?, yes]
+
+  - id: recall
+    type: recall
+    title: Can you recall the words?
+    instructions: Summon each word from your mind when a brief definition is offered. Check your spelling.
+    items:
+      - [alter ego, one's other self]
+      - [alter, to change]
+      - [altercation, a heated dispute]
+      - [egomaniacal, "excessively, morbidly obsessed with one's own needs, desires, or ambitions"]
+      - [altruistic, "unselfish; more interested in the welfare of others than in one's own"]
+      - [egocentric, "utterly involved with oneself; self-centered"]
+      - [alternative, a choice]
+      - [alternate-adj, one who substitutes for another]

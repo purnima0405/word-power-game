@@ -1,0 +1,14 @@
+# dependencies & build output
+node_modules/
+dist/
+*.tsbuildinfo
+
+# local tooling
+.DS_Store
+.vite/
+coverage/
+*.log
+.env*.local
+
+# Note: source/ and data/ contain transcribed book text.
+# They are committed so the app builds from a clone — keep this repository private.

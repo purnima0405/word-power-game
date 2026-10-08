@@ -1,0 +1,456 @@
+import { useMemo, useState, type FormEvent, type ReactNode } from 'react';
+import { content, headword } from '../content';
+import { checkMeaning, checkSpelling } from '../engine/matching';
+import type { Question } from '../engine/questions';
+import { shuffle } from '../engine/rng';
+import type { AnswerRecord } from '../engine/scoring';
+import { Button, Check, Eyebrow, Feedback, SpeakButton, cx } from './ui';
+
+export interface QuestionProps<Q extends Question = Question> {
+  question: Q;
+  onComplete: (record: AnswerRecord) => void;
+  continueLabel?: string;
+}
+
+const record = (q: Question, correct: boolean): AnswerRecord => ({ correct, missedWordIds: correct ? [] : q.wordIds });
+
+export function QuestionView(props: QuestionProps) {
+  const q = props.question;
+  switch (q.kind) {
+    case 'choice':
+      return <ChoiceQuestion {...props} question={q} />;
+    case 'yesno':
+      return <YesNoQuestion {...props} question={q} />;
+    case 'match':
+      return <MatchQuestion {...props} question={q} />;
+    case 'build':
+      return <BuildQuestion {...props} question={q} />;
+    case 'type-meaning':
+      return <TypeMeaningQuestion {...props} question={q} />;
+    case 'type-word':
+      return <TypeWordQuestion {...props} question={q} />;
+  }
+}
+
+type Of<K extends Question['kind']> = Extract<Question, { kind: K }>;
+
+function ContinueBar({ onClick, label = 'Continue', children }: { onClick: () => void; label?: string; children?: ReactNode }) {
+  return (
+    <div className="animate-fade mt-6 flex flex-col gap-3 sm:flex-row-reverse">
+      <Button autoFocus onClick={onClick} className="sm:min-w-44">
+        {label}
+      </Button>
+      {children}
+    </div>
+  );
+}
+
+// ---- Multiple choice ----------------------------------------------------------
+
+function ChoiceQuestion({ question: q, onComplete, continueLabel }: QuestionProps<Of<'choice'>>) {
+  const [picked, setPicked] = useState<string | null>(null);
+  const correct = picked === q.answerId;
+  const sentence = q.variant === 'context' || q.variant === 'reverse';
+
+  return (
+    <div>
+      <Eyebrow>{q.prompt}</Eyebrow>
+      {q.focus && (
+        <p
+          className={cx(
+            'mt-3 font-serif tracking-tight text-ink',
+            sentence ? 'text-2xl leading-snug sm:text-[28px]' : 'text-4xl font-semibold sm:text-5xl',
+            q.variant === 'root' && 'uppercase',
+          )}
+        >
+          {q.focus}
+        </p>
+      )}
+      <div className="mt-7 grid gap-2.5" role="list">
+        {q.options.map((o, i) => {
+          const isAnswer = o.id === q.answerId;
+          const isPicked = o.id === picked;
+          const state = picked === null ? 'idle' : isAnswer ? 'right' : isPicked ? 'wrong' : 'dim';
+          return (
+            <button
+              key={o.id}
+              role="listitem"
+              disabled={picked !== null}
+              onClick={() => setPicked(o.id)}
+              className={cx(
+                'group flex w-full items-start gap-3.5 rounded-xl border px-4 py-3.5 text-left text-[15px] leading-snug transition-all duration-200',
+                state === 'idle' && 'border-line bg-card hover:border-accent/50 hover:bg-accent-soft/40',
+                state === 'right' && 'animate-pop border-good/40 bg-good-soft text-ink',
+                state === 'wrong' && 'animate-shake border-bad/40 bg-bad-soft',
+                state === 'dim' && 'border-line bg-card opacity-45',
+              )}
+            >
+              <span
+                className={cx(
+                  'mt-px flex h-6 w-6 shrink-0 items-center justify-center rounded-md text-xs font-semibold',
+                  state === 'right' ? 'bg-good text-white' : state === 'wrong' ? 'bg-bad text-white' : 'bg-ink/[0.06] text-muted group-hover:text-accent',
+                )}
+              >
+                {state === 'right' ? <Check className="h-3.5 w-3.5" /> : String.fromCharCode(65 + i)}
+              </span>
+              <span>{o.label}</span>
+            </button>
+          );
+        })}
+      </div>
+      {picked !== null && (
+        <div className="mt-6">
+          <Feedback correct={correct} title={q.reveal.title}>
+            {q.reveal.body}
+          </Feedback>
+          <ContinueBar label={continueLabel} onClick={() => onComplete(record(q, correct))} />
+        </div>
+      )}
+    </div>
+  );
+}
+
+// ---- Yes / No (the book's "Do you understand the words?") -----------------------
+
+function YesNoQuestion({ question: q, onComplete, continueLabel }: QuestionProps<Of<'yesno'>>) {
+  const [answer, setAnswer] = useState<boolean | null>(null);
+  const correct = answer === q.answer;
+  const word = content.word(q.wordIds[0]);
+  return (
+    <div>
+      <Eyebrow>Yes or no?</Eyebrow>
+      <p className="mt-3 font-serif text-2xl leading-snug tracking-tight sm:text-3xl">{q.prompt}</p>
+      <div className="mt-8 grid grid-cols-2 gap-3">
+        {[true, false].map((v) => {
+          const state = answer === null ? 'idle' : v === q.answer ? 'right' : v === answer ? 'wrong' : 'dim';
+          return (
+            <button
+              key={String(v)}
+              disabled={answer !== null}
+              onClick={() => setAnswer(v)}
+              className={cx(
+                'h-16 rounded-xl border text-lg font-semibold tracking-wide transition-all duration-200',
+                state === 'idle' && 'border-line bg-card hover:border-accent/50 hover:bg-accent-soft/40',
+                state === 'right' && 'animate-pop border-good/40 bg-good-soft text-good',
+                state === 'wrong' && 'animate-shake border-bad/40 bg-bad-soft text-bad',
+                state === 'dim' && 'border-line bg-card opacity-45',
+              )}
+            >
+              {v ? 'Yes' : 'No'}
+            </button>
+          );
+        })}
+      </div>
+      {answer !== null && (
+        <div className="mt-6">
+          <Feedback correct={correct} title={word.word}>
+            The answer is <strong className="font-semibold text-ink">{q.answer ? 'yes' : 'no'}</strong>. {word.word} — {lower(word.definition)}.
+          </Feedback>
+          <ContinueBar label={continueLabel} onClick={() => onComplete(record(q, correct))} />
+        </div>
+      )}
+    </div>
+  );
+}
+
+const lower = (s: string) => s.charAt(0).toLowerCase() + s.slice(1);
+
+// ---- Matching ---------------------------------------------------------------------
+
+function MatchQuestion({ question: q, onComplete, continueLabel }: QuestionProps<Of<'match'>>) {
+  const right = useMemo(() => shuffle(q.pairs, Math.random), [q]);
+  const [matched, setMatched] = useState<Set<string>>(new Set());
+  const [left, setLeft] = useState<string | null>(null);
+  const [rightSel, setRightSel] = useState<string | null>(null);
+  const [wrongFlash, setWrongFlash] = useState<string[]>([]);
+  const [missed, setMissed] = useState<Set<string>>(new Set());
+  const done = matched.size === q.pairs.length;
+
+  const attempt = (l: string, r: string) => {
+    if (l === r) {
+      setMatched((m) => new Set(m).add(l));
+    } else {
+      setMissed((m) => new Set(m).add(l));
+      setWrongFlash([`l:${l}`, `r:${r}`]);
+      setTimeout(() => setWrongFlash([]), 420);
+    }
+    setLeft(null);
+    setRightSel(null);
+  };
+
+  const pickLeft = (id: string) => {
+    if (matched.has(id)) return;
+    if (rightSel) attempt(id, rightSel);
+    else setLeft(left === id ? null : id);
+  };
+  const pickRight = (id: string) => {
+    if (matched.has(id)) return;
+    if (left) attempt(left, id);
+    else setRightSel(rightSel === id ? null : id);
+  };
+
+  const tile = (active: boolean, isMatched: boolean, flash: boolean) =>
+    cx(
+      'w-full rounded-xl border px-3 py-3 text-left text-[14px] leading-snug transition-all duration-200 sm:px-4 sm:text-[15px]',
+      isMatched && 'border-good/30 bg-good-soft text-ink/60',
+      !isMatched && active && 'border-accent bg-accent-soft ring-2 ring-accent/20',
+      !isMatched && !active && 'border-line bg-card hover:border-accent/50',
+      flash && 'animate-shake border-bad/50 bg-bad-soft',
+    );
+
+  return (
+    <div>
+      <Eyebrow>Matching</Eyebrow>
+      <p className="mt-3 font-serif text-2xl leading-snug tracking-tight">{q.prompt}</p>
+      <p className="mt-2 text-sm text-muted">Tap a word, then its meaning.</p>
+      <div className="mt-6 grid grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] gap-x-3 gap-y-2.5 sm:gap-x-5">
+        <div className="space-y-2.5">
+          {q.pairs.map((p) => (
+            <button
+              key={p.wordId}
+              onClick={() => pickLeft(p.wordId)}
+              disabled={matched.has(p.wordId)}
+              aria-pressed={left === p.wordId}
+              className={cx(tile(left === p.wordId, matched.has(p.wordId), wrongFlash.includes(`l:${p.wordId}`)), 'font-semibold')}
+            >
+              <span className="flex items-center justify-between gap-2">
+                {p.left}
+                {matched.has(p.wordId) && <Check className="h-4 w-4 shrink-0 text-good" />}
+              </span>
+            </button>
+          ))}
+        </div>
+        <div className="space-y-2.5">
+          {right.map((p) => (
+            <button
+              key={p.wordId}
+              onClick={() => pickRight(p.wordId)}
+              disabled={matched.has(p.wordId)}
+              aria-pressed={rightSel === p.wordId}
+              className={tile(rightSel === p.wordId, matched.has(p.wordId), wrongFlash.includes(`r:${p.wordId}`))}
+            >
+              {p.right}
+            </button>
+          ))}
+        </div>
+      </div>
+      {done && (
+        <div className="mt-6">
+          <Feedback correct={missed.size === 0} label={missed.size === 0 ? 'All matched — no slips' : `All matched · ${missed.size} slip${missed.size > 1 ? 's' : ''}`}>
+            {missed.size > 0 && <>Worth another look: {[...missed].map((id) => content.word(id).word).join(', ')}.</>}
+          </Feedback>
+          <ContinueBar
+            label={continueLabel}
+            onClick={() => onComplete({ correct: missed.size === 0, missedWordIds: [...missed] })}
+          />
+        </div>
+      )}
+    </div>
+  );
+}
+
+// ---- Word builder -----------------------------------------------------------------
+
+function BuildQuestion({ question: q, onComplete, continueLabel }: QuestionProps<Of<'build'>>) {
+  const [picked, setPicked] = useState<string | null>(null);
+  const answer = q.parts[q.blank];
+  const correct = picked === answer;
+  const word = content.word(q.wordIds[0]);
+  return (
+    <div>
+      <Eyebrow>Word builder</Eyebrow>
+      <p className="mt-3 font-serif text-2xl leading-snug tracking-tight">{q.definition}</p>
+      <div className="mt-8 flex flex-wrap items-center justify-center gap-2 font-serif text-3xl sm:text-4xl">
+        {q.parts.map((p, i) => (
+          <span key={i} className="flex items-center gap-2">
+            {i > 0 && <span className="text-muted/60 text-2xl">+</span>}
+            {i === q.blank ? (
+              <span
+                className={cx(
+                  'inline-flex min-w-28 items-center justify-center rounded-xl border-2 border-dashed px-3 py-1 transition-all',
+                  picked === null && 'border-line-strong text-muted/50',
+                  picked !== null && correct && 'animate-pop border-solid border-good/50 bg-good-soft text-good',
+                  picked !== null && !correct && 'animate-shake border-solid border-bad/40 bg-bad-soft text-bad line-through',
+                )}
+              >
+                {picked ?? '?'}
+              </span>
+            ) : (
+              <span className="rounded-xl bg-accent-soft px-3 py-1 text-accent-strong">{p}</span>
+            )}
+          </span>
+        ))}
+      </div>
+      <div className="mt-8 grid grid-cols-2 gap-2.5">
+        {q.options.map((o) => (
+          <button
+            key={o}
+            disabled={picked !== null}
+            onClick={() => setPicked(o)}
+            className={cx(
+              'h-12 rounded-xl border font-mono text-[15px] transition-all',
+              picked === null && 'border-line bg-card hover:border-accent/50 hover:bg-accent-soft/40',
+              picked !== null && o === answer && 'border-good/40 bg-good-soft text-good',
+              picked !== null && o !== answer && 'border-line bg-card opacity-45',
+            )}
+          >
+            {o}
+          </button>
+        ))}
+      </div>
+      {picked !== null && (
+        <div className="mt-6">
+          <Feedback correct={correct} title={`${q.parts.join(' + ')} = ${headword(word)}`}>
+            {word.definition}
+          </Feedback>
+          <ContinueBar label={continueLabel} onClick={() => onComplete(record(q, correct))} />
+        </div>
+      )}
+    </div>
+  );
+}
+
+// ---- Active recall: explain the meaning ---------------------------------------------
+
+function TypeMeaningQuestion({ question: q, onComplete, continueLabel }: QuestionProps<Of<'type-meaning'>>) {
+  const word = content.word(q.wordId);
+  const [text, setText] = useState('');
+  const [result, setResult] = useState<'accepted' | 'rejected' | 'skipped' | null>(null);
+
+  const submit = (e?: FormEvent) => {
+    e?.preventDefault();
+    if (!text.trim()) return;
+    setResult(checkMeaning(text, word.keywords).accepted ? 'accepted' : 'rejected');
+  };
+
+  return (
+    <div>
+      <Eyebrow>Your turn · What does this mean?</Eyebrow>
+      <div className="mt-3 flex items-center gap-2">
+        <p className="font-serif text-4xl font-semibold tracking-tight sm:text-5xl">{word.word}</p>
+        <SpeakButton text={word.word} />
+      </div>
+      {word.pronunciation && <p className="mt-1 text-sm tracking-wide text-muted">{word.pronunciation}</p>}
+      <form onSubmit={submit} className="mt-7">
+        <label htmlFor={`a-${q.id}`} className="sr-only">
+          Your answer
+        </label>
+        <textarea
+          id={`a-${q.id}`}
+          value={text}
+          autoFocus
+          disabled={result !== null}
+          onChange={(e) => setText(e.target.value)}
+          onKeyDown={(e) => {
+            if (e.key === 'Enter' && !e.shiftKey) submit(e);
+          }}
+          rows={3}
+          placeholder="In your own words…"
+          className="w-full resize-none rounded-xl border border-line bg-card px-4 py-3.5 text-[16px] leading-relaxed outline-none transition placeholder:text-muted/60 focus:border-accent focus:ring-4 focus:ring-accent/10 disabled:bg-paper"
+        />
+        {result === null && (
+          <>
+            <p className="mt-2 text-xs text-muted">The book's exact wording isn't required.</p>
+            <div className="mt-5 flex flex-col gap-3 sm:flex-row-reverse">
+              <Button type="submit" disabled={!text.trim()} className="sm:min-w-44">
+                Check
+              </Button>
+              <Button type="button" variant="ghost" onClick={() => setResult('skipped')}>
+                I don't remember
+              </Button>
+            </div>
+          </>
+        )}
+      </form>
+      {result !== null && (
+        <div className="mt-5">
+          <Feedback
+            correct={result === 'accepted'}
+            label={result === 'accepted' ? 'Yes — that captures it' : result === 'skipped' ? 'Here it is' : 'Compare with the book'}
+            title={word.word}
+          >
+            {word.definition}
+          </Feedback>
+          <ContinueBar label={continueLabel} onClick={() => onComplete(record(q, result === 'accepted'))}>
+            {result === 'rejected' && (
+              <Button variant="secondary" onClick={() => onComplete(record(q, true))}>
+                I meant the same thing
+              </Button>
+            )}
+          </ContinueBar>
+        </div>
+      )}
+    </div>
+  );
+}
+
+// ---- The book's recall: produce (and spell) the word -----------------------------------
+
+function TypeWordQuestion({ question: q, onComplete, continueLabel }: QuestionProps<Of<'type-word'>>) {
+  const word = content.word(q.wordId);
+  const target = headword(word);
+  const [text, setText] = useState('');
+  const [tries, setTries] = useState(0);
+  const [state, setState] = useState<'idle' | 'close' | 'correct' | 'wrong'>('idle');
+  const finished = state === 'correct' || state === 'wrong';
+
+  const submit = (e: FormEvent) => {
+    e.preventDefault();
+    if (!text.trim() || finished) return;
+    const r = checkSpelling(text, target);
+    const n = tries + 1;
+    setTries(n);
+    if (r === 'correct') setState('correct');
+    else if (r === 'close' && n === 1) setState('close');
+    else setState('wrong');
+  };
+
+  return (
+    <div>
+      <Eyebrow>Recall the word</Eyebrow>
+      <p className="mt-3 font-serif text-2xl leading-snug tracking-tight sm:text-3xl">{q.clue}</p>
+      <form onSubmit={submit} className="mt-7">
+        <label htmlFor={`w-${q.id}`} className="text-sm text-muted">
+          Starts with <strong className="font-semibold text-accent">{target[0].toUpperCase()}</strong> · {target.replace(/\s/g, '').length} letters
+        </label>
+        <div className="mt-2">
+          <input
+            id={`w-${q.id}`}
+            value={text}
+            autoFocus
+            autoComplete="off"
+            autoCapitalize="off"
+            spellCheck={false}
+            disabled={finished}
+            onChange={(e) => {
+              setText(e.target.value);
+              if (state === 'close') setState('idle');
+            }}
+            placeholder={`${target[0]}${'_'.repeat(Math.max(3, target.length - 1))}`}
+            className="w-full border-b-2 border-line-strong bg-transparent pb-2 font-serif text-3xl tracking-tight outline-none transition placeholder:text-muted/30 focus:border-accent disabled:text-ink-soft"
+          />
+        </div>
+        {state === 'close' && <p className="animate-rise mt-3 text-sm font-medium text-bad">Almost — check your spelling.</p>}
+        {!finished && (
+          <div className="mt-6 flex flex-col gap-3 sm:flex-row-reverse">
+            <Button type="submit" disabled={!text.trim()} className="sm:min-w-44">
+              Check
+            </Button>
+            <Button type="button" variant="ghost" onClick={() => setState('wrong')}>
+              Show the word
+            </Button>
+          </div>
+        )}
+      </form>
+      {finished && (
+        <div className="mt-6">
+          <Feedback correct={state === 'correct'} title={word.word} label={state === 'correct' && tries > 1 ? 'Correct on the second try' : undefined}>
+            {word.pronunciation && <span className="mr-2 text-muted">{word.pronunciation}</span>}
+            {word.definition}
+          </Feedback>
+          <ContinueBar label={continueLabel} onClick={() => onComplete(record(q, state === 'correct' && tries === 1))} />
+        </div>
+      )}
+    </div>
+  );
+}

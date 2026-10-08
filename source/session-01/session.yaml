@@ -1,0 +1,224 @@
+# Session 1 — Chapter 3, How to Talk About Personality Types
+# Transcribed from the user's copy of Word Power Made Easy (pp. 26–32).
+#
+# `flow` is the book's own order for this session. The player walks it top to bottom.
+# Recall keywords: each inner list is one idea the learner's answer must contain.
+#   plain keyword  = whole word, after light stemming ("hates" == "hate")
+#   keyword*       = prefix ("selfish*" matches "selfishness")
+#   "two words"    = phrase
+
+number: 1
+chapter: 3
+title: Personality Types
+subtitle: Ten ideas, ten words
+intro: >-
+  Every human being is, in one way or another, unique. Let us examine ten
+  personality types — and, of course, we begin not with the words, but with the ideas.
+teaser:
+  prompt: What word best describes your personality if you…
+  items:
+    - are interested solely in your own welfare?
+    - constantly talk about yourself?
+    - dedicate your life to helping others?
+    - turn your mind inward?
+    - turn your mind outward?
+    - hate humanity?
+    - hate women?
+    - hate marriage?
+    - lead a lonely, austere existence?
+
+words:
+  - word: egoist
+    pronunciation: EE'-gō-ist
+    partOfSpeech: noun
+    definition: One interested solely in their own welfare
+    idea:
+      title: me first
+      text: >-
+        Your attitude to life is simple, direct, and aboveboard — every decision you
+        make is based on the answer to one question: "What's in it for me?" If your
+        selfishness, greed, and ruthless desire for self-advancement hurt other
+        people, that's too bad.
+    keywords:
+      - [selfish*, self-interest*, self interest*, own welfare, own interest*, self-advancement, self advancement, "what's in it for me", greed*, self-centred, self-centered, only themselves, only himself, only herself, only oneself, only cares, own benefit, own gain, own good]
+
+  - word: egotist
+    pronunciation: EE'-gō-tist
+    partOfSpeech: noun
+    definition: One who constantly talks about themselves; conceited and boastful
+    idea:
+      title: the height of conceit
+      text: >-
+        "Have you heard about all the money I'm making? Let me give you my opinion —
+        I know, because I'm an expert at practically everything!" You are boastful to
+        the point of being obnoxious — you have only one string to your
+        conversational violin, namely, yourself.
+    keywords:
+      - [conceit*, boast*, brag*, talk*, vain, vanity, arrogan*, show-off, show off, full of themselves, full of himself, full of herself, self-important*, self-praise, about themselves, about himself, about herself, about oneself]
+
+  - word: altruist
+    pronunciation: AL'-trōō-ist
+    partOfSpeech: noun
+    definition: One who dedicates their life to helping others
+    idea:
+      title: let me help you
+      text: >-
+        You have discovered the secret of true happiness — concerning yourself with
+        the welfare of others. Never mind your own interests; how's the next fellow
+        getting along?
+    keywords:
+      - [help*, other*, unselfish*, selfless*, welfare, benefit*, serv*, charit*, giv*, kind*, humanitarian]
+
+  - word: introvert
+    pronunciation: IN'-trə-vurt'
+    partOfSpeech: noun
+    definition: One whose thoughts and interests are turned inward
+    idea:
+      title: leave me alone
+      text: >-
+        You minutely examine your every thought, feeling, and action. You may seem
+        unsocial, yet your greatest desire is to be liked and accepted. You may be shy
+        and quiet, and you prefer solitude, or at most the company of one person, to a crowd.
+    keywords:
+      - [inward*, inside, inner, internal*, within, shy*, withdrawn, reserved, quiet*, solitude, solitary, alone, introspect*, keeps to themselves, keeps to himself, keeps to herself, unsocial, private]
+
+  - word: extrovert
+    pronunciation: EKS'-trə-vurt'
+    partOfSpeech: noun
+    definition: One whose thoughts and interests are turned outward
+    idea:
+      title: let's do it together
+      text: >-
+        You can always become sincerely, vitally interested in other people's problems.
+        You're the life of the party. You are usually happy, generally full of high
+        spirits; you love to be with people — lots of people. Your thoughts, your
+        interests, your whole personality are turned outward.
+    keywords:
+      - [outward*, outgoing, outside, external*, social*, sociable, people, others, gregarious, party, friendly, crowd*, company]
+
+  - word: ambivert
+    pronunciation: AM'-bə-vurt'
+    partOfSpeech: noun
+    definition: One whose thoughts turn both inward and outward
+    idea:
+      title: neither extreme
+      text: >-
+        You have both introverted and extroverted tendencies — at different times and
+        on different occasions. Your interests are turned, in about equal proportions,
+        both inward and outward. Indeed, your personality is like that of most people.
+    keywords:
+      - [both, mix*, balance*, between, either, sometimes, equal*, neither, middle, combination]
+
+  - word: misanthrope
+    pronunciation: MIS'-ən-thrōp'
+    partOfSpeech: noun
+    definition: One who hates humanity
+    idea:
+      title: people are no damn good
+      text: >-
+        Cynical, embittered, suspicious, you hate everyone. The perfectibility of the
+        human race? "Nonsense!" The stupidity, the meanness, and the crookedness of
+        most mortals — that is your favorite theme.
+    keywords:
+      - [hat*, dislik*, despis*, loath*, detest*, contempt*, distrust*, misanthrop*, can't stand, cannot stand]
+      - [people, humanity, mankind, humankind, human*, everyone, everybody, person*, others, society]
+
+  - word: misogynist
+    pronunciation: mə-SOJ'-ə-nist
+    partOfSpeech: noun
+    definition: One who hates women
+    idea:
+      title: women are no damn good
+      text: >-
+        Sometime in your dim past, you were crossed, scorned, or deeply wounded by a
+        woman. So now you have a carefully constructed defense against further hurt —
+        you hate all women.
+    keywords:
+      - [hat*, dislik*, despis*, loath*, detest*, contempt*, distrust*, can't stand, cannot stand]
+      - [women, woman, female*, womankind]
+
+  - word: misogamist
+    pronunciation: mə-SOG'-ə-mist
+    partOfSpeech: noun
+    definition: One who hates marriage
+    idea:
+      title: "\"marriage is an institution — and who wants to live in an institution?\""
+      text: >-
+        You will not make the ultimate legal commitment. Members of the opposite sex
+        are great as lovers or roommates, but not as lawfully wedded spouses. The ties
+        that bind are too binding for you.
+    keywords:
+      - [hat*, dislik*, despis*, loath*, detest*, avoid*, against, oppos*, refus*, won't, will not, contempt*]
+      - [marriag*, marry, marri*, wedlock, matrimony, wedding*, wed, spouse*]
+
+  - word: ascetic
+    pronunciation: ə-SET'-ik
+    partOfSpeech: noun
+    definition: One who leads a lonely, austere existence of self-denial
+    idea:
+      title: "\"…the thousand natural shocks that flesh is heir to\""
+      text: >-
+        Self-denial, austerity, lonely contemplation — these are the characteristics of
+        the good life, so you claim. The simplest food, and the least amount of it,
+        combined with abstinence from fleshly, earthly pleasures, will eventually lead
+        to spiritual perfection.
+    keywords:
+      - [austere, austerity, self-denial, self denial, deni*, abstain*, abstinen*, simpl*, plain, lonely, solitary, pleasure*, luxur*, disciplin*, frugal, spartan, monk*, harsh, strict*, renounc*, without comfort*]
+
+roots: []
+
+flow:
+  - ideas: [egoist, egotist, altruist, introvert, extrovert, ambivert, misanthrope, misogynist, misogamist, ascetic]
+  - pronounce: [egoist, egotist, altruist, introvert, extrovert, ambivert, misanthrope, misogynist, misogamist, ascetic]
+  - exercise: work
+  - exercise: understand
+  - exercise: recall
+
+exercises:
+  - id: work
+    type: match
+    title: Can you work with the words?
+    instructions: Match each personality with the appropriate characteristic, action, or attitude.
+    pairs:
+      - [egoist, believes in self-advancement]
+      - [egotist, talks about accomplishments]
+      - [altruist, is interested in the welfare of others]
+      - [introvert, turns thoughts inward]
+      - [extrovert, turns thoughts outward]
+      - [ambivert, turns thoughts both inward and outward]
+      - [misanthrope, hates people]
+      - [misogynist, hates women]
+      - [misogamist, hates marriage]
+      - [ascetic, does not pursue pleasures of the flesh]
+
+  - id: understand
+    type: yesno
+    title: Do you understand the words?
+    instructions: Answer quickly, without looking back at any definitions.
+    items:
+      - [egoist, Is an egoist selfish?, yes]
+      - [egotist, Is modesty one of the characteristics of the egotist?, no]
+      - [altruist, Is an altruist selfish?, no]
+      - [introvert, Does an introvert pay much attention to themselves?, yes]
+      - [extrovert, Does an extrovert prefer solitude to companionship?, no]
+      - [ambivert, Are most normal people ambiverts?, yes]
+      - [misanthrope, Does a misanthrope like people?, no]
+      - [misogynist, Does a misogynist enjoy the company of women?, no]
+      - [ascetic, Does an ascetic lead a life of luxury?, no]
+      - [misogamist, Does a misogamist try to avoid marriage?, yes]
+
+  - id: recall
+    type: recall
+    title: Can you recall the words?
+    instructions: Recall each word without looking back — and spell it correctly.
+    items:
+      - [ascetic, "Who lives a lonely, austere life?"]
+      - [extrovert, Whose interests are turned outward?]
+      - [egoist, Who is supremely selfish?]
+      - [misanthrope, Who hates people?]
+      - [ambivert, Whose interests are turned both inward and outward?]
+      - [egotist, Who is incredibly conceited?]
+      - [altruist, Who is more interested in the welfare of others than in their own?]
+      - [misogynist, Who hates women?]
+      - [introvert, Whose interests are turned inward?]
+      - [misogamist, Who hates marriage?]
