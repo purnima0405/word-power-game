@@ -281,13 +281,16 @@ function generate(
 }
 
 /** Rough time estimate shown on the intro screen. */
+/** Rough seconds a learner spends on one step. */
+export function stepSeconds(s: Step) {
+  if (s.type === 'question') {
+    return s.question.kind === 'match' ? 60 : s.question.kind.startsWith('type') ? 30 : 15;
+  }
+  return s.type === 'idea' || s.type === 'family' ? 30 : 10;
+}
+
 export function estimateMinutes(plan: SessionPlan) {
-  const seconds = plan.steps.reduce((t, s) => {
-    if (s.type === 'question') {
-      return t + (s.question.kind === 'match' ? 60 : s.question.kind.startsWith('type') ? 30 : 15);
-    }
-    return t + (s.type === 'idea' || s.type === 'family' ? 30 : 10);
-  }, 0);
+  const seconds = plan.steps.reduce((t, s) => t + stepSeconds(s), 0);
   const mins = Math.round(seconds / 60);
   const lo = Math.max(5, Math.floor(mins / 5) * 5);
   return `${lo}–${lo + 5} minutes`;
