@@ -1,11 +1,12 @@
 import { Link } from 'react-router-dom';
 import { content } from '../content';
-import { Check, Eyebrow, Lock, ProgressBar, cx } from '../components/ui';
+import { FolioStrip, Ribbon } from '../components/book';
+import { Eyebrow, Lock, cx } from '../components/ui';
 import { masteryLevel } from '../config/mastery';
+import { completedSessionNumbers, currentSessionNumber, sessionStatus, useProgress } from '../state/progress';
 import { levelColor } from './SessionResults';
-import { completedSessionNumbers, currentSessionNumber, overallProgress, sessionStatus, useProgress } from '../state/progress';
 
-/** The whole book, in order. */
+/** The whole book, in order — set as its table of contents. */
 export function Learn() {
   const progress = useProgress();
   const current = currentSessionNumber(progress);
@@ -13,21 +14,24 @@ export function Learn() {
 
   return (
     <div>
-      <Eyebrow>Your journey</Eyebrow>
-      <h1 className="mt-2 font-serif text-4xl font-semibold tracking-tight">{content.book.title}</h1>
-      <div className="mt-4 flex items-center gap-3">
-        <ProgressBar value={overallProgress(progress)} label="Book progress" />
-        <span className="shrink-0 text-sm tabular-nums text-muted">
-          {done} / {content.totalSessions}
-        </span>
+      <Eyebrow>{content.book.author}</Eyebrow>
+      <h1 className="mt-3 font-display text-[52px] leading-[0.95] sm:text-[72px]">Contents</h1>
+      <p className="mt-3 font-serif text-[19px] italic text-ink-soft">{content.book.title}</p>
+      <div className="mt-7 border-t border-ink pt-5">
+        <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-muted">
+          {done} of {content.totalSessions} sessions read
+        </p>
+        <FolioStrip progress={progress} current={current} className="mt-3 max-w-[560px]" />
       </div>
 
-      <div className="mt-10 space-y-10">
+      <div className="mt-12 space-y-12">
         {content.book.chapters.map((ch) => (
-          <section key={ch.number}>
-            <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-muted">Chapter {ch.number}</p>
-            <h2 className="mt-1 font-serif text-xl font-semibold tracking-tight">{ch.title}</h2>
-            <ol className="mt-4 overflow-hidden rounded-2xl border border-line bg-card">
+          <section key={ch.number} aria-labelledby={`ch-${ch.number}`}>
+            <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-muted">Chapter {ch.number}</p>
+            <h2 id={`ch-${ch.number}`} className="mt-1.5 font-display text-[28px] leading-tight sm:text-[32px]">
+              {ch.title}
+            </h2>
+            <ol className="mt-4 border-t border-ink">
               {ch.sessionNumbers.map((n) => {
                 const status = sessionStatus(progress, n);
                 const s = content.sessionByNumber(n);
@@ -36,49 +40,50 @@ export function Learn() {
                 const inRun = s ? !!progress.runs[s.id] : false;
                 const isCurrent = n === current;
                 const playable = status === 'completed' || status === 'current';
+                const review = outline.kind === 'test';
                 const body = (
                   <>
-                    <span
-                      className={cx(
-                        'flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-xs font-semibold',
-                        status === 'completed' && 'bg-accent text-paper',
-                        status === 'current' && 'bg-accent-soft text-accent ring-2 ring-accent',
-                        (status === 'locked' || status === 'unavailable') && 'bg-ink/[0.05] text-muted',
-                      )}
-                    >
-                      {status === 'completed' ? <Check className="h-4 w-4" /> : status === 'locked' ? <Lock /> : n}
+                    <span className={cx('w-8 shrink-0 font-mono text-[13px]', isCurrent ? 'text-accent' : 'text-muted')}>
+                      {String(n).padStart(2, '0')}
                     </span>
                     <span className="min-w-0 flex-1">
-                      <span className={cx('block font-medium', !playable && 'text-muted')}>
-                        Session {n}
-                        {outline.kind === 'test' && <span className="ml-2 text-xs font-normal text-accent">Comprehensive Review</span>}
+                      <span className={cx('block font-serif text-[18px] leading-snug', !playable && 'text-muted', isCurrent && 'italic')}>
+                        {s ? s.title : review ? 'Comprehensive Review' : `Session ${n}`}
                       </span>
-                      <span className="block truncate text-sm text-muted">
-                        {s ? s.title : status === 'unavailable' ? 'Unlocked · content not imported yet' : 'Locked'}
-                      </span>
+                      {review && s && <span className="block font-mono text-[11px] uppercase tracking-[0.08em] text-accent">Comprehensive Review</span>}
+                      {status === 'unavailable' && <span className="block text-[13px] text-muted">Unlocked · content not imported yet</span>}
                     </span>
-                    {status === 'completed' && best !== undefined && (
-                      <span className="text-right text-sm tabular-nums text-muted">
-                        {best}%<span className={cx('ml-1.5 hidden sm:inline', levelColor(masteryLevel(best).id))}>{masteryLevel(best).label}</span>
-                      </span>
-                    )}
-                    {isCurrent && playable && (
-                      <span className="rounded-full bg-accent px-2.5 py-1 text-xs font-semibold text-paper">{inRun ? 'Resume' : 'Start'}</span>
-                    )}
+                    <span className="flex shrink-0 items-center gap-3">
+                      {status === 'completed' && best !== undefined && (
+                        <>
+                          <span className="font-mono text-[12px] tabular-nums text-muted">{best}%</span>
+                          <span className={cx('hidden font-serif text-[15px] italic sm:inline', levelColor(masteryLevel(best).id))}>
+                            {masteryLevel(best).label}
+                          </span>
+                          <span aria-label="completed" className="text-ink">
+                            ✓
+                          </span>
+                        </>
+                      )}
+                      {isCurrent && playable && status !== 'completed' && (
+                        <span className="flex items-center gap-2 font-sans text-[13px] font-semibold text-accent">
+                          <Ribbon className="h-[18px] w-[8px]" />
+                          {inRun ? 'Resume' : 'Begin'}
+                        </span>
+                      )}
+                      {status === 'locked' && <Lock className="text-muted" />}
+                    </span>
                   </>
                 );
+                const row = cx('flex items-center gap-4 border-b border-line py-3.5 pl-1 pr-2', isCurrent && 'bg-accent-soft/40');
                 return (
-                  <li key={n} className="border-b border-line last:border-0">
+                  <li key={n}>
                     {playable && s ? (
-                      <Link
-                        to={`/session/${n}`}
-                        aria-current={isCurrent ? 'step' : undefined}
-                        className={cx('flex items-center gap-4 px-4 py-3.5 transition hover:bg-paper', isCurrent && 'bg-accent-soft/40')}
-                      >
+                      <Link to={`/session/${n}`} aria-current={isCurrent ? 'step' : undefined} className={cx(row, 'transition-colors hover:bg-ink/[0.03]')}>
                         {body}
                       </Link>
                     ) : (
-                      <div className="flex items-center gap-4 px-4 py-3.5" aria-disabled>
+                      <div className={row} aria-disabled>
                         {body}
                       </div>
                     )}
