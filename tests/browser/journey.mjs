@@ -66,7 +66,10 @@ for (const n of sessions) {
     await page.waitForTimeout(15);
     try {
     if (page.url().includes('results')) { ok = true; break; }
-    const label = (await page.locator('header p.text-sm.font-semibold').first().textContent().catch(() => '')) || '';
+    // The header's position label ("Word 4 of 10", "Root 2 of 5", "Question 3 of 10", "New topic").
+    // Read it from the header text rather than CSS classes, so a redesign doesn't break the bot.
+    const headerText = (await page.locator('header').first().innerText({ timeout: 500 }).catch(() => '')) || '';
+    const label = (headerText.match(/(Word|Root|Question) \d+ of \d+|New topic|From the book|Introduction/) || [''])[0];
     const tag = (k) => { counts[k] = (counts[k] || 0) + 1; };
     if (await btn('Start session').count()) { await shot(`s${n}-intro`); await btn('Start session').click(); continue; }
     if (await btn('Start review').count()) { await shot(`s${n}-intro`); await btn('Start review').click(); continue; }
