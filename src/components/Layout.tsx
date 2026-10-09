@@ -13,7 +13,8 @@ const NAV = [
 /** App chrome: top bar on desktop, tab bar on mobile. Sessions render without it (focus mode). */
 export function Layout() {
   // Home uses the full 12-column page; other screens keep a reading measure.
-  const wide = useLocation().pathname === '/';
+  const path = useLocation().pathname;
+  const wide = path === '/' || path.endsWith('/results') || path === '/map';
   return (
     <div className="min-h-dvh">
       {/* The running head: wordmark left, navigation right, an ink rule beneath. */}
