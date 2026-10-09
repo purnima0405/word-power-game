@@ -128,13 +128,19 @@ Content never exceeds 1200px; reading text never exceeds 72ch.
 - Desktop margin: this Part's roots and the current word's family, revealed after answering.
 
 ### Word map — relationships, not lists
-An **etymological chart**: each root is a node (display type + meaning in rubric italic) with its
-words hanging from it on rules, like a family tree. Words built on two roots (*alter ego*,
-*misanthropy*) are drawn once and linked to both with a red dashed rule. Sessions read left to
-right; tap a root for its entry and full family; tap a word for its dictionary card.
-"Combines with" rows show how prefixes build families (monos + gamos → monogamy). Only words
-the learner has reached appear; a family member still ahead is a blank rule, never a name.
-Mobile: one root family per screen, swiped horizontally, with a root index.
+An **etymological chart**, grouped by the session that teaches each root. Each root is set like a
+headword (display type, meaning in rubric italic); its words hang from a single ink rule down the
+side, every word branching off it as an equal (a genealogy rail — chosen over a multi-row tree,
+which wrongly suggests generations). The root's letters are set in rubric inside each word.
+
+- A word built on **two real roots** (e.g. *egocentric* = ego + centrum, *alter ego*) carries a
+  small rubric ● and appears in both families. Prefixes and suffixes (bi-, -ist) don't count.
+- Words from an earlier session are grey with a session tag (S1).
+- Members still ahead appear only as "+ N more ahead" on a dashed branch — never named.
+- A session's roots appear only once the learner has met that session's own words; until then,
+  earlier words are listed under their own session.
+- Selecting a root or word opens its entry: in the margin on desktop, inline (scrolled into view)
+  on phones. Everything is a real button, so the chart is keyboard and screen-reader accessible.
 
 ---
 
@@ -147,9 +153,9 @@ Parts shorter than ~12 screens merge with a neighbour; parts longer than ~90 spl
 boundary. Each part gets a name (the book heading where there is one) and a time estimate.
 
 **Guarantees:** no change to session order, step indices or the saved `stepIndex`. Parts are
-computed from the plan that already exists. A *checkpoint* is shown **between** two existing
-steps (as a screen state, not a step), so resuming after a checkpoint lands exactly where it would
-today.
+computed from the plan that already exists (`src/engine/parts.ts`, tested on all 47 sessions). A
+*checkpoint* is shown **between** two existing steps (as a screen state, not a step), so resuming
+after a checkpoint lands exactly where it would today. Implemented in `SessionPlayer.tsx`.
 
 **Milestone moments (no badges):**
 - *End of a Part:* "A good place to set the book down." Ribbon, what you covered, next Part and

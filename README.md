@@ -11,6 +11,7 @@ npm run build    # ingest + type-check + production build
 ```
 
 Stack: React 19, TypeScript, Vite, Tailwind CSS 4, React Router (hash routing), Vitest + Testing Library.
+A browser regression that plays the whole book lives in `tests/browser/` (see `BASELINE.md`).
 Progress lives in `localStorage` (`wpme.progress.v1`). There is no backend.
 
 ## How content works
@@ -112,6 +113,18 @@ Comprehensive tests (Sessions 18, 38, 47) use `kind: review` and `covers: [from,
 Validate while you work: `npm run ingest -- --check --partial --sessions 4-6`.
 `npm run ingest -- --through 18` writes data for Sessions 1–18 only (useful while later chapters are in progress).
 Then run `npm run ingest`. The session is unlocked when the previous one is complete.
+
+## Design
+
+The interface follows **Modern Classic** — a dictionary page come to life: paper, ink and one red
+pen; Libre Caslon for meaning, IBM Plex for controls and labels; a night-reading theme for dark
+mode. The full system (tokens, type scale, components, layout rules, states, accessibility) is in
+[`design/DESIGN_SYSTEM.md`](design/DESIGN_SYSTEM.md); the three directions explored before it are in
+`design/concepts/` (open `design/concepts/index.html`).
+
+Long sessions are divided into **Parts** of about 4–20 minutes, named from the book's own headings,
+with a checkpoint between parts ("A good place to set the book down"). Parts are display only — the
+session's order and the saved position never change.
 
 ## Content status
 
