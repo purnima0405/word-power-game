@@ -1,9 +1,11 @@
-import { useEffect, useMemo, type ReactNode } from 'react';
+import { useEffect, useMemo, useState, type ReactNode } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { content, type Session } from '../content';
 import { FamilyTree } from '../components/FamilyTree';
 import { QuestionView } from '../components/questions';
-import { Arrow, Button, ButtonLink, Card, Eyebrow, Lock, ProgressBar, SpeakButton, cx } from '../components/ui';
+import { PartProgress } from '../components/book';
+import { Arrow, Button, ButtonLink, Card, Eyebrow, Lock, SpeakButton, cx } from '../components/ui';
+import { minutesLeftInPart, partAt, partsOf, type Part } from '../engine/parts';
 import { newSeed } from '../engine/rng';
 import { scoreSession, type AnswerRecord } from '../engine/scoring';
 import { estimateMinutes, planSession, type SessionPlan, type Step } from '../engine/steps';
@@ -67,10 +69,25 @@ function SessionPlayer({ session }: { session: Session }) {
   }, [run, session.id]);
 
   const plan = useMemo(() => (run ? planSession(session, run.seed) : null), [session, run?.seed]);
+  const parts = useMemo(() => (plan ? partsOf(plan) : []), [plan]);
+  // Which step's answer has been given (so the margin may reveal the word's family).
+  const [revealedKey, setRevealedKey] = useState<string | null>(null);
+
+  // Esc leaves the session (progress is saved on every step).
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape' && !(e.target as HTMLElement)?.closest?.('input, textarea')) navigate('/');
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [navigate]);
+
   if (!run || !plan) return null;
 
   const index = Math.min(run.stepIndex, plan.steps.length - 1);
   const step = plan.steps[index];
+  const part = partAt(parts, index)!;
+  const revealed = step.type !== 'question' || revealedKey === step.key;
 
   const advance = (answer?: AnswerRecord) => {
     const answers = answer ? { ...run.answers, [step.key]: answer } : run.answers;
@@ -92,12 +109,14 @@ function SessionPlayer({ session }: { session: Session }) {
   };
 
   return (
-    <div className="min-h-dvh bg-paper">
-      <PlayerHeader plan={plan} index={index} />
-      <main className="mx-auto max-w-2xl px-4 pb-24 pt-6 sm:px-6 sm:pt-10">
-        <div key={step.key} className="animate-rise">
-          <StepView step={step} plan={plan} onNext={advance} />
+    <div className="min-h-dvh">
+      <PlayerHeader plan={plan} index={index} parts={parts} part={part} />
+      {/* Phone: one column. Desktop: a dictionary page — the step, and a margin. */}
+      <main className="mx-auto max-w-2xl px-4 pb-24 pt-8 sm:px-6 sm:pt-12 lg:grid lg:max-w-[1200px] lg:grid-cols-12 lg:px-6 xl:px-0">
+        <div key={step.key} className="animate-rise lg:col-span-7">
+          <StepView step={step} plan={plan} onNext={advance} onReveal={() => setRevealedKey(step.key)} />
         </div>
+        <SessionMargin plan={plan} part={part} step={step} revealed={revealed} />
       </main>
     </div>
   );
@@ -128,50 +147,137 @@ function positionLabel(plan: SessionPlan, index: number) {
   return step.phase === 'Practice' ? 'Practice' : step.phase;
 }
 
-const PHASES = ['Discover', 'Roots', 'Practice', 'Recall', 'Review', 'Challenge'] as const;
-
-function PlayerHeader({ plan, index }: { plan: SessionPlan; index: number }) {
-  const step = plan.steps[index];
-  const phases = PHASES.filter((p) => plan.steps.some((s) => s.phase === p));
+/** The running head: where you are in the book, the session and the part. */
+function PlayerHeader({ plan, index, parts, part }: { plan: SessionPlan; index: number; parts: Part[]; part: Part }) {
   return (
-    <header className="sticky top-0 z-20 border-b border-line/70 bg-paper/90 backdrop-blur-md">
-      <div className="mx-auto max-w-2xl px-4 pb-3 pt-3 sm:px-6">
-        <div className="flex items-center gap-3">
+    <header className="sticky top-0 z-20 bg-paper/92 backdrop-blur-md">
+      <div className="mx-auto max-w-2xl px-4 pt-3 sm:px-6 lg:max-w-[1200px] lg:px-6 xl:px-0">
+        <div className="flex items-center gap-3 border-b border-ink pb-3">
           <Link
             to="/"
             aria-label="Leave session (progress is saved)"
             title="Leave — your progress is saved"
-            className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-line bg-card text-muted shadow-[0_1px_0_rgba(0,0,0,0.02)] transition hover:border-line-strong hover:text-ink active:scale-95"
+            className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-line bg-card text-muted transition hover:border-line-strong hover:text-ink active:scale-95"
           >
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden>
               <path d="M6 6l12 12M18 6 6 18" />
             </svg>
           </Link>
-          <div className="min-w-0 flex-1">
-            <p className="truncate text-[11px] font-medium uppercase tracking-[0.12em] text-muted">
+          <div className="flex min-w-0 flex-1 items-baseline gap-3">
+            <p className="shrink-0 font-mono text-[11px] font-medium uppercase tracking-[0.08em] text-ink">
               Session {plan.session.number} of {content.totalSessions}
-              <span className="text-muted/70"> · {content.book.title}</span>
             </p>
-            <p className="truncate text-sm font-semibold">{positionLabel(plan, index)}</p>
+            <p className="hidden truncate font-serif text-[15px] italic text-ink-soft sm:block">{plan.session.title}</p>
           </div>
-          <span className="text-xs tabular-nums text-muted">{Math.round((index / (plan.steps.length - 1)) * 100)}%</span>
+          <p className="shrink-0 truncate font-sans text-[13px] font-semibold text-ink">{positionLabel(plan, index)}</p>
         </div>
-        <ProgressBar value={index / (plan.steps.length - 1)} size="sm" className="mt-2.5" label="Session progress" />
-        <ol className="mt-2 hidden gap-4 text-[11px] font-medium sm:flex" aria-label="Session stages">
-          {phases.map((p) => (
-            <li key={p} className={cx(p === step.phase ? 'text-accent' : 'text-muted/70')} aria-current={p === step.phase ? 'step' : undefined}>
-              {p}
-            </li>
-          ))}
-        </ol>
+        <PartProgress parts={parts} index={index} className="mt-2.5" />
+        <div className="flex items-baseline justify-between gap-3 pb-2.5 pt-2">
+          <p className="truncate font-mono text-[11px] uppercase tracking-[0.08em] text-muted">
+            Part {part.number} of {parts.length} · {part.title}
+          </p>
+          <p className="hidden shrink-0 font-mono text-[11px] uppercase tracking-[0.08em] text-muted sm:block">
+            ~{minutesLeftInPart(plan, part, index)} min left in this part
+          </p>
+        </div>
       </div>
     </header>
   );
 }
 
+/**
+ * Desktop margin: this part's roots, the current word's family (only once the
+ * learner has answered, so it never gives the answer away), and the keys.
+ */
+function SessionMargin({ plan, part, step, revealed }: { plan: SessionPlan; part: Part; step: Step; revealed: boolean }) {
+  const partRoots = [
+    ...new Set(
+      plan.steps.slice(part.start, part.end).flatMap((s) =>
+        s.type === 'family' ? [s.rootId] : s.type === 'question' && s.question.kind === 'choice' && s.question.rootId ? [s.question.rootId] : [],
+      ),
+    ),
+  ].map((id) => content.root(id));
+
+  const wordId = 'wordId' in step && step.wordId ? step.wordId : step.type === 'question' ? step.question.wordIds[0] : undefined;
+  const word = wordId ? content.word(wordId) : undefined;
+  // Prefer the root the book introduces this word under; otherwise its largest family.
+  const taughtUnder = plan.steps.find((s) => s.type === 'word' && s.wordId === wordId && s.rootId);
+  const preferred = taughtUnder && taughtUnder.type === 'word' ? taughtUnder.rootId : undefined;
+  const family = word
+    ? word.roots
+        .map((r) => ({ root: content.root(r), members: content.familyOf(r, plan.session.number) }))
+        .filter((f) => f.members.length >= 2)
+        .sort((a, b) => (b.root.id === preferred ? 1 : 0) - (a.root.id === preferred ? 1 : 0) || b.members.length - a.members.length)[0]
+    : undefined;
+
+  return (
+    <aside className="hidden lg:col-span-4 lg:col-start-9 lg:block lg:border-l lg:border-line lg:pl-10" aria-label="Margin notes">
+      <Eyebrow>In this part</Eyebrow>
+      <p className="mt-2 font-display text-[28px] leading-tight">{part.title}</p>
+      {partRoots.length > 0 && (
+        <p className="mt-2 font-serif text-[15px] leading-relaxed text-ink-soft">{partRoots.map((r) => r.value).join(' · ')}</p>
+      )}
+
+      {family && (
+        <div className="mt-7 border-t border-line pt-6">
+          <Eyebrow>
+            Root family · {family.root.value} ({family.root.meaning})
+          </Eyebrow>
+          {revealed ? (
+            <ul className="mt-3 space-y-1.5 font-serif text-[17px]">
+              {family.members.slice(0, 10).map((m) => {
+                const earlier = m.sessionId !== plan.session.id;
+                const now = m.id === word!.id;
+                return (
+                  <li key={m.id} className={cx('flex items-baseline gap-2', now && '-mx-2 bg-accent-soft/70 px-2', earlier && 'text-muted')}>
+                    <span>{highlightRoot(m.word, family.root.value)}</span>
+                    {now && <span className="font-mono text-[10px] uppercase tracking-[0.08em] text-accent">now</span>}
+                    {earlier && <span className="font-mono text-[10px] text-muted">S{content.session(m.sessionId)!.number}</span>}
+                  </li>
+                );
+              })}
+            </ul>
+          ) : (
+            <p className="mt-3 font-serif text-[15px] italic text-muted">The family appears here once you've answered.</p>
+          )}
+        </div>
+      )}
+
+      <div className="mt-7 border-t border-line pt-6">
+        <Eyebrow>Keys</Eyebrow>
+        <p className="mt-2 font-mono text-[12px] text-muted">1–4 answer · ↵ continue · esc leave</p>
+      </div>
+    </aside>
+  );
+}
+
+/** Set the root in rubric inside a word: ALTERcation. */
+function highlightRoot(word: string, root: string) {
+  const r = root.replace(/^-|-$/g, '').toLowerCase().split(/[,\s(]/)[0];
+  const i = r.length >= 2 ? word.toLowerCase().indexOf(r) : -1;
+  if (i < 0) return word;
+  return (
+    <>
+      {word.slice(0, i)}
+      <b className="font-bold text-accent">{word.slice(i, i + r.length)}</b>
+      {word.slice(i + r.length)}
+    </>
+  );
+}
+
 // ---- Steps ---------------------------------------------------------------------------
 
-function StepView({ step, plan, onNext }: { step: Step; plan: SessionPlan; onNext: (a?: AnswerRecord) => void }) {
+function StepView({
+  step,
+  plan,
+  onNext,
+  onReveal,
+}: {
+  step: Step;
+  plan: SessionPlan;
+  onNext: (a?: AnswerRecord) => void;
+  onReveal?: () => void;
+}) {
   const session = plan.session;
   switch (step.type) {
     case 'intro':
@@ -208,36 +314,54 @@ function StepView({ step, plan, onNext }: { step: Step; plan: SessionPlan; onNex
     case 'word': {
       const word = content.word(step.wordId);
       const root = step.rootId ? content.root(step.rootId) : null;
+      const roots = word.roots.map((r) => content.root(r)).filter((r) => content.session(r.sessionId)!.number <= session.number);
       return (
-        <div>
+        <article>
           <Eyebrow>
             {word.revisitOf
               ? `Revisited · first met in Session ${content.sessionOfWord(word.revisitOf).number}`
               : root
-                ? `Built on ${root.value.toUpperCase()} · ${root.meaning}`
+                ? `Built on ${root.value} · ${root.meaning}`
                 : 'The word'}
           </Eyebrow>
+          {/* The entry: headword · respelling · part of speech */}
           <div className="mt-4 flex items-center gap-2">
-            <h2 className="animate-pop font-serif text-5xl font-semibold tracking-tight sm:text-6xl">{word.word}</h2>
+            <h2 lang="en" className="animate-rise font-display text-[52px] leading-[1] tracking-[-0.01em] sm:text-[72px]">
+              {word.word}
+            </h2>
             <SpeakButton text={word.word} />
           </div>
-          <p className="mt-2 text-[15px] text-muted">
-            {word.pronunciation}
-            {word.partOfSpeech && <em className="ml-2">{word.partOfSpeech}</em>}
+          <p className="mt-3 flex flex-wrap items-baseline gap-x-3">
+            {word.pronunciation && <span className="font-mono text-[15px] text-ink-soft">{word.pronunciation}</span>}
+            {word.partOfSpeech && <i className="font-serif text-[16px] text-muted">{word.partOfSpeech}</i>}
           </p>
-          <Card className="mt-7 border-accent/15 bg-accent-soft/50">
-            <p className="text-lg font-medium leading-relaxed text-ink">{word.definition}</p>
-          </Card>
-          {word.explanation && <p className="mt-6 text-[16px] leading-relaxed text-ink-soft">{word.explanation}</p>}
+          <div className="mt-7 border-t border-ink pt-6">
+            <p className="font-serif text-[22px] leading-[1.5] text-ink sm:text-[24px]">{word.definition}</p>
+            {roots.length > 0 && (
+              <p className="mt-3 font-serif text-[16px] text-ink-soft">
+                [
+                {roots.map((r, i) => (
+                  <span key={r.id}>
+                    {i > 0 && ' + '}
+                    <b className="font-bold text-accent">{r.value}</b> {r.meaning}
+                  </span>
+                ))}
+                ]
+              </p>
+            )}
+          </div>
+          {word.explanation && (
+            <p className="mt-6 max-w-[64ch] font-serif text-[17px] leading-[1.65] text-ink-soft">{word.explanation}</p>
+          )}
           {word.examples.map((e) => (
-            <blockquote key={e} className="mt-4 border-l-2 border-accent/30 pl-4 font-serif text-[17px] italic leading-relaxed text-ink-soft">
+            <blockquote key={e} className="mt-5 max-w-[64ch] border-l-2 border-line-strong pl-4 font-serif text-[17px] italic leading-relaxed text-ink-soft">
               {e}
             </blockquote>
           ))}
-          <Button className="mt-9 w-full sm:w-auto sm:min-w-52" onClick={() => onNext()}>
+          <Button variant="ink" className="mt-10 w-full sm:w-auto sm:min-w-52" onClick={() => onNext()}>
             Got it
           </Button>
-        </div>
+        </article>
       );
     }
     case 'family': {
@@ -301,11 +425,11 @@ function StepView({ step, plan, onNext }: { step: Step; plan: SessionPlan; onNex
       return (
         <div>
           {step.source && step.phase !== 'Challenge' && (
-            <p className="mb-5 inline-flex items-center gap-1.5 rounded-full border border-line bg-card px-3 py-1 text-[12px] text-muted">
-              <BookIcon /> {step.source}
+            <p className="mb-6 flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.08em] text-ink-soft">
+              <BookIcon /> From the book · {step.source}
             </p>
           )}
-          <QuestionView question={step.question} onComplete={onNext} />
+          <QuestionView question={step.question} onComplete={onNext} onReveal={onReveal} />
         </div>
       );
   }

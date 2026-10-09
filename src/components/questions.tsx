@@ -1,15 +1,17 @@
-import { useMemo, useState, type FormEvent, type ReactNode } from 'react';
+import { useEffect, useMemo, useState, type FormEvent, type ReactNode } from 'react';
 import { content, headword } from '../content';
 import { checkMeaning, checkSpelling } from '../engine/matching';
 import type { Question } from '../engine/questions';
 import { shuffle } from '../engine/rng';
 import type { AnswerRecord } from '../engine/scoring';
-import { Button, Check, Eyebrow, Feedback, SpeakButton, cx } from './ui';
+import { Arrow, Button, Check, Eyebrow, Feedback, SpeakButton, cx } from './ui';
 
 export interface QuestionProps<Q extends Question = Question> {
   question: Q;
   onComplete: (record: AnswerRecord) => void;
   continueLabel?: string;
+  /** Called once the learner has answered (before Continue) — e.g. to reveal context in the margin. */
+  onReveal?: () => void;
 }
 
 const record = (q: Question, correct: boolean): AnswerRecord => ({ correct, missedWordIds: correct ? [] : q.wordIds });
@@ -38,48 +40,69 @@ type Of<K extends Question['kind']> = Extract<Question, { kind: K }>;
 
 function ContinueBar({ onClick, label = 'Continue', children }: { onClick: () => void; label?: string; children?: ReactNode }) {
   return (
-    <div className="animate-fade mt-6 flex flex-col gap-3 sm:flex-row-reverse">
-      <Button autoFocus onClick={onClick} className="sm:min-w-44">
-        {label}
+    <div className="animate-fade mt-7 flex flex-col gap-3 sm:flex-row sm:items-center">
+      <Button variant="ink" autoFocus onClick={onClick} className="sm:min-w-44">
+        {label} <Arrow />
       </Button>
       {children}
+      <span className="hidden font-mono text-[11px] uppercase tracking-[0.08em] text-muted lg:inline">↵ Enter</span>
     </div>
   );
 }
 
 // ---- Multiple choice ----------------------------------------------------------
 
-function ChoiceQuestion({ question: q, onComplete, continueLabel }: QuestionProps<Of<'choice'>>) {
+function ChoiceQuestion({ question: q, onComplete, continueLabel, onReveal }: QuestionProps<Of<'choice'>>) {
   const [picked, setPicked] = useState<string | null>(null);
   const isRight = (id: string) => id === q.answerId || !!q.alsoCorrectIds?.includes(id);
   const correct = picked !== null && isRight(picked);
   const sentence = q.variant === 'context' || q.variant === 'reverse' || q.variant === 'book' || q.variant === 'odd-one-out';
+
+  const pick = (id: string) => {
+    if (picked !== null) return;
+    setPicked(id);
+    onReveal?.();
+  };
+
+  // Keys 1–4 answer (desktop); Enter then continues via the focused button.
+  useEffect(() => {
+    if (picked !== null) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.metaKey || e.ctrlKey || e.altKey || (e.target as HTMLElement)?.tagName === 'INPUT') return;
+      const n = Number(e.key);
+      if (n >= 1 && n <= q.options.length) pick(q.options[n - 1].id);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [picked, q]);
 
   return (
     <div>
       <Eyebrow>{q.prompt}</Eyebrow>
       {q.focus && (
         <p
+          lang="en"
           className={cx(
-            'mt-3 font-serif tracking-tight text-ink',
-            sentence ? 'text-2xl leading-snug sm:text-[28px]' : 'text-4xl font-semibold sm:text-5xl',
-            q.variant === 'root' && 'uppercase',
+            'mt-4 text-ink',
+            sentence
+              ? 'font-serif text-[24px] leading-snug sm:text-[30px]'
+              : 'font-display text-[52px] leading-[1] tracking-[-0.01em] sm:text-[72px]',
           )}
         >
           {q.focus}
         </p>
       )}
       {q.chips && (
-        <div className="mt-4 flex flex-wrap items-center gap-2">
+        <div className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-2 font-serif text-[19px]">
           {q.chips.map((c) => (
-            <span key={c} className="rounded-lg bg-accent-soft px-3 py-1.5 text-[15px] font-medium text-accent-strong">
+            <span key={c} className="border-b border-ink/40">
               {c}
             </span>
           ))}
-          <span className="rounded-lg border-2 border-dashed border-line-strong px-3 py-1 text-[15px] text-muted/60">?</span>
+          <span className="min-w-16 border-b-2 border-dashed border-accent text-center text-accent">?</span>
         </div>
       )}
-      <div className="mt-7 grid gap-2.5" role="list">
+      <div className="mt-8 border-t border-ink" role="list">
         {q.options.map((o, i) => {
           const isAnswer = isRight(o.id);
           const isPicked = o.id === picked;
@@ -89,32 +112,36 @@ function ChoiceQuestion({ question: q, onComplete, continueLabel }: QuestionProp
               key={o.id}
               role="listitem"
               disabled={picked !== null}
-              onClick={() => setPicked(o.id)}
+              onClick={() => pick(o.id)}
+              aria-label={state === 'right' ? `${o.label} — correct answer` : state === 'wrong' ? `${o.label} — your answer, incorrect` : undefined}
               className={cx(
-                'group flex w-full items-start gap-3.5 rounded-xl border px-4 py-3.5 text-left text-[15px] leading-snug transition-all duration-200',
-                state === 'idle' && 'border-line bg-card hover:border-accent/50 hover:bg-accent-soft/40',
-                state === 'right' && 'animate-pop border-good/40 bg-good-soft text-ink',
-                state === 'wrong' && 'animate-shake border-bad/40 bg-bad-soft',
-                state === 'dim' && 'border-line bg-card opacity-45',
+                'group flex min-h-14 w-full items-baseline gap-4 border-b border-line px-1 py-3.5 text-left font-serif text-[18px] leading-snug transition-colors duration-150 sm:text-[19px]',
+                state === 'idle' && 'hover:bg-accent-soft/50',
+                state === 'right' && 'text-good',
+                state === 'wrong' && 'text-bad line-through decoration-[1.5px]',
+                state === 'dim' && 'text-muted',
               )}
             >
               <span
                 className={cx(
-                  'mt-px flex h-6 w-6 shrink-0 items-center justify-center rounded-md text-xs font-semibold',
-                  state === 'right' ? 'bg-good text-paper' : state === 'wrong' ? 'bg-bad text-paper' : 'bg-ink/[0.06] text-muted group-hover:text-accent',
+                  'w-5 shrink-0 font-mono text-[13px] no-underline',
+                  state === 'idle' ? 'text-muted group-hover:text-accent' : state === 'right' ? 'text-good' : state === 'wrong' ? 'text-bad' : 'text-muted/60',
                 )}
+                aria-hidden
               >
-                {state === 'right' ? <Check className="h-3.5 w-3.5" /> : String.fromCharCode(65 + i)}
+                {i + 1}
               </span>
-              <span>{o.label}</span>
+              <span className="flex-1">{o.label}</span>
+              {state === 'right' && <Check className="h-4 w-4 shrink-0 self-center" />}
+              {state === 'wrong' && <span aria-hidden className="shrink-0 self-center text-[15px] no-underline">✕</span>}
             </button>
           );
         })}
       </div>
       {picked !== null && (
-        <div className="mt-6">
+        <div className="mt-7">
           <Feedback correct={correct} title={q.reveal.title}>
-            {q.reveal.body || undefined}
+            {revealBody(q)}
           </Feedback>
           <ContinueBar label={continueLabel} onClick={() => onComplete(record(q, correct))} />
         </div>
@@ -123,9 +150,37 @@ function ChoiceQuestion({ question: q, onComplete, continueLabel }: QuestionProp
   );
 }
 
+/**
+ * What the feedback note says. When the correct option already shows the
+ * definition, show the word's etymology instead of repeating it.
+ */
+function revealBody(q: Of<'choice'>): ReactNode {
+  const repeatsOption = q.options.some((o) => o.label === q.reveal.body);
+  const word = q.wordIds.length === 1 ? content.word(q.wordIds[0]) : undefined;
+  if (repeatsOption && word?.roots.length) {
+    return (
+      <>
+        [
+        {word.roots.map((id, i) => {
+          const r = content.root(id);
+          return (
+            <span key={id}>
+              {i > 0 && ' + '}
+              <b className="font-bold text-accent">{r.value}</b> {r.meaning}
+            </span>
+          );
+        })}
+        ]
+      </>
+    );
+  }
+  if (repeatsOption) return undefined;
+  return q.reveal.body || undefined;
+}
+
 // ---- Yes / No (the book's "Do you understand the words?") -----------------------
 
-function YesNoQuestion({ question: q, onComplete, continueLabel }: QuestionProps<Of<'yesno'>>) {
+function YesNoQuestion({ question: q, onComplete, continueLabel, onReveal }: QuestionProps<Of<'yesno'>>) {
   const [answer, setAnswer] = useState<boolean | null>(null);
   const correct = answer === q.answer;
   const word = q.wordIds.length ? content.word(q.wordIds[0]) : undefined;
@@ -141,7 +196,10 @@ function YesNoQuestion({ question: q, onComplete, continueLabel }: QuestionProps
             <button
               key={String(v)}
               disabled={answer !== null}
-              onClick={() => setAnswer(v)}
+              onClick={() => {
+                setAnswer(v);
+                onReveal?.();
+              }}
               className={cx(
                 'h-16 rounded-xl border text-lg font-semibold tracking-wide transition-all duration-200',
                 state === 'idle' && 'border-line bg-card hover:border-accent/50 hover:bg-accent-soft/40',
