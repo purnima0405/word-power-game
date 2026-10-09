@@ -21,7 +21,7 @@ export function SessionResults() {
   return (
     <div className="mx-auto max-w-xl px-4 pb-28 pt-10 sm:px-6 sm:pt-16">
       <div className="text-center">
-        <span className="animate-pop mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-accent text-white shadow-lg shadow-accent/25">
+        <span className="animate-pop mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-accent text-paper shadow-lg shadow-accent/25">
           <Check className="h-7 w-7" />
         </span>
         <Eyebrow className="mt-6">

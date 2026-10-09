@@ -32,10 +32,10 @@ export function FamilyTree({
 
   return (
     <div>
-      <div className="mx-auto w-fit rounded-2xl bg-ink px-6 py-4 text-center text-white shadow-lg shadow-ink/10">
+      <div className="mx-auto w-fit rounded-2xl bg-ink px-6 py-4 text-center text-paper shadow-lg shadow-ink/10">
         <p className="font-serif text-3xl font-semibold uppercase tracking-wide">{root.value}</p>
-        <p className="mt-0.5 text-[13px] uppercase tracking-[0.12em] text-white/70">{root.meaning}</p>
-        {root.origin && <p className="mt-1 text-[11px] text-white/45">{root.origin}</p>}
+        <p className="mt-0.5 text-[13px] uppercase tracking-[0.12em] text-paper/70">{root.meaning}</p>
+        {root.origin && <p className="mt-1 text-[11px] text-paper/55">{root.origin}</p>}
       </div>
       <div className="mx-auto h-5 w-px bg-line-strong" />
       <ul className="relative ml-4 border-l border-line-strong sm:ml-[calc(50%-12rem)] sm:max-w-md">

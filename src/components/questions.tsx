@@ -101,7 +101,7 @@ function ChoiceQuestion({ question: q, onComplete, continueLabel }: QuestionProp
               <span
                 className={cx(
                   'mt-px flex h-6 w-6 shrink-0 items-center justify-center rounded-md text-xs font-semibold',
-                  state === 'right' ? 'bg-good text-white' : state === 'wrong' ? 'bg-bad text-white' : 'bg-ink/[0.06] text-muted group-hover:text-accent',
+                  state === 'right' ? 'bg-good text-paper' : state === 'wrong' ? 'bg-bad text-paper' : 'bg-ink/[0.06] text-muted group-hover:text-accent',
                 )}
               >
                 {state === 'right' ? <Check className="h-3.5 w-3.5" /> : String.fromCharCode(65 + i)}

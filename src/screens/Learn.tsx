@@ -41,7 +41,7 @@ export function Learn() {
                     <span
                       className={cx(
                         'flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-xs font-semibold',
-                        status === 'completed' && 'bg-accent text-white',
+                        status === 'completed' && 'bg-accent text-paper',
                         status === 'current' && 'bg-accent-soft text-accent ring-2 ring-accent',
                         (status === 'locked' || status === 'unavailable') && 'bg-ink/[0.05] text-muted',
                       )}
@@ -63,7 +63,7 @@ export function Learn() {
                       </span>
                     )}
                     {isCurrent && playable && (
-                      <span className="rounded-full bg-accent px-2.5 py-1 text-xs font-semibold text-white">{inRun ? 'Resume' : 'Start'}</span>
+                      <span className="rounded-full bg-accent px-2.5 py-1 text-xs font-semibold text-paper">{inRun ? 'Resume' : 'Start'}</span>
                     )}
                   </>
                 );

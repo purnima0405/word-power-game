@@ -35,7 +35,7 @@ export function Drill({
           {correct === questions.length ? 'Flawless.' : correct >= questions.length * 0.7 ? 'Solid work.' : 'Every miss is one more look — that is how it sticks.'}
         </p>
         <div className="mt-10 flex flex-col gap-3">
-          <button onClick={onRestart} className="h-12 rounded-xl bg-accent font-semibold text-white transition hover:bg-accent-strong">
+          <button onClick={onRestart} className="h-12 rounded-xl bg-accent font-semibold text-paper transition hover:bg-accent-strong">
             Play again
           </button>
           <ButtonLink to="/" variant="ghost" block>

@@ -1,4 +1,4 @@
-import { NavLink, Outlet } from 'react-router-dom';
+import { NavLink, Outlet, useLocation } from 'react-router-dom';
 import { content } from '../content';
 import { cx } from './ui';
 
@@ -12,36 +12,47 @@ const NAV = [
 
 /** App chrome: top bar on desktop, tab bar on mobile. Sessions render without it (focus mode). */
 export function Layout() {
+  // Home uses the full 12-column page; other screens keep a reading measure.
+  const wide = useLocation().pathname === '/';
   return (
     <div className="min-h-dvh">
-      <header className="sticky top-0 z-30 border-b border-line/70 bg-paper/85 backdrop-blur-md">
-        <div className="mx-auto flex h-14 max-w-4xl items-center justify-between px-4 sm:px-6">
-          <NavLink to="/" className="font-serif text-lg font-semibold tracking-tight">
-            Word Power<span className="text-accent">.</span>
+      {/* The running head: wordmark left, navigation right, an ink rule beneath. */}
+      <header className="sticky top-0 z-30 bg-paper/90 backdrop-blur-md">
+        <div
+          className={cx(
+            'mx-4 flex h-16 items-end justify-between border-b border-ink pb-3 sm:mx-6',
+            wide ? 'lg:mx-auto lg:max-w-[1200px] lg:px-0' : 'lg:mx-auto lg:max-w-4xl',
+          )}
+        >
+          <NavLink to="/" className="font-display text-[22px] leading-none">
+            Word Power
           </NavLink>
-          <nav className="hidden gap-1 sm:flex" aria-label="Main">
+          <nav className="hidden gap-7 sm:flex" aria-label="Main">
             {NAV.map((n) => (
               <NavLink
                 key={n.to}
                 to={n.to}
                 end={n.to === '/'}
                 className={({ isActive }) =>
-                  cx('rounded-lg px-3 py-1.5 text-sm font-medium transition', isActive ? 'bg-ink/[0.06] text-ink' : 'text-muted hover:text-ink')
+                  cx(
+                    'relative font-sans text-[14px] font-medium transition-colors',
+                    isActive ? 'text-ink after:absolute after:inset-x-0 after:-bottom-[13px] after:h-[2px] after:bg-accent' : 'text-muted hover:text-ink',
+                  )
                 }
               >
                 {n.label}
               </NavLink>
             ))}
           </nav>
-          <span className="text-xs text-muted sm:hidden">{content.book.author}</span>
+          <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-muted sm:hidden">{content.book.author}</span>
         </div>
       </header>
-      <main className="mx-auto max-w-4xl px-4 pb-32 pt-8 sm:px-6 sm:pt-12">
+      <main className={cx('mx-auto px-4 pb-36 pt-9 sm:px-6 sm:pt-12 lg:pb-24', wide ? 'max-w-[1200px] lg:px-0 lg:pt-16' : 'max-w-4xl')}>
         <Outlet />
       </main>
       <nav
         aria-label="Main"
-        className="fixed inset-x-0 bottom-0 z-30 border-t border-line bg-paper/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-md sm:hidden"
+        className="fixed inset-x-0 bottom-0 z-30 border-t border-ink bg-paper/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-md sm:hidden"
       >
         <div className="grid grid-cols-5">
           {NAV.map((n) => (
@@ -50,10 +61,13 @@ export function Layout() {
               to={n.to}
               end={n.to === '/'}
               className={({ isActive }) =>
-                cx('flex flex-col items-center gap-1 py-2.5 text-[10.5px] font-medium transition', isActive ? 'text-accent' : 'text-muted')
+                cx(
+                  'relative flex flex-col items-center gap-1 py-2.5 font-sans text-[10.5px] font-medium transition-colors',
+                  isActive ? 'text-ink after:absolute after:top-0 after:h-[2px] after:w-8 after:bg-accent' : 'text-muted',
+                )
               }
             >
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
                 <path d={n.icon} />
               </svg>
               {n.label}

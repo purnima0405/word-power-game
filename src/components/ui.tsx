@@ -3,17 +3,23 @@ import { Link } from 'react-router-dom';
 
 export const cx = (...c: (string | false | null | undefined)[]) => c.filter(Boolean).join(' ');
 
-type Variant = 'primary' | 'secondary' | 'ghost';
+/**
+ * primary — the one rubric-red action on a screen
+ * ink     — in-session Next / Continue
+ * secondary — outlined (Stop, Review)
+ * ghost   — quiet text button
+ */
+type Variant = 'primary' | 'ink' | 'secondary' | 'ghost';
 
 const variants: Record<Variant, string> = {
-  primary:
-    'bg-accent text-white shadow-sm shadow-accent/20 hover:bg-accent-strong active:translate-y-px disabled:bg-line-strong disabled:shadow-none',
-  secondary: 'bg-card text-ink border border-line-strong hover:border-ink/40 active:translate-y-px disabled:opacity-50',
+  primary: 'bg-accent text-paper hover:bg-accent-strong active:translate-y-px disabled:bg-line-strong disabled:text-muted',
+  ink: 'bg-ink text-paper hover:bg-ink-soft active:translate-y-px disabled:bg-line-strong disabled:text-muted',
+  secondary: 'bg-transparent text-ink border border-ink hover:bg-ink/5 active:translate-y-px disabled:opacity-50',
   ghost: 'text-ink-soft hover:text-ink hover:bg-ink/5 disabled:opacity-50',
 };
 
 const buttonBase =
-  'inline-flex items-center justify-center gap-2 rounded-xl px-5 h-12 text-[15px] font-semibold tracking-tight transition-all duration-150 disabled:cursor-not-allowed select-none';
+  'inline-flex items-center justify-center gap-2.5 rounded-[2px] px-6 h-[52px] font-sans text-[15px] font-semibold tracking-[0.01em] transition-colors duration-150 disabled:cursor-not-allowed select-none'
 
 export function Button({
   variant = 'primary',
@@ -45,11 +51,11 @@ export function ButtonLink({
 }
 
 export function Card({ children, className }: { children: ReactNode; className?: string }) {
-  return <div className={cx('rounded-2xl border border-line bg-card p-5 sm:p-6', className)}>{children}</div>;
+  return <div className={cx('rounded-[3px] border border-line bg-card p-5 sm:p-6', className)}>{children}</div>;
 }
 
 export function Eyebrow({ children, className }: { children: ReactNode; className?: string }) {
-  return <p className={cx('text-[11px] font-semibold uppercase tracking-[0.14em] text-muted', className)}>{children}</p>;
+  return <p className={cx('font-mono text-[11px] font-medium uppercase tracking-[0.08em] text-muted', className)}>{children}</p>;
 }
 
 export function ProgressBar({
@@ -71,9 +77,9 @@ export function ProgressBar({
       aria-valuemin={0}
       aria-valuemax={100}
       aria-valuenow={Math.round(pct)}
-      className={cx('w-full overflow-hidden rounded-full bg-ink/[0.07]', size === 'sm' ? 'h-1.5' : 'h-2', className)}
+      className={cx('w-full overflow-hidden bg-line/70', size === 'sm' ? 'h-[3px]' : 'h-1', className)}
     >
-      <div className="h-full rounded-full bg-accent transition-[width] duration-500 ease-out" style={{ width: `${pct}%` }} />
+      <div className="h-full bg-ink transition-[width] duration-500 ease-out" style={{ width: `${pct}%` }} />
     </div>
   );
 }
@@ -129,7 +135,7 @@ export function Arrow({ className }: { className?: string }) {
   );
 }
 
-/** Correct / incorrect banner shown after any answer. */
+/** Correct / incorrect feedback, set as a margin note in the red (or green) pen. */
 export function Feedback({
   correct,
   title,
@@ -144,17 +150,14 @@ export function Feedback({
   return (
     <div
       role="status"
-      className={cx(
-        'animate-rise rounded-2xl border p-4 sm:p-5',
-        correct ? 'border-good/25 bg-good-soft' : 'border-bad/20 bg-bad-soft',
-      )}
+      className={cx('animate-rise border-l-2 py-1 pl-4 sm:pl-5', correct ? 'border-good' : 'border-bad')}
     >
-      <p className={cx('flex items-center gap-2 text-sm font-semibold', correct ? 'text-good' : 'text-bad')}>
-        {correct ? <Check /> : <span aria-hidden>✕</span>}
-        {label ?? (correct ? 'Correct' : 'Not quite')}
+      <p className={cx('flex items-center gap-2 font-serif text-[17px] italic', correct ? 'text-good' : 'text-bad')}>
+        {correct ? <Check className="h-4 w-4 shrink-0" /> : <span aria-hidden className="not-italic">✕</span>}
+        {label ?? (correct ? 'Right.' : 'Not quite.')}
       </p>
-      {title && <p className="mt-2 font-serif text-xl font-semibold tracking-tight">{title}</p>}
-      {children && <div className="mt-1 text-[15px] leading-relaxed text-ink-soft">{children}</div>}
+      {title && <p className="mt-2 font-display text-[26px] leading-tight text-ink">{title}</p>}
+      {children && <div className="mt-1 font-serif text-[17px] leading-relaxed text-ink-soft">{children}</div>}
     </div>
   );
 }
