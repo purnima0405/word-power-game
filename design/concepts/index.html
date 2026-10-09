@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Word Power — Design Directions</title>
+<style>
+  :root { --bg: #f4f4f1; --fg: #15161a; --muted: #5d606a; --line: #dcdcd6; --card: #fff; --accent: #9b2c24; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #121316; --fg: #ececea; --muted: #a3a6ae; --line: #2c2e34; --card: #1b1c20; --accent: #e07a6f; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, 'Segoe UI', sans-serif; }
+  main { max-width: 1180px; margin: 0 auto; padding: 48px 16px 96px; }
+  h1 { font-size: 40px; line-height: 1.1; letter-spacing: -.02em; margin: 0 0 8px; }
+  h2 { font-size: 28px; letter-spacing: -.01em; margin: 64px 0 6px; padding-top: 24px; border-top: 1px solid var(--line); }
+  h3 { font-size: 17px; margin: 28px 0 6px; }
+  p, li { color: var(--muted); max-width: 78ch; } strong { color: var(--fg); }
+  nav { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 18px 0 0; font-size: 14px; }
+  nav a { color: var(--fg); }
+  .lede { font-size: 18px; }
+  figure { margin: 18px 0; } figure img { width: 100%; height: auto; display: block; border-radius: 6px; border: 1px solid var(--line); background: var(--card); }
+  figcaption { font-size: 13px; color: var(--muted); margin-top: 6px; }
+  .row { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; margin: 10px 0; display: block; overflow-x: auto; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--fg); font-weight: 600; }
+  .sw { display: inline-block; width: 14px; height: 14px; border-radius: 3px; vertical-align: -2px; border: 1px solid #0002; margin-right: 6px; }
+  .rec { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 6px; padding: 18px 22px; margin-top: 18px; }
+  code { font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Word Power — three design directions</h1>
+  <p class="lede">Phase 2 exploration. Each direction is drawn with the app's real content (Session 3, the root <em>bi-</em>, the word <em>polygamy</em>, the ego/alter/gamos families) at phone (390px) and desktop (1280px) size. Nothing here touches the running app.</p>
+  <nav><a href="#shared">Shared fixes</a><a href="#a">A · Modern Classic</a><a href="#b">B · Vocabulary Adventure</a><a href="#c">C · Learning Lab</a><a href="#compare">Comparison</a><a href="#rec">Recommendation</a></nav>
+
+  <h2 id="shared">Three problems every direction solves</h2>
+  <h3>1. Continue is the strongest element on Home</h3>
+  <p>Each direction gives Continue its own zone that nothing else competes with: A — a 96px session title with the only red button on the page; B — a hero “Level” card with a tactile gold button; C — a full-width ink block with the only orange on screen. Review, Quick Play and the Map drop to secondary weight (marginalia, small cards, or panels).</p>
+  <h3>2. Long sessions get natural stopping points (“Parts”)</h3>
+  <p>Sessions run 66–375 screens today (median 160; Sessions 29, 31 and 41 are about two hours). The proposal: <strong>split each session's existing step list into Parts for display only</strong>. Boundaries come from the book itself — each numbered topic heading (“1. depends how you turn”, “2. love, hate, and marriage”), then the exercise block, the recall block and the challenge — merged or split to aim for 10–20 minutes each. At a boundary the app shows a checkpoint (“A good place to set the book down” / “Camp 2 of 5” / “Part 2 done”) with <em>Continue</em> and <em>Stop · progress saved</em>.</p>
+  <p><strong>No change to session order, progress data or learning logic:</strong> Parts are computed from the plan that already exists; a checkpoint is an interstitial shown between two existing steps, not a new step, so the saved <code>stepIndex</code> keeps meaning exactly what it means today. Progress bars become segmented (one segment per Part) so “14 min left in this part” replaces an abstract 14%.</p>
+  <h3>3. Desktop uses space on purpose</h3>
+  <p>Instead of one narrow column floating left: A uses a two-column “dictionary page” (question | root family as marginalia); B places the word on a stage card with answers beside it and the level's legs across the top; C uses three panes (session outline | focus | inspector). In all three, context that could give the answer away (the root family) is revealed <em>after</em> answering, never before.</p>
+
+  <!-- ===================== A ===================== -->
+  <h2 id="a">A · The Modern Classic</h2>
+  <p class="lede">A dictionary page come to life. Warm paper, black ink, one red pen. It looks like the book you are studying — 1940s dictionary typography, running heads, bracketed etymologies — rebuilt with modern spacing and interaction.</p>
+  <figure><img src="renders/A-moodboard.png" alt="Direction A moodboard: palette, type, entry anatomy" /><figcaption>Moodboard. References: Merriam-Webster Collegiate (1940s), Penguin Classics (Tschichold), OED fascicles, medieval rubrication, Readwise Reader.</figcaption></figure>
+  <table>
+    <tr><th>Palette</th><td><span class="sw" style="background:#f3ede2"></span>Paper #F3EDE2 · <span class="sw" style="background:#fbf8f2"></span>Leaf #FBF8F2 · <span class="sw" style="background:#1d1a16"></span>Ink #1D1A16 · <span class="sw" style="background:#4a443b"></span>Ink-2 #4A443B · <span class="sw" style="background:#9b2c24"></span><strong>Rubric #9B2C24</strong> (only accent) · <span class="sw" style="background:#2f6b3f"></span>Correct #2F6B3F · <span class="sw" style="background:#d3c8b5"></span>Rule #D3C8B5</td></tr>
+    <tr><th>Type</th><td>Libre Caslon Display (headwords 96/88/52/34) · Libre Caslon Text (definitions 20/30, 17/26) · IBM Plex Sans (UI 15/20, 13/18) · IBM Plex Mono (respellings, roots, folios 13–15)</td></tr>
+    <tr><th>Shape & space</th><td>2px corners, hairline rules instead of shadows, 3px double rule for section breaks. 8px baseline grid. Icons: thin 1.25px line glyphs plus typographic marks (§ ¶ † ✓). Ribbon bookmark = “you are here”.</td></tr>
+    <tr><th>Signature</th><td>Every word is shown as a dictionary entry: headword · respelling · part of speech · definition · [etymology]. Running head and folio (“— 18 —”) on every page.</td></tr>
+  </table>
+  <figure><img src="renders/A-home-desktop.png" alt="Direction A home, desktop" /><figcaption>Home (desktop): Session 3 at 96px with the only red button; Part progress; Review / Quick Play / Map as marginalia with a 47-session folio strip.</figcaption></figure>
+  <figure><img src="renders/A-session-desktop.png" alt="Direction A session, desktop" /><figcaption>Session (desktop): a two-column page — the question, and the part's roots and the gamos family in the margin (revealed after answering in the real build).</figcaption></figure>
+  <figure><img src="renders/A-mobile-strip.png" alt="Direction A mobile screens" /><figcaption>Mobile: home · root question · miss feedback as a red-pen margin note · end-of-Part checkpoint · completion (“Finis.”, 84 per cent — Strong).</figcaption></figure>
+  <figure><img src="renders/A-map-desktop.png" alt="Direction A word map" /><figcaption>Word Map: an etymological family-tree chart. Roots on top, words below, red dashes for a word with two roots (alter ego), and a “combines with” list showing how prefixes build families.</figcaption></figure>
+  <h3>Accessibility</h3>
+  <p>Ink on paper 14.9:1; rubric red on paper 6.5:1 (AA) — usable for text and buttons. Tertiary ink #7A7164 is 4.1:1, so small labels move to <strong>#6B6255</strong> (≥4.5:1). Correct/incorrect also use ✓ / strikethrough, never colour alone. Dark mode becomes “night reading”: #17140F paper, #EDE6D8 ink, #E0756A rubric.</p>
+  <h3>Advantages · drawbacks · complexity</h3>
+  <p><strong>+</strong> Unmistakably <em>this</em> book; premium and adult; typography carries the identity, so it needs few assets; long reading passages feel natural. <strong>−</strong> Weakest “game” energy of the three — celebrations must come from typography and motion rather than colour; serif-heavy screens can feel slow if overused on quizzes. <strong>Complexity: low–medium</strong> — mostly tokens, type and layout; the family-tree map needs a simple tree layout.</p>
+
+  <!-- ===================== B ===================== -->
+  <h2 id="b">B · The Vocabulary Adventure</h2>
+  <p class="lede">The book as an expedition by night. Chapters are regions, sessions are levels on a lit path, Parts end at camps, and every word you learn becomes a star. Premium game feel without cartoons, streak guilt or XP.</p>
+  <figure><img src="renders/B-moodboard.png" alt="Direction B moodboard" /><figcaption>Moodboard. References: Monument Valley, Alto's Odyssey, Duolingo's path (2022), Apple Fitness rings, planetarium star charts.</figcaption></figure>
+  <table>
+    <tr><th>Palette</th><td><span class="sw" style="background:#0e1230"></span>Night #0E1230 · <span class="sw" style="background:#1d2350"></span>Surface #1D2350 · <span class="sw" style="background:#323a78"></span>Line #323A78 · <span class="sw" style="background:#eef0ff"></span>Starlight #EEF0FF · <span class="sw" style="background:#f5b83d"></span><strong>Lantern gold #F5B83D</strong> (accent) · <span class="sw" style="background:#36d3b0"></span>Correct #36D3B0 · <span class="sw" style="background:#ff7a66"></span>Miss #FF7A66 · <span class="sw" style="background:#9a8cff"></span>Roots #9A8CFF</td></tr>
+    <tr><th>Type</th><td>Bricolage Grotesque 800 (display 84/56/40/28) · Manrope (body 16/24, secondary 14/20, caps labels 11)</td></tr>
+    <tr><th>Shape & space</th><td>16–22px radii, tactile primary button with a 6px under-shadow, glow reserved for the current node and correct answers. Filled duotone icons. Dark-first, with an equal-contrast light theme.</td></tr>
+    <tr><th>Signature</th><td>The path (home), camps (stopping points), and words-as-stars (completion and map).</td></tr>
+  </table>
+  <figure><img src="renders/B-home-desktop.png" alt="Direction B home, desktop" /><figcaption>Home (desktop): the next level as a hero card with “still ahead on this leg”, beside the lit path through the book.</figcaption></figure>
+  <figure><img src="renders/B-session-desktop.png" alt="Direction B session, desktop" /><figcaption>Session (desktop): the level's five legs across the top; the word on a stage card; answers beside it.</figcaption></figure>
+  <figure><img src="renders/B-mobile-strip.png" alt="Direction B mobile screens" /><figcaption>Mobile: home with the path · root question · miss feedback as a bottom sheet · camp (stopping point) · level complete with the session's words as a constellation.</figcaption></figure>
+  <figure><img src="renders/B-map-desktop.png" alt="Direction B sky map" /><figcaption>Sky map: roots as bright stars, words in orbit; alter ego visibly bridges two constellations; a dashed ring marks a family member still ahead (never its name).</figcaption></figure>
+  <h3>Accessibility</h3>
+  <p>Very strong contrast (text 16:1, muted 8:1, gold button 9.7:1). The faint tier (#6C74A8, 4.1:1) is for decoration only. Glows and the path must respect <code>prefers-reduced-motion</code>; a light theme is required for daylight reading and for people who find dark UIs tiring.</p>
+  <h3>Advantages · drawbacks · complexity</h3>
+  <p><strong>+</strong> Most motivating: levels, camps and constellations make long sessions feel like a journey; completion moments are genuinely satisfying. <strong>−</strong> Least connected to the book's character; dark-first is a bold default for long reading; the path and sky map need custom SVG layout for 47 sessions and 300+ roots; risk of tipping into “game for kids” if overdone. <strong>Complexity: high.</strong></p>
+
+  <!-- ===================== C ===================== -->
+  <h2 id="c">C · The Contemporary Learning Lab</h2>
+  <p class="lede">A precise instrument for learning words. Swiss grid, neutral surfaces, one signal colour for “now”, keyboard-first study, and honest data — the whole book as a heatmap, skills as bars, roots as a graph.</p>
+  <figure><img src="renders/C-moodboard.png" alt="Direction C moodboard" /><figcaption>Moodboard. References: Linear, Brilliant.org, Anki/RemNote statistics, Müller-Brockmann grids, Obsidian graph view, Teenage Engineering.</figcaption></figure>
+  <table>
+    <tr><th>Palette</th><td><span class="sw" style="background:#f6f6f4"></span>Canvas #F6F6F4 · <span class="sw" style="background:#ffffff"></span>Surface #FFFFFF · <span class="sw" style="background:#0c0d0f"></span>Ink #0C0D0F · <span class="sw" style="background:#e3e3df"></span>Line #E3E3DF · <span class="sw" style="background:#ff5a1f"></span><strong>Signal #FF5A1F</strong> (accent; text form #C43D0A) · <span class="sw" style="background:#138a4a"></span>Good #138A4A · <span class="sw" style="background:#d1352b"></span>Bad #D1352B</td></tr>
+    <tr><th>Type</th><td>Inter Tight 700 (display 96/64/40/28, −3.5% tracking) · Inter Tight 400/500 (text 16/24, UI 14/20) · JetBrains Mono (numbers, keys, labels)</td></tr>
+    <tr><th>Shape & space</th><td>8px radii, 1px lines, no shadows except focus rings. 4px spacing scale. Lucide-style 1.5px icons. Visible keyboard hints (1–4, ↵, esc).</td></tr>
+    <tr><th>Signature</th><td>The Continue ink block, the 47-cell book heatmap, the three-pane study layout with an inspector, and a filterable word graph.</td></tr>
+  </table>
+  <figure><img src="renders/C-home-desktop.png" alt="Direction C home, desktop" /><figcaption>Home (desktop): the Continue block owns the top; the whole book as a 47-cell heatmap (comprehensive reviews dashed); skills with the weak one called out.</figcaption></figure>
+  <figure><img src="renders/C-session-desktop.png" alt="Direction C session, desktop" /><figcaption>Session (desktop): session outline by Part (left), focus (centre), inspector with the root graph and stats (right, after answering).</figcaption></figure>
+  <figure><img src="renders/C-mobile-strip.png" alt="Direction C mobile screens" /><figcaption>Mobile: home · root question · feedback with the word's anatomy (polys + gamos) · checkpoint with Part stats · completion with a four-bar component strip.</figcaption></figure>
+  <figure><img src="renders/C-map-desktop.png" alt="Direction C word graph" /><figcaption>Word graph: roots as hubs, words as nodes, two-root words bridging families; filters by session and “weak only”; a detail panel for the selected word.</figcaption></figure>
+  <h3>Accessibility</h3>
+  <p>Ink on canvas 18:1. Signal orange is 3.1:1 on white, so it is used for fills and large type only; text uses #C43D0A (5.2:1). Grey #7B7F87 (3.7:1) darkens to <strong>#6B6F77</strong>, and Good to <strong>#0F7A40</strong>, for small text. Keyboard-first by design; the graph needs a list alternative for screen readers.</p>
+  <h3>Advantages · drawbacks · complexity</h3>
+  <p><strong>+</strong> Best information design and best use of desktop space; skill weakness and review focus are instantly legible; fast for frequent learners. <strong>−</strong> Coolest emotionally — can feel like a productivity tool rather than a book you love; heatmaps and stats can make mastery the centre of attention (which you asked to avoid). <strong>Complexity: medium</strong> (the three-pane layout is easy; the graph needs a force/radial layout).</p>
+
+  <!-- ===================== COMPARE ===================== -->
+  <h2 id="compare">Side by side</h2>
+  <table>
+    <tr><th></th><th>A · Modern Classic</th><th>B · Adventure</th><th>C · Learning Lab</th></tr>
+    <tr><td>Feels like</td><td>The book, beautifully reset</td><td>A calm, crafted game</td><td>A precise study instrument</td></tr>
+    <tr><td>Continue prominence</td><td>Very strong (type scale + sole red button)</td><td>Very strong (hero card)</td><td>Very strong (ink block)</td></tr>
+    <tr><td>Long-session feel</td><td>Parts as chapters with a ribbon</td><td>Legs and camps — most motivating</td><td>Parts with stats — most informative</td></tr>
+    <tr><td>Desktop</td><td>Two-column page with marginalia</td><td>Stage card + answers</td><td>Three panes — best use of space</td></tr>
+    <tr><td>Word map</td><td>Family-tree chart (most etymological)</td><td>Constellations (most evocative)</td><td>Graph with filters (most explorable)</td></tr>
+    <tr><td>Mastery visibility</td><td>Quiet</td><td>Celebratory</td><td>Prominent</td></tr>
+    <tr><td>Risk</td><td>Too quiet for a “game”</td><td>Childish if overdone; dark-first</td><td>Cold; data-heavy</td></tr>
+    <tr><td>Build effort</td><td>Low–medium</td><td>High</td><td>Medium</td></tr>
+  </table>
+
+  <!-- ===================== RECOMMENDATION ===================== -->
+  <h2 id="rec">Recommendation</h2>
+  <div class="rec">
+    <p><strong>Build A — The Modern Classic — as the foundation, borrowing two things and avoiding a third.</strong></p>
+    <ul>
+      <li><strong>Why A.</strong> The product's promise is “Word Power Made Easy, transformed — the curriculum is the book.” A is the only direction whose identity <em>comes from</em> the book: dictionary entries, etymology brackets, running heads. It reads as a premium adult product, not a template, and its typography-first approach is the cheapest to build well and keep consistent across 47 sessions.</li>
+      <li><strong>Borrow from C:</strong> the desktop structure (session outline by Part on the left, focus in the centre, root family in the margin after answering) and keyboard-first answering. Use C's honest component strip only in the collapsed “Details” of results.</li>
+      <li><strong>Borrow from B:</strong> the emotional beats — camps become A's “good place to set the book down” checkpoints, and completion gets a moment (the words of the session set like a printed list, a ribbon, a short motion) — so finishing feels like completing a level.</li>
+      <li><strong>Avoid:</strong> B's dark-first night theme and C's always-visible stats on Home. Mastery stays one bar and a plain word, as you specified.</li>
+    </ul>
+    <p>If you want the app to feel more like a game than a book, choose <strong>B</strong> instead and accept the higher build cost; if you plan to use it mostly on desktop with heavy daily review, <strong>C</strong> is the most efficient.</p>
+  </div>
+</main>
+</body>
+</html>

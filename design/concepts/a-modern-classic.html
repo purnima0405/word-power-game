@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>A · The Modern Classic</title>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  /* Direction A — The Modern Classic: a dictionary page come to life. */
+  :root {
+    --paper: #f3ede2; --paper-2: #ebe3d4; --card: #fbf8f2;
+    --ink: #1d1a16; --ink-2: #4a443b; --ink-3: #7a7164;
+    --rule: #d3c8b5; --rule-2: #b9ab93;
+    --rubric: #9b2c24;   /* the one accent: dictionary-red, used like a rubricator's pen */
+    --rubric-soft: #f1ddd6;
+    --good: #2f6b3f; --good-soft: #e3ecdc;
+    --display: 'Libre Caslon Display', Georgia, serif;
+    --text: 'Libre Caslon Text', Georgia, serif;
+    --ui: 'IBM Plex Sans', system-ui, sans-serif;
+    --mono: 'IBM Plex Mono', ui-monospace, monospace;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: #cfc8bb; font-family: var(--ui); color: var(--ink); padding: 40px; }
+  .board { background: var(--paper); margin: 0 auto 40px; position: relative; overflow: hidden;
+    background-image: radial-gradient(rgba(60,40,10,.035) 1px, transparent 1px); background-size: 3px 3px; }
+  .desk { width: 1280px; height: 820px; } .mob { width: 390px; height: 844px; }
+  .label { font: 500 11px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+  .smallcaps { font: 600 11px/1.2 var(--ui); letter-spacing: .16em; text-transform: uppercase; color: var(--ink-3); }
+  .rh { display:flex; justify-content:space-between; align-items:baseline; border-bottom: 1px solid var(--ink); padding-bottom: 8px; }
+  .rh .t { font: italic 14px var(--text); color: var(--ink-2); }
+  .rule { border: 0; border-top: 1px solid var(--rule); }
+  .dbl { border: 0; border-top: 3px double var(--ink); }
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:10px; height:52px; padding:0 28px;
+    background: var(--ink); color: var(--paper); font: 600 15px var(--ui); letter-spacing:.02em; border-radius: 2px; }
+  .btn.red { background: var(--rubric); }
+  .btn.ghost { background: transparent; color: var(--ink); border: 1px solid var(--ink); }
+  .hw { font-family: var(--display); letter-spacing: -.01em; }
+  .pron { font: 15px var(--mono); color: var(--ink-2); }
+  .pos { font: italic 15px var(--text); color: var(--ink-3); }
+  .ety { font: 14px/1.5 var(--text); color: var(--ink-2); }
+  .ety b { color: var(--rubric); font-weight: 700; }
+  .opt { display:flex; gap:16px; align-items:baseline; padding: 16px 4px; border-bottom: 1px solid var(--rule); font: 18px/1.4 var(--text); }
+  .opt .k { font: 500 13px var(--mono); color: var(--ink-3); width: 22px; }
+  .opt.right { color: var(--good); } .opt.right .k { color: var(--good); }
+  .opt.wrong { color: var(--rubric); text-decoration: line-through; text-decoration-thickness: 1.5px; }
+  .opt.dim { color: var(--ink-3); }
+  .margin-note { font: italic 16px/1.4 var(--text); color: var(--rubric); }
+  .bar { height: 3px; background: var(--rule); position: relative; } .bar i { position:absolute; inset:0 auto 0 0; background: var(--ink); }
+  .ribbon { width: 18px; height: 42px; background: var(--rubric); clip-path: polygon(0 0,100% 0,100% 100%,50% 78%,0 100%); }
+  .caption { font: 500 12px var(--mono); color:#4a4335; margin: -28px auto 40px; text-align:center; letter-spacing:.04em; }
+  .pill { font: 500 11px var(--mono); padding: 3px 8px; border: 1px solid var(--rule-2); border-radius: 2px; color: var(--ink-2); }
+</style>
+</head>
+<body>
+
+<!-- ============ MOODBOARD ============ -->
+<section class="board desk" id="moodboard" style="height:880px; padding:56px 64px;">
+  <div class="rh"><span class="smallcaps">Direction A</span><span class="t">The Modern Classic — a dictionary page come to life</span></div>
+  <div style="display:grid; grid-template-columns: 1.1fr 1fr; gap:56px; margin-top:36px;">
+    <div>
+      <p class="hw" style="font-size:64px; line-height:1;">Word Power<br/>Made Easy</p>
+      <p style="font:italic 20px/1.5 var(--text); color:var(--ink-2); margin-top:18px; max-width:520px;">
+        Warm paper, black ink, one red pen. Typography borrowed from 1940s dictionaries and the book itself:
+        headwords, respellings, etymology in brackets, running heads and folios.
+      </p>
+      <hr class="dbl" style="margin:28px 0 18px;" />
+      <p class="label">References</p>
+      <ul style="font:15px/1.7 var(--text); color:var(--ink-2); margin-top:8px; padding-left:18px;">
+        <li>Merriam-Webster's Collegiate (1940s) — entry anatomy, bracketed etymology</li>
+        <li>Penguin Classics / Jan Tschichold — restrained covers, rules, centred colophons</li>
+        <li>The OED's printed fascicles — running heads, two-column pages</li>
+        <li>Medieval rubrication — red reserved for what matters</li>
+        <li>Readwise Reader / Craft — modern reading UI with editorial calm</li>
+      </ul>
+      <hr class="rule" style="margin:24px 0;" />
+      <p class="label" style="margin-bottom:14px;">Entry anatomy (the core visual unit)</p>
+      <div style="background:var(--card); border:1px solid var(--rule); padding:22px 24px;">
+        <span class="hw" style="font-size:34px;">am·bi·dex·trous</span>
+        <span class="pron" style="margin-left:10px;">am-bə-DEKS'-trəs</span> <span class="pos">adj.</span>
+        <p style="font:18px/1.5 var(--text); margin-top:8px;">Able to use both hands with equal skill.</p>
+        <p class="ety" style="margin-top:8px;">[<b>ambi-</b> both + <b>dexter</b> right hand — “both hands are right hands, so to speak”]</p>
+      </div>
+    </div>
+    <div>
+      <p class="label">Palette</p>
+      <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin-top:12px;">
+        <div><div style="height:72px;background:#f3ede2;border:1px solid var(--rule)"></div><p class="label" style="margin-top:6px">Paper #F3EDE2</p></div>
+        <div><div style="height:72px;background:#fbf8f2;border:1px solid var(--rule)"></div><p class="label" style="margin-top:6px">Leaf #FBF8F2</p></div>
+        <div><div style="height:72px;background:#1d1a16"></div><p class="label" style="margin-top:6px">Ink #1D1A16</p></div>
+        <div><div style="height:72px;background:#9b2c24"></div><p class="label" style="margin-top:6px">Rubric #9B2C24</p></div>
+        <div><div style="height:40px;background:#4a443b"></div><p class="label" style="margin-top:6px">Ink-2 #4A443B</p></div>
+        <div><div style="height:40px;background:#d3c8b5"></div><p class="label" style="margin-top:6px">Rule #D3C8B5</p></div>
+        <div><div style="height:40px;background:#2f6b3f"></div><p class="label" style="margin-top:6px">Correct #2F6B3F</p></div>
+        <div><div style="height:40px;background:#f1ddd6"></div><p class="label" style="margin-top:6px">Rubric tint #F1DDD6</p></div>
+      </div>
+      <p class="label" style="margin-top:28px;">Type</p>
+      <div style="margin-top:10px; display:grid; gap:10px;">
+        <div class="hw" style="font-size:44px;line-height:1">Libre Caslon Display <span class="label">48/52 · 34/40</span></div>
+        <div style="font:20px var(--text)">Libre Caslon Text — reading, definitions <span class="label">20/30 · 17/26</span></div>
+        <div style="font:16px var(--ui)">IBM Plex Sans — interface, buttons <span class="label">15/20 · 13/18</span></div>
+        <div style="font:15px var(--mono)">IBM Plex Mono — respellings, roots, folios <span class="label">13–15</span></div>
+      </div>
+      <p class="label" style="margin-top:28px;">Shapes & marks</p>
+      <div style="display:flex; gap:18px; align-items:center; margin-top:12px;">
+        <span class="btn">Continue reading →</span><span class="btn ghost">Review</span><div class="ribbon"></div>
+      </div>
+      <p style="font:14px/1.6 var(--ui); color:var(--ink-2); margin-top:18px;">
+        Square corners (2px). Hairline rules instead of card shadows. Icons are thin 1.25px line glyphs plus
+        typographic marks (§ ¶ † ✓). Spacing on an 8px baseline grid.
+      </p>
+    </div>
+  </div>
+</section>
+<p class="caption">A · Moodboard, palette and type</p>
+
+<!-- ============ HOME — DESKTOP ============ -->
+<section class="board desk" id="home-desktop" style="padding:36px 72px;">
+  <div class="rh">
+    <span class="hw" style="font-size:22px;">Word Power</span>
+    <span style="display:flex; gap:28px; font:500 14px var(--ui); color:var(--ink-2);"><b style="color:var(--ink)">Today</b><span>The Book</span><span>Review</span><span>Quick Play</span><span>Word Map</span></span>
+  </div>
+  <div style="display:grid; grid-template-columns: 1.55fr 1fr; gap:56px; margin-top:44px;">
+    <!-- the one primary action -->
+    <div>
+      <p class="smallcaps">Chapter 3 · How to Talk About Personality Types</p>
+      <div style="display:flex; align-items:flex-start; gap:18px; margin-top:16px;">
+        <div class="ribbon" style="margin-top:12px"></div>
+        <div>
+          <p class="hw" style="font-size:96px; line-height:.95;">Session 3</p>
+          <p style="font:italic 24px var(--text); color:var(--ink-2); margin-top:10px;">Origins and Related Words</p>
+        </div>
+      </div>
+      <div style="margin:34px 0 0 36px; max-width:560px;">
+        <div style="display:flex; justify-content:space-between;" class="label"><span>Part 2 of 5 · “love, hate, and marriage”</span><span>about 14 min left in this part</span></div>
+        <div style="display:grid; grid-template-columns:repeat(5,1fr); gap:6px; margin-top:10px;">
+          <div class="bar"><i style="width:100%"></i></div><div class="bar"><i style="width:35%;background:var(--rubric)"></i></div><div class="bar"></div><div class="bar"></div><div class="bar"></div>
+        </div>
+        <div style="display:flex; gap:14px; margin-top:34px;">
+          <span class="btn red" style="height:60px; padding:0 40px; font-size:17px;">Continue Session 3 →</span>
+        </div>
+        <p style="font:14px var(--ui); color:var(--ink-3); margin-top:14px;">You stopped at <i style="font-family:var(--text)">polygamy</i> · Word 18 of 42</p>
+      </div>
+    </div>
+    <!-- marginalia column -->
+    <aside style="border-left:1px solid var(--rule); padding-left:36px;">
+      <p class="label">Your place in the book</p>
+      <p class="hw" style="font-size:40px; margin-top:8px;">2 <span style="font:20px var(--text); color:var(--ink-3)">of 47 sessions</span></p>
+      <div style="display:grid; grid-template-columns:repeat(24,1fr); gap:3px; margin-top:12px;">
+        <!-- 47 folios -->
+        <span style="height:10px;background:var(--ink)"></span><span style="height:10px;background:var(--ink)"></span><span style="height:10px;background:var(--rubric)"></span>
+        <span style="height:10px;background:var(--rule)"></span><span style="height:10px;background:var(--rule)"></span><span style="height:10px;background:var(--rule)"></span><span style="height:10px;background:var(--rule)"></span><span style="height:10px;background:var(--rule)"></span><span style="height:10px;background:var(--rule)"></span><span style="height:10px;background:var(--rule)"></span><span style="height:10px;background:var(--rule)"></span><span style="height:10px;background:var(--rule)"></span><span style="height:10px;background:var(--rule)"></span><span style="height:10px;background:var(--rule)"></span><span style="height:10px;background:var(--rule)"></span><span style="height:10px;background:var(--rule)"></span><span style="height:10px;background:var(--rule)"></span><span style="height:10px;background:var(--rule-2)"></span><span style="height:10px;background:var(--rule)"></span><span style="height:10px;background:var(--rule)"></span><span style="height:10px;background:var(--rule)"></span><span style="height:10px;background:var(--rule)"></span><span style="height:10px;background:var(--rule)"></span><span style="height:10px;background:var(--rule)"></span>
+      </div>
+      <hr class="rule" style="margin:28px 0;" />
+      <p class="label">† Review</p>
+      <p style="font:20px/1.4 var(--text); margin-top:8px;"><i>egotist</i>, <i>misogamist</i> need another look.</p>
+      <p style="font:14px var(--ui); color:var(--ink-3); margin-top:6px;">Focus: recall — producing words from memory.</p>
+      <p style="font:600 14px var(--ui); color:var(--rubric); margin-top:12px;">Begin review →</p>
+      <hr class="rule" style="margin:28px 0;" />
+      <p class="label">§ Quick Play</p>
+      <p style="font:18px/1.4 var(--text); margin-top:8px;">Ten questions from Sessions 1–2.</p>
+      <hr class="rule" style="margin:28px 0;" />
+      <p class="label">¶ Word Map</p>
+      <p style="font:18px/1.4 var(--text); margin-top:8px;">23 words · 2 root families</p>
+    </aside>
+  </div>
+  <p class="label" style="position:absolute; bottom:28px; left:72px;">— 3 —</p>
+</section>
+<p class="caption">A · Home, desktop — Continue dominates; secondary actions become marginalia</p>
+
+<!-- ============ HOME — MOBILE ============ -->
+<div style="display:flex; gap:40px; justify-content:center;">
+<section class="board mob" id="home-mobile" style="margin:0 0 40px; padding:22px 20px;">
+  <div class="rh"><span class="hw" style="font-size:19px;">Word Power</span><span class="label">2 / 47</span></div>
+  <p class="smallcaps" style="margin-top:34px;">Chapter 3 · Personality Types</p>
+  <div style="display:flex; gap:12px; margin-top:10px;"><div class="ribbon" style="width:14px;height:34px;margin-top:6px"></div>
+  <p class="hw" style="font-size:58px; line-height:.95;">Session 3</p></div>
+  <p style="font:italic 19px var(--text); color:var(--ink-2); margin:8px 0 0 26px;">Origins and Related Words</p>
+  <div style="margin:26px 0 0 26px;">
+    <p class="label">Part 2 of 5 · ~14 min left</p>
+    <div style="display:grid; grid-template-columns:repeat(5,1fr); gap:5px; margin-top:8px;">
+      <div class="bar"><i style="width:100%"></i></div><div class="bar"><i style="width:35%;background:var(--rubric)"></i></div><div class="bar"></div><div class="bar"></div><div class="bar"></div>
+    </div>
+  </div>
+  <span class="btn red" style="width:100%; height:58px; margin-top:28px; font-size:16px;">Continue Session 3 →</span>
+  <p style="font:13px var(--ui); color:var(--ink-3); margin-top:10px; text-align:center;">Stopped at <i style="font-family:var(--text)">polygamy</i> · Word 18 of 42</p>
+  <hr class="dbl" style="margin:30px 0 4px;" />
+  <div style="display:grid; grid-template-columns:1fr 1fr; border-bottom:1px solid var(--rule);">
+    <div style="padding:16px 12px 16px 0; border-right:1px solid var(--rule);"><p class="label">† Review</p><p style="font:17px/1.3 var(--text); margin-top:6px;">2 words<br/><span style="color:var(--ink-3); font-size:14px">focus: recall</span></p></div>
+    <div style="padding:16px 0 16px 14px;"><p class="label">¶ Word map</p><p style="font:17px/1.3 var(--text); margin-top:6px;">23 words<br/><span style="color:var(--ink-3); font-size:14px">2 families</span></p></div>
+  </div>
+  <div style="position:absolute; left:0; right:0; bottom:0; height:64px; border-top:1px solid var(--ink); display:grid; grid-template-columns:repeat(5,1fr); align-items:center; text-align:center; font:500 11px var(--ui); color:var(--ink-3); background:var(--paper);">
+    <span style="color:var(--ink)">Today</span><span>Book</span><span>Review</span><span>Play</span><span>Map</span>
+  </div>
+</section>
+
+<!-- ============ SESSION — MOBILE (question) ============ -->
+<section class="board mob" id="session-mobile" style="margin:0 0 40px; padding:18px 20px;">
+  <div class="rh" style="border-bottom-width:1px;"><span class="label">Session 3 · Part 2/5</span><span class="label">Root 12 of 19</span><span style="font:16px var(--ui)">✕</span></div>
+  <div style="display:grid; grid-template-columns:repeat(5,1fr); gap:4px; margin-top:8px;"><div class="bar"><i style="width:100%"></i></div><div class="bar"><i style="width:40%;background:var(--rubric)"></i></div><div class="bar"></div><div class="bar"></div><div class="bar"></div></div>
+  <p class="smallcaps" style="margin-top:40px;">What does this root mean?</p>
+  <p class="hw" style="font-size:72px; margin-top:10px;">bi-</p>
+  <p class="ety" style="margin-top:4px;">[Latin prefix — as in <i>bigamy</i>]</p>
+  <div style="margin-top:26px; border-top:1px solid var(--ink);">
+    <div class="opt"><span class="k">a</span>center</div>
+    <div class="opt"><span class="k">b</span>two</div>
+    <div class="opt"><span class="k">c</span>practice, custom, etc.</div>
+    <div class="opt"><span class="k">d</span>quality, condition, etc.</div>
+  </div>
+  <p class="label" style="position:absolute; bottom:22px; left:0; right:0; text-align:center;">Press 1–4 · or tap</p>
+</section>
+
+<!-- ============ FEEDBACK — MOBILE ============ -->
+<section class="board mob" id="feedback-mobile" style="margin:0 0 40px; padding:18px 20px;">
+  <div class="rh"><span class="label">Session 3 · Part 2/5</span><span class="label">Word 18 of 42</span><span style="font:16px var(--ui)">✕</span></div>
+  <p class="smallcaps" style="margin-top:34px;">What does this word mean?</p>
+  <p class="hw" style="font-size:52px; margin-top:8px;">polygamy</p>
+  <div style="margin-top:18px; border-top:1px solid var(--ink);">
+    <div class="opt dim"><span class="k">a</span>Hatred of marriage</div>
+    <div class="opt wrong"><span class="k">b</span>The custom of one marriage at a time</div>
+    <div class="opt right"><span class="k">c</span>Plural marriage — one man, many wives ✓</div>
+    <div class="opt dim"><span class="k">d</span>Love of mankind</div>
+  </div>
+  <div style="margin-top:22px; padding-left:14px; border-left:2px solid var(--rubric);">
+    <p class="margin-note">Not quite. <i>Mono-</i> is one; <b>polys</b> is many.</p>
+    <p class="ety" style="margin-top:6px;">[<b>polys</b> many + <b>gamos</b> marriage]</p>
+  </div>
+  <span class="btn" style="width:100%; margin-top:26px;">Next →</span>
+  <div style="margin-top:28px; background:var(--good-soft); padding:14px 16px; border-left:2px solid var(--good);">
+    <p class="label" style="color:var(--good)">When correct</p>
+    <p style="font:italic 16px/1.4 var(--text); color:var(--good); margin-top:4px;">✓ Right. The entry is pencilled into your map.</p>
+  </div>
+</section>
+</div>
+<p class="caption">A · Home, session question and answer feedback (mobile)</p>
+
+<!-- ============ SESSION — DESKTOP ============ -->
+<section class="board desk" id="session-desktop" style="padding:28px 56px;">
+  <div class="rh">
+    <span style="display:flex; gap:16px; align-items:baseline;"><span style="font:15px var(--ui)">✕</span><span class="smallcaps" style="color:var(--ink)">Session 3 of 47</span><span class="t">Origins and Related Words</span></span>
+    <span class="label">Part 2 of 5 · love, hate, and marriage</span>
+  </div>
+  <div style="display:grid; grid-template-columns:repeat(5,1fr); gap:6px; margin-top:10px;"><div class="bar"><i style="width:100%"></i></div><div class="bar"><i style="width:40%;background:var(--rubric)"></i></div><div class="bar"></div><div class="bar"></div><div class="bar"></div></div>
+  <!-- two-column "dictionary page": question left, entry/context right -->
+  <div style="display:grid; grid-template-columns: 1.25fr 1px .9fr; gap:56px; margin-top:52px;">
+    <div>
+      <p class="smallcaps">Word 18 of 42 · What does this word mean?</p>
+      <p class="hw" style="font-size:88px; line-height:1; margin-top:14px;">polygamy</p>
+      <p style="margin-top:8px;"><span class="pron">pə-LIG'-ə-mee</span> <span class="pos">n.</span></p>
+      <div style="margin-top:30px; border-top:1px solid var(--ink); max-width:620px;">
+        <div class="opt"><span class="k">1</span>Hatred of marriage</div>
+        <div class="opt"><span class="k">2</span>The custom of one marriage at a time</div>
+        <div class="opt"><span class="k">3</span>Plural marriage; in current usage, one man with many wives</div>
+        <div class="opt"><span class="k">4</span>Love of mankind</div>
+      </div>
+    </div>
+    <div style="background:var(--rule);"></div>
+    <aside>
+      <p class="label">In this part</p>
+      <p class="hw" style="font-size:30px; margin-top:6px;">love, hate, and marriage</p>
+      <p class="ety" style="margin-top:10px;">misein · anthropos · gyne · gamos · monos · bi- · polys · andros</p>
+      <hr class="rule" style="margin:22px 0;" />
+      <p class="label">Root family · gamos (marriage)</p>
+      <div style="font:17px/2 var(--text); margin-top:8px;">
+        <div>mono<b style="color:var(--rubric)">gam</b>y <span class="label">✓</span></div>
+        <div>bi<b style="color:var(--rubric)">gam</b>y <span class="label">✓</span></div>
+        <div style="background:var(--rubric-soft); padding:0 6px; margin:0 -6px;">poly<b style="color:var(--rubric)">gam</b>y <span class="label">now</span></div>
+        <div style="color:var(--ink-3)">miso<b>gam</b>ist <span class="label">S1</span></div>
+      </div>
+      <hr class="rule" style="margin:22px 0;" />
+      <p class="label">Shortcuts</p><p style="font:13px var(--mono); color:var(--ink-3); margin-top:6px;">1–4 answer · ↵ next · esc leave</p>
+    </aside>
+  </div>
+  <p class="label" style="position:absolute; bottom:24px; left:56px;">— 18 —</p>
+</section>
+<p class="caption">A · Session, desktop — a two-column page: the question, and its root family as marginalia</p>
+
+<!-- ============ CHECKPOINT + COMPLETION — MOBILE ============ -->
+<div style="display:flex; gap:40px; justify-content:center;">
+<section class="board mob" id="checkpoint-mobile" style="margin:0 0 40px; padding:22px 24px; text-align:center;">
+  <p class="label" style="margin-top:120px;">Session 3 · end of Part 2</p>
+  <div class="ribbon" style="margin:22px auto 0;"></div>
+  <p class="hw" style="font-size:44px; line-height:1.05; margin-top:22px;">A good place<br/>to set the book down.</p>
+  <p style="font:italic 18px/1.5 var(--text); color:var(--ink-2); margin-top:18px;">24 words on love, hate, and marriage — <br/>misanthropy to polyandry.</p>
+  <div style="display:grid; grid-template-columns:repeat(5,1fr); gap:5px; margin:30px 10px 0;"><div class="bar"><i style="width:100%"></i></div><div class="bar"><i style="width:100%"></i></div><div class="bar"></div><div class="bar"></div><div class="bar"></div></div>
+  <p class="label" style="margin-top:10px;">Next: Part 3 · making friends with suffixes · ~12 min</p>
+  <span class="btn red" style="width:100%; margin-top:40px;">Read on — Part 3 →</span>
+  <span class="btn ghost" style="width:100%; margin-top:12px;">Stop here · progress saved</span>
+</section>
+
+<section class="board mob" id="complete-mobile" style="margin:0 0 40px; padding:22px 24px;">
+  <p class="label" style="text-align:center; margin-top:46px;">Session 3 of 47 · complete</p>
+  <p class="hw" style="font-size:46px; text-align:center; line-height:1.05; margin-top:18px;">Finis.</p>
+  <p style="font:italic 18px var(--text); color:var(--ink-2); text-align:center; margin-top:6px;">Origins and Related Words</p>
+  <hr class="dbl" style="margin:28px 0 22px;" />
+  <p class="label">Session mastery</p>
+  <div style="display:flex; align-items:baseline; gap:12px; margin-top:6px;"><span class="hw" style="font-size:56px;">84</span><span style="font:20px var(--text)">per cent</span><span style="font:italic 20px var(--text); color:var(--good); margin-left:auto;">Strong</span></div>
+  <div class="bar" style="height:4px; margin-top:8px;"><i style="width:84%"></i></div>
+  <p style="font:14px/1.5 var(--ui); color:var(--ink-3); margin-top:12px;">Recall lagged behind recognition — Review will lean on it.</p>
+  <hr class="rule" style="margin:22px 0;" />
+  <p class="label">† Worth another look</p>
+  <p style="font:italic 18px/1.6 var(--text); margin-top:6px;">gaucherie · polygynous · misogamous</p>
+  <hr class="rule" style="margin:22px 0;" />
+  <p class="label">Added to your map</p>
+  <p style="font:16px/1.5 var(--text); margin-top:6px;">42 words · 23 roots · 14 families</p>
+  <span class="btn red" style="width:100%; margin-top:26px;">Begin Session 4 →</span>
+</section>
+</div>
+<p class="caption">A · Natural stopping point (end of a Part) and session completion</p>
+
+<!-- ============ WORD MAP — DESKTOP ============ -->
+<section class="board desk" id="map-desktop" style="padding:32px 56px;">
+  <div class="rh"><span class="hw" style="font-size:26px;">Word Map</span><span class="t">An etymological chart of everything you've read so far</span></div>
+  <svg viewBox="0 0 1168 640" width="1168" height="640" style="margin-top:12px; font-family:'Libre Caslon Text',serif;">
+    <!-- genealogical chart: root (top) → words, printed like a family tree -->
+    <g font-family="IBM Plex Mono" font-size="12" fill="#7a7164" letter-spacing="1">
+      <text x="0" y="24">SESSION 2</text><text x="560" y="24">SESSION 3</text>
+    </g>
+    <!-- EGO family -->
+    <g>
+      <text x="150" y="80" font-family="Libre Caslon Display" font-size="34" fill="#1d1a16" text-anchor="middle">ego</text>
+      <text x="150" y="102" font-size="14" font-style="italic" fill="#9b2c24" text-anchor="middle">I, self · Latin</text>
+      <path d="M150 112 V140 M40 140 H260 M40 140 V160 M95 140 V160 M150 140 V160 M205 140 V160 M260 140 V160" stroke="#1d1a16" fill="none" stroke-width="1"/>
+      <g font-size="15" text-anchor="middle" fill="#1d1a16">
+        <text x="40" y="180">egoist</text><text x="95" y="200">egotist</text><text x="150" y="180">egocentric</text><text x="205" y="200">egomaniac</text><text x="260" y="180">alter ego</text>
+      </g>
+    </g>
+    <!-- ALTER family -->
+    <g>
+      <text x="420" y="80" font-family="Libre Caslon Display" font-size="34" fill="#1d1a16" text-anchor="middle">alter</text>
+      <text x="420" y="102" font-size="14" font-style="italic" fill="#9b2c24" text-anchor="middle">other · Latin</text>
+      <path d="M420 112 V140 M330 140 H510 M330 140 V160 M390 140 V160 M450 140 V160 M510 140 V160" stroke="#1d1a16" fill="none"/>
+      <g font-size="15" text-anchor="middle"><text x="330" y="180">altruist</text><text x="390" y="200">alternative</text><text x="450" y="180">altercation</text><text x="510" y="200">alteration</text></g>
+    </g>
+    <!-- cross-link: alter ego belongs to both -->
+    <path d="M260 186 C 300 240, 360 240, 330 186" stroke="#9b2c24" stroke-dasharray="3 3" fill="none"/>
+    <text x="268" y="250" font-size="12" font-style="italic" fill="#9b2c24">alter ego — both roots</text>
+    <!-- GAMOS family spanning sessions -->
+    <g>
+      <text x="760" y="80" font-family="Libre Caslon Display" font-size="34" text-anchor="middle">gamos</text>
+      <text x="760" y="102" font-size="14" font-style="italic" fill="#9b2c24" text-anchor="middle">marriage · Greek</text>
+      <path d="M760 112 V140 M640 140 H880 M640 140 V160 M700 140 V160 M760 140 V160 M820 140 V160 M880 140 V160" stroke="#1d1a16" fill="none"/>
+      <g font-size="15" text-anchor="middle"><text x="640" y="180" fill="#7a7164">misogamist</text><text x="700" y="200">monogamy</text><text x="760" y="180">bigamy</text><text x="820" y="200">polygamy</text><text x="880" y="180">misogamy</text></g>
+    </g>
+    <!-- prefix rows feeding gamos -->
+    <g font-size="15" fill="#4a443b">
+      <text x="640" y="300" font-family="IBM Plex Mono" font-size="12" fill="#7a7164" letter-spacing="1">COMBINES WITH</text>
+      <text x="640" y="330"><tspan fill="#9b2c24">monos</tspan> one → monogamy</text>
+      <text x="640" y="356"><tspan fill="#9b2c24">bi-</tspan> two → bigamy</text>
+      <text x="640" y="382"><tspan fill="#9b2c24">polys</tspan> many → polygamy, polygyny, polyandry</text>
+      <text x="640" y="408"><tspan fill="#9b2c24">misein</tspan> to hate → misogamy, misogyny, misanthropy</text>
+    </g>
+    <!-- legend -->
+    <g font-size="13" fill="#4a443b">
+      <line x1="0" y1="560" x2="1168" y2="560" stroke="#d3c8b5"/>
+      <text x="0" y="590">Read top-down like a family tree. Grey = learned in an earlier session. Red dashes = a word with two roots.</text>
+      <text x="0" y="612" fill="#7a7164">Tap a root to open its full entry; tap a word for its dictionary card. Only sessions you have reached appear.</text>
+    </g>
+  </svg>
+</section>
+<p class="caption">A · Word Map — an etymological family-tree chart (roots → words; cross-links for words with two roots)</p>
+
+</body>
+</html>

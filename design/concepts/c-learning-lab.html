@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>C · The Contemporary Learning Lab</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+<style>
+  /* Direction C — The Learning Lab: a precise instrument for learning words. */
+  :root {
+    --canvas: #f6f6f4; --surface: #ffffff; --sunk: #efefec;
+    --ink: #0c0d0f; --ink-2: #3f4248; --ink-3: #7b7f87; --line: #e3e3df; --line-2: #cfd0cb;
+    --signal: #ff5a1f;      /* the accent — "signal orange": now / next / primary */
+    --signal-ink: #c43d0a;  /* accessible text version */
+    --signal-soft: #fff0e9;
+    --good: #138a4a; --good-soft: #e7f5ec; --bad: #d1352b; --bad-soft: #fdecea;
+    --sans: 'Inter Tight', system-ui, sans-serif; --mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: #d9d9d4; font-family: var(--sans); color: var(--ink); padding: 40px; }
+  .board { background: var(--canvas); margin: 0 auto 40px; position: relative; overflow: hidden; }
+  .desk { width: 1280px; height: 820px; } .mob { width: 390px; height: 844px; }
+  .mono { font-family: var(--mono); } .k { font: 500 11px var(--mono); letter-spacing: .04em; color: var(--ink-3); text-transform: uppercase; }
+  .h { font-weight: 700; letter-spacing: -.035em; }
+  .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:10px; height:48px; padding:0 22px; border-radius: 8px;
+    background: var(--ink); color: #fff; font: 600 15px var(--sans); }
+  .btn.signal { background: var(--signal); color: #1a0700; }
+  .btn.ghost { background: var(--surface); color: var(--ink); border: 1px solid var(--line-2); }
+  .kbd { font: 500 11px var(--mono); padding: 2px 6px; border: 1px solid var(--line-2); border-bottom-width: 2px; border-radius: 4px; color: var(--ink-2); background: #fff; }
+  .opt { display:flex; align-items:center; gap:14px; padding:14px 16px; border:1px solid var(--line); border-radius:8px; background:#fff; font: 500 16px/1.35 var(--sans); }
+  .opt .kbd { min-width: 22px; text-align:center; }
+  .opt.right { border-color: var(--good); background: var(--good-soft); } .opt.wrong { border-color: var(--bad); background: var(--bad-soft); } .opt.dim { opacity: .45; }
+  .seg { display:grid; gap:3px; } .seg i { height: 6px; background: var(--sunk); display:block; border-radius: 1px; } .seg i.d { background: var(--ink); } .seg i.n { background: linear-gradient(90deg, var(--signal) 40%, var(--sunk) 40%); }
+  .caption { font: 500 12px var(--mono); color:#555; margin: -28px auto 40px; text-align:center; }
+  .heat { display:grid; grid-template-columns: repeat(16, 1fr); gap: 4px; } .heat span { aspect-ratio: 1; border-radius: 2px; background: var(--sunk); }
+</style>
+</head>
+<body>
+
+<!-- ============ MOODBOARD ============ -->
+<section class="board desk" id="moodboard" style="height:880px; padding:56px 64px;">
+  <p class="k">Direction C</p>
+  <p class="h" style="font-size:76px; line-height:.92; margin-top:14px;">The Learning Lab<span style="color:var(--signal)">.</span></p>
+  <p style="font:400 19px/1.55 var(--sans); color:var(--ink-2); max-width:600px; margin-top:20px;">
+    A precise instrument for learning words. Swiss grid, neutral surfaces, one signal colour for “now”,
+    and honest data: where you are in the book, which skills are strong, which roots connect.
+    Built for focus on mobile and for real use of space on desktop.
+  </p>
+  <div style="display:grid; grid-template-columns:1fr 1fr; gap:48px; margin-top:36px;">
+    <div>
+      <p class="k">Palette</p>
+      <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin-top:12px;">
+        <div><div class="panel" style="height:64px;background:#f6f6f4"></div><p class="k" style="margin-top:6px">Canvas F6F6F4</p></div>
+        <div><div class="panel" style="height:64px"></div><p class="k" style="margin-top:6px">Surface FFFFFF</p></div>
+        <div><div style="height:64px;border-radius:10px;background:#0c0d0f"></div><p class="k" style="margin-top:6px">Ink 0C0D0F</p></div>
+        <div><div style="height:64px;border-radius:10px;background:#ff5a1f"></div><p class="k" style="margin-top:6px">Signal FF5A1F</p></div>
+        <div><div style="height:36px;border-radius:8px;background:#7b7f87"></div><p class="k" style="margin-top:6px">Ink-3 7B7F87</p></div>
+        <div><div style="height:36px;border-radius:8px;background:#e3e3df"></div><p class="k" style="margin-top:6px">Line E3E3DF</p></div>
+        <div><div style="height:36px;border-radius:8px;background:#138a4a"></div><p class="k" style="margin-top:6px">Good 138A4A</p></div>
+        <div><div style="height:36px;border-radius:8px;background:#d1352b"></div><p class="k" style="margin-top:6px">Bad D1352B</p></div>
+      </div>
+      <p class="k" style="margin-top:28px;">References</p>
+      <p style="font:400 15px/1.7 var(--sans); color:var(--ink-2); margin-top:8px;">Linear (density, keyboard-first) · Brilliant.org (focused problem screens) · Anki/RemNote stats (honest data) · Müller-Brockmann grids · Observable / Obsidian graph view (the word map) · Teenage Engineering (one bold signal colour)</p>
+    </div>
+    <div>
+      <p class="k">Type</p>
+      <p class="h" style="font-size:52px; margin-top:10px;">Inter Tight</p>
+      <p class="k" style="margin-top:6px; text-transform:none;">Display 700 · 64/64 · 40/42 · 28/32 · tracking −3.5%</p>
+      <p style="font:500 18px var(--sans); margin-top:16px;">Inter Tight 400/500 — text 16/24, UI 14/20</p>
+      <p style="font:500 15px var(--mono); margin-top:12px;">JetBrains Mono — numbers, keys, labels</p>
+      <p class="k" style="margin-top:28px;">Components</p>
+      <div style="display:flex; gap:12px; align-items:center; margin-top:12px;"><span class="btn signal">Continue <span class="kbd" style="background:#ffffff55;border-color:#0002">↵</span></span><span class="btn ghost">Review</span><span class="kbd">1</span><span class="kbd">2</span><span class="kbd">esc</span></div>
+      <p style="font:400 14px/1.6 var(--sans); color:var(--ink-2); margin-top:16px;">8px radii, 1px lines, no shadows except focus. Icons: 1.5px stroke, 20px grid (Lucide-style). 4px spacing scale. Numbers always tabular mono.</p>
+    </div>
+  </div>
+</section>
+<p class="caption">C · Moodboard, palette and type</p>
+
+<!-- ============ HOME — DESKTOP ============ -->
+<section class="board desk" id="home-desktop" style="display:grid; grid-template-columns: 220px 1fr;">
+  <nav style="border-right:1px solid var(--line); padding:26px 18px; background:#fbfbfa;">
+    <p class="h" style="font-size:18px;">Word Power<span style="color:var(--signal)">.</span></p>
+    <div style="margin-top:28px; display:grid; gap:4px; font:500 14px var(--sans); color:var(--ink-2);">
+      <span style="background:#fff;border:1px solid var(--line);border-radius:6px;padding:8px 10px;color:var(--ink)">Home</span>
+      <span style="padding:8px 10px">Book <span class="k" style="float:right">2/47</span></span><span style="padding:8px 10px">Review <span class="k" style="float:right;color:var(--signal-ink)">2</span></span><span style="padding:8px 10px">Quick Play</span><span style="padding:8px 10px">Word graph</span>
+    </div>
+  </nav>
+  <main style="padding:30px 36px; display:grid; grid-template-columns: 1.4fr 1fr; grid-template-rows: auto auto; gap:18px; align-content:start;">
+    <!-- the one primary action, full-bleed ink block -->
+    <div style="grid-column:1/-1; background:var(--ink); color:#fff; border-radius:12px; padding:30px 32px; display:grid; grid-template-columns: 1fr auto; gap:24px; align-items:end;">
+      <div>
+        <p class="k" style="color:#9aa0a8">Next · Chapter 3 · Personality Types</p>
+        <p class="h" style="font-size:64px; line-height:.95; margin-top:12px;">Session 3 <span style="color:#6b7078; font-weight:500">/ 47</span></p>
+        <p style="font:500 18px var(--sans); color:#c9ccd2; margin-top:8px;">Origins and Related Words</p>
+        <div style="margin-top:22px; max-width:520px;">
+          <div class="seg" style="grid-template-columns:repeat(5,1fr);"><i class="d" style="background:#fff"></i><i class="n" style="background:linear-gradient(90deg,#ff5a1f 40%,#2a2d33 40%)"></i><i style="background:#2a2d33"></i><i style="background:#2a2d33"></i><i style="background:#2a2d33"></i></div>
+          <p class="k" style="color:#9aa0a8; margin-top:8px;">Part 2 of 5 · love, hate, and marriage · ~14 min left</p>
+        </div>
+      </div>
+      <div style="text-align:right;">
+        <span class="btn signal" style="height:60px; padding:0 30px; font-size:17px;">Continue session <span class="kbd" style="background:#ffffff66;border-color:#0002">↵</span></span>
+        <p class="k" style="color:#9aa0a8; margin-top:10px; text-transform:none;">resume at “polygamy” · word 18/42</p>
+      </div>
+    </div>
+    <!-- book progress heatmap -->
+    <div class="panel" style="padding:20px 22px;">
+      <div style="display:flex; justify-content:space-between;"><p class="k">The book · 47 sessions</p><p class="k">mastery ▢ ▣ ■</p></div>
+      <div class="heat" style="margin-top:14px;">
+        <span style="background:#0c0d0f"></span><span style="background:#7b7f87"></span><span style="background:var(--signal)"></span>
+        <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span style="outline:1px dashed var(--line-2)"></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span><span style="outline:1px dashed var(--line-2)"></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span style="outline:1px dashed var(--line-2)"></span>
+      </div>
+      <p style="font:400 13px var(--sans); color:var(--ink-3); margin-top:12px;">Black = strong, grey = needs review, orange = now, dashed = comprehensive review.</p>
+    </div>
+    <!-- skills -->
+    <div class="panel" style="padding:20px 22px;">
+      <p class="k">Skills · all sessions</p>
+      <div style="display:grid; gap:12px; margin-top:14px; font:500 14px var(--sans);">
+        <div><div style="display:flex;justify-content:space-between"><span>Meaning</span><span class="mono">95%</span></div><div style="height:6px;background:var(--sunk);margin-top:5px"><div style="width:95%;height:100%;background:var(--ink)"></div></div></div>
+        <div><div style="display:flex;justify-content:space-between"><span>Practice</span><span class="mono">90%</span></div><div style="height:6px;background:var(--sunk);margin-top:5px"><div style="width:90%;height:100%;background:var(--ink)"></div></div></div>
+        <div><div style="display:flex;justify-content:space-between;color:var(--signal-ink)"><span>Recall · focus</span><span class="mono">45%</span></div><div style="height:6px;background:var(--sunk);margin-top:5px"><div style="width:45%;height:100%;background:var(--signal)"></div></div></div>
+        <div><div style="display:flex;justify-content:space-between"><span>Challenge</span><span class="mono">80%</span></div><div style="height:6px;background:var(--sunk);margin-top:5px"><div style="width:80%;height:100%;background:var(--ink)"></div></div></div>
+      </div>
+      <span class="btn ghost" style="width:100%; margin-top:16px; height:40px; font-size:14px;">Review 2 words · recall</span>
+    </div>
+  </main>
+</section>
+<p class="caption">C · Home, desktop — the Continue block owns the top; the whole book as a 47-cell heatmap; skills as honest bars</p>
+
+<div style="display:flex; gap:40px; justify-content:center;">
+<!-- ============ HOME — MOBILE ============ -->
+<section class="board mob" id="home-mobile" style="margin:0 0 40px; padding:18px;">
+  <div style="display:flex; justify-content:space-between; align-items:center;"><span class="h" style="font-size:18px;">Word Power<span style="color:var(--signal)">.</span></span><span class="k">2 / 47</span></div>
+  <div style="background:var(--ink); color:#fff; border-radius:12px; padding:22px; margin-top:16px;">
+    <p class="k" style="color:#9aa0a8">Next · Chapter 3</p>
+    <p class="h" style="font-size:46px; line-height:.95; margin-top:10px;">Session 3</p>
+    <p style="font:500 15px var(--sans); color:#c9ccd2; margin-top:6px;">Origins and Related Words</p>
+    <div class="seg" style="grid-template-columns:repeat(5,1fr); margin-top:18px;"><i style="background:#fff"></i><i style="background:linear-gradient(90deg,#ff5a1f 40%,#2a2d33 40%)"></i><i style="background:#2a2d33"></i><i style="background:#2a2d33"></i><i style="background:#2a2d33"></i></div>
+    <p class="k" style="color:#9aa0a8; margin-top:8px; text-transform:none;">Part 2 of 5 · ~14 min left</p>
+    <span class="btn signal" style="width:100%; margin-top:18px; height:54px;">Continue session</span>
+  </div>
+  <div class="panel" style="padding:16px; margin-top:12px;"><p class="k">The book</p><div class="heat" style="margin-top:10px; grid-template-columns:repeat(16,1fr); gap:3px;"><span style="background:#0c0d0f"></span><span style="background:#7b7f87"></span><span style="background:var(--signal)"></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span style="outline:1px dashed var(--line-2)"></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div>
+  <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:10px;">
+    <div class="panel" style="padding:14px;"><p class="k" style="color:var(--signal-ink)">Review · recall</p><p class="h" style="font-size:22px; margin-top:6px;">2 words</p></div>
+    <div class="panel" style="padding:14px;"><p class="k">Word graph</p><p class="h" style="font-size:22px; margin-top:6px;">23 · 2 roots</p></div>
+  </div>
+  <div style="position:absolute; left:0; right:0; bottom:0; height:62px; background:#fff; border-top:1px solid var(--line); display:grid; grid-template-columns:repeat(5,1fr); place-items:center; font:600 11px var(--sans); color:var(--ink-3);"><span style="color:var(--ink)">Home</span><span>Book</span><span>Review</span><span>Play</span><span>Graph</span></div>
+</section>
+
+<!-- ============ SESSION — MOBILE ============ -->
+<section class="board mob" id="session-mobile" style="margin:0 0 40px; padding:14px 18px;">
+  <div style="display:flex; align-items:center; gap:10px;"><span style="width:32px;height:32px;border:1px solid var(--line-2);border-radius:8px;display:grid;place-items:center;font-size:13px">✕</span><div style="flex:1"><p class="k">S3 · Part 2/5 · root 12/19</p><div class="seg" style="grid-template-columns:repeat(5,1fr); margin-top:6px;"><i class="d"></i><i class="n"></i><i></i><i></i><i></i></div></div></div>
+  <div class="panel" style="padding:24px 20px; margin-top:28px;">
+    <p class="k">Root · what does it mean?</p>
+    <p class="h" style="font-size:80px; line-height:1; margin-top:16px;">bi<span style="color:var(--signal)">-</span></p>
+    <p class="k" style="margin-top:10px; text-transform:none;">prefix · Latin</p>
+  </div>
+  <div style="display:grid; gap:8px; margin-top:16px;">
+    <div class="opt"><span class="kbd">1</span>center</div><div class="opt"><span class="kbd">2</span>two</div><div class="opt"><span class="kbd">3</span>practice, custom, etc.</div><div class="opt"><span class="kbd">4</span>quality, condition, etc.</div>
+  </div>
+</section>
+
+<!-- ============ FEEDBACK — MOBILE ============ -->
+<section class="board mob" id="feedback-mobile" style="margin:0 0 40px; padding:14px 18px;">
+  <div style="display:flex; align-items:center; gap:10px;"><span style="width:32px;height:32px;border:1px solid var(--line-2);border-radius:8px;display:grid;place-items:center;font-size:13px">✕</span><div style="flex:1"><p class="k">S3 · Part 2/5 · word 18/42</p><div class="seg" style="grid-template-columns:repeat(5,1fr); margin-top:6px;"><i class="d"></i><i class="n"></i><i></i><i></i><i></i></div></div></div>
+  <p class="h" style="font-size:44px; margin-top:30px;">polygamy</p>
+  <p class="k" style="text-transform:none; margin-top:4px;">pə-LIG'-ə-mee · noun</p>
+  <div style="display:grid; gap:8px; margin-top:18px;">
+    <div class="opt dim"><span class="kbd">1</span>Hatred of marriage</div><div class="opt wrong"><span class="kbd">2</span>One marriage at a time</div><div class="opt right"><span class="kbd">✓</span>Plural marriage — one man, many wives</div><div class="opt dim"><span class="kbd">4</span>Love of mankind</div>
+  </div>
+  <div class="panel" style="margin-top:16px; padding:16px; border-left:3px solid var(--bad);">
+    <p style="font:700 14px var(--sans); color:var(--bad)">Incorrect · added to review</p>
+    <div style="display:flex; gap:6px; margin-top:10px; font:500 14px var(--mono);"><span style="padding:4px 8px;background:var(--signal-soft);border-radius:4px">polys · many</span><span>+</span><span style="padding:4px 8px;background:var(--sunk);border-radius:4px">gamos · marriage</span></div>
+  </div>
+  <span class="btn" style="width:100%; margin-top:16px;">Continue <span class="kbd" style="background:#fff3;border-color:#fff3;color:#fff">↵</span></span>
+</section>
+</div>
+<p class="caption">C · Home, session question, and feedback with the word's anatomy (mobile)</p>
+
+<!-- ============ SESSION — DESKTOP ============ -->
+<section class="board desk" id="session-desktop" style="display:grid; grid-template-columns: 250px 1fr 300px;">
+  <!-- left: outline of the session in parts -->
+  <aside style="border-right:1px solid var(--line); padding:22px 18px; background:#fbfbfa;">
+    <div style="display:flex; align-items:center; gap:10px;"><span style="width:30px;height:30px;border:1px solid var(--line-2);border-radius:8px;display:grid;place-items:center;font-size:12px">✕</span><span class="k">Session 3 / 47</span></div>
+    <p style="font:600 16px var(--sans); margin-top:16px;">Origins and Related Words</p>
+    <div style="margin-top:20px; display:grid; gap:2px; font:500 13px var(--sans);">
+      <div style="padding:9px 10px; color:var(--ink-3)"><span class="mono">01</span>&nbsp; depends how you turn <span style="float:right">✓</span></div>
+      <div style="padding:9px 10px; background:#fff; border:1px solid var(--line); border-radius:6px;"><span class="mono" style="color:var(--signal-ink)">02</span>&nbsp; love, hate, marriage<div class="seg" style="grid-template-columns:1fr; margin-top:8px;"><i class="n"></i></div><p class="k" style="margin-top:6px; text-transform:none;">word 18/42 · 14 min left</p></div>
+      <div style="padding:9px 10px; color:var(--ink-2)"><span class="mono">03</span>&nbsp; making friends with suffixes</div>
+      <div style="padding:9px 10px; color:var(--ink-2)"><span class="mono">04</span>&nbsp; practice & recall</div>
+      <div style="padding:9px 10px; color:var(--ink-2)"><span class="mono">05</span>&nbsp; session challenge</div>
+    </div>
+  </aside>
+  <!-- centre: the focus -->
+  <main style="padding:56px 64px;">
+    <p class="k">Word 18 of 42 · meaning check</p>
+    <p class="h" style="font-size:96px; line-height:1; margin-top:18px;">polygamy</p>
+    <p class="k" style="margin-top:10px; text-transform:none; font-size:13px;">pə-LIG'-ə-mee · noun</p>
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:40px;">
+      <div class="opt" style="padding:20px"><span class="kbd">1</span>Hatred of marriage</div>
+      <div class="opt" style="padding:20px"><span class="kbd">2</span>The custom of one marriage at a time</div>
+      <div class="opt" style="padding:20px"><span class="kbd">3</span>Plural marriage; one man with many wives</div>
+      <div class="opt" style="padding:20px"><span class="kbd">4</span>Love of mankind</div>
+    </div>
+  </main>
+  <!-- right: inspector (revealed after answering) -->
+  <aside style="border-left:1px solid var(--line); padding:24px 20px; background:#fbfbfa;">
+    <p class="k">Inspector · after you answer</p>
+    <svg viewBox="0 0 260 200" width="260" height="200" style="margin-top:12px;">
+      <g stroke="#cfd0cb"><line x1="130" y1="100" x2="50" y2="40"/><line x1="130" y1="100" x2="215" y2="45"/><line x1="130" y1="100" x2="60" y2="165"/><line x1="130" y1="100" x2="210" y2="160"/></g>
+      <circle cx="130" cy="100" r="26" fill="#0c0d0f"/><text x="130" y="105" text-anchor="middle" fill="#fff" font-family="JetBrains Mono" font-size="12">gamos</text>
+      <g font-family="Inter Tight" font-size="13" font-weight="500"><circle cx="50" cy="40" r="5" fill="#0c0d0f"/><text x="12" y="28">monogamy</text><circle cx="215" cy="45" r="5" fill="#0c0d0f"/><text x="190" y="32">bigamy</text><circle cx="60" cy="165" r="7" fill="#ff5a1f"/><text x="22" y="188">polygamy</text><circle cx="210" cy="160" r="5" fill="#7b7f87"/><text x="178" y="186" fill="#7b7f87">misogamist</text></g>
+    </svg>
+    <div style="border-top:1px solid var(--line); margin-top:10px; padding-top:14px; display:grid; gap:10px; font:500 13px var(--sans);">
+      <div style="display:flex;justify-content:space-between"><span class="k">Part accuracy</span><span class="mono">17/19</span></div>
+      <div style="display:flex;justify-content:space-between"><span class="k">This word</span><span class="mono">first try</span></div>
+      <div style="display:flex;justify-content:space-between"><span class="k">Keys</span><span><span class="kbd">1</span>–<span class="kbd">4</span> <span class="kbd">↵</span> <span class="kbd">esc</span></span></div>
+    </div>
+  </aside>
+</section>
+<p class="caption">C · Session, desktop — three panes: the session's parts, the focus, and an inspector that explains after you answer</p>
+
+<div style="display:flex; gap:40px; justify-content:center;">
+<!-- ============ CHECKPOINT ============ -->
+<section class="board mob" id="checkpoint-mobile" style="margin:0 0 40px; padding:18px;">
+  <p class="k" style="margin-top:40px;">Session 3 · checkpoint</p>
+  <p class="h" style="font-size:40px; line-height:1; margin-top:12px;">Part 2 done.<br/><span style="color:var(--ink-3)">Good place to stop.</span></p>
+  <div class="panel" style="padding:16px; margin-top:22px;">
+    <div style="display:grid; grid-template-columns:repeat(3,1fr); text-align:left;">
+      <div><p class="k">Words</p><p class="h mono" style="font-size:26px">24</p></div><div><p class="k">First try</p><p class="h mono" style="font-size:26px">88%</p></div><div><p class="k">Time</p><p class="h mono" style="font-size:26px">16m</p></div>
+    </div>
+    <div class="seg" style="grid-template-columns:repeat(5,1fr); margin-top:16px;"><i class="d"></i><i class="d"></i><i></i><i></i><i></i></div>
+    <p class="k" style="margin-top:8px; text-transform:none;">Next · Part 3 · making friends with suffixes · ~12 min</p>
+  </div>
+  <span class="btn signal" style="width:100%; margin-top:26px; height:54px;">Start Part 3</span>
+  <span class="btn ghost" style="width:100%; margin-top:10px;">Stop · progress saved</span>
+</section>
+
+<!-- ============ COMPLETION ============ -->
+<section class="board mob" id="complete-mobile" style="margin:0 0 40px; padding:18px;">
+  <p class="k" style="margin-top:28px;">Session 3 / 47 · complete</p>
+  <p class="h" style="font-size:42px; line-height:1; margin-top:10px;">Origins and<br/>Related Words</p>
+  <div class="panel" style="padding:18px; margin-top:20px;">
+    <div style="display:flex; justify-content:space-between; align-items:baseline;"><p class="k">Session mastery</p><p style="font:700 13px var(--sans); color:var(--good)">Strong</p></div>
+    <p class="h mono" style="font-size:56px; margin-top:4px;">84<span style="font-size:24px">%</span></p>
+    <div style="height:8px; background:var(--sunk); margin-top:8px;"><div style="width:84%; height:100%; background:var(--ink)"></div></div>
+    <!-- component strip, small -->
+    <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin-top:16px;">
+      <div><p class="k">Mean.</p><div style="height:28px;background:var(--sunk);display:flex;align-items:flex-end"><div style="width:100%;height:95%;background:var(--ink)"></div></div></div>
+      <div><p class="k">Pract.</p><div style="height:28px;background:var(--sunk);display:flex;align-items:flex-end"><div style="width:100%;height:90%;background:var(--ink)"></div></div></div>
+      <div><p class="k" style="color:var(--signal-ink)">Recall</p><div style="height:28px;background:var(--sunk);display:flex;align-items:flex-end"><div style="width:100%;height:45%;background:var(--signal)"></div></div></div>
+      <div><p class="k">Chall.</p><div style="height:28px;background:var(--sunk);display:flex;align-items:flex-end"><div style="width:100%;height:80%;background:var(--ink)"></div></div></div>
+    </div>
+  </div>
+  <div class="panel" style="padding:14px 16px; margin-top:10px;"><p class="k">Review queue +3</p><p style="font:500 15px var(--sans); margin-top:6px;">gaucherie · polygynous · misogamous</p></div>
+  <span class="btn signal" style="width:100%; margin-top:18px; height:54px;">Continue to Session 4</span>
+</section>
+</div>
+<p class="caption">C · Checkpoint (natural stopping point) and completion with component strip</p>
+
+<!-- ============ WORD GRAPH ============ -->
+<section class="board desk" id="map-desktop" style="display:grid; grid-template-columns: 1fr 300px;">
+  <div style="padding:24px 28px;">
+    <div style="display:flex; gap:8px; align-items:center;"><p class="h" style="font-size:26px; margin-right:14px;">Word graph</p>
+      <span class="kbd" style="padding:5px 10px; background:var(--ink); color:#fff; border-color:var(--ink)">All reached</span><span class="kbd" style="padding:5px 10px">Session 1</span><span class="kbd" style="padding:5px 10px">Session 2</span><span class="kbd" style="padding:5px 10px">Session 3</span><span class="kbd" style="padding:5px 10px">Weak only</span></div>
+    <svg viewBox="0 0 920 700" width="920" height="700" style="margin-top:6px;">
+      <g stroke="#cfd0cb" stroke-width="1.2">
+        <line x1="260" y1="300" x2="150" y2="200"/><line x1="260" y1="300" x2="190" y2="420"/><line x1="260" y1="300" x2="330" y2="190"/><line x1="260" y1="300" x2="120" y2="320"/><line x1="260" y1="300" x2="420" y2="340"/>
+        <line x1="560" y1="360" x2="420" y2="340"/><line x1="560" y1="360" x2="640" y2="250"/><line x1="560" y1="360" x2="690" y2="430"/><line x1="560" y1="360" x2="540" y2="500"/><line x1="560" y1="360" x2="470" y2="240"/>
+        <line x1="760" y1="200" x2="840" y2="120"/><line x1="760" y1="200" x2="860" y2="270"/><line x1="760" y1="200" x2="690" y2="120"/>
+      </g>
+      <!-- roots -->
+      <g font-family="JetBrains Mono" font-size="13" text-anchor="middle" fill="#fff">
+        <circle cx="260" cy="300" r="34" fill="#0c0d0f"/><text x="260" y="305">ego</text>
+        <circle cx="560" cy="360" r="34" fill="#0c0d0f"/><text x="560" y="365">alter</text>
+        <circle cx="760" cy="200" r="30" fill="#0c0d0f"/><text x="760" y="205">gamos</text>
+      </g>
+      <!-- words -->
+      <g font-family="Inter Tight" font-size="14" font-weight="500" fill="#0c0d0f">
+        <circle cx="150" cy="200" r="7" fill="#7b7f87"/><text x="100" y="185">egoist</text>
+        <circle cx="330" cy="190" r="7"/><text x="340" y="185">egotist</text>
+        <circle cx="120" cy="320" r="7"/><text x="40" y="345">egocentric</text>
+        <circle cx="190" cy="420" r="7"/><text x="200" y="445">egomaniac</text>
+        <circle cx="420" cy="340" r="10" fill="#ff5a1f"/><text x="390" y="320" font-weight="700">alter ego</text>
+        <circle cx="640" cy="250" r="7"/><text x="652" y="246">altruism</text>
+        <circle cx="470" cy="240" r="7"/><text x="430" y="226">altruist</text>
+        <circle cx="690" cy="430" r="7"/><text x="702" y="435">altercation</text>
+        <circle cx="540" cy="500" r="7"/><text x="552" y="520">alternative</text>
+        <circle cx="840" cy="120" r="7"/><text x="852" y="116">bigamy</text>
+        <circle cx="690" cy="120" r="7"/><text x="640" y="104">monogamy</text>
+        <circle cx="860" cy="270" r="7"/><text x="826" y="296">polygamy</text>
+      </g>
+      <g font-family="JetBrains Mono" font-size="11" fill="#7b7f87"><text x="0" y="680">● word   ● root   ● selected / bridges two roots   grey = needs review   · only sessions you have reached appear</text></g>
+    </svg>
+  </div>
+  <aside style="border-left:1px solid var(--line); background:#fff; padding:24px 22px;">
+    <p class="k">Selected</p>
+    <p class="h" style="font-size:34px; margin-top:8px;">alter ego</p>
+    <p class="k" style="text-transform:none; margin-top:4px;">AWL'-tər EE'-gō · noun · Session 2</p>
+    <p style="font:400 16px/1.5 var(--sans); margin-top:14px;">One's other self.</p>
+    <div style="display:flex; gap:6px; margin-top:14px; font:500 13px var(--mono);"><span style="padding:4px 8px;background:var(--sunk);border-radius:4px">alter · other</span><span>+</span><span style="padding:4px 8px;background:var(--sunk);border-radius:4px">ego · I, self</span></div>
+    <div style="border-top:1px solid var(--line); margin-top:18px; padding-top:14px;"><p class="k">History</p><p style="font:500 14px var(--mono); margin-top:6px;">✓ ✓ ✗ ✓ · 3/4</p></div>
+    <span class="btn ghost" style="width:100%; margin-top:18px; height:40px; font-size:14px;">Practise this family</span>
+  </aside>
+</section>
+<p class="caption">C · Word graph — roots as hubs, words as nodes; words with two roots visibly bridge families; filter by session or weakness</p>
+
+</body>
+</html>
