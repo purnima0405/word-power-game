@@ -6,7 +6,7 @@ import { content } from '../content';
 import type { Part } from '../engine/parts';
 import type { Progress } from '../state/progress';
 import { sessionStatus } from '../state/progress';
-import { cx } from './ui';
+import { Eyebrow, cx } from './ui';
 
 /** The red bookmark: "you are here". */
 export function Ribbon({ className }: { className?: string }) {
@@ -75,6 +75,29 @@ export function FolioStrip({ progress, current, className }: { progress: Progres
           />
         );
       })}
+    </div>
+  );
+}
+
+/** A session's Parts as a book's table of contents: where you are, and where you can stop. */
+export function SessionContents({ parts, index, note = true }: { parts: Part[]; index: number; note?: boolean }) {
+  return (
+    <div>
+      <Eyebrow>In this session</Eyebrow>
+      <ol className="mt-3 border-t border-line">
+        {parts.map((p) => {
+          const done = index >= p.end;
+          const now = index >= p.start && index < p.end;
+          return (
+            <li key={p.number} className="flex items-baseline gap-4 border-b border-line py-2.5" aria-current={now ? 'step' : undefined}>
+              <span className={cx('w-6 font-mono text-[12px]', now ? 'text-accent' : 'text-muted')}>{String(p.number).padStart(2, '0')}</span>
+              <span className={cx('flex-1 font-serif text-[16px]', done ? 'text-muted' : 'text-ink', now && 'italic')}>{p.title}</span>
+              <span className="font-mono text-[12px] text-muted">{done ? '✓' : now ? 'now' : `${Math.max(1, Math.round(p.seconds / 60))} min`}</span>
+            </li>
+          );
+        })}
+      </ol>
+      {note && <p className="mt-3 text-[13px] text-muted">Each part ends at a natural stopping point. Your place is always kept.</p>}
     </div>
   );
 }

@@ -32,38 +32,39 @@ export function FamilyTree({
 
   return (
     <div>
-      <div className="mx-auto w-fit rounded-2xl bg-ink px-6 py-4 text-center text-paper shadow-lg shadow-ink/10">
-        <p className="font-serif text-3xl font-semibold uppercase tracking-wide">{root.value}</p>
-        <p className="mt-0.5 text-[13px] uppercase tracking-[0.12em] text-paper/70">{root.meaning}</p>
-        {root.origin && <p className="mt-1 text-[11px] text-paper/55">{root.origin}</p>}
+      {/* The root, set like a headword. */}
+      <div className="border-b border-ink pb-4">
+        <p className="font-display text-[44px] leading-none">{root.value}</p>
+        <p className="mt-2 font-serif text-[17px] italic text-accent">
+          {root.meaning}
+          {root.origin && <span className="text-muted"> · {root.origin}</span>}
+        </p>
       </div>
-      <div className="mx-auto h-5 w-px bg-line-strong" />
-      <ul className="relative ml-4 border-l border-line-strong sm:ml-[calc(50%-12rem)] sm:max-w-md">
+      {/* Its family, hanging from it on a rule. */}
+      <ul className="relative ml-3 border-l border-ink">
         {family.map((w, i) => {
           const fromEarlier = content.session(w.sessionId)!.number < upto;
           const isOpen = open === w.id;
           return (
-            <li key={w.id} className="relative pl-6 animate-rise" style={{ animationDelay: `${i * 45}ms` }}>
-              <span className="absolute left-0 top-[26px] h-px w-5 bg-line-strong" aria-hidden />
+            <li key={w.id} className="relative pl-6 animate-rise" style={{ animationDelay: `${i * 35}ms` }}>
+              <span className="absolute left-0 top-[27px] h-px w-4 bg-ink" aria-hidden />
               <button
                 onClick={() => toggle(w)}
                 aria-expanded={isOpen}
                 className={cx(
-                  'my-1.5 flex w-full items-center justify-between rounded-xl border px-4 py-3 text-left transition',
-                  isOpen ? 'border-accent bg-accent-soft' : 'border-line bg-card hover:border-accent/50',
+                  'flex w-full items-baseline justify-between gap-3 border-b border-line py-3 pr-1 text-left transition-colors',
+                  isOpen ? 'bg-accent-soft/60' : 'hover:bg-ink/[0.03]',
                 )}
               >
-                <span className="font-semibold">
-                  {highlight(w.word, root.value)}
-                </span>
-                <span className="flex items-center gap-2 text-[11px] text-muted">
-                  {fromEarlier && <span className="rounded-full bg-ink/[0.05] px-2 py-0.5">Session {content.session(w.sessionId)!.number}</span>}
-                  {explored.has(w.id) && !isOpen && <span className="h-1.5 w-1.5 rounded-full bg-accent" aria-label="explored" />}
-                  <span aria-hidden className={cx('transition', isOpen && 'rotate-90')}>›</span>
+                <span className="font-serif text-[19px]">{highlight(w.word, root.value)}</span>
+                <span className="flex shrink-0 items-center gap-2 font-mono text-[11px] text-muted">
+                  {fromEarlier && <span>S{content.session(w.sessionId)!.number}</span>}
+                  {explored.has(w.id) && !isOpen && <span className="text-accent" aria-label="explored">✓</span>}
+                  <span aria-hidden className={cx('transition-transform', isOpen && 'rotate-90')}>›</span>
                 </span>
               </button>
               {isOpen && (
-                <div className="mb-3 rounded-xl border border-line bg-card p-4">
+                <div className="border-b border-line bg-card px-4 py-4">
                   <WordDetail word={w} upto={upto} />
                 </div>
               )}
@@ -77,12 +78,14 @@ export function FamilyTree({
 
 /** Emphasise the root inside the word: ALTERcation. */
 function highlight(word: string, root: string) {
-  const i = word.toLowerCase().indexOf(root.toLowerCase());
+  const r = root.replace(/^-|-$/g, '').split(/[,\s(]/)[0].toLowerCase();
+  const i = r.length >= 2 ? word.toLowerCase().indexOf(r) : -1;
   if (i < 0) return word;
+  root = word.slice(i, i + r.length);
   return (
     <>
       {word.slice(0, i)}
-      <span className="text-accent">{word.slice(i, i + root.length)}</span>
+      <b className="font-bold text-accent">{word.slice(i, i + root.length)}</b>
       {word.slice(i + root.length)}
     </>
   );

@@ -74,6 +74,9 @@ for (const n of sessions) {
     if (await btn('Start session').count()) { await shot(`s${n}-intro`); await btn('Start session').click(); continue; }
     if (await btn('Start review').count()) { await shot(`s${n}-intro`); await btn('Start review').click(); continue; }
     if (await btn('Begin the challenge').count()) { await btn('Begin the challenge').click(); continue; }
+    // End-of-part checkpoint (redesign): keep reading.
+    const readOn = page.getByRole('button', { name: /^Read on/ });
+    if (await readOn.count()) { tag('checkpoint'); await shot(`s${n}-checkpoint`); await readOn.click(); continue; }
     if (await btn('Reveal the word').count()) { tag('idea'); await btn('Reveal the word').click(); continue; }
     if (await btn('Got it').count()) { tag('word'); await shot(`s${n}-word`); await btn('Got it').click(); continue; }
     if (await btn("I've said them all").count()) { tag('pronounce'); await btn("I've said them all").click(); continue; }
@@ -89,8 +92,11 @@ for (const n of sessions) {
     }
     if (await page.getByText('Tap a word, then its meaning.').count()) {
       tag('match'); await shot(`s${n}-match`);
+      // Prefer the labelled lists (redesign); fall back to the original layout's columns.
+      const labelled = await page.getByRole('list', { name: 'Words' }).count();
       const cols = page.locator('main .space-y-2\\.5');
-      const lefts = cols.nth(0).locator('button'); const rights = cols.nth(1).locator('button');
+      const lefts = labelled ? page.getByRole('list', { name: 'Words' }).getByRole('button') : cols.nth(0).locator('button');
+      const rights = labelled ? page.getByRole('list', { name: 'Meanings' }).getByRole('button') : cols.nth(1).locator('button');
       const m = await lefts.count();
       for (let a = 0; a < m; a++) for (let b = 0; b < m; b++) {
         if (await lefts.nth(a).isDisabled()) break;
@@ -101,11 +107,13 @@ for (const n of sessions) {
     }
     if (await page.locator('textarea').count()) { tag('type-meaning'); await page.locator('textarea').fill('x'); await btn('Check').click(); continue; }
     if (await btn('Show the word').count()) { tag('type-word'); await btn('Show the word').click(); continue; }
-    const yn = page.locator('main .grid-cols-2 button.h-16');
+    const ynGroup = page.getByRole('group', { name: 'Your answer' }).getByRole('button');
+    const yn = (await ynGroup.count()) ? ynGroup : page.locator('main .grid-cols-2 button.h-16');
     if (await yn.count()) { tag('yesno'); await shot(`s${n}-yesno`); await yn.first().click(); continue; }
     const opts = page.locator('[role=listitem]');
     if (await opts.count()) { const v = label.startsWith('Root') ? 'root' : 'choice'; tag(v); await shot(`s${n}-${v}-${counts[v] > 3 ? 'x' : counts[v]}`); await opts.first().click(); continue; }
-    const grid = page.locator('main .grid-cols-2 button');
+    const partsGroup = page.getByRole('group', { name: 'Word parts' }).getByRole('button');
+    const grid = (await partsGroup.count()) ? partsGroup : page.locator('main .grid-cols-2 button');
     if (await grid.count()) { tag('build'); await shot(`s${n}-build`); await grid.first().click(); continue; }
     await page.screenshot({ path: `${out}/stuck-s${n}.png`, fullPage: true });
     console.log(`STUCK session ${n} at step ${i} label="${label}"`); break;

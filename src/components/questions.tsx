@@ -187,9 +187,11 @@ function YesNoQuestion({ question: q, onComplete, continueLabel, onReveal }: Que
   const [yes, no] = q.labels ?? ['Yes', 'No'];
   return (
     <div>
-      <Eyebrow>{yes} or {no.toLowerCase()}?</Eyebrow>
-      <p className="mt-3 font-serif text-2xl leading-snug tracking-tight sm:text-3xl">{q.prompt}</p>
-      <div className="mt-8 grid grid-cols-2 gap-3">
+      <Eyebrow>
+        {yes} or {no.toLowerCase()}?
+      </Eyebrow>
+      <p className="mt-4 font-serif text-[26px] leading-snug sm:text-[32px]">{q.prompt}</p>
+      <div className="mt-9 grid grid-cols-2 gap-3" role="group" aria-label="Your answer">
         {[true, false].map((v) => {
           const state = answer === null ? 'idle' : v === q.answer ? 'right' : v === answer ? 'wrong' : 'dim';
           return (
@@ -201,22 +203,23 @@ function YesNoQuestion({ question: q, onComplete, continueLabel, onReveal }: Que
                 onReveal?.();
               }}
               className={cx(
-                'h-16 rounded-xl border text-lg font-semibold tracking-wide transition-all duration-200',
-                state === 'idle' && 'border-line bg-card hover:border-accent/50 hover:bg-accent-soft/40',
-                state === 'right' && 'animate-pop border-good/40 bg-good-soft text-good',
-                state === 'wrong' && 'animate-shake border-bad/40 bg-bad-soft text-bad',
-                state === 'dim' && 'border-line bg-card opacity-45',
+                'flex h-16 items-center justify-center gap-2 rounded-[2px] border font-serif text-[21px] transition-colors duration-150',
+                state === 'idle' && 'border-ink hover:bg-accent-soft/50',
+                state === 'right' && 'border-good text-good',
+                state === 'wrong' && 'border-bad text-bad line-through decoration-[1.5px]',
+                state === 'dim' && 'border-line text-muted',
               )}
             >
               {v ? yes : no}
+              {state === 'right' && <Check className="h-4 w-4" />}
             </button>
           );
         })}
       </div>
       {answer !== null && (
-        <div className="mt-6">
+        <div className="mt-7">
           <Feedback correct={correct} title={word?.word}>
-            The answer is <strong className="font-semibold text-ink">{(q.answer ? yes : no).toLowerCase()}</strong>.
+            The answer is <i className="text-ink">{(q.answer ? yes : no).toLowerCase()}</i>.
             {word && (
               <>
                 {' '}
@@ -268,55 +271,63 @@ function MatchQuestion({ question: q, onComplete, continueLabel }: QuestionProps
     else setRightSel(rightSel === id ? null : id);
   };
 
-  const tile = (active: boolean, isMatched: boolean, flash: boolean) =>
+  // Ruled rows; the selected row gets the red pen's margin rule.
+  const row = (active: boolean, isMatched: boolean, flash: boolean) =>
     cx(
-      'w-full rounded-xl border px-3 py-3 text-left text-[14px] leading-snug transition-all duration-200 sm:px-4 sm:text-[15px]',
-      isMatched && 'border-good/30 bg-good-soft text-ink/60',
-      !isMatched && active && 'border-accent bg-accent-soft ring-2 ring-accent/20',
-      !isMatched && !active && 'border-line bg-card hover:border-accent/50',
-      flash && 'animate-shake border-bad/50 bg-bad-soft',
+      'flex min-h-14 w-full items-center gap-2 border-b border-line py-3 pl-3 pr-2 text-left font-serif text-[16px] leading-snug transition-colors duration-150 sm:text-[17px]',
+      isMatched && 'text-good',
+      !isMatched && active && 'bg-accent-soft/70 shadow-[inset_2px_0_0_var(--color-accent)]',
+      !isMatched && !active && 'hover:bg-ink/[0.03]',
+      flash && 'animate-shake bg-bad-soft text-bad',
     );
 
   return (
     <div>
       <Eyebrow>Matching</Eyebrow>
-      <p className="mt-3 font-serif text-2xl leading-snug tracking-tight">{q.prompt}</p>
-      <p className="mt-2 text-sm text-muted">Tap a word, then its meaning.</p>
-      <div className="mt-6 grid grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] gap-x-3 gap-y-2.5 sm:gap-x-5">
-        <div className="space-y-2.5">
+      <p className="mt-4 font-serif text-[24px] leading-snug sm:text-[28px]">{q.prompt}</p>
+      <p className="mt-2 font-serif text-[15px] italic text-muted">Tap a word, then its meaning.</p>
+      <div className="mt-7 grid grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] gap-x-4 border-t border-ink sm:gap-x-8">
+        <ul aria-label="Words">
           {q.pairs.map((p) => (
-            <button
-              key={p.key}
-              onClick={() => pickLeft(p.key)}
-              disabled={matched.has(p.key)}
-              aria-pressed={left === p.key}
-              className={cx(tile(left === p.key, matched.has(p.key), wrongFlash.includes(`l:${p.key}`)), 'font-semibold')}
-            >
-              <span className="flex items-center justify-between gap-2">
-                {p.left}
-                {matched.has(p.key) && <Check className="h-4 w-4 shrink-0 text-good" />}
-              </span>
-            </button>
+            <li key={p.key}>
+              <button
+                onClick={() => pickLeft(p.key)}
+                disabled={matched.has(p.key)}
+                aria-pressed={left === p.key}
+                className={cx(row(left === p.key, matched.has(p.key), wrongFlash.includes(`l:${p.key}`)), 'font-bold')}
+              >
+                <span className="flex-1">{p.left}</span>
+                {matched.has(p.key) && <Check className="h-4 w-4 shrink-0" />}
+              </button>
+            </li>
           ))}
-        </div>
-        <div className="space-y-2.5">
+        </ul>
+        <ul aria-label="Meanings">
           {right.map((p) => (
-            <button
-              key={p.key}
-              onClick={() => pickRight(p.key)}
-              disabled={matched.has(p.key)}
-              aria-pressed={rightSel === p.key}
-              className={tile(rightSel === p.key, matched.has(p.key), wrongFlash.includes(`r:${p.key}`))}
-            >
-              {p.right}
-            </button>
+            <li key={p.key}>
+              <button
+                onClick={() => pickRight(p.key)}
+                disabled={matched.has(p.key)}
+                aria-pressed={rightSel === p.key}
+                className={cx(row(rightSel === p.key, matched.has(p.key), wrongFlash.includes(`r:${p.key}`)), 'italic')}
+              >
+                {p.right}
+              </button>
+            </li>
           ))}
-        </div>
+        </ul>
       </div>
       {done && (
-        <div className="mt-6">
-          <Feedback correct={missed.size === 0} label={missed.size === 0 ? 'All matched — no slips' : `All matched · ${missed.size} slip${missed.size > 1 ? 's' : ''}`}>
-            {missed.size > 0 && <>Worth another look: {q.pairs.filter((p) => missed.has(p.key)).map((p) => p.left).join(', ')}.</>}
+        <div className="mt-7">
+          <Feedback
+            correct={missed.size === 0}
+            label={missed.size === 0 ? 'All matched — no slips.' : `All matched · ${missed.size} slip${missed.size > 1 ? 's' : ''}.`}
+          >
+            {missed.size > 0 && (
+              <>
+                Worth another look: <i>{q.pairs.filter((p) => missed.has(p.key)).map((p) => p.left).join(', ')}</i>.
+              </>
+            )}
           </Feedback>
           <ContinueBar
             label={continueLabel}
@@ -340,39 +351,40 @@ function BuildQuestion({ question: q, onComplete, continueLabel }: QuestionProps
   return (
     <div>
       <Eyebrow>Word builder</Eyebrow>
-      <p className="mt-3 font-serif text-2xl leading-snug tracking-tight">{q.definition}</p>
-      <div className="mt-8 flex flex-wrap items-center justify-center gap-2 font-serif text-3xl sm:text-4xl">
+      <p className="mt-4 font-serif text-[24px] italic leading-snug sm:text-[28px]">{q.definition}</p>
+      <div className="mt-10 flex flex-wrap items-baseline gap-x-3 gap-y-2 font-display text-[44px] leading-none sm:text-[56px]">
         {q.parts.map((p, i) => (
-          <span key={i} className="flex items-center gap-2">
-            {i > 0 && <span className="text-muted/60 text-2xl">+</span>}
+          <span key={i} className="flex items-baseline gap-3">
+            {i > 0 && <span className="font-serif text-[28px] text-muted">+</span>}
             {i === q.blank ? (
               <span
                 className={cx(
-                  'inline-flex min-w-28 items-center justify-center rounded-xl border-2 border-dashed px-3 py-1 transition-all',
-                  picked === null && 'border-line-strong text-muted/50',
-                  picked !== null && correct && 'animate-pop border-solid border-good/50 bg-good-soft text-good',
-                  picked !== null && !correct && 'animate-shake border-solid border-bad/40 bg-bad-soft text-bad line-through',
+                  'inline-block min-w-24 border-b-2 px-1 text-center transition-colors',
+                  picked === null && 'border-dashed border-accent text-muted/50',
+                  picked !== null && correct && 'border-good text-good',
+                  picked !== null && !correct && 'animate-shake border-bad text-bad line-through decoration-2',
                 )}
               >
                 {picked ?? '?'}
               </span>
             ) : (
-              <span className="rounded-xl bg-accent-soft px-3 py-1 text-accent-strong">{p}</span>
+              <span>{p}</span>
             )}
           </span>
         ))}
       </div>
-      <div className="mt-8 grid grid-cols-2 gap-2.5">
-        {q.options.map((o) => (
+      <div className="mt-10 grid grid-cols-2 border-t border-ink" role="group" aria-label="Word parts">
+        {q.options.map((o, i) => (
           <button
             key={o}
             disabled={picked !== null}
             onClick={() => setPicked(o)}
             className={cx(
-              'h-12 rounded-xl border font-mono text-[15px] transition-all',
-              picked === null && 'border-line bg-card hover:border-accent/50 hover:bg-accent-soft/40',
-              picked !== null && o === answer && 'border-good/40 bg-good-soft text-good',
-              picked !== null && o !== answer && 'border-line bg-card opacity-45',
+              'h-14 border-b border-line font-mono text-[16px] transition-colors',
+              i % 2 === 0 && 'border-r',
+              picked === null && 'hover:bg-accent-soft/50',
+              picked !== null && o === answer && 'text-good',
+              picked !== null && o !== answer && 'text-muted',
             )}
           >
             {o}
@@ -380,7 +392,7 @@ function BuildQuestion({ question: q, onComplete, continueLabel }: QuestionProps
         ))}
       </div>
       {picked !== null && (
-        <div className="mt-6">
+        <div className="mt-7">
           <Feedback correct={correct} title={`${q.parts.join(' + ')} = ${headword(word)}`}>
             {word.definition}
           </Feedback>
@@ -406,13 +418,15 @@ function TypeMeaningQuestion({ question: q, onComplete, continueLabel }: Questio
 
   return (
     <div>
-      <Eyebrow>Your turn · What does this mean?</Eyebrow>
-      <div className="mt-3 flex items-center gap-2">
-        <p className="font-serif text-4xl font-semibold tracking-tight sm:text-5xl">{word.word}</p>
+      <Eyebrow>Your turn · what does this mean?</Eyebrow>
+      <div className="mt-4 flex items-center gap-2">
+        <p lang="en" className="font-display text-[48px] leading-none sm:text-[64px]">
+          {word.word}
+        </p>
         <SpeakButton text={word.word} />
       </div>
-      {word.pronunciation && <p className="mt-1 text-sm tracking-wide text-muted">{word.pronunciation}</p>}
-      <form onSubmit={submit} className="mt-7">
+      {word.pronunciation && <p className="mt-3 font-mono text-[14px] text-ink-soft">{word.pronunciation}</p>}
+      <form onSubmit={submit} className="mt-8">
         <label htmlFor={`a-${q.id}`} className="sr-only">
           Your answer
         </label>
@@ -427,13 +441,13 @@ function TypeMeaningQuestion({ question: q, onComplete, continueLabel }: Questio
           }}
           rows={3}
           placeholder="In your own words…"
-          className="w-full resize-none rounded-xl border border-line bg-card px-4 py-3.5 text-[16px] leading-relaxed outline-none transition placeholder:text-muted/60 focus:border-accent focus:ring-4 focus:ring-accent/10 disabled:bg-paper"
+          className="w-full resize-none rounded-[2px] border border-line-strong bg-card px-4 py-3.5 font-serif text-[18px] leading-relaxed outline-none transition placeholder:italic placeholder:text-muted/70 focus:border-ink disabled:bg-transparent"
         />
         {result === null && (
           <>
-            <p className="mt-2 text-xs text-muted">The book's exact wording isn't required.</p>
-            <div className="mt-5 flex flex-col gap-3 sm:flex-row-reverse">
-              <Button type="submit" disabled={!text.trim()} className="sm:min-w-44">
+            <p className="mt-2 font-serif text-[14px] italic text-muted">The book’s exact wording isn’t required.</p>
+            <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center">
+              <Button type="submit" variant="ink" disabled={!text.trim()} className="sm:min-w-44">
                 Check
               </Button>
               <Button type="button" variant="ghost" onClick={() => setResult('skipped')}>
@@ -444,10 +458,10 @@ function TypeMeaningQuestion({ question: q, onComplete, continueLabel }: Questio
         )}
       </form>
       {result !== null && (
-        <div className="mt-5">
+        <div className="mt-6">
           <Feedback
             correct={result === 'accepted'}
-            label={result === 'accepted' ? 'Yes — that captures it' : result === 'skipped' ? 'Here it is' : 'Compare with the book'}
+            label={result === 'accepted' ? 'Yes — that captures it.' : result === 'skipped' ? 'Here it is.' : 'Compare with the book.'}
             title={word.word}
           >
             {word.definition}
@@ -490,32 +504,30 @@ function TypeWordQuestion({ question: q, onComplete, continueLabel }: QuestionPr
   return (
     <div>
       <Eyebrow>Recall the word</Eyebrow>
-      <p className="mt-3 font-serif text-2xl leading-snug tracking-tight sm:text-3xl">{q.clue}</p>
-      <form onSubmit={submit} className="mt-7">
-        <label htmlFor={`w-${q.id}`} className="text-sm text-muted">
-          Starts with <strong className="font-semibold text-accent">{target[0].toUpperCase()}</strong> · {target.replace(/\s/g, '').length} letters
+      <p className="mt-4 font-serif text-[26px] italic leading-snug sm:text-[32px]">{q.clue}</p>
+      <form onSubmit={submit} className="mt-9">
+        <label htmlFor={`w-${q.id}`} className="font-mono text-[11px] uppercase tracking-[0.08em] text-muted">
+          Starts with <b className="font-semibold text-accent">{target[0].toUpperCase()}</b> · {target.replace(/\s/g, '').length} letters
         </label>
-        <div className="mt-2">
-          <input
-            id={`w-${q.id}`}
-            value={text}
-            autoFocus
-            autoComplete="off"
-            autoCapitalize="off"
-            spellCheck={false}
-            disabled={finished}
-            onChange={(e) => {
-              setText(e.target.value);
-              if (state === 'close') setState('idle');
-            }}
-            placeholder={`${target[0]}${'_'.repeat(Math.max(3, target.length - 1))}`}
-            className="w-full border-b-2 border-line-strong bg-transparent pb-2 font-serif text-3xl tracking-tight outline-none transition placeholder:text-muted/30 focus:border-accent disabled:text-ink-soft"
-          />
-        </div>
-        {state === 'close' && <p className="animate-rise mt-3 text-sm font-medium text-bad">Almost — check your spelling.</p>}
+        <input
+          id={`w-${q.id}`}
+          value={text}
+          autoFocus
+          autoComplete="off"
+          autoCapitalize="off"
+          spellCheck={false}
+          disabled={finished}
+          onChange={(e) => {
+            setText(e.target.value);
+            if (state === 'close') setState('idle');
+          }}
+          placeholder={`${target[0]}${'_'.repeat(Math.max(3, target.length - 1))}`}
+          className="mt-3 w-full border-b-2 border-ink bg-transparent pb-2 font-display text-[40px] leading-tight outline-none transition placeholder:text-muted/30 focus:border-accent disabled:text-ink-soft"
+        />
+        {state === 'close' && <p className="animate-rise mt-3 font-serif text-[16px] italic text-bad">Almost — check your spelling.</p>}
         {!finished && (
-          <div className="mt-6 flex flex-col gap-3 sm:flex-row-reverse">
-            <Button type="submit" disabled={!text.trim()} className="sm:min-w-44">
+          <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:items-center">
+            <Button type="submit" variant="ink" disabled={!text.trim()} className="sm:min-w-44">
               Check
             </Button>
             <Button type="button" variant="ghost" onClick={() => setState('wrong')}>
@@ -525,13 +537,13 @@ function TypeWordQuestion({ question: q, onComplete, continueLabel }: QuestionPr
         )}
       </form>
       {finished && (
-        <div className="mt-6">
+        <div className="mt-7">
           <Feedback
             correct={state === 'correct'}
             title={q.answers.join(' · or ')}
-            label={state === 'correct' && tries > 1 ? 'Correct on the second try' : undefined}
+            label={state === 'correct' && tries > 1 ? 'Right, on the second try.' : undefined}
           >
-            {word?.pronunciation && <span className="mr-2 text-muted">{word.pronunciation}</span>}
+            {word?.pronunciation && <span className="mr-2 font-mono text-[14px] text-muted">{word.pronunciation}</span>}
             {word?.definition}
           </Feedback>
           <ContinueBar label={continueLabel} onClick={() => onComplete(record(q, state === 'correct' && tries === 1))} />
@@ -548,21 +560,27 @@ function RevealQuestion({ question: q, onComplete, continueLabel }: QuestionProp
   return (
     <div>
       <Eyebrow>{q.prompt}</Eyebrow>
-      <p className="mt-3 font-serif text-4xl font-semibold tracking-tight sm:text-5xl">{q.term}</p>
-      <p className="mt-4 text-[15px] leading-relaxed text-muted">Work it out from the roots you know, then check the book's answer.</p>
+      <p lang="en" className="mt-5 font-display text-[48px] leading-none sm:text-[64px]">
+        {q.term}
+      </p>
+      <p className="mt-5 font-serif text-[17px] italic leading-relaxed text-muted">
+        Work it out from the roots you know, then check the book’s answer.
+      </p>
       {!shown ? (
-        <Button className="mt-8 w-full sm:w-auto sm:min-w-52" onClick={() => setShown(true)}>
+        <Button variant="ink" className="mt-9 w-full sm:w-auto sm:min-w-52" onClick={() => setShown(true)}>
           Show the book's answer
         </Button>
       ) : (
-        <div className="animate-rise mt-6">
-          <div className="rounded-2xl border border-line bg-card p-5 text-[15px] leading-relaxed text-ink-soft">{q.answer}</div>
-          <p className="mt-6 text-sm font-medium">Did you work it out?</p>
-          <div className="mt-3 grid grid-cols-2 gap-3">
+        <div className="animate-rise mt-8">
+          <div className="border-l-2 border-ink py-1 pl-5 font-serif text-[17px] leading-[1.7] text-ink-soft">{q.answer}</div>
+          <p className="mt-8 font-serif text-[18px]">Did you work it out?</p>
+          <div className="mt-4 grid grid-cols-2 gap-3">
             <Button variant="secondary" onClick={() => onComplete({ correct: false, missedWordIds: [] })}>
               Not quite
             </Button>
-            <Button onClick={() => onComplete({ correct: true, missedWordIds: [] })}>{continueLabel === 'Finish' ? 'Yes — finish' : 'Yes, I had it'}</Button>
+            <Button variant="ink" onClick={() => onComplete({ correct: true, missedWordIds: [] })}>
+              {continueLabel === 'Finish' ? 'Yes — finish' : 'Yes, I had it'}
+            </Button>
           </div>
         </div>
       )}

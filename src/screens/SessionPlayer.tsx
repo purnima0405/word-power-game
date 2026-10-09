@@ -3,8 +3,8 @@ import { Link, useNavigate, useParams } from 'react-router-dom';
 import { content, type Session } from '../content';
 import { FamilyTree } from '../components/FamilyTree';
 import { QuestionView } from '../components/questions';
-import { PartProgress } from '../components/book';
-import { Arrow, Button, ButtonLink, Card, Eyebrow, Lock, SpeakButton, cx } from '../components/ui';
+import { PartProgress, Ribbon, SessionContents } from '../components/book';
+import { Arrow, Button, ButtonLink, Eyebrow, Lock, SpeakButton, cx } from '../components/ui';
 import { minutesLeftInPart, partAt, partsOf, type Part } from '../engine/parts';
 import { newSeed } from '../engine/rng';
 import { scoreSession, type AnswerRecord } from '../engine/scoring';
@@ -46,13 +46,11 @@ export function SessionRoute() {
 
 function Unavailable({ title, children }: { title: string; children?: ReactNode }) {
   return (
-    <div className="mx-auto max-w-md px-4 py-24 text-center">
-      <span className="mx-auto mb-5 flex h-12 w-12 items-center justify-center rounded-full bg-ink/5 text-muted">
-        <Lock className="h-5 w-5" />
-      </span>
-      <h1 className="font-serif text-2xl font-semibold tracking-tight">{title}</h1>
-      {children && <p className="mt-3 leading-relaxed text-muted">{children}</p>}
-      <ButtonLink to="/learn" variant="secondary" className="mt-8">
+    <div className="mx-auto max-w-lg px-4 py-24 sm:px-6">
+      <Lock className="h-5 w-5 text-muted" />
+      <h1 className="mt-5 font-display text-[40px] leading-tight">{title}</h1>
+      {children && <p className="mt-4 font-serif text-[18px] leading-relaxed text-ink-soft">{children}</p>}
+      <ButtonLink to="/learn" variant="secondary" className="mt-9">
         Back to your journey
       </ButtonLink>
     </div>
@@ -72,6 +70,9 @@ function SessionPlayer({ session }: { session: Session }) {
   const parts = useMemo(() => (plan ? partsOf(plan) : []), [plan]);
   // Which step's answer has been given (so the margin may reveal the word's family).
   const [revealedKey, setRevealedKey] = useState<string | null>(null);
+  // End-of-part checkpoint: shown *between* two existing steps. The saved stepIndex
+  // already points at the next part, so stopping here resumes exactly as before.
+  const [checkpointAt, setCheckpointAt] = useState<number | null>(null);
 
   // Esc leaves the session (progress is saved on every step).
   useEffect(() => {
@@ -105,18 +106,40 @@ function SessionPlayer({ session }: { session: Session }) {
       return;
     }
     updateRun(session.id, { stepIndex: index + 1, answers });
+    if (parts.some((p) => p.start === index + 1)) setCheckpointAt(index + 1);
     window.scrollTo({ top: 0 });
   };
+
+  const atCheckpoint = checkpointAt === index;
 
   return (
     <div className="min-h-dvh">
       <PlayerHeader plan={plan} index={index} parts={parts} part={part} />
       {/* Phone: one column. Desktop: a dictionary page — the step, and a margin. */}
       <main className="mx-auto max-w-2xl px-4 pb-24 pt-8 sm:px-6 sm:pt-12 lg:grid lg:max-w-[1200px] lg:grid-cols-12 lg:px-6 xl:px-0">
-        <div key={step.key} className="animate-rise lg:col-span-7">
-          <StepView step={step} plan={plan} onNext={advance} onReveal={() => setRevealedKey(step.key)} />
-        </div>
-        <SessionMargin plan={plan} part={part} step={step} revealed={revealed} />
+        {atCheckpoint ? (
+          <>
+            <div key={`checkpoint:${index}`} className="animate-rise lg:col-span-7">
+              <Checkpoint
+                plan={plan}
+                parts={parts}
+                next={part}
+                onReadOn={() => setCheckpointAt(null)}
+                onStop={() => navigate('/')}
+              />
+            </div>
+            <aside className="hidden lg:col-span-4 lg:col-start-9 lg:block lg:border-l lg:border-line lg:pl-10">
+              <SessionContents parts={parts} index={index} />
+            </aside>
+          </>
+        ) : (
+          <>
+            <div key={step.key} className="animate-rise lg:col-span-7">
+              <StepView step={step} plan={plan} onNext={advance} onReveal={() => setRevealedKey(step.key)} />
+            </div>
+            <SessionMargin plan={plan} part={part} step={step} revealed={revealed} />
+          </>
+        )}
       </main>
     </div>
   );
@@ -198,7 +221,18 @@ function SessionMargin({ plan, part, step, revealed }: { plan: SessionPlan; part
     ),
   ].map((id) => content.root(id));
 
-  const wordId = 'wordId' in step && step.wordId ? step.wordId : step.type === 'question' ? step.question.wordIds[0] : undefined;
+  // The intro gets the whole session's contents instead.
+  if (step.type === 'intro') {
+    return (
+      <aside className="hidden lg:col-span-4 lg:col-start-9 lg:block lg:border-l lg:border-line lg:pl-10" aria-label="Margin notes">
+        <SessionContents parts={partsOf(plan)} index={0} />
+      </aside>
+    );
+  }
+  // The family is shown for a new word, and for single-word questions that reveal on answering.
+  const familyStep = step.type === 'word' || (step.type === 'question' && (step.question.kind === 'choice' || step.question.kind === 'yesno') && step.question.wordIds.length === 1);
+  const keyed = step.type === 'question' && (step.question.kind === 'choice' || step.question.kind === 'yesno');
+  const wordId = !familyStep ? undefined : 'wordId' in step && step.wordId ? step.wordId : step.type === 'question' ? step.question.wordIds[0] : undefined;
   const word = wordId ? content.word(wordId) : undefined;
   // Prefer the root the book introduces this word under; otherwise its largest family.
   const taughtUnder = plan.steps.find((s) => s.type === 'word' && s.wordId === wordId && s.rootId);
@@ -245,7 +279,7 @@ function SessionMargin({ plan, part, step, revealed }: { plan: SessionPlan; part
 
       <div className="mt-7 border-t border-line pt-6">
         <Eyebrow>Keys</Eyebrow>
-        <p className="mt-2 font-mono text-[12px] text-muted">1–4 answer · ↵ continue · esc leave</p>
+        <p className="mt-2 font-mono text-[12px] text-muted">{keyed ? '1–4 answer · ↵ continue · esc leave' : '↵ continue · esc leave'}</p>
       </div>
     </aside>
   );
@@ -288,11 +322,12 @@ function StepView({
       );
     case 'topic':
       return (
-        <div className="py-10 sm:py-16">
+        <div className="py-8 sm:py-14">
           <Eyebrow>Session {session.number} · Origins and related words</Eyebrow>
-          <h2 className="mt-4 font-serif text-4xl font-semibold italic leading-tight tracking-tight sm:text-5xl">{step.heading}</h2>
-          <Button className="mt-10 w-full sm:w-auto sm:min-w-52" onClick={() => onNext()}>
-            Continue
+          <hr className="mt-5 border-0 border-t-[3px] border-double border-ink" />
+          <h2 className="mt-8 font-display text-[44px] italic leading-[1.05] sm:text-[60px]">{step.heading}</h2>
+          <Button variant="ink" className="mt-12 w-full sm:w-auto sm:min-w-52" onClick={() => onNext()}>
+            Continue <Arrow />
           </Button>
         </div>
       );
@@ -300,15 +335,19 @@ function StepView({
       const word = content.word(step.wordId);
       const i = plan.discoveryOrder.indexOf(step.wordId);
       return (
-        <div>
-          <Eyebrow>Idea {i + 1}</Eyebrow>
-          <h2 className="mt-3 font-serif text-3xl font-semibold italic leading-tight tracking-tight sm:text-4xl">{word.idea?.title}</h2>
-          <p className="mt-5 font-serif text-[19px] leading-[1.65] text-ink-soft">{word.idea?.text}</p>
-          <p className="mt-8 text-sm text-muted">The book always begins with the idea. Which word names this person?</p>
-          <Button className="mt-4 w-full sm:w-auto sm:min-w-52" onClick={() => onNext()}>
-            Reveal the word
-          </Button>
-        </div>
+        <article>
+          <Eyebrow>
+            Idea {i + 1} of {plan.discoveryOrder.length}
+          </Eyebrow>
+          <h2 className="mt-4 font-display text-[40px] italic leading-[1.05] sm:text-[52px]">{word.idea?.title}</h2>
+          <p className="mt-7 max-w-[62ch] font-serif text-[19px] leading-[1.7] text-ink-soft sm:text-[20px]">{word.idea?.text}</p>
+          <div className="mt-10 border-t border-line pt-6">
+            <p className="font-serif text-[16px] italic text-muted">The book always begins with the idea. Which word names this person?</p>
+            <Button variant="ink" className="mt-5 w-full sm:w-auto sm:min-w-52" onClick={() => onNext()}>
+              Reveal the word
+            </Button>
+          </div>
+        </article>
       );
     }
     case 'word': {
@@ -369,15 +408,15 @@ function StepView({
       return (
         <div>
           <Eyebrow>Word family</Eyebrow>
-          <h2 className="mt-3 font-serif text-3xl font-semibold tracking-tight">
-            Words built on <span className="uppercase text-accent">{root.value}</span>
+          <h2 className="mt-3 font-display text-[36px] leading-tight sm:text-[44px]">
+            Words built on <i className="text-accent">{root.value}</i>
           </h2>
-          <p className="mt-2 text-[15px] leading-relaxed text-muted">Tap any word to see what it means and how the root shapes it.</p>
+          <p className="mt-2 font-serif text-[17px] italic text-muted">Tap any word for its entry.</p>
           <div className="mt-8">
             <FamilyTree root={root} upto={session.number} />
           </div>
-          <Button className="mt-10 w-full sm:w-auto sm:min-w-52" onClick={() => onNext()}>
-            Continue
+          <Button variant="ink" className="mt-10 w-full sm:w-auto sm:min-w-52" onClick={() => onNext()}>
+            Continue <Arrow />
           </Button>
         </div>
       );
@@ -385,40 +424,49 @@ function StepView({
     case 'pronounce':
       return (
         <div>
-          <Eyebrow>From the book · Can you pronounce the words?</Eyebrow>
-          <h2 className="mt-3 font-serif text-3xl font-semibold tracking-tight">Say each word aloud</h2>
-          <p className="mt-2 text-[15px] leading-relaxed text-muted">
+          <p className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.08em] text-ink-soft">
+            <BookIcon /> From the book · Can you pronounce the words?
+          </p>
+          <h2 className="mt-4 font-display text-[36px] leading-tight sm:text-[44px]">Say each word aloud</h2>
+          <p className="mt-3 max-w-[60ch] font-serif text-[17px] italic leading-relaxed text-ink-soft">
             As you hear a word in your own voice, think of its meaning. Tap the speaker to check yourself.
           </p>
-          <ul className="mt-6 divide-y divide-line rounded-2xl border border-line bg-card">
+          <ul className="mt-7 border-t border-ink">
             {step.wordIds.map((id) => {
               const w = content.word(id);
               return (
-                <li key={id} className="flex items-center gap-3 px-4 py-3">
+                <li key={id} className="flex items-center gap-3 border-b border-line py-3">
                   <span className="min-w-0 flex-1">
-                    <span className="block font-semibold">{w.word}</span>
-                    <span className="block truncate text-sm text-muted">{w.definition}</span>
+                    <span className="block font-serif text-[19px]">{w.word}</span>
+                    <span className="block truncate font-serif text-[14px] italic text-muted">{w.definition}</span>
                   </span>
-                  <span className="hidden text-sm tracking-wide text-ink-soft sm:block">{w.pronunciation}</span>
+                  <span className="hidden font-mono text-[13px] text-ink-soft sm:block">{w.pronunciation}</span>
                   <SpeakButton text={w.word} />
                 </li>
               );
             })}
           </ul>
-          <Button className="mt-8 w-full sm:w-auto sm:min-w-52" onClick={() => onNext()}>
+          <Button variant="ink" className="mt-9 w-full sm:w-auto sm:min-w-52" onClick={() => onNext()}>
             I've said them all
           </Button>
         </div>
       );
     case 'banner':
       return (
-        <div className="py-10 text-center sm:py-16">
-          <Eyebrow>{step.phase}</Eyebrow>
-          <h2 className="mt-4 font-serif text-4xl font-semibold tracking-tight sm:text-5xl">{step.title}</h2>
-          <p className="mx-auto mt-4 max-w-sm text-[16px] leading-relaxed text-muted">{step.body}</p>
-          <Button className="mt-10 min-w-52" onClick={() => onNext()}>
-            {step.phase === 'Challenge' ? 'Begin the challenge' : 'Continue'}
-          </Button>
+        <div className="py-8 sm:py-14">
+          <Eyebrow>{step.phase === 'Challenge' ? `Session ${session.number} · the challenge` : step.phase}</Eyebrow>
+          <hr className="mt-5 border-0 border-t-[3px] border-double border-ink" />
+          <h2 className="mt-8 font-display text-[44px] leading-[1.05] sm:text-[60px]">{step.title}</h2>
+          <p className="mt-5 max-w-[48ch] font-serif text-[19px] italic leading-relaxed text-ink-soft">{step.body}</p>
+          {step.phase === 'Challenge' ? (
+            <Button className="mt-12 w-full sm:w-auto sm:min-w-60" onClick={() => onNext()}>
+              Begin the challenge <Arrow />
+            </Button>
+          ) : (
+            <Button variant="ink" className="mt-12 w-full sm:w-auto sm:min-w-52" onClick={() => onNext()}>
+              Continue <Arrow />
+            </Button>
+          )}
         </div>
       );
     case 'question':
@@ -435,62 +483,72 @@ function StepView({
   }
 }
 
+function Stat({ n, label }: { n: number; label: string }) {
+  return (
+    <div className="border-l border-line pl-4 first:border-l-0 first:pl-0">
+      <p className="font-display text-[40px] leading-none">{n}</p>
+      <p className="mt-1.5 font-serif text-[15px] italic text-muted">{label}</p>
+    </div>
+  );
+}
+
 function IntroStep({ plan, onStart }: { plan: SessionPlan; onStart: () => void }) {
   const s = plan.session;
   const chapter = content.chapter(s.chapter);
+  const parts = partsOf(plan);
   const nWords = s.wordIds.length;
   const nRoots = content.rootsUsedBy(s).length;
   const nFamilies = content.rootsUsedBy(s).filter((r) => content.familyOf(r.id, s.number).length >= 3).length;
   const drillItems = plan.steps.filter((x) => x.type === 'question' && x.source).length;
   const stats = [
-    nWords ? { n: nWords, label: nWords === 1 ? 'new word' : 'new words' } : { n: drillItems, label: 'drill questions from the book' },
+    nWords ? { n: nWords, label: nWords === 1 ? 'new word' : 'new words' } : { n: drillItems, label: 'drill questions' },
     nRoots ? { n: nRoots, label: nRoots === 1 ? 'root' : 'roots' } : null,
     nFamilies ? { n: nFamilies, label: nFamilies === 1 ? 'word family' : 'word families' } : null,
+    { n: parts.length, label: parts.length === 1 ? 'part' : 'parts' },
   ].filter((x): x is { n: number; label: string } => !!x);
 
   return (
-    <div className="pt-4">
+    <div className="pt-2">
       <Eyebrow>
         Chapter {s.chapter} · {chapter?.title}
       </Eyebrow>
-      <h1 className="mt-4 font-serif text-6xl font-semibold tracking-tight sm:text-7xl">Session {s.number}</h1>
-      <p className="mt-3 text-xl text-ink-soft">
-        {s.title}
-        {s.subtitle && <span className="text-muted"> — {s.subtitle}</span>}
-      </p>
-      {s.intro && <p className="mt-6 font-serif text-[18px] leading-[1.65] text-ink-soft">{s.intro}</p>}
+      <div className="mt-5 flex items-start gap-4">
+        <Ribbon className="mt-3 h-[34px] w-[14px] sm:h-[44px] sm:w-[18px]" />
+        <div>
+          <h1 className="font-display text-[60px] leading-[0.95] sm:text-[84px]">Session {s.number}</h1>
+          <p className="mt-3 font-serif text-[20px] italic text-ink-soft sm:text-[24px]">
+            {s.title}
+            {s.subtitle && <span className="text-muted"> — {s.subtitle}</span>}
+          </p>
+        </div>
+      </div>
+      {s.intro && <p className="mt-8 max-w-[62ch] font-serif text-[19px] leading-[1.7] text-ink-soft">{s.intro}</p>}
 
-      <div className="mt-8">
-        <p className="text-sm font-medium text-muted">
-          {nWords ? "Today's session will introduce" : 'A drill session — no new words, practice on the whole chapter'}
-        </p>
-        <div className="mt-3 flex flex-wrap gap-3">
+      <div className="mt-9 border-t border-ink pt-6">
+        <Eyebrow>{nWords ? 'Today’s session will introduce' : 'A drill session — no new words, practice on the whole chapter'}</Eyebrow>
+        <div className="mt-5 flex flex-wrap gap-x-6 gap-y-4">
           {stats.map((x) => (
-            <div key={x.label} className="min-w-28 rounded-2xl border border-line bg-card px-4 py-3">
-              <p className="font-serif text-3xl font-semibold">{x.n}</p>
-              <p className="text-sm text-muted">{x.label}</p>
-            </div>
+            <Stat key={x.label} {...x} />
           ))}
         </div>
-        <p className="mt-4 text-sm text-muted">Estimated time · {estimateMinutes(plan)}</p>
+        <p className="mt-5 text-[14px] text-muted">
+          Estimated time · {estimateMinutes(plan)} · you can stop at the end of any part
+        </p>
       </div>
 
       {s.teaser && (
-        <Card className="mt-8">
+        <div className="mt-9 border-l-2 border-accent pl-5">
           <Eyebrow>Teaser preview</Eyebrow>
-          <p className="mt-2 font-serif text-lg">{s.teaser.prompt}</p>
-          <ul className="mt-3 space-y-1.5 text-[15px] text-ink-soft">
+          <p className="mt-2 font-serif text-[19px]">{s.teaser.prompt}</p>
+          <ul className="mt-3 space-y-1 font-serif text-[17px] italic text-ink-soft">
             {s.teaser.items.map((t) => (
-              <li key={t} className="flex gap-2">
-                <span className="text-accent">•</span>
-                {t}
-              </li>
+              <li key={t}>— {t}</li>
             ))}
           </ul>
-        </Card>
+        </div>
       )}
 
-      <Button className="mt-10 w-full sm:w-auto sm:min-w-60" onClick={onStart}>
+      <Button className="mt-11 h-[60px] w-full px-9 text-[17px] sm:w-auto" onClick={onStart}>
         Start session <Arrow />
       </Button>
     </div>
@@ -502,27 +560,82 @@ function ReviewIntro({ plan, onStart }: { plan: SessionPlan; onStart: () => void
   const [from, to] = s.covers!;
   const questions = plan.steps.filter((x) => x.type === 'question').length;
   return (
-    <div className="pt-4">
+    <div className="pt-2">
       <Eyebrow className="text-accent">Comprehensive Review</Eyebrow>
-      <h1 className="mt-4 font-serif text-5xl font-semibold tracking-tight sm:text-6xl">{s.title}</h1>
-      <p className="mt-4 text-lg leading-relaxed text-ink-soft">
-        You've completed Sessions {from}–{to}. Let's see what you remember.
+      <h1 className="mt-5 font-display text-[52px] leading-[0.98] sm:text-[76px]">{s.title}</h1>
+      <p className="mt-5 font-serif text-[21px] italic text-ink-soft">
+        You&rsquo;ve completed Sessions {from}–{to}. Let&rsquo;s see what you remember.
       </p>
-      {s.intro && <p className="mt-6 font-serif text-[18px] leading-[1.65] text-ink-soft">{s.intro}</p>}
-      <div className="mt-8 flex flex-wrap gap-3">
-        <div className="min-w-28 rounded-2xl border border-line bg-card px-4 py-3">
-          <p className="font-serif text-3xl font-semibold">{plan.reviewWordIds.length}</p>
-          <p className="text-sm text-muted">words covered</p>
+      {s.intro && <p className="mt-6 max-w-[62ch] font-serif text-[18px] leading-[1.7] text-ink-soft">{s.intro}</p>}
+      <div className="mt-9 border-t border-ink pt-6">
+        <div className="flex flex-wrap gap-x-6 gap-y-4">
+          <Stat n={plan.reviewWordIds.length} label="words covered" />
+          <Stat n={questions} label="questions" />
+          <Stat n={partsOf(plan).length} label="parts" />
         </div>
-        <div className="min-w-28 rounded-2xl border border-line bg-card px-4 py-3">
-          <p className="font-serif text-3xl font-semibold">{questions}</p>
-          <p className="text-sm text-muted">questions</p>
-        </div>
+        <p className="mt-5 text-[14px] text-muted">No new words — only what you’ve already learned. Estimated time · {estimateMinutes(plan)}</p>
       </div>
-      <p className="mt-4 text-sm text-muted">No new words — only what you've already learned. Estimated time · {estimateMinutes(plan)}</p>
-      <Button className="mt-10 w-full sm:w-auto sm:min-w-60" onClick={onStart}>
+      <Button className="mt-11 h-[60px] w-full px-9 text-[17px] sm:w-auto" onClick={onStart}>
         Start review <Arrow />
       </Button>
+    </div>
+  );
+}
+
+/**
+ * End of a part: a natural place to stop. Purely a screen state between two
+ * existing steps — the session's order and the saved position are unchanged.
+ */
+function Checkpoint({
+  plan,
+  parts,
+  next,
+  onReadOn,
+  onStop,
+}: {
+  plan: SessionPlan;
+  parts: Part[];
+  next: Part;
+  onReadOn: () => void;
+  onStop: () => void;
+}) {
+  const done = parts[next.number - 2];
+  const words = done ? plan.steps.slice(done.start, done.end).flatMap((s) => (s.type === 'word' ? [content.word(s.wordId).word] : [])) : [];
+  const answered = done ? plan.steps.slice(done.start, done.end).filter((s) => s.type === 'question').length : 0;
+  return (
+    <div className="pt-4 sm:pt-10">
+      <Eyebrow>
+        Session {plan.session.number} · end of part {done?.number ?? 1} of {parts.length}
+      </Eyebrow>
+      <Ribbon className="mt-7" />
+      <h2 className="mt-6 font-display text-[44px] leading-[1.02] sm:text-[60px]">
+        A good place to
+        <br />
+        set the book down.
+      </h2>
+      <p className="mt-5 max-w-[48ch] font-serif text-[19px] italic leading-relaxed text-ink-soft">
+        {(() => {
+          const title = done?.title.replace(/ · \d+ of \d+$/, '') ?? 'This part';
+          // "on love, hate, and marriage" reads well for the book's headings, not for generic part names.
+          const generic = ['The ideas', 'New words', 'Using the words', 'Your turn', 'Chapter drills', 'The book’s test'].includes(title);
+          if (words.length > 1) {
+            return `${words.length} words${generic ? '' : ` on ${title}`} — ${words[0]} to ${words[words.length - 1]}.`;
+          }
+          return `${title} — ${answered} question${answered === 1 ? '' : 's'} answered.`;
+        })()}
+      </p>
+      <PartProgress parts={parts} index={next.start} className="mt-9 max-w-[560px]" label="Parts completed" />
+      <p className="mt-3 font-mono text-[11px] uppercase tracking-[0.08em] text-muted">
+        Next · Part {next.number} · {next.title} · ~{Math.max(1, Math.round(next.seconds / 60))} min
+      </p>
+      <div className="mt-10 flex flex-col gap-3 sm:flex-row">
+        <Button autoFocus onClick={onReadOn} className="sm:min-w-56">
+          Read on — Part {next.number} <Arrow />
+        </Button>
+        <Button variant="secondary" onClick={onStop}>
+          Stop here · progress saved
+        </Button>
+      </div>
     </div>
   );
 }

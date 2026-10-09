@@ -1,9 +1,9 @@
 import { useMemo, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { content, distinctWordCount } from '../content';
-import { FolioStrip, PartProgress, Ribbon } from '../components/book';
+import { FolioStrip, PartProgress, Ribbon, SessionContents } from '../components/book';
 import { Arrow, ButtonLink, Eyebrow, cx } from '../components/ui';
-import { minutesLeftInPart, partAt, partsOf, type Part } from '../engine/parts';
+import { minutesLeftInPart, partAt, partsOf } from '../engine/parts';
 import { SKILL_LABELS, skillProfile, weakSkills } from '../engine/skills';
 import { planSession } from '../engine/steps';
 import {
@@ -95,7 +95,9 @@ export function Home() {
                   `${place.parts.length} parts · about ${Math.round(place.parts.reduce((t, p) => t + p.seconds, 0) / 60)} minutes in all`
                 )}
               </p>
-              <Contents parts={place.parts} index={run ? place.index : 0} />
+              <div className="mt-14 hidden lg:block">
+                <SessionContents parts={place.parts} index={run ? place.index : 0} />
+              </div>
             </>
           ) : (
             <Closing finished={finished} current={current} />
@@ -115,29 +117,6 @@ export function Home() {
         <MapNote />
         <QuickPlayNote completed={completed} />
       </aside>
-    </div>
-  );
-}
-
-/** The session's Parts as a book's table of contents (desktop): where you are, and where you can stop. */
-function Contents({ parts, index }: { parts: Part[]; index: number }) {
-  return (
-    <div className="mt-14 hidden lg:block">
-      <Eyebrow>In this session</Eyebrow>
-      <ol className="mt-3 border-t border-line">
-        {parts.map((p) => {
-          const done = index >= p.end;
-          const now = index >= p.start && index < p.end;
-          return (
-            <li key={p.number} className="flex items-baseline gap-4 border-b border-line py-2.5">
-              <span className={cx('w-6 font-mono text-[12px]', now ? 'text-accent' : 'text-muted')}>{String(p.number).padStart(2, '0')}</span>
-              <span className={cx('flex-1 font-serif text-[16px]', done ? 'text-muted' : 'text-ink', now && 'italic')}>{p.title}</span>
-              <span className="font-mono text-[12px] text-muted">{done ? '✓' : now ? 'now' : `${Math.max(1, Math.round(p.seconds / 60))} min`}</span>
-            </li>
-          );
-        })}
-      </ol>
-      <p className="mt-3 text-[13px] text-muted">Each part ends at a natural stopping point. Your place is always kept.</p>
     </div>
   );
 }
