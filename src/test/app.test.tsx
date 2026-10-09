@@ -14,11 +14,20 @@ const renderAt = (path: string) =>
 beforeEach(() => progressStore.reset());
 
 describe('app', () => {
-  it('home points to Session 1 with a single Continue', () => {
+  it('home points to Session 1 with a single primary action', () => {
     renderAt('/');
-    expect(screen.getByText('Session 1')).toBeInTheDocument();
-    expect(screen.getByText('0 of 47 sessions')).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: /continue/i })).toHaveAttribute('href', '/session/1');
+    expect(screen.getByRole('heading', { name: 'Session 1' })).toBeInTheDocument();
+    expect(screen.getByText(/of 47 sessions/)).toBeInTheDocument();
+    const primary = screen.getAllByRole('link', { name: /(begin|continue) session/i });
+    expect(primary).toHaveLength(1);
+    expect(primary[0]).toHaveAttribute('href', '/session/1');
+  });
+
+  it('home says Continue once a session is under way', async () => {
+    progressStore.reset({ version: 1, sessions: {}, words: {}, runs: { s01: { sessionId: 's01', seed: 1, stepIndex: 5, answers: {}, startedAt: '' } } });
+    renderAt('/');
+    expect(screen.getByRole('link', { name: /continue session 1/i })).toHaveAttribute('href', '/session/1');
+    expect(screen.getByText(/you stopped at/i)).toBeInTheDocument();
   });
 
   it('Session 2 is locked until Session 1 is complete', () => {
