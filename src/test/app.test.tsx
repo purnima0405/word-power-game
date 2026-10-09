@@ -30,6 +30,13 @@ describe('app', () => {
     expect(screen.getByText(/you stopped at/i)).toBeInTheDocument();
   });
 
+  it('the session close button leaves to Home (progress kept)', async () => {
+    renderAt('/session/1');
+    const close = await screen.findByRole('link', { name: /leave session/i });
+    expect(close).toHaveAttribute('href', '/');
+    expect(progressStore.get().runs.s01).toBeDefined();
+  });
+
   it('Session 2 is locked until Session 1 is complete', () => {
     renderAt('/session/2');
     expect(screen.getByText('Session 2 is locked')).toBeInTheDocument();
