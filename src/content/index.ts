@@ -34,6 +34,10 @@ export class Content {
     if (!w) throw new Error(`Unknown word ${id}`);
     return w;
   }
+  /** Every root, in book order. */
+  roots() {
+    return [...this.rootMap.values()];
+  }
   root(id: string) {
     const r = this.rootMap.get(id);
     if (!r) throw new Error(`Unknown root ${id}`);
