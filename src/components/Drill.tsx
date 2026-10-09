@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { QuestionView } from './questions';
-import { ButtonLink, Card, Eyebrow, ProgressBar } from './ui';
+import { Arrow, Button, ButtonLink, Eyebrow, ProgressBar } from './ui';
 import type { Question } from '../engine/questions';
 import { recordWordResult } from '../state/progress';
 
@@ -24,21 +24,24 @@ export function Drill({
   const done = index >= questions.length;
 
   if (done) {
+    const ratio = correct / Math.max(1, questions.length);
     return (
-      <div className="mx-auto max-w-md pt-6 text-center">
-        <Eyebrow>{title}</Eyebrow>
-        <p className="mt-4 font-serif text-6xl font-semibold tabular-nums tracking-tight">
+      <div className="mx-auto max-w-2xl">
+        <Eyebrow>
+          {title} · {context}
+        </Eyebrow>
+        <p className="mt-6 font-display text-[88px] leading-none tabular-nums">
           {correct}
-          <span className="text-muted/50">/{questions.length}</span>
+          <span className="text-[44px] text-muted"> / {questions.length}</span>
         </p>
-        <p className="mt-3 text-muted">
-          {correct === questions.length ? 'Flawless.' : correct >= questions.length * 0.7 ? 'Solid work.' : 'Every miss is one more look — that is how it sticks.'}
+        <p className="mt-4 font-serif text-[21px] italic text-ink-soft">
+          {ratio === 1 ? 'Flawless.' : ratio >= 0.7 ? 'Solid work.' : 'Every miss is one more look — that is how it sticks.'}
         </p>
-        <div className="mt-10 flex flex-col gap-3">
-          <button onClick={onRestart} className="h-12 rounded-xl bg-accent font-semibold text-paper transition hover:bg-accent-strong">
-            Play again
-          </button>
-          <ButtonLink to="/" variant="ghost" block>
+        <div className="mt-10 flex flex-col gap-3 border-t border-ink pt-7 sm:flex-row">
+          <Button onClick={onRestart} className="sm:min-w-48">
+            {review ? 'Review again' : 'Play again'} <Arrow />
+          </Button>
+          <ButtonLink to="/" variant="ghost">
             Back to home
           </ButtonLink>
         </div>
@@ -49,34 +52,32 @@ export function Drill({
   const q = questions[index];
   return (
     <div className="mx-auto max-w-2xl">
-      <div className="mb-8">
-        <div className="flex items-baseline justify-between">
-          <Eyebrow>
-            {title} · {context}
+      <div className="mb-10">
+        <div className="flex items-baseline justify-between gap-4 border-b border-ink pb-2.5">
+          <Eyebrow className="text-ink">
+            {title} <span className="text-muted">· {context}</span>
           </Eyebrow>
-          <span className="text-xs tabular-nums text-muted">
+          <span className="font-mono text-[12px] tabular-nums text-muted">
             {index + 1} / {questions.length}
           </span>
         </div>
         <ProgressBar value={index / questions.length} size="sm" className="mt-2.5" label={`${title} progress`} />
       </div>
-      <Card className="border-0 bg-transparent p-0 sm:p-0">
-        <div key={`${index}:${q.id}`} className="animate-rise">
-          <QuestionView
-            question={q}
-            continueLabel={index === questions.length - 1 ? 'Finish' : 'Next'}
-            onComplete={(r) => {
-              const missed = new Set(r.missedWordIds);
-              const hit = q.wordIds.filter((id) => !missed.has(id));
-              if (hit.length) recordWordResult(hit, true, { review });
-              if (missed.size) recordWordResult([...missed], false, { review });
-              if (r.correct) setCorrect((c) => c + 1);
-              setIndex((i) => i + 1);
-              window.scrollTo({ top: 0 });
-            }}
-          />
-        </div>
-      </Card>
+      <div key={`${index}:${q.id}`} className="animate-rise">
+        <QuestionView
+          question={q}
+          continueLabel={index === questions.length - 1 ? 'Finish' : 'Next'}
+          onComplete={(r) => {
+            const missed = new Set(r.missedWordIds);
+            const hit = q.wordIds.filter((id) => !missed.has(id));
+            if (hit.length) recordWordResult(hit, true, { review });
+            if (missed.size) recordWordResult([...missed], false, { review });
+            if (r.correct) setCorrect((c) => c + 1);
+            setIndex((i) => i + 1);
+            window.scrollTo({ top: 0 });
+          }}
+        />
+      </div>
     </div>
   );
 }

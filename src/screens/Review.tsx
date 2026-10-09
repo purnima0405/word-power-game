@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { content, headword } from '../content';
 import { Drill } from '../components/Drill';
-import { Button, ButtonLink, Card, Eyebrow, ProgressBar } from '../components/ui';
+import { Arrow, Button, ButtonLink, Eyebrow, cx } from '../components/ui';
 import { ratio } from '../config/mastery';
 import { contextQuestion, buildQuestion, meaningQuestion, reverseQuestion, type Question } from '../engine/questions';
 import { createRng, newSeed, shuffle, type Rng } from '../engine/rng';
@@ -33,79 +33,93 @@ export function Review() {
 
   const nothing = !plan.wordIds.length;
   return (
-    <div className="mx-auto max-w-xl">
-      <Eyebrow>Review</Eyebrow>
-      <h1 className="mt-2 font-serif text-4xl font-semibold tracking-tight">
-        {nothing
-          ? 'Nothing to review.'
-          : plan.weak.length
-            ? `You struggled with ${plan.weak.length} word${plan.weak.length === 1 ? '' : 's'}.`
-            : `Let's strengthen your ${SKILL_LABELS[plan.focus!].name.toLowerCase()}.`}
-      </h1>
+    <div className="grid gap-12 lg:grid-cols-12 lg:gap-0">
+      <section className="lg:col-span-7 lg:pr-14">
+        <Eyebrow>
+          <span className="mr-1.5 text-ink-soft">†</span>Review
+        </Eyebrow>
+        <h1 className="mt-4 font-display text-[44px] leading-[1.02] sm:text-[60px]">
+          {nothing
+            ? 'Nothing to review.'
+            : plan.weak.length
+              ? `${plan.weak.length} word${plan.weak.length === 1 ? '' : 's'} need${plan.weak.length === 1 ? 's' : ''} another look.`
+              : `Let’s strengthen your ${SKILL_LABELS[plan.focus!].name.toLowerCase()}.`}
+        </h1>
 
-      {plan.focus && (
-        <Card className="mt-6 border-accent/20 bg-accent-soft/40">
-          <p className="text-sm font-semibold text-accent-strong">Focus: {SKILL_LABELS[plan.focus].name}</p>
-          <p className="mt-1 text-[15px] leading-relaxed text-ink-soft">{focusSentence(plan.focus, plan.profile)}</p>
-        </Card>
-      )}
+        {plan.focus && (
+          <div className="mt-7 border-l-2 border-accent py-1 pl-5">
+            <Eyebrow className="text-accent">Focus · {SKILL_LABELS[plan.focus].name}</Eyebrow>
+            <p className="mt-2 font-serif text-[18px] italic leading-relaxed text-ink-soft">{focusSentence(plan.focus, plan.profile)}</p>
+          </div>
+        )}
 
-      <p className="mt-5 leading-relaxed text-muted">
-        {nothing
-          ? 'Words you miss during a session land here automatically.'
-          : 'Two correct answers in a row in Review clears a word. Review sits beside the book — your place in the journey stays where it is.'}
-      </p>
+        <p className="mt-6 max-w-[60ch] font-serif text-[17px] leading-relaxed text-ink-soft">
+          {nothing
+            ? 'Words you miss during a session land here automatically.'
+            : 'Two correct answers in a row clears a word. Review sits beside the book — your place in the journey stays where it is.'}
+        </p>
 
-      {!nothing && (
-        <>
-          <Card className="mt-6">
-            <ul className="divide-y divide-line">
+        {!nothing && (
+          <>
+            <Button className="mt-8 w-full sm:w-auto sm:min-w-56" onClick={() => setQuestions(reviewQuestions(plan.wordIds, plan.focus))}>
+              Start review <Arrow />
+            </Button>
+            <Eyebrow className="mt-10">In this review</Eyebrow>
+            <ul className="mt-3 border-t border-ink">
               {plan.wordIds.map((id) => {
                 const w = content.word(id);
                 return (
-                  <li key={id} className="flex items-baseline justify-between gap-4 py-2.5">
-                    <span className="font-semibold">{w.word}</span>
-                    <span className="text-xs text-muted">Session {content.sessionOfWord(id).number}</span>
+                  <li key={id} className="flex items-baseline justify-between gap-4 border-b border-line py-3">
+                    <span className="font-serif text-[19px]">{w.word}</span>
+                    <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-muted">Session {content.sessionOfWord(id).number}</span>
                   </li>
                 );
               })}
             </ul>
-          </Card>
-          <Button className="mt-8 w-full sm:w-auto sm:min-w-56" onClick={() => setQuestions(reviewQuestions(plan.wordIds, plan.focus))}>
-            Start review
-          </Button>
-        </>
-      )}
-      {nothing && (
-        <ButtonLink to="/" variant="secondary" className="mt-8">
-          Back to home
-        </ButtonLink>
-      )}
+          </>
+        )}
+        {nothing && (
+          <ButtonLink to="/" variant="secondary" className="mt-9">
+            Back to home
+          </ButtonLink>
+        )}
+      </section>
 
-      {plan.hasProfile && <SkillBars profile={plan.profile} focus={plan.focus} />}
+      <aside className="border-t border-ink pt-6 lg:col-span-4 lg:col-start-9 lg:border-l lg:border-t-0 lg:border-line lg:pl-10 lg:pt-0">
+        {plan.hasProfile ? (
+          <SkillBars profile={plan.profile} focus={plan.focus} />
+        ) : (
+          <p className="font-serif text-[17px] italic text-muted">Your skills appear here after your first session.</p>
+        )}
+      </aside>
     </div>
   );
 }
 
 function SkillBars({ profile, focus }: { profile: ReturnType<typeof skillProfile>; focus: Skill | null }) {
   return (
-    <div className="mt-12">
+    <div>
       <Eyebrow>Your skills so far</Eyebrow>
-      <div className="mt-4 space-y-3">
+      <dl className="mt-4">
         {(Object.keys(SKILL_LABELS) as Skill[]).map((k) => {
           const r = ratio(profile[k]);
           if (r === null) return null;
           return (
-            <div key={k}>
-              <div className="flex justify-between text-sm">
-                <span className={k === focus ? 'font-semibold text-accent-strong' : 'text-ink-soft'}>{SKILL_LABELS[k].name}</span>
-                <span className="tabular-nums text-muted">{Math.round(r * 100)}%</span>
+            <div key={k} className="border-b border-line py-3">
+              <div className="flex items-baseline justify-between">
+                <dt className={cx('font-serif text-[17px]', k === focus ? 'italic text-accent' : 'text-ink-soft')}>
+                  {SKILL_LABELS[k].name}
+                  {k === focus && <span className="ml-2 font-mono text-[10px] uppercase tracking-[0.08em]">focus</span>}
+                </dt>
+                <dd className="font-mono text-[13px] tabular-nums">{Math.round(r * 100)}%</dd>
               </div>
-              <ProgressBar value={r} size="sm" className="mt-1.5" label={`${SKILL_LABELS[k].name} accuracy`} />
+              <div className="mt-2 h-[3px] bg-line/70">
+                <div className={cx('h-full', k === focus ? 'bg-accent' : 'bg-ink')} style={{ width: `${r * 100}%` }} />
+              </div>
             </div>
           );
         })}
-      </div>
+      </dl>
     </div>
   );
 }
