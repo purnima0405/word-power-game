@@ -19,22 +19,23 @@ export function VocabMap() {
   const [selected, setSelected] = useState<Selected>(null);
 
   // Roots grouped by the session that teaches them; only families with an unlocked member.
-  const sections = useMemo(
-    () =>
-      content.sessions
-        .filter((s) => s.number <= reached)
-        .map((s) => {
-          const families = s.rootIds
-            .map((id) => content.root(id))
-            .map((root) => ({ root, members: root.wordIds.map((w) => content.word(w)).filter((w) => unlocked.has(w.id)) }))
-            .filter((f) => f.members.length > 0);
-          const inFamily = new Set(content.roots().flatMap((r) => r.wordIds));
-          const loose = s.wordIds.filter((id) => unlocked.has(id) && !inFamily.has(id)).map((id) => content.word(id));
-          return { session: s, families, loose };
-        })
-        .filter((x) => x.families.length || x.loose.length),
-    [reached, unlocked],
-  );
+  // A session's roots appear once the learner has met that session's own words
+  // (its roots often reach back to earlier words, which must not reveal it early).
+  const sections = useMemo(() => {
+    const shown = content.sessions.filter((s) => s.number < reached || s.wordIds.some((id) => unlocked.has(id)));
+    const withFamilies = shown.map((s) => ({
+      session: s,
+      families: s.rootIds
+        .map((id) => content.root(id))
+        .map((root) => ({ root, members: root.wordIds.map((w) => content.word(w)).filter((w) => unlocked.has(w.id)) }))
+        .filter((f) => f.members.length > 0),
+    }));
+    // A word is "loose" if none of the families shown so far contains it.
+    const inShownFamily = new Set(withFamilies.flatMap((x) => x.families.flatMap((f) => f.members.map((w) => w.id))));
+    return withFamilies
+      .map((x) => ({ ...x, loose: x.session.wordIds.filter((id) => unlocked.has(id) && !inShownFamily.has(id)).map((id) => content.word(id)) }))
+      .filter((x) => x.families.length || x.loose.length);
+  }, [reached, unlocked]);
 
   // How many families each word belongs to (to mark words with two roots).
   const familyCount = useMemo(() => {
