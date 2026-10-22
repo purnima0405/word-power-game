@@ -9,6 +9,9 @@ dist/
 coverage/
 *.log
 .env*.local
+.env
+.env.*
+!.env.example
 
 # Note: source/ and data/ contain transcribed book text.
 # They are committed so the app builds from a clone — keep this repository private.
