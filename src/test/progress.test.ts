@@ -58,6 +58,48 @@ describe('journey', () => {
   });
 });
 
+describe('unreadable saved progress', () => {
+  // Saved progress is read once, when the module loads, so each case loads a fresh copy.
+  async function loadWith(saved: string) {
+    localStorage.setItem('wpme.progress.v1', saved);
+    vi.resetModules();
+    return import('../state/progress');
+  }
+  const storedValues = () => Object.keys(localStorage).map((k) => localStorage.getItem(k));
+
+  afterEach(() => vi.restoreAllMocks());
+
+  it.each([
+    ['corrupt JSON', '{"version":1,"sessions":{"s01":'],
+    ['an unknown version', '{"version":2,"sessions":{"s01":{"completed":true}}}'],
+  ])('keeps a copy when it is %s, and the next save does not destroy it', async (_, saved) => {
+    vi.spyOn(console, 'warn').mockImplementation(() => {});
+    const fresh = await loadWith(saved);
+    expect(fresh.currentSessionNumber(fresh.progressStore.get())).toBe(1);
+
+    fresh.completeSession('s01', result);
+
+    expect(storedValues()).toContain(saved);
+    expect(fresh.progressStore.get().sessions.s01.completed).toBe(true);
+  });
+
+  it('does not save over it when a copy cannot be kept', async () => {
+    vi.spyOn(console, 'warn').mockImplementation(() => {});
+    const saved = '{"version":1,"sessions":{"s01":';
+    const setItem = Storage.prototype.setItem;
+    vi.spyOn(Storage.prototype, 'setItem').mockImplementation(function (this: Storage, key, value) {
+      if (key !== 'wpme.progress.v1') throw new DOMException('Quota exceeded', 'QuotaExceededError');
+      setItem.call(this, key, value);
+    });
+    const fresh = await loadWith(saved);
+
+    fresh.completeSession('s01', result);
+
+    expect(localStorage.getItem('wpme.progress.v1')).toBe(saved);
+    expect(fresh.progressStore.get().sessions.s01.completed).toBe(true);
+  });
+});
+
 describe('weak words', () => {
   it('a miss marks a word weak; two review hits in a row clear it', () => {
     completeSession('s01', result);

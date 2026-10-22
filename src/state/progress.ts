@@ -44,15 +44,41 @@ export interface Progress {
 
 const empty = (): Progress => ({ version: 1, sessions: {}, words: {}, runs: {} });
 
-function load(): Progress {
+/** Set when saved progress couldn't be read or copied aside: it must not be saved over. */
+let keepStoredProgress = false;
+
+function parse(raw: string): Progress | null {
   try {
-    const raw = localStorage.getItem(STORAGE_KEY);
-    if (!raw) return empty();
-    const parsed = JSON.parse(raw) as Progress;
-    return parsed.version === 1 ? { ...empty(), ...parsed } : empty();
+    const parsed: unknown = JSON.parse(raw);
+    if (typeof parsed !== 'object' || parsed === null || (parsed as Progress).version !== 1) return null;
+    return { ...empty(), ...(parsed as Progress) };
   } catch {
-    return empty();
+    return null;
   }
+}
+
+function load(): Progress {
+  let raw: string | null;
+  try {
+    raw = localStorage.getItem(STORAGE_KEY);
+  } catch {
+    return empty(); // storage unavailable (private mode)
+  }
+  if (!raw) return empty();
+  const parsed = parse(raw);
+  if (parsed) return parsed;
+
+  // Corrupt, or written by another version. Start afresh, but keep the original:
+  // the first save would otherwise overwrite the learner's only copy.
+  const backupKey = `${STORAGE_KEY}.unreadable-${Date.now()}`;
+  try {
+    localStorage.setItem(backupKey, raw);
+    console.warn(`Saved progress could not be read; the original was kept under "${backupKey}".`);
+  } catch {
+    keepStoredProgress = true;
+    console.warn('Saved progress could not be read or copied; it is left untouched and new progress will not be saved.');
+  }
+  return empty();
 }
 
 let state: Progress = load();
@@ -60,10 +86,12 @@ const listeners = new Set<() => void>();
 
 function commit(next: Progress) {
   state = next;
-  try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-  } catch {
-    /* storage unavailable (private mode) — progress lives for this tab only */
+  if (!keepStoredProgress) {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    } catch {
+      /* storage unavailable (private mode) — progress lives for this tab only */
+    }
   }
   listeners.forEach((l) => l());
 }
