@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { content, distinctWordCount, type Root, type Word } from '../content';
+import { highlightRoot } from '../components/FamilyTree';
 import { WordDetail } from '../components/WordDetail';
 import { ButtonLink, Eyebrow, Lock, cx } from '../components/ui';
 import { currentSessionNumber, unlockedWordIds, useProgress } from '../state/progress';
@@ -312,19 +313,5 @@ function Entry({
         ))}
       </ul>
     </div>
-  );
-}
-
-/** Set the root in rubric inside a word: ALTERcation. */
-function highlightRoot(word: string, root: string) {
-  const r = root.replace(/^-|-$/g, '').split(/[,\s(]/)[0].toLowerCase();
-  const i = r.length >= 2 ? word.toLowerCase().indexOf(r) : -1;
-  if (i < 0) return word;
-  return (
-    <>
-      {word.slice(0, i)}
-      <b className="font-bold text-accent">{word.slice(i, i + r.length)}</b>
-      {word.slice(i + r.length)}
-    </>
   );
 }

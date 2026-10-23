@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState, type ReactNode } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { content, type Session } from '../content';
-import { FamilyTree } from '../components/FamilyTree';
+import { FamilyTree, highlightRoot } from '../components/FamilyTree';
 import { QuestionView } from '../components/questions';
 import { PartProgress, Ribbon, SessionContents } from '../components/book';
 import { Arrow, Button, ButtonLink, Eyebrow, Lock, SpeakButton, cx } from '../components/ui';
@@ -282,20 +282,6 @@ function SessionMargin({ plan, part, step, revealed }: { plan: SessionPlan; part
         <p className="mt-2 font-mono text-[12px] text-muted">{keyed ? '1–4 answer · ↵ continue · esc leave' : '↵ continue · esc leave'}</p>
       </div>
     </aside>
-  );
-}
-
-/** Set the root in rubric inside a word: ALTERcation. */
-function highlightRoot(word: string, root: string) {
-  const r = root.replace(/^-|-$/g, '').toLowerCase().split(/[,\s(]/)[0];
-  const i = r.length >= 2 ? word.toLowerCase().indexOf(r) : -1;
-  if (i < 0) return word;
-  return (
-    <>
-      {word.slice(0, i)}
-      <b className="font-bold text-accent">{word.slice(i, i + r.length)}</b>
-      {word.slice(i + r.length)}
-    </>
   );
 }
 

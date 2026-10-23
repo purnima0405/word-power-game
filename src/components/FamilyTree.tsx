@@ -56,7 +56,7 @@ export function FamilyTree({
                   isOpen ? 'bg-accent-soft/60' : 'hover:bg-ink/[0.03]',
                 )}
               >
-                <span className="font-serif text-[19px]">{highlight(w.word, root.value)}</span>
+                <span className="font-serif text-[19px]">{highlightRoot(w.word, root.value)}</span>
                 <span className="flex shrink-0 items-center gap-2 font-mono text-[11px] text-muted">
                   {fromEarlier && <span>S{content.session(w.sessionId)!.number}</span>}
                   {explored.has(w.id) && !isOpen && <span className="text-accent" aria-label="explored">✓</span>}
@@ -77,16 +77,15 @@ export function FamilyTree({
 }
 
 /** Emphasise the root inside the word: ALTERcation. */
-function highlight(word: string, root: string) {
+export function highlightRoot(word: string, root: string) {
   const r = root.replace(/^-|-$/g, '').split(/[,\s(]/)[0].toLowerCase();
   const i = r.length >= 2 ? word.toLowerCase().indexOf(r) : -1;
   if (i < 0) return word;
-  root = word.slice(i, i + r.length);
   return (
     <>
       {word.slice(0, i)}
-      <b className="font-bold text-accent">{word.slice(i, i + root.length)}</b>
-      {word.slice(i + root.length)}
+      <b className="font-bold text-accent">{word.slice(i, i + r.length)}</b>
+      {word.slice(i + r.length)}
     </>
   );
 }
