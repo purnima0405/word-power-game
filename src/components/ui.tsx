@@ -50,10 +50,6 @@ export function ButtonLink({
   );
 }
 
-export function Card({ children, className }: { children: ReactNode; className?: string }) {
-  return <div className={cx('rounded-[3px] border border-line bg-card p-5 sm:p-6', className)}>{children}</div>;
-}
-
 export function Eyebrow({ children, className }: { children: ReactNode; className?: string }) {
   return <p className={cx('font-mono text-[11px] font-medium uppercase tracking-[0.08em] text-muted', className)}>{children}</p>;
 }

@@ -161,11 +161,6 @@ export function updateRun(sessionId: string, patch: Partial<Pick<RunState, 'step
   commit({ ...state, runs: { ...state.runs, [sessionId]: { ...run, ...patch } } });
 }
 
-export function abandonRun(sessionId: string) {
-  const { [sessionId]: _dropped, ...runs } = state.runs;
-  commit({ ...state, runs });
-}
-
 export function completeSession(sessionId: string, result: SessionResult) {
   const prev = state.sessions[sessionId];
   const { [sessionId]: _finished, ...runs } = state.runs;
@@ -221,9 +216,4 @@ export function unlockedWordIds(p: Progress, c: Content = content) {
 export function weakWordIds(p: Progress, c: Content = content) {
   const unlocked = new Set(unlockedWordIds(p, c));
   return c.sessions.flatMap((s) => s.wordIds).filter((id) => unlocked.has(id) && p.words[id]?.weak);
-}
-
-/** Share of the whole book completed, by session count. */
-export function overallProgress(p: Progress, c: Content = content) {
-  return completedSessionNumbers(p, c).length / c.totalSessions;
 }
