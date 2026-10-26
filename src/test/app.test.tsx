@@ -37,6 +37,24 @@ describe('app', () => {
     expect(progressStore.get().runs.s01).toBeDefined();
   });
 
+  it('contents show each session’s subtitle beneath its title', () => {
+    renderAt('/learn');
+    const s2 = screen.getByText('ego, I · alter, other');
+    expect(s2.previousElementSibling).toHaveTextContent('Origins and Related Words');
+    const s18 = screen.getByText('Sessions 1–17');
+    expect(s18.previousElementSibling).toHaveTextContent('Comprehensive Test I');
+  });
+
+  it('contents link only the current session; locked sessions are not links', () => {
+    renderAt('/learn');
+    const current = screen.getByRole('link', { name: /Personality Types/ });
+    expect(current).toHaveAttribute('href', '/session/1');
+    expect(screen.getAllByRole('link', { name: /^\d\d/ })).toEqual([current]);
+    const locked = screen.getByText('ego, I · alter, other').closest('[aria-disabled]');
+    expect(locked).not.toBeNull();
+    expect(locked!.closest('a')).toBeNull();
+  });
+
   it('Session 2 is locked until Session 1 is complete', () => {
     renderAt('/session/2');
     expect(screen.getByText('Session 2 is locked')).toBeInTheDocument();

@@ -50,6 +50,7 @@ export function Learn() {
                       <span className={cx('block font-serif text-[18px] leading-snug', !playable && 'text-muted', isCurrent && 'italic')}>
                         {s ? s.title : review ? 'Comprehensive Review' : `Session ${n}`}
                       </span>
+                      {s?.subtitle && <span className="block font-serif text-[15px] italic leading-snug text-muted">{s.subtitle}</span>}
                       {review && s && <span className="block font-mono text-[11px] uppercase tracking-[0.08em] text-accent">Comprehensive Review</span>}
                       {status === 'unavailable' && <span className="block text-[13px] text-muted">Unlocked · content not imported yet</span>}
                     </span>
