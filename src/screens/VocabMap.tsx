@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { content, distinctWordCount, type Root, type Word } from '../content';
+import { motionReduced } from '../appearance';
 import { highlightRoot } from '../components/FamilyTree';
 import { WordDetail } from '../components/WordDetail';
 import { ButtonLink, Eyebrow, Lock, cx } from '../components/ui';
@@ -51,7 +52,7 @@ export function VocabMap() {
   // On phones the entry opens inline under its session; bring it into view.
   useEffect(() => {
     if (!selected || window.matchMedia('(min-width: 1024px)').matches) return;
-    requestAnimationFrame(() => document.getElementById('map-entry')?.scrollIntoView({ behavior: 'smooth', block: 'nearest' }));
+    requestAnimationFrame(() => document.getElementById('map-entry')?.scrollIntoView({ behavior: motionReduced() ? 'auto' : 'smooth', block: 'nearest' }));
   }, [selected]);
 
   const wordCount = distinctWordCount([...unlocked]);

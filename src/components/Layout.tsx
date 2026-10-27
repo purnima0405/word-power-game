@@ -28,24 +28,38 @@ export function Layout() {
           <NavLink to="/" className="font-display text-[22px] leading-none">
             Word Power
           </NavLink>
-          <nav className="hidden gap-7 sm:flex" aria-label="Main">
-            {NAV.map((n) => (
-              <NavLink
-                key={n.to}
-                to={n.to}
-                end={n.to === '/'}
-                className={({ isActive }) =>
-                  cx(
-                    'relative font-sans text-[14px] font-medium transition-colors',
-                    isActive ? 'text-ink after:absolute after:inset-x-0 after:-bottom-[13px] after:h-[2px] after:bg-accent' : 'text-muted hover:text-ink',
-                  )
-                }
-              >
-                {n.label}
-              </NavLink>
-            ))}
-          </nav>
-          <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-muted sm:hidden">{content.book.author}</span>
+          <div className="flex items-end gap-4 sm:gap-7">
+            <nav className="hidden gap-7 sm:flex" aria-label="Main">
+              {NAV.map((n) => (
+                <NavLink
+                  key={n.to}
+                  to={n.to}
+                  end={n.to === '/'}
+                  className={({ isActive }) =>
+                    cx(
+                      'relative font-sans text-[14px] font-medium transition-colors',
+                      isActive ? 'text-ink after:absolute after:inset-x-0 after:-bottom-[13px] after:h-[2px] after:bg-accent' : 'text-muted hover:text-ink',
+                    )
+                  }
+                >
+                  {n.label}
+                </NavLink>
+              ))}
+            </nav>
+            <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-muted sm:hidden">{content.book.author}</span>
+            <NavLink
+              to="/settings"
+              aria-label="Settings"
+              title="Settings"
+              className={({ isActive }) => cx('-m-3 p-3 transition-colors', isActive ? 'text-accent' : 'text-muted hover:text-ink')}
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" aria-hidden>
+                <path d="M4 7h9M17 7h3M4 17h3M11 17h9" />
+                <circle cx="15" cy="7" r="2" />
+                <circle cx="9" cy="17" r="2" />
+              </svg>
+            </NavLink>
+          </div>
         </div>
       </header>
       <main className={cx('mx-auto px-4 pb-36 pt-9 sm:px-6 sm:pt-12 lg:pb-24', wide ? 'max-w-[1200px] lg:px-0 lg:pt-16' : 'max-w-4xl')}>

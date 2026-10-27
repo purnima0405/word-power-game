@@ -5,6 +5,32 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#f3ede2" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#17140f" media="(prefers-color-scheme: dark)" />
+    <script>
+      // Applies saved display preferences before the first paint, so a chosen theme never
+      // flashes. A minimal copy of applyAppearance in src/appearance.ts, which takes over once
+      // the app loads; src/test/appearance.test.ts checks that the two agree.
+      (function () {
+        var s = null;
+        try {
+          s = JSON.parse(localStorage.getItem('wpme.settings.v1'));
+        } catch (e) {}
+        if (!s || s.version !== 1) s = {};
+        function device(query) {
+          try {
+            return window.matchMedia(query).matches;
+          } catch (e) {
+            return false;
+          }
+        }
+        var theme = s.theme === 'light' || s.theme === 'dark' ? s.theme : device('(prefers-color-scheme: dark)') ? 'dark' : 'light';
+        var motion = s.motion === 'reduce' || s.motion === 'allow' ? s.motion : device('(prefers-reduced-motion: reduce)') ? 'reduce' : 'allow';
+        var root = document.documentElement;
+        root.setAttribute('data-theme', theme);
+        root.setAttribute('data-motion', motion);
+        var metas = document.querySelectorAll('meta[name="theme-color"]');
+        for (var i = 0; i < metas.length; i++) metas[i].setAttribute('content', theme === 'dark' ? '#17140f' : '#f3ede2');
+      })();
+    </script>
     <title>Word Power</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />

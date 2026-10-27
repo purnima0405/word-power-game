@@ -4,6 +4,7 @@ import { checkMeaning, checkSpelling } from '../engine/matching';
 import type { Question } from '../engine/questions';
 import { shuffle } from '../engine/rng';
 import type { AnswerRecord } from '../engine/scoring';
+import { useSettings } from '../state/settings';
 import { Arrow, Button, Check, Eyebrow, Feedback, SpeakButton, cx } from './ui';
 
 export interface QuestionProps<Q extends Question = Question> {
@@ -39,13 +40,14 @@ export function QuestionView(props: QuestionProps) {
 type Of<K extends Question['kind']> = Extract<Question, { kind: K }>;
 
 function ContinueBar({ onClick, label = 'Continue', children }: { onClick: () => void; label?: string; children?: ReactNode }) {
+  const { keyboardHints } = useSettings();
   return (
     <div className="animate-fade mt-7 flex flex-col gap-3 sm:flex-row sm:items-center">
       <Button variant="ink" autoFocus onClick={onClick} className="sm:min-w-44">
         {label} <Arrow />
       </Button>
       {children}
-      <span className="hidden font-mono text-[11px] uppercase tracking-[0.08em] text-muted lg:inline">↵ Enter</span>
+      {keyboardHints === 'show' && <span className="hidden font-mono text-[11px] uppercase tracking-[0.08em] text-muted lg:inline">↵ Enter</span>}
     </div>
   );
 }

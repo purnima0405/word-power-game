@@ -37,25 +37,26 @@
   --animate-ink: ink 600ms cubic-bezier(0.3, 0.7, 0.2, 1) both;
 }
 
-/* Night reading. */
-@media (prefers-color-scheme: dark) {
-  :root {
-    --color-paper: #17140f;
-    --color-paper-2: #201c16;
-    --color-card: #1f1b15;
-    --color-ink: #ede6d8;
-    --color-ink-soft: #c9bfae;
-    --color-muted: #a39885;
-    --color-line: #3a332a;
-    --color-line-strong: #544a3d;
-    --color-accent: #e0756a;
-    --color-accent-strong: #eb8f86;
-    --color-accent-soft: #3a1f1b;
-    --color-good: #8fc79a;
-    --color-good-soft: #1d2a1f;
-    --color-bad: #e0756a;
-    --color-bad-soft: #3a1f1b;
-  }
+/*
+ * Night reading. data-theme holds the resolved theme ("light" or "dark"): the learner's choice,
+ * or the device's when they match it. See src/appearance.ts.
+ */
+:root[data-theme='dark'] {
+  --color-paper: #17140f;
+  --color-paper-2: #201c16;
+  --color-card: #1f1b15;
+  --color-ink: #ede6d8;
+  --color-ink-soft: #c9bfae;
+  --color-muted: #a39885;
+  --color-line: #3a332a;
+  --color-line-strong: #544a3d;
+  --color-accent: #e0756a;
+  --color-accent-strong: #eb8f86;
+  --color-accent-soft: #3a1f1b;
+  --color-good: #8fc79a;
+  --color-good-soft: #1d2a1f;
+  --color-bad: #e0756a;
+  --color-bad-soft: #3a1f1b;
 }
 
 @keyframes ink {
@@ -100,9 +101,11 @@
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    animation-duration: 1ms !important;
-    transition-duration: 1ms !important;
-  }
+/* data-motion holds the resolved choice: the learner's, or the device's when they follow it. */
+:root[data-motion='reduce'] *,
+:root[data-motion='reduce'] *::before,
+:root[data-motion='reduce'] *::after {
+  animation-duration: 1ms !important;
+  animation-delay: 0s !important;
+  transition-duration: 1ms !important;
 }

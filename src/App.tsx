@@ -6,6 +6,7 @@ import { QuickPlay } from './screens/QuickPlay';
 import { Review } from './screens/Review';
 import { SessionResults } from './screens/SessionResults';
 import { SessionRoute } from './screens/SessionPlayer';
+import { SettingsScreen } from './screens/Settings';
 import { VocabMap } from './screens/VocabMap';
 
 export function AppRoutes() {
@@ -17,6 +18,7 @@ export function AppRoutes() {
         <Route path="review" element={<Review />} />
         <Route path="play" element={<QuickPlay />} />
         <Route path="map" element={<VocabMap />} />
+        <Route path="settings" element={<SettingsScreen />} />
         <Route path="session/:number/results" element={<SessionResults />} />
       </Route>
       {/* Sessions are a focused, full-screen experience. */}

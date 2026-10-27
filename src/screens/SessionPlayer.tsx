@@ -18,6 +18,7 @@ import {
   updateRun,
   useProgress,
 } from '../state/progress';
+import { useSettings } from '../state/settings';
 
 export function SessionRoute() {
   const n = Number(useParams().number);
@@ -210,9 +211,10 @@ function PlayerHeader({ plan, index, parts, part }: { plan: SessionPlan; index: 
 
 /**
  * Desktop margin: this part's roots, the current word's family (only once the
- * learner has answered, so it never gives the answer away), and the keys.
+ * learner has answered, so it never gives the answer away), and the keys unless hints are off.
  */
 function SessionMargin({ plan, part, step, revealed }: { plan: SessionPlan; part: Part; step: Step; revealed: boolean }) {
+  const { keyboardHints } = useSettings();
   const partRoots = [
     ...new Set(
       plan.steps.slice(part.start, part.end).flatMap((s) =>
@@ -277,10 +279,12 @@ function SessionMargin({ plan, part, step, revealed }: { plan: SessionPlan; part
         </div>
       )}
 
-      <div className="mt-7 border-t border-line pt-6">
-        <Eyebrow>Keys</Eyebrow>
-        <p className="mt-2 font-mono text-[12px] text-muted">{keyed ? '1–4 answer · ↵ continue · esc leave' : '↵ continue · esc leave'}</p>
-      </div>
+      {keyboardHints === 'show' && (
+        <div className="mt-7 border-t border-line pt-6">
+          <Eyebrow>Keys</Eyebrow>
+          <p className="mt-2 font-mono text-[12px] text-muted">{keyed ? '1–4 answer · ↵ continue · esc leave' : '↵ continue · esc leave'}</p>
+        </div>
+      )}
     </aside>
   );
 }

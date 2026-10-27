@@ -1,5 +1,6 @@
 import type { ButtonHTMLAttributes, ReactNode } from 'react';
 import { Link } from 'react-router-dom';
+import { useSettings } from '../state/settings';
 
 export const cx = (...c: (string | false | null | undefined)[]) => c.filter(Boolean).join(' ');
 
@@ -80,9 +81,12 @@ export function ProgressBar({
   );
 }
 
+export const speechSupported = () => typeof window !== 'undefined' && 'speechSynthesis' in window;
+
+/** Hidden when the learner turns pronunciation off, and where the browser can't speak. */
 export function SpeakButton({ text, className }: { text: string; className?: string }) {
-  const supported = typeof window !== 'undefined' && 'speechSynthesis' in window;
-  if (!supported) return null;
+  const { pronunciation } = useSettings();
+  if (!speechSupported() || pronunciation === 'hide') return null;
   return (
     <button
       type="button"
