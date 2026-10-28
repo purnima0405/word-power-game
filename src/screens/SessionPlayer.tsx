@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState, type ReactNode } from 'react';
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { content, type Session } from '../content';
 import { FamilyTree, highlightRoot } from '../components/FamilyTree';
@@ -62,9 +62,13 @@ function SessionPlayer({ session }: { session: Session }) {
   const navigate = useNavigate();
   const progress = useProgress();
   const run = progress.runs[session.id];
+  // Set once the last step is done. Finishing removes the run at once, but the move to the results
+  // page lands a moment later; this stops the player starting a fresh run in between. It lives only
+  // as long as this player: opening the session again mounts a new one, which starts a run as usual.
+  const finished = useRef(false);
 
   useEffect(() => {
-    if (!run) startRun(session.id, newSeed());
+    if (!run && !finished.current) startRun(session.id, newSeed());
   }, [run, session.id]);
 
   const plan = useMemo(() => (run ? planSession(session, run.seed) : null), [session, run?.seed]);
@@ -102,6 +106,7 @@ function SessionPlayer({ session }: { session: Session }) {
     if (step.type === 'word') markSeen([step.wordId]);
 
     if (index >= plan.steps.length - 1) {
+      finished.current = true;
       completeSession(session.id, scoreSession(plan, answers));
       navigate(`/session/${session.number}/results`, { replace: true });
       return;
