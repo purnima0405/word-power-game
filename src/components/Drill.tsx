@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, type ReactNode } from 'react';
 import { QuestionView } from './questions';
 import { Arrow, Button, ButtonLink, Eyebrow, ProgressBar } from './ui';
 import type { Question } from '../engine/questions';
@@ -10,6 +10,7 @@ export function Drill({
   context,
   questions,
   review,
+  summary,
   onRestart,
 }: {
   title: string;
@@ -17,6 +18,8 @@ export function Drill({
   context: string;
   questions: Question[];
   review?: boolean;
+  /** Shown under the score once the run is over — e.g. which words Review cleared. */
+  summary?: ReactNode;
   onRestart: () => void;
 }) {
   const [index, setIndex] = useState(0);
@@ -37,6 +40,7 @@ export function Drill({
         <p className="mt-4 font-serif text-[21px] italic text-ink-soft">
           {ratio === 1 ? 'Flawless.' : ratio >= 0.7 ? 'Solid work.' : 'Every miss is one more look — that is how it sticks.'}
         </p>
+        {summary}
         <div className="mt-10 flex flex-col gap-3 border-t border-ink pt-7 sm:flex-row">
           <Button onClick={onRestart} className="sm:min-w-48">
             {review ? 'Review again' : 'Play again'} <Arrow />

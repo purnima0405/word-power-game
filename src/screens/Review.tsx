@@ -1,14 +1,17 @@
-import { useState } from 'react';
+import { useState, type ReactNode } from 'react';
 import { content, headword } from '../content';
 import { Drill } from '../components/Drill';
 import { Arrow, Button, ButtonLink, Eyebrow, cx } from '../components/ui';
-import { ratio } from '../config/mastery';
+import { WEAK_SKILL_BELOW, ratio } from '../config/mastery';
 import { contextQuestion, buildQuestion, meaningQuestion, reverseQuestion, type Question } from '../engine/questions';
 import { createRng, newSeed, shuffle, type Rng } from '../engine/rng';
 import { SKILL_LABELS, sessionsWeakIn, skillProfile, weakSkills, type Skill } from '../engine/skills';
 import { unlockedWordIds, useProgress, weakWordIds, type Progress } from '../state/progress';
 
 const MAX_WORDS = 10;
+
+/** The skills a review can be shaped around (see questionsFor); Challenge has no questions of its own. */
+const PRACTISABLE: Skill[] = ['meaning', 'practice', 'recall'];
 
 /**
  * Supplementary practice. It never moves the learner forward or back in the book.
@@ -17,19 +20,26 @@ const MAX_WORDS = 10;
 export function Review() {
   const progress = useProgress();
   const plan = reviewPlan(progress);
-  const [questions, setQuestions] = useState<Question[] | null>(null);
+  // A started review is fixed: its questions, its words, and which were marked before it began.
+  const [round, setRound] = useState<{ questions: Question[]; context: string; wordIds: string[]; weakBefore: string[] } | null>(null);
 
-  if (questions) {
+  if (round) {
     return (
       <Drill
         title="Review"
-        context={plan.focus ? `Focus: ${SKILL_LABELS[plan.focus].name}` : 'Words you struggled with'}
-        questions={questions}
+        context={round.context}
+        questions={round.questions}
         review
-        onRestart={() => setQuestions(null)}
+        summary={<ReviewOutcome wordIds={round.wordIds} weakBefore={round.weakBefore} />}
+        onRestart={() => setRound(null)}
       />
     );
   }
+
+  const start = (skill: Skill | null, context: string) =>
+    setRound({ questions: reviewQuestions(plan.wordIds, skill), context, wordIds: plan.wordIds, weakBefore: plan.weak.filter((id) => plan.wordIds.includes(id)) });
+  const missed = plan.wordIds.filter((id) => plan.weak.includes(id));
+  const strengthen = plan.wordIds.filter((id) => !plan.weak.includes(id));
 
   const nothing = !plan.wordIds.length;
   return (
@@ -61,21 +71,43 @@ export function Review() {
 
         {!nothing && (
           <>
-            <Button className="mt-8 w-full sm:w-auto sm:min-w-56" onClick={() => setQuestions(reviewQuestions(plan.wordIds, plan.focus))}>
+            <Button
+              className="mt-8 w-full sm:w-auto sm:min-w-56"
+              onClick={() => start(plan.focus, plan.focus ? `Focus: ${SKILL_LABELS[plan.focus].name}` : 'Words you struggled with')}
+            >
               Start review <Arrow />
             </Button>
+            <div className="mt-6" role="group" aria-labelledby="one-skill">
+              <p id="one-skill" className="text-[14px] text-muted">
+                Or practise one skill only, with the same words:
+              </p>
+              <div className="mt-2 flex flex-wrap gap-2">
+                {PRACTISABLE.map((k) => (
+                  <Button key={k} variant="secondary" className="h-11 px-4 text-[14px]" onClick={() => start(k, `Practising: ${SKILL_LABELS[k].name}`)}>
+                    {SKILL_LABELS[k].name}
+                  </Button>
+                ))}
+              </div>
+            </div>
             <Eyebrow className="mt-10">In this review</Eyebrow>
-            <ul className="mt-3 border-t border-ink">
-              {plan.wordIds.map((id) => {
-                const w = content.word(id);
-                return (
-                  <li key={id} className="flex items-baseline justify-between gap-4 border-b border-line py-3">
-                    <span className="font-serif text-[19px]">{w.word}</span>
-                    <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-muted">Session {content.sessionOfWord(id).number}</span>
-                  </li>
-                );
-              })}
-            </ul>
+            {missed.length > 0 && (
+              <ReviewGroup heading="Missed — marked for review">
+                {missed.map((id) => (
+                  <ReviewItem key={id} id={id} reason={missedReason(progress, id)} />
+                ))}
+              </ReviewGroup>
+            )}
+            {plan.focus && strengthen.length > 0 && (
+              <ReviewGroup heading={`To strengthen your ${SKILL_LABELS[plan.focus].name.toLowerCase()}`}>
+                {strengthen.map((id) => (
+                  <ReviewItem
+                    key={id}
+                    id={id}
+                    reason={`${SKILL_LABELS[plan.focus!].name} was below ${Math.round(WEAK_SKILL_BELOW * 100)}% in Session ${content.sessionOfWord(id).number}`}
+                  />
+                ))}
+              </ReviewGroup>
+            )}
           </>
         )}
         {nothing && (
@@ -96,10 +128,19 @@ export function Review() {
   );
 }
 
-function SkillBars({ profile, focus }: { profile: ReturnType<typeof skillProfile>; focus: Skill | null }) {
+/** One bar per skill that has answers; the focus skill is marked in words as well as colour. */
+export function SkillBars({
+  profile,
+  focus,
+  label = 'Your skills so far',
+}: {
+  profile: ReturnType<typeof skillProfile>;
+  focus: Skill | null;
+  label?: string;
+}) {
   return (
     <div>
-      <Eyebrow>Your skills so far</Eyebrow>
+      <Eyebrow>{label}</Eyebrow>
       <dl className="mt-4">
         {(Object.keys(SKILL_LABELS) as Skill[]).map((k) => {
           const r = ratio(profile[k]);
@@ -121,6 +162,62 @@ function SkillBars({ profile, focus }: { profile: ReturnType<typeof skillProfile
         })}
       </dl>
     </div>
+  );
+}
+
+function ReviewGroup({ heading, children }: { heading: string; children: ReactNode }) {
+  return (
+    <section className="mt-5" aria-label={heading}>
+      <h2 className="font-serif text-[16px] italic text-ink-soft">{heading}</h2>
+      <ul className="mt-2 border-t border-ink">{children}</ul>
+    </section>
+  );
+}
+
+function ReviewItem({ id, reason }: { id: string; reason: string }) {
+  return (
+    <li className="flex flex-col gap-0.5 border-b border-line py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4">
+      <span className="font-serif text-[19px]">{content.word(id).word}</span>
+      <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-muted">{reason}</span>
+    </li>
+  );
+}
+
+/** Why a marked word is here, from its stored counts only. Exported for tests. */
+export function missedReason(p: Progress, id: string) {
+  const w = p.words[id];
+  const parts = [`Session ${content.sessionOfWord(id).number}`];
+  if (w?.wrong) parts.push(`missed ${w.wrong === 1 ? 'once' : `${w.wrong} times`}`);
+  // While a word is marked, only Review answers build its streak; two in a row clear it.
+  if (w?.weak && w.streak === 1) parts.push('one more right answer clears it');
+  return parts.join(' · ');
+}
+
+/** What a finished review changed, read from progress after the last answer. Exported for tests. */
+export function reviewOutcome(p: Progress, wordIds: string[], weakBefore: string[]) {
+  const isWeak = (id: string) => !!p.words[id]?.weak;
+  return {
+    cleared: weakBefore.filter((id) => !isWeak(id)),
+    stillMarked: weakBefore.filter(isWeak),
+    newlyMarked: wordIds.filter((id) => !weakBefore.includes(id) && isWeak(id)),
+  };
+}
+
+function ReviewOutcome({ wordIds, weakBefore }: { wordIds: string[]; weakBefore: string[] }) {
+  const { cleared, stillMarked, newlyMarked } = reviewOutcome(useProgress(), wordIds, weakBefore);
+  const names = (ids: string[]) => ids.map((id) => content.word(id).word).join(', ');
+  const lines = [
+    cleared.length > 0 && `Cleared (two right in a row): ${names(cleared)}.`,
+    stillMarked.length > 0 && `Still marked for review: ${names(stillMarked)}.`,
+    newlyMarked.length > 0 && `Newly marked after a miss: ${names(newlyMarked)}.`,
+  ].filter(Boolean);
+  if (!lines.length) return null;
+  return (
+    <ul className="mt-6 space-y-2 border-l-2 border-line-strong pl-4 font-serif text-[17px] leading-relaxed text-ink-soft">
+      {lines.map((l) => (
+        <li key={l as string}>{l}</li>
+      ))}
+    </ul>
   );
 }
 

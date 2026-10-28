@@ -2,13 +2,14 @@ import { useMemo, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { content, distinctWordCount } from '../content';
 import { FolioStrip, PartProgress, Ribbon, SessionContents } from '../components/book';
-import { Arrow, ButtonLink, Eyebrow, cx } from '../components/ui';
+import { Arrow, ButtonLink, Eyebrow, Lock, cx } from '../components/ui';
 import { minutesLeftInPart, partAt, partsOf } from '../engine/parts';
 import { SKILL_LABELS, skillProfile, weakSkills } from '../engine/skills';
 import { planSession } from '../engine/steps';
 import {
   completedSessionNumbers,
   currentSessionNumber,
+  sessionStatus,
   unlockedWordIds,
   useProgress,
   weakWordIds,
@@ -113,6 +114,7 @@ export function Home() {
           </p>
           <FolioStrip progress={progress} current={current} className="mt-4" />
         </Margin>
+        <ChapterNote current={current} />
         <ReviewNote />
         <MapNote />
         <QuickPlayNote completed={completed} />
@@ -177,6 +179,58 @@ function QuietLink({ children }: { children: ReactNode }) {
     <span className="mt-3 inline-flex items-center gap-1.5 font-sans text-[14px] font-semibold text-accent">
       {children} <Arrow className="transition group-hover:translate-x-0.5" />
     </span>
+  );
+}
+
+/** The sessions of the chapter being read, as the book groups them. */
+function ChapterNote({ current }: { current: number }) {
+  const progress = useProgress();
+  const chapter = content.chapter(content.book.outline[current - 1].chapter);
+  if (!chapter) return null;
+  return (
+    <Margin label="In this chapter" side="full">
+      <ol className="border-t border-line" aria-label={`Chapter ${chapter.number} sessions`}>
+        {chapter.sessionNumbers.map((n) => {
+          const status = sessionStatus(progress, n);
+          const s = content.sessionByNumber(n);
+          const playable = !!s && (status === 'completed' || status === 'current');
+          const body = (
+            <>
+              <span className={cx('w-6 shrink-0 font-mono text-[12px]', n === current ? 'text-accent' : 'text-muted')}>{String(n).padStart(2, '0')}</span>
+              <span className={cx('min-w-0 flex-1 font-serif text-[16px] leading-snug', !playable && 'text-muted', n === current && 'italic')}>
+                {s?.title ?? `Session ${n}`}
+              </span>
+              {status === 'completed' ? (
+                <span aria-label="finished" className="text-ink">
+                  ✓
+                </span>
+              ) : n === current ? (
+                <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-accent">now</span>
+              ) : (
+                <Lock className="shrink-0 text-muted" />
+              )}
+            </>
+          );
+          const row = 'flex items-baseline gap-3 border-b border-line py-2.5';
+          return (
+            <li key={n}>
+              {playable ? (
+                <Link to={`/session/${n}`} aria-current={n === current ? 'step' : undefined} className={cx(row, 'transition-colors hover:bg-ink/[0.03]')}>
+                  {body}
+                </Link>
+              ) : (
+                <div className={row} aria-disabled>
+                  {body}
+                </div>
+              )}
+            </li>
+          );
+        })}
+      </ol>
+      <Link to="/learn" className="mt-3 inline-flex items-center gap-1.5 font-sans text-[14px] font-semibold text-accent">
+        All {content.totalSessions} sessions <Arrow />
+      </Link>
+    </Margin>
   );
 }
 

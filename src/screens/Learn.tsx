@@ -22,6 +22,29 @@ export function Learn() {
           {done} of {content.totalSessions} sessions read
         </p>
         <FolioStrip progress={progress} current={current} className="mt-3 max-w-[560px]" />
+        {/* The key to the rows below; each mark here is the one the rows use. */}
+        <ul aria-label="Key" className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-[13px] text-muted">
+          <li className="flex items-center gap-2">
+            <span aria-hidden className="text-ink">
+              ✓
+            </span>
+            Finished
+          </li>
+          <li className="flex items-center gap-2">
+            <Ribbon className="h-[14px] w-[6px]" />
+            Reading now
+          </li>
+          <li className="flex items-center gap-2">
+            <span aria-hidden className="font-mono text-accent">
+              §
+            </span>
+            Comprehensive test
+          </li>
+          <li className="flex items-center gap-2">
+            <Lock />
+            Not yet reached
+          </li>
+        </ul>
       </div>
 
       <div className="mt-12 space-y-12">
@@ -51,7 +74,16 @@ export function Learn() {
                         {s ? s.title : review ? 'Comprehensive Review' : `Session ${n}`}
                       </span>
                       {s?.subtitle && <span className="block font-serif text-[15px] italic leading-snug text-muted">{s.subtitle}</span>}
-                      {review && s && <span className="block font-mono text-[11px] uppercase tracking-[0.08em] text-accent">Comprehensive Review</span>}
+                      {review && s && (
+                        <span className="block font-mono text-[11px] uppercase tracking-[0.08em] text-accent">
+                          <span aria-hidden>§ </span>Comprehensive Review
+                        </span>
+                      )}
+                      {s && status !== 'completed' && s.wordIds.length > 0 && (
+                        <span className="block font-mono text-[11px] uppercase tracking-[0.08em] text-muted">
+                          {s.wordIds.length} words
+                        </span>
+                      )}
                       {status === 'unavailable' && <span className="block text-[13px] text-muted">Unlocked · content not imported yet</span>}
                     </span>
                     <span className="flex shrink-0 items-center gap-3">

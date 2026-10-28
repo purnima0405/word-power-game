@@ -1,11 +1,14 @@
-import { Navigate, useParams } from 'react-router-dom';
+import type { ReactNode } from 'react';
+import { Link, Navigate, useParams } from 'react-router-dom';
 import { content } from '../content';
 import { Ribbon } from '../components/book';
 import { Arrow, ButtonLink, Eyebrow, ProgressBar, cx } from '../components/ui';
 import { masteryLevel, ratio } from '../config/mastery';
 import type { SessionResult, Tally } from '../engine/scoring';
-import { SKILL_LABELS, resultSkills, weakSkills } from '../engine/skills';
-import { useProgress } from '../state/progress';
+import { SKILL_LABELS, resultSkills, weakSkills, type Skill } from '../engine/skills';
+import { completedSessionNumbers, useProgress } from '../state/progress';
+import { rangeLabel } from './Home';
+import { SkillBars } from './Review';
 
 /** The close of a session: one bar, one plain word, what to look at again, and what comes next. */
 export function SessionResults() {
@@ -21,6 +24,50 @@ export function SessionResults() {
   const nextSession = next ? content.sessionByNumber(next) : undefined;
   const level = masteryLevel(r.mastery);
   const lagging = isReview ? undefined : weakSkills(resultSkills(r))[0];
+  // Missed words that are still marked for review now (Review may since have cleared some).
+  const stillWeak = r.weakWordIds.filter((id) => progress.words[id]?.weak);
+  const played = completedSessionNumbers(progress);
+  // What comes next, in order; a step that doesn't apply is left out, and the numbering follows.
+  const nextSteps: ReactNode[] = [];
+  if (next && nextSession)
+    nextSteps.push(
+      <>
+        <p className="font-serif text-[17px] text-ink-soft">
+          Read on: Session {next}, <i>{nextSession.title}</i>.
+        </p>
+        <ButtonLink to={`/session/${next}`} className="mt-3 h-[58px] px-8 text-[16px]">
+          {content.book.outline[next - 1].kind === 'test' ? `Begin the Comprehensive Review` : `Begin Session ${next}`} <Arrow />
+        </ButtonLink>
+      </>,
+    );
+  if (stillWeak.length)
+    nextSteps.push(
+      <>
+        <p className="font-serif text-[17px] text-ink-soft">
+          {stillWeak.length} {stillWeak.length === 1 ? 'word' : 'words'} from this session {stillWeak.length === 1 ? 'is' : 'are'} marked for review.
+        </p>
+        <ButtonLink to="/review" variant="secondary" className="mt-3">
+          Review these words
+        </ButtonLink>
+      </>,
+    );
+  if (played.length)
+    nextSteps.push(
+      <>
+        <p className="font-serif text-[17px] text-ink-soft">
+          Quick Play: ten mixed questions from Session{played.length > 1 ? 's' : ''} {rangeLabel(played)}.
+        </p>
+        <StepLink to="/play">Play a round</StepLink>
+      </>,
+    );
+  // Comprehensive tests and drill-only sessions (e.g. 18, 37) have no words of their own to see.
+  if (session.wordIds.length)
+    nextSteps.push(
+      <>
+        <p className="font-serif text-[17px] text-ink-soft">See this session’s words in their root families.</p>
+        <StepLink to="/map">Open the Word Map</StepLink>
+      </>,
+    );
 
   return (
     <div className="grid gap-12 pb-8 lg:grid-cols-12 lg:gap-0">
@@ -73,19 +120,18 @@ export function SessionResults() {
           )}
         </div>
 
-        {/* What comes next. */}
-        <div className="mt-11 flex flex-col gap-3 sm:ml-[38px] sm:flex-row sm:flex-wrap sm:items-center">
-          {next && nextSession && (
-            <ButtonLink to={`/session/${next}`} className="h-[58px] px-8 text-[16px]">
-              {content.book.outline[next - 1].kind === 'test' ? `Begin the Comprehensive Review` : `Begin Session ${next}`} <Arrow />
-            </ButtonLink>
-          )}
-          {r.weakWordIds.length > 0 && (
-            <ButtonLink to="/review" variant="secondary">
-              Review these words
-            </ButtonLink>
-          )}
-          <ButtonLink to="/" variant="ghost">
+        {/* What comes next, in order. */}
+        <div className="mt-11 sm:ml-[38px]">
+          <Eyebrow>What next</Eyebrow>
+          <ol className="mt-3 border-t border-ink">
+            {nextSteps.map((body, i) => (
+              <li key={i} className="flex gap-4 border-b border-line py-4">
+                <span className="w-6 shrink-0 pt-1 font-mono text-[12px] text-muted">{String(i + 1).padStart(2, '0')}</span>
+                <div className="min-w-0">{body}</div>
+              </li>
+            ))}
+          </ol>
+          <ButtonLink to="/" variant="ghost" className="mt-5">
             Back to home
           </ButtonLink>
         </div>
@@ -99,7 +145,7 @@ export function SessionResults() {
 
       {/* Margin: the details, if wanted, and what was added to the map. */}
       <aside className="border-t border-ink pt-6 lg:col-span-4 lg:col-start-9 lg:border-l lg:border-t-0 lg:border-line lg:pl-10 lg:pt-0">
-        {isReview ? <ReviewBreakdown r={r} /> : <LessonBreakdown r={r} />}
+        {isReview ? <ReviewBreakdown r={r} /> : <LessonBreakdown r={r} lagging={lagging} />}
         {nextSession && (
           <div className="mt-8 hidden border-t border-line pt-6 lg:block">
             <Eyebrow>Next</Eyebrow>
@@ -112,10 +158,19 @@ export function SessionResults() {
   );
 }
 
-function LessonBreakdown({ r }: { r: SessionResult }) {
+function StepLink({ to, children }: { to: string; children: ReactNode }) {
+  return (
+    <Link to={to} className="mt-2 inline-flex items-center gap-1.5 font-sans text-[14px] font-semibold text-accent hover:underline">
+      {children} <Arrow />
+    </Link>
+  );
+}
+
+function LessonBreakdown({ r, lagging }: { r: SessionResult; lagging?: Skill }) {
   return (
     <div>
-      <Eyebrow>Added to your map</Eyebrow>
+      <SkillBars profile={resultSkills(r)} focus={lagging ?? null} label="This session’s skills" />
+      <Eyebrow className="mt-8">Added to your map</Eyebrow>
       <p className="mt-2 font-serif text-[19px]">
         {r.wordsLearned} words{r.totalRoots ? ` · ${r.totalRoots} roots` : ''}
       </p>

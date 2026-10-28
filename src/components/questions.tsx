@@ -17,6 +17,30 @@ export interface QuestionProps<Q extends Question = Question> {
 
 const record = (q: Question, correct: boolean): AnswerRecord => ({ correct, missedWordIds: correct ? [] : q.wordIds });
 
+/** Keys typed into a field belong to the field, never to a shortcut. */
+export function isTypingTarget(target: EventTarget | null) {
+  const el = target as HTMLElement | null;
+  return !!el && (el.isContentEditable || ['INPUT', 'TEXTAREA', 'SELECT'].includes(el.tagName));
+}
+
+/** Letter keys for a yes/no question's two answers, only where its labels make them unambiguous. */
+export function yesNoKeys(labels: [string, string] = ['Yes', 'No']): [string, string] | null {
+  const [a, b] = labels.map((l) => l.toLowerCase());
+  if (a === 'yes' && b === 'no') return ['y', 'n'];
+  if (a === 'true' && b === 'false') return ['t', 'f'];
+  return null; // e.g. Same / Opposite: no letter keys
+}
+
+/** The answer keys a question supports, as the keys hint names them; null when it has none. */
+export function answerKeysLabel(q: Question): string | null {
+  if (q.kind === 'choice') return `1–${q.options.length}`;
+  if (q.kind === 'yesno') {
+    const keys = yesNoKeys(q.labels);
+    return keys ? `${keys[0].toUpperCase()} / ${keys[1].toUpperCase()}` : null;
+  }
+  return null;
+}
+
 export function QuestionView(props: QuestionProps) {
   const q = props.question;
   switch (q.kind) {
@@ -70,7 +94,7 @@ function ChoiceQuestion({ question: q, onComplete, continueLabel, onReveal }: Qu
   useEffect(() => {
     if (picked !== null) return;
     const onKey = (e: KeyboardEvent) => {
-      if (e.metaKey || e.ctrlKey || e.altKey || (e.target as HTMLElement)?.tagName === 'INPUT') return;
+      if (e.metaKey || e.ctrlKey || e.altKey || isTypingTarget(e.target)) return;
       const n = Number(e.key);
       if (n >= 1 && n <= q.options.length) pick(q.options[n - 1].id);
     };
@@ -115,6 +139,7 @@ function ChoiceQuestion({ question: q, onComplete, continueLabel, onReveal }: Qu
               role="listitem"
               disabled={picked !== null}
               onClick={() => pick(o.id)}
+              aria-keyshortcuts={String(i + 1)}
               aria-label={state === 'right' ? `${o.label} — correct answer` : state === 'wrong' ? `${o.label} — your answer, incorrect` : undefined}
               className={cx(
                 'group flex min-h-14 w-full items-baseline gap-4 border-b border-line px-1 py-3.5 text-left font-serif text-[18px] leading-snug transition-colors duration-150 sm:text-[19px]',
@@ -187,6 +212,26 @@ function YesNoQuestion({ question: q, onComplete, continueLabel, onReveal }: Que
   const correct = answer === q.answer;
   const word = q.wordIds.length ? content.word(q.wordIds[0]) : undefined;
   const [yes, no] = q.labels ?? ['Yes', 'No'];
+  const keys = yesNoKeys(q.labels);
+  const choose = (v: boolean) => {
+    if (answer !== null) return;
+    setAnswer(v);
+    onReveal?.();
+  };
+
+  // Y/N or T/F answer (desktop), when the labels make the letters unambiguous.
+  useEffect(() => {
+    if (answer !== null || !keys) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.metaKey || e.ctrlKey || e.altKey || e.repeat || isTypingTarget(e.target)) return;
+      const k = e.key.toLowerCase();
+      if (k === keys[0]) choose(true);
+      else if (k === keys[1]) choose(false);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [answer, keys?.[0], keys?.[1]]);
+
   return (
     <div>
       <Eyebrow>
@@ -200,10 +245,8 @@ function YesNoQuestion({ question: q, onComplete, continueLabel, onReveal }: Que
             <button
               key={String(v)}
               disabled={answer !== null}
-              onClick={() => {
-                setAnswer(v);
-                onReveal?.();
-              }}
+              onClick={() => choose(v)}
+              aria-keyshortcuts={keys ? (v ? keys[0] : keys[1]).toUpperCase() : undefined}
               className={cx(
                 'flex h-16 items-center justify-center gap-2 rounded-[2px] border font-serif text-[21px] transition-colors duration-150',
                 state === 'idle' && 'border-ink hover:bg-accent-soft/50',

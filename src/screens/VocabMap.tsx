@@ -19,6 +19,9 @@ export function VocabMap() {
   const unlocked = useMemo(() => new Set(unlockedWordIds(progress)), [progress]);
   const reached = currentSessionNumber(progress);
   const [selected, setSelected] = useState<Selected>(null);
+  // Display only: which reached session to show, and how. Nothing here is saved.
+  const [only, setOnly] = useState<string>('all');
+  const [view, setView] = useState<'chart' | 'list'>('chart');
 
   // Roots grouped by the session that teaches them; only families with an unlocked member.
   // A session's roots appear once the learner has met that session's own words
@@ -55,6 +58,10 @@ export function VocabMap() {
     requestAnimationFrame(() => document.getElementById('map-entry')?.scrollIntoView({ behavior: motionReduced() ? 'auto' : 'smooth', block: 'nearest' }));
   }, [selected]);
 
+  // Every root family on the map: the only roots an entry may point to.
+  const shownRoots = useMemo(() => new Set(sections.flatMap((s) => s.families.map((f) => f.root.id))), [sections]);
+  const visible = only === 'all' ? sections : sections.filter((s) => s.session.id === only);
+
   const wordCount = distinctWordCount([...unlocked]);
   // The furthest session the learner has actually met words from.
   const lastSession = Math.max(0, ...[...unlocked].map((id) => content.sessionOfWord(id).number));
@@ -86,8 +93,42 @@ export function VocabMap() {
           {wordCount} words · {rootCount} root {rootCount === 1 ? 'family' : 'families'} · {lastSession > 1 ? `Sessions 1–${lastSession}` : 'Session 1'}
         </p>
 
+        <div className="mt-8 flex flex-wrap items-end justify-between gap-4 border-y border-line py-4">
+          <label className="flex flex-wrap items-center gap-3">
+            <span className="font-mono text-[11px] font-medium uppercase tracking-[0.08em] text-muted">Show</span>
+            <select
+              value={only}
+              onChange={(e) => setOnly(e.target.value)}
+              className="h-10 max-w-[260px] rounded-[2px] border border-ink bg-card px-3 font-sans text-[14px] text-ink"
+            >
+              <option value="all">All sessions</option>
+              {sections.map(({ session }) => (
+                <option key={session.id} value={session.id}>
+                  Session {session.number} · {session.title}
+                </option>
+              ))}
+            </select>
+          </label>
+          <div role="group" aria-label="View" className="grid grid-cols-2 border border-ink">
+            {(['chart', 'list'] as const).map((v) => (
+              <button
+                key={v}
+                type="button"
+                aria-pressed={view === v}
+                onClick={() => setView(v)}
+                className={cx(
+                  'h-10 px-4 font-sans text-[14px] font-medium transition-colors first:border-r first:border-ink',
+                  view === v ? 'bg-ink text-paper' : 'hover:bg-ink/5',
+                )}
+              >
+                {v === 'chart' ? 'Chart' : 'List'}
+              </button>
+            ))}
+          </div>
+        </div>
+
         <div className="mt-10 space-y-14">
-          {sections.map(({ session, families, loose }) => (
+          {visible.map(({ session, families, loose }) => (
             <section key={session.id} aria-labelledby={`map-${session.id}`}>
               <div className="flex items-baseline gap-3 border-b border-ink pb-2">
                 <span className="font-mono text-[12px] text-muted">{String(session.number).padStart(2, '0')}</span>
@@ -96,7 +137,11 @@ export function VocabMap() {
                 </h2>
               </div>
 
-              {families.length > 0 && (
+              {families.length > 0 && view === 'list' && (
+                <FamilyList families={families} unlocked={unlocked} selected={selected} onSelect={setSelected} />
+              )}
+
+              {families.length > 0 && view === 'chart' && (
                 <div className="mt-8 grid gap-x-10 gap-y-10 sm:grid-cols-2 xl:grid-cols-3">
                   {families.map(({ root, members }) => (
                     <Family
@@ -140,7 +185,7 @@ export function VocabMap() {
               {/* Phones: the selected entry opens inline under its session. */}
               {selected && inSession(selected, families, loose) && (
                 <div id="map-entry" className="mt-6 scroll-mt-24 border-t border-line pt-5 lg:hidden">
-                  <Entry selected={selected} reached={reached} unlocked={unlocked} onSelect={setSelected} />
+                  <Entry selected={selected} reached={reached} unlocked={unlocked} shownRoots={shownRoots} onSelect={setSelected} />
                 </div>
               )}
             </section>
@@ -156,7 +201,7 @@ export function VocabMap() {
       <aside className="hidden lg:col-span-4 lg:col-start-9 lg:block lg:border-l lg:border-line lg:pl-10">
         <div className="sticky top-24">
           {selected ? (
-            <Entry selected={selected} reached={reached} unlocked={unlocked} onSelect={setSelected} />
+            <Entry selected={selected} reached={reached} unlocked={unlocked} shownRoots={shownRoots} onSelect={setSelected} />
           ) : (
             <div>
               <Eyebrow>How to read the chart</Eyebrow>
@@ -173,6 +218,58 @@ export function VocabMap() {
         </div>
       </aside>
     </div>
+  );
+}
+
+/** The same families as the chart, one line each: the root, then the words built on it. */
+function FamilyList({
+  families,
+  unlocked,
+  selected,
+  onSelect,
+}: {
+  families: { root: Root; members: Word[] }[];
+  unlocked: Set<string>;
+  selected: Selected;
+  onSelect: (s: Selected) => void;
+}) {
+  return (
+    <ul className="mt-5 border-t border-ink">
+      {families.map(({ root, members }) => {
+        const rootSelected = selected?.kind === 'root' && selected.id === root.id;
+        const ahead = root.wordIds.filter((id) => !unlocked.has(id)).length;
+        return (
+          <li key={root.id} className="border-b border-line py-3 sm:flex sm:items-baseline sm:gap-6">
+            <button
+              onClick={() => onSelect({ kind: 'root', id: root.id })}
+              aria-pressed={rootSelected}
+              className={cx('-ml-1.5 shrink-0 px-1.5 text-left transition-colors sm:w-52', rootSelected ? 'bg-accent-soft' : 'hover:bg-ink/[0.03]')}
+            >
+              <span className="font-display text-[22px] leading-tight">{root.value}</span>{' '}
+              <span className="font-serif text-[14px] italic text-accent">{root.meaning}</span>
+            </button>
+            <p className="mt-1 font-serif text-[16px] leading-[1.9] sm:mt-0">
+              {members.map((w, i) => {
+                const isSel = selected?.kind === 'word' && selected.id === w.id;
+                return (
+                  <span key={w.id}>
+                    {i > 0 && <span className="text-muted"> · </span>}
+                    <button
+                      onClick={() => onSelect({ kind: 'word', id: w.id })}
+                      aria-pressed={isSel}
+                      className={cx('underline decoration-line-strong decoration-1 underline-offset-4 transition-colors hover:decoration-accent', isSel && 'bg-accent-soft decoration-accent')}
+                    >
+                      {w.word}
+                    </button>
+                  </span>
+                );
+              })}
+              {ahead > 0 && <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-muted"> · + {ahead} more ahead</span>}
+            </p>
+          </li>
+        );
+      })}
+    </ul>
   );
 }
 
@@ -260,11 +357,14 @@ function Entry({
   selected,
   reached,
   unlocked,
+  shownRoots,
   onSelect,
 }: {
   selected: NonNullable<Selected>;
   reached: number;
   unlocked: Set<string>;
+  /** Roots whose families are on the map; nothing else may be named. */
+  shownRoots: Set<string>;
   onSelect: (s: Selected) => void;
 }) {
   if (selected.kind === 'word') {
@@ -292,6 +392,11 @@ function Entry({
   }
   const root = content.root(selected.id);
   const members = root.wordIds.map((w) => content.word(w)).filter((w) => unlocked.has(w.id));
+  // Other families on the map that share one of these words: the roots this one combines with.
+  const combines = [...shownRoots]
+    .filter((id) => id !== root.id)
+    .map((id) => ({ other: content.root(id), shared: members.filter((w) => content.root(id).wordIds.includes(w.id)) }))
+    .filter((c) => c.shared.length > 0);
   return (
     <div>
       <Eyebrow>
@@ -313,6 +418,22 @@ function Entry({
           </li>
         ))}
       </ul>
+      {combines.length > 0 && (
+        <>
+          <Eyebrow className="mt-7">Combines with</Eyebrow>
+          <ul className="mt-2 border-t border-line">
+            {combines.map(({ other, shared }) => (
+              <li key={other.id} className="border-b border-line py-2.5">
+                <button className="font-serif text-[17px] text-accent underline-offset-2 hover:underline" onClick={() => onSelect({ kind: 'root', id: other.id })}>
+                  {other.value}
+                </button>{' '}
+                <span className="font-serif text-[14px] italic text-muted">{other.meaning}</span>
+                <span className="block font-serif text-[14px] text-ink-soft">in {shared.map((w) => w.word).join(', ')}</span>
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
     </div>
   );
 }

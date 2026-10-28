@@ -6,6 +6,7 @@
  * Boundaries follow the book: each numbered ORIGINS heading, the start of the
  * book's exercises ("Using the words"), the app's recall block, the challenge.
  */
+import type { AnswerRecord } from './scoring';
 import { stepSeconds, type SessionPlan, type Step } from './steps';
 
 export interface Part {
@@ -126,4 +127,27 @@ export function partAt(parts: Part[], index: number): Part | undefined {
 export function minutesLeftInPart(plan: SessionPlan, part: Part, index: number) {
   const secs = plan.steps.slice(Math.max(index, part.start), part.end).reduce((t, s) => t + stepSeconds(s), 0);
   return Math.max(1, Math.round(secs / 60));
+}
+
+/** What a finished part amounts to, from the answers saved in the run. Nothing is estimated. */
+export interface PartFigures {
+  /** Words the part introduced, in order. */
+  wordIds: string[];
+  /** Questions answered in the part. */
+  answered: number;
+  /** Of those, answered correctly at the first attempt (as scored). */
+  rightFirstTime: number;
+  /** Words missed in the part — each was marked for Review when it was missed. */
+  toReview: string[];
+}
+
+export function partFigures(plan: SessionPlan, part: Part, answers: Record<string, AnswerRecord>): PartFigures {
+  const steps = plan.steps.slice(part.start, part.end);
+  const records = steps.flatMap((s) => (s.type === 'question' && answers[s.key] ? [answers[s.key]] : []));
+  return {
+    wordIds: steps.flatMap((s) => (s.type === 'word' ? [s.wordId] : [])),
+    answered: records.length,
+    rightFirstTime: records.filter((r) => r.correct).length,
+    toReview: [...new Set(records.flatMap((r) => r.missedWordIds))],
+  };
 }

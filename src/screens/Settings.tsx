@@ -77,9 +77,35 @@ export function SettingsScreen() {
           saved={statusFor('pronunciation')}
         />
       </div>
+
+      {/* Help, not a hint: always here, whatever the keyboard-hints preference. */}
+      <section aria-labelledby="shortcuts-heading" className="mt-12">
+        <h2 id="shortcuts-heading" className="font-serif text-[20px] leading-snug">
+          Keyboard shortcuts
+        </h2>
+        <dl className="mt-4 border-t border-ink">
+          {SHORTCUTS.map(([keys, does]) => (
+            <div key={keys} className="flex items-baseline gap-5 border-b border-line py-3">
+              <dt className="w-20 shrink-0 font-mono text-[13px] text-ink">{keys}</dt>
+              <dd className="text-[14px] leading-relaxed text-ink-soft">{does}</dd>
+            </div>
+          ))}
+        </dl>
+        <p className="mt-3 text-[13px] leading-relaxed text-muted">
+          Same-or-opposite questions have no letter keys; use Tab to reach an answer, then Enter. Shortcuts never act while you are typing in a box.
+        </p>
+      </section>
     </div>
   );
 }
+
+const SHORTCUTS: [string, string][] = [
+  ['1 – 4', 'Choose a multiple-choice answer by its number'],
+  ['Y / N', 'Answer a yes-or-no question'],
+  ['T / F', 'Answer a true-or-false question'],
+  ['Enter', 'Check a typed answer, or continue once you’ve answered'],
+  ['Esc', 'Leave a session — your place is kept'],
+];
 
 function Choice<V extends string>({
   name,

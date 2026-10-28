@@ -2,10 +2,10 @@ import { useEffect, useMemo, useState, type ReactNode } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { content, type Session } from '../content';
 import { FamilyTree, highlightRoot } from '../components/FamilyTree';
-import { QuestionView } from '../components/questions';
+import { QuestionView, answerKeysLabel } from '../components/questions';
 import { PartProgress, Ribbon, SessionContents } from '../components/book';
 import { Arrow, Button, ButtonLink, Eyebrow, Lock, SpeakButton, cx } from '../components/ui';
-import { minutesLeftInPart, partAt, partsOf, type Part } from '../engine/parts';
+import { minutesLeftInPart, partAt, partFigures, partsOf, type Part } from '../engine/parts';
 import { newSeed } from '../engine/rng';
 import { scoreSession, type AnswerRecord } from '../engine/scoring';
 import { estimateMinutes, planSession, type SessionPlan, type Step } from '../engine/steps';
@@ -125,6 +125,7 @@ function SessionPlayer({ session }: { session: Session }) {
                 plan={plan}
                 parts={parts}
                 next={part}
+                answers={run.answers}
                 onReadOn={() => setCheckpointAt(null)}
                 onStop={() => navigate('/')}
               />
@@ -233,7 +234,8 @@ function SessionMargin({ plan, part, step, revealed }: { plan: SessionPlan; part
   }
   // The family is shown for a new word, and for single-word questions that reveal on answering.
   const familyStep = step.type === 'word' || (step.type === 'question' && (step.question.kind === 'choice' || step.question.kind === 'yesno') && step.question.wordIds.length === 1);
-  const keyed = step.type === 'question' && (step.question.kind === 'choice' || step.question.kind === 'yesno');
+  // Name only the answer keys this question really has (book choices have three options; Same / Opposite has none).
+  const answerKeys = step.type === 'question' ? answerKeysLabel(step.question) : null;
   const wordId = !familyStep ? undefined : 'wordId' in step && step.wordId ? step.wordId : step.type === 'question' ? step.question.wordIds[0] : undefined;
   const word = wordId ? content.word(wordId) : undefined;
   // Prefer the root the book introduces this word under; otherwise its largest family.
@@ -282,7 +284,7 @@ function SessionMargin({ plan, part, step, revealed }: { plan: SessionPlan; part
       {keyboardHints === 'show' && (
         <div className="mt-7 border-t border-line pt-6">
           <Eyebrow>Keys</Eyebrow>
-          <p className="mt-2 font-mono text-[12px] text-muted">{keyed ? '1–4 answer · ↵ continue · esc leave' : '↵ continue · esc leave'}</p>
+          <p className="mt-2 font-mono text-[12px] text-muted">{answerKeys ? `${answerKeys} answer · ↵ continue · esc leave` : '↵ continue · esc leave'}</p>
         </div>
       )}
     </aside>
@@ -575,23 +577,27 @@ function ReviewIntro({ plan, onStart }: { plan: SessionPlan; onStart: () => void
 /**
  * End of a part: a natural place to stop. Purely a screen state between two
  * existing steps — the session's order and the saved position are unchanged.
+ * Exported for tests.
  */
-function Checkpoint({
+export function Checkpoint({
   plan,
   parts,
   next,
+  answers,
   onReadOn,
   onStop,
 }: {
   plan: SessionPlan;
   parts: Part[];
   next: Part;
+  answers: Record<string, AnswerRecord>;
   onReadOn: () => void;
   onStop: () => void;
 }) {
   const done = parts[next.number - 2];
   const words = done ? plan.steps.slice(done.start, done.end).flatMap((s) => (s.type === 'word' ? [content.word(s.wordId).word] : [])) : [];
   const answered = done ? plan.steps.slice(done.start, done.end).filter((s) => s.type === 'question').length : 0;
+  const figures = done ? partFigures(plan, done, answers) : null;
   return (
     <div className="pt-4 sm:pt-10">
       <Eyebrow>
@@ -614,6 +620,28 @@ function Checkpoint({
           return `${title} — ${answered} question${answered === 1 ? '' : 's'} answered.`;
         })()}
       </p>
+      {figures && figures.answered > 0 && (
+        <dl className="mt-8 grid max-w-[560px] grid-cols-2 border-t border-ink">
+          <div className="border-b border-r border-line py-4 pr-4">
+            <dt className="font-mono text-[11px] uppercase tracking-[0.08em] text-muted">Right first time</dt>
+            <dd className="mt-1 font-serif text-[22px]">
+              {figures.rightFirstTime} <span className="text-[16px] text-muted">of {figures.answered}</span>
+            </dd>
+          </div>
+          <div className="border-b border-line py-4 pl-4">
+            <dt className="font-mono text-[11px] uppercase tracking-[0.08em] text-muted">Marked for review</dt>
+            <dd className="mt-1 font-serif text-[22px]">
+              {figures.toReview.length} <span className="text-[16px] text-muted">{figures.toReview.length === 1 ? 'word' : 'words'}</span>
+            </dd>
+            {figures.toReview.length > 0 && (
+              <dd className="mt-1 font-serif text-[14px] italic text-ink-soft">
+                {figures.toReview.slice(0, 6).map((id) => content.word(id).word).join(', ')}
+                {figures.toReview.length > 6 && ` +${figures.toReview.length - 6}`}
+              </dd>
+            )}
+          </div>
+        </dl>
+      )}
       <PartProgress parts={parts} index={next.start} className="mt-9 max-w-[560px]" label="Parts completed" />
       <p className="mt-3 font-mono text-[11px] uppercase tracking-[0.08em] text-muted">
         Next · Part {next.number} · {next.title} · ~{Math.max(1, Math.round(next.seconds / 60))} min
