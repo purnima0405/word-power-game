@@ -84,7 +84,7 @@ export function VocabMap() {
 
   return (
     <div className="grid gap-10 lg:grid-cols-12 lg:gap-0">
-      <section className="lg:col-span-8 lg:pr-12">
+      <section className="min-w-0 lg:col-span-8 lg:pr-12">
         <Eyebrow>
           <span className="mr-1.5 text-ink-soft">¶</span>Word map
         </Eyebrow>
