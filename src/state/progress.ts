@@ -3,7 +3,7 @@
  * replaying a session keeps the best mastery and never re-locks anything.
  */
 import { useSyncExternalStore } from 'react';
-import { content, type Content } from '../content';
+import { content, type Content, type Root, type Word } from '../content';
 import type { AnswerRecord, SessionResult } from '../engine/scoring';
 
 export const STORAGE_KEY = 'wpme.progress.v1';
@@ -211,6 +211,22 @@ export function completedSessionNumbers(p: Progress, c: Content = content) {
 export function unlockedWordIds(p: Progress, c: Content = content) {
   const done = new Set(completedSessionNumbers(p, c));
   return c.sessions.flatMap((s) => (done.has(s.number) ? s.wordIds : s.wordIds.filter((id) => p.words[id]?.seen)));
+}
+
+/**
+ * Roots the learner has reached, in book order, each with the family words they may see.
+ * The Word Map's rule: a root's teaching session counts once it is complete, or once one of
+ * that session's own words has been met (so a session in progress counts). A reached root
+ * may have no visible words yet; its family is only ever `root.wordIds ∩ unlockedWordIds`,
+ * so nothing from a session ahead is named. Roots are told apart by id, never by spelling.
+ */
+export function availableRoots(p: Progress, c: Content = content): { root: Root; family: Word[] }[] {
+  const unlocked = new Set(unlockedWordIds(p, c));
+  const reached = currentSessionNumber(p, c);
+  return c.sessions
+    .filter((s) => s.number < reached || s.wordIds.some((id) => unlocked.has(id)))
+    .flatMap((s) => c.rootsOf(s))
+    .map((root) => ({ root, family: root.wordIds.filter((id) => unlocked.has(id)).map((id) => c.word(id)) }));
 }
 
 export function weakWordIds(p: Progress, c: Content = content) {
