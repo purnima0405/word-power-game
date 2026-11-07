@@ -4,10 +4,25 @@ import { SpeakButton, cx } from './ui';
 /**
  * Everything the book says about a word, set as a dictionary entry:
  * headword · respelling · part of speech · definition · [etymology] · explanation · examples.
- * `upto` limits roots to sessions already reached.
+ * `upto` limits roots to sessions already reached; `rootIds`, when given, limits them further
+ * to these roots (the Word Map passes the roots the learner has reached).
  */
-export function WordDetail({ word, upto, compact, className }: { word: Word; upto: number; compact?: boolean; className?: string }) {
-  const roots = word.roots.map((id) => content.root(id)).filter((r) => content.session(r.sessionId)!.number <= upto);
+export function WordDetail({
+  word,
+  upto,
+  rootIds,
+  compact,
+  className,
+}: {
+  word: Word;
+  upto: number;
+  rootIds?: ReadonlySet<string>;
+  compact?: boolean;
+  className?: string;
+}) {
+  const roots = word.roots
+    .map((id) => content.root(id))
+    .filter((r) => content.session(r.sessionId)!.number <= upto && (!rootIds || rootIds.has(r.id)));
   const session = content.sessionOfWord(word.id);
   return (
     <div className={cx('animate-rise', className)}>

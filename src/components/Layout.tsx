@@ -14,7 +14,7 @@ const NAV = [
 export function Layout() {
   // Home uses the full 12-column page; other screens keep a reading measure.
   const path = useLocation().pathname;
-  const wide = path === '/' || path.endsWith('/results') || ['/map', '/review', '/play'].includes(path);
+  const wide = path === '/' || path.endsWith('/results') || path.startsWith('/learn/roots') || ['/map', '/review', '/play'].includes(path);
   return (
     <div className="min-h-dvh">
       {/* The running head: wordmark left, navigation right, an ink rule beneath. */}

@@ -11,12 +11,15 @@ export function FamilyTree({
   root,
   upto,
   visibleWordIds,
+  rootIds,
   onExplore,
 }: {
   root: Root;
   upto: number;
   /** Optionally restrict to these words (e.g. the vocabulary map only shows unlocked words). */
   visibleWordIds?: Set<string>;
+  /** Optionally restrict the roots a word's entry may name (see `WordDetail`). */
+  rootIds?: ReadonlySet<string>;
   onExplore?: (count: number) => void;
 }) {
   const family = content.familyOf(root.id, upto).filter((w) => !visibleWordIds || visibleWordIds.has(w.id));
@@ -65,7 +68,7 @@ export function FamilyTree({
               </button>
               {isOpen && (
                 <div className="border-b border-line bg-card px-4 py-4">
-                  <WordDetail word={w} upto={upto} />
+                  <WordDetail word={w} upto={upto} rootIds={rootIds} />
                 </div>
               )}
             </li>

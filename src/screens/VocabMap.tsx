@@ -1,10 +1,12 @@
 import { useEffect, useMemo, useState } from 'react';
+import { Link, useSearchParams } from 'react-router-dom';
 import { content, distinctWordCount, type Root, type Word } from '../content';
 import { motionReduced } from '../appearance';
 import { highlightRoot } from '../components/FamilyTree';
 import { WordDetail } from '../components/WordDetail';
-import { ButtonLink, Eyebrow, Lock, cx } from '../components/ui';
-import { currentSessionNumber, unlockedWordIds, useProgress } from '../state/progress';
+import { Arrow, ButtonLink, Eyebrow, Lock, cx } from '../components/ui';
+import { combinesWith, isAffix, type AvailableRoot } from '../engine/roots';
+import { availableRoots, currentSessionNumber, unlockedWordIds, useProgress } from '../state/progress';
 
 type Selected = { kind: 'root'; id: string } | { kind: 'word'; id: string } | null;
 
@@ -18,35 +20,42 @@ export function VocabMap() {
   const progress = useProgress();
   const unlocked = useMemo(() => new Set(unlockedWordIds(progress)), [progress]);
   const reached = currentSessionNumber(progress);
-  const [selected, setSelected] = useState<Selected>(null);
+  // `/map?root=<id>` opens on that root's entry, if its family is on the map.
+  const [params] = useSearchParams();
+  const [selected, setSelected] = useState<Selected>(() => {
+    const id = params.get('root');
+    return id && availableRoots(progress).some((r) => r.root.id === id && r.family.length > 0) ? { kind: 'root', id } : null;
+  });
   // Display only: which reached session to show, and how. Nothing here is saved.
   const [only, setOnly] = useState<string>('all');
   const [view, setView] = useState<'chart' | 'list'>('chart');
 
+  // Which roots are reached is decided by `availableRoots`: a session's roots appear once the
+  // learner has met that session's own words (its roots often reach back to earlier words,
+  // which must not reveal it early). Nothing on the map may name any other root.
+  const available = useMemo(() => availableRoots(progress), [progress]);
+  const availableIds = useMemo(() => new Set(available.map((r) => r.root.id)), [available]);
+
   // Roots grouped by the session that teaches them; only families with an unlocked member.
-  // A session's roots appear once the learner has met that session's own words
-  // (its roots often reach back to earlier words, which must not reveal it early).
   const sections = useMemo(() => {
-    const shown = content.sessions.filter((s) => s.number < reached || s.wordIds.some((id) => unlocked.has(id)));
-    const withFamilies = shown.map((s) => ({
-      session: s,
-      families: s.rootIds
-        .map((id) => content.root(id))
-        .map((root) => ({ root, members: root.wordIds.map((w) => content.word(w)).filter((w) => unlocked.has(w.id)) }))
-        .filter((f) => f.members.length > 0),
-    }));
-    // A word is "loose" if none of the families shown so far contains it.
-    const inShownFamily = new Set(withFamilies.flatMap((x) => x.families.flatMap((f) => f.members.map((w) => w.id))));
-    return withFamilies
-      .map((x) => ({ ...x, loose: x.session.wordIds.filter((id) => unlocked.has(id) && !inShownFamily.has(id)).map((id) => content.word(id)) }))
+    const families = available
+      .filter((f) => f.family.length > 0)
+      .map(({ root, family }) => ({ root, members: family }));
+    // A word is "loose" if none of the families shown contains it.
+    const inShownFamily = new Set(families.flatMap((f) => f.members.map((w) => w.id)));
+    return content.sessions
+      .map((session) => ({
+        session,
+        families: families.filter((f) => f.root.sessionId === session.id),
+        loose: session.wordIds.filter((id) => unlocked.has(id) && !inShownFamily.has(id)).map((id) => content.word(id)),
+      }))
       .filter((x) => x.families.length || x.loose.length);
-  }, [reached, unlocked]);
+  }, [available, unlocked]);
 
   // How many families each word belongs to (to mark words with two roots).
   const familyCount = useMemo(() => {
     const m = new Map<string, Root[]>();
     // Prefixes and suffixes (bi-, -ist) don't count: "two roots" means two real roots.
-    const isAffix = (r: Root) => /^-|-$/.test(r.value.trim());
     for (const sec of sections)
       for (const f of sec.families) if (!isAffix(f.root)) for (const w of f.members) m.set(w.id, [...(m.get(w.id) ?? []), f.root]);
     return m;
@@ -58,8 +67,6 @@ export function VocabMap() {
     requestAnimationFrame(() => document.getElementById('map-entry')?.scrollIntoView({ behavior: motionReduced() ? 'auto' : 'smooth', block: 'nearest' }));
   }, [selected]);
 
-  // Every root family on the map: the only roots an entry may point to.
-  const shownRoots = useMemo(() => new Set(sections.flatMap((s) => s.families.map((f) => f.root.id))), [sections]);
   const visible = only === 'all' ? sections : sections.filter((s) => s.session.id === only);
 
   const wordCount = distinctWordCount([...unlocked]);
@@ -185,7 +192,7 @@ export function VocabMap() {
               {/* Phones: the selected entry opens inline under its session. */}
               {selected && inSession(selected, families, loose) && (
                 <div id="map-entry" className="mt-6 scroll-mt-24 border-t border-line pt-5 lg:hidden">
-                  <Entry selected={selected} reached={reached} unlocked={unlocked} shownRoots={shownRoots} onSelect={setSelected} />
+                  <Entry selected={selected} reached={reached} unlocked={unlocked} availableIds={availableIds} available={available} onSelect={setSelected} />
                 </div>
               )}
             </section>
@@ -201,7 +208,7 @@ export function VocabMap() {
       <aside className="hidden lg:col-span-4 lg:col-start-9 lg:block lg:border-l lg:border-line lg:pl-10">
         <div className="sticky top-24">
           {selected ? (
-            <Entry selected={selected} reached={reached} unlocked={unlocked} shownRoots={shownRoots} onSelect={setSelected} />
+            <Entry selected={selected} reached={reached} unlocked={unlocked} availableIds={availableIds} available={available} onSelect={setSelected} />
           ) : (
             <div>
               <Eyebrow>How to read the chart</Eyebrow>
@@ -357,23 +364,26 @@ function Entry({
   selected,
   reached,
   unlocked,
-  shownRoots,
+  availableIds,
+  available,
   onSelect,
 }: {
   selected: NonNullable<Selected>;
   reached: number;
   unlocked: Set<string>;
-  /** Roots whose families are on the map; nothing else may be named. */
-  shownRoots: Set<string>;
+  /** Roots the learner has reached (`availableRoots`); a word's entry names no other. */
+  availableIds: ReadonlySet<string>;
+  /** The same roots with their visible families; only those with a word are on the map. */
+  available: AvailableRoot[];
   onSelect: (s: Selected) => void;
 }) {
   if (selected.kind === 'word') {
     const word = content.word(selected.id);
-    const roots = content.roots().filter((r) => r.wordIds.includes(word.id) && content.session(r.sessionId)!.number <= reached);
+    const roots = content.roots().filter((r) => availableIds.has(r.id) && r.wordIds.includes(word.id));
     return (
       <div>
         <Eyebrow>The entry</Eyebrow>
-        <WordDetail word={word} upto={reached} className="mt-3" />
+        <WordDetail word={word} upto={reached} rootIds={availableIds} className="mt-3" />
         {roots.length > 0 && (
           <p className="mt-5 font-mono text-[11px] uppercase tracking-[0.08em] text-muted">
             In {roots.length === 1 ? 'the family of' : 'the families of'}{' '}
@@ -393,10 +403,7 @@ function Entry({
   const root = content.root(selected.id);
   const members = root.wordIds.map((w) => content.word(w)).filter((w) => unlocked.has(w.id));
   // Other families on the map that share one of these words: the roots this one combines with.
-  const combines = [...shownRoots]
-    .filter((id) => id !== root.id)
-    .map((id) => ({ other: content.root(id), shared: members.filter((w) => content.root(id).wordIds.includes(w.id)) }))
-    .filter((c) => c.shared.length > 0);
+  const combines = combinesWith(root.id, members, available);
   return (
     <div>
       <Eyebrow>
@@ -405,6 +412,12 @@ function Entry({
       <p className="mt-3 font-display text-[40px] leading-none">{root.value}</p>
       <p className="mt-2 font-serif text-[19px] italic text-accent">{root.meaning}</p>
       {root.note && <p className="mt-4 font-serif text-[16px] leading-relaxed text-ink-soft">{root.note}</p>}
+      <Link
+        to={`/learn/roots/${root.id}`}
+        className="mt-4 inline-flex items-center gap-1.5 font-sans text-[14px] font-semibold text-accent hover:underline"
+      >
+        Open in The roots <Arrow />
+      </Link>
       <ul className="mt-5 border-t border-ink">
         {members.map((w) => (
           <li key={w.id}>

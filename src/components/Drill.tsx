@@ -4,7 +4,7 @@ import { Arrow, Button, ButtonLink, Eyebrow, ProgressBar } from './ui';
 import type { Question } from '../engine/questions';
 import { recordWordResult } from '../state/progress';
 
-/** A standalone run of questions (Review, Quick Play). Never touches session progress. */
+/** A standalone run of questions (Review, Quick Play, root study). Never touches session progress. */
 export function Drill({
   title,
   context,
@@ -12,15 +12,20 @@ export function Drill({
   review,
   summary,
   onRestart,
+  restartLabel,
+  exit = { to: '/', label: 'Back to home' },
 }: {
   title: string;
   /** e.g. "Only from Sessions 1–2" — always say where the questions come from. */
   context: string;
   questions: Question[];
   review?: boolean;
-  /** Shown under the score once the run is over — e.g. which words Review cleared. */
-  summary?: ReactNode;
+  /** Shown under the score once the run is over — e.g. which words Review cleared. Given the score if it asks. */
+  summary?: ReactNode | ((score: { correct: number; total: number }) => ReactNode);
   onRestart: () => void;
+  restartLabel?: string;
+  /** Where the quiet link under the score leads. */
+  exit?: { to: string; label: string };
 }) {
   const [index, setIndex] = useState(0);
   const [correct, setCorrect] = useState(0);
@@ -40,13 +45,13 @@ export function Drill({
         <p className="mt-4 font-serif text-[21px] italic text-ink-soft">
           {ratio === 1 ? 'Flawless.' : ratio >= 0.7 ? 'Solid work.' : 'Every miss is one more look — that is how it sticks.'}
         </p>
-        {summary}
+        {typeof summary === 'function' ? summary({ correct, total: questions.length }) : summary}
         <div className="mt-10 flex flex-col gap-3 border-t border-ink pt-7 sm:flex-row">
           <Button onClick={onRestart} className="sm:min-w-48">
-            {review ? 'Review again' : 'Play again'} <Arrow />
+            {restartLabel ?? (review ? 'Review again' : 'Play again')} <Arrow />
           </Button>
-          <ButtonLink to="/" variant="ghost">
-            Back to home
+          <ButtonLink to={exit.to} variant="ghost">
+            {exit.label}
           </ButtonLink>
         </div>
       </div>
@@ -61,7 +66,7 @@ export function Drill({
           <Eyebrow className="text-ink">
             {title} <span className="text-muted">· {context}</span>
           </Eyebrow>
-          <span className="font-mono text-[12px] tabular-nums text-muted">
+          <span className="shrink-0 whitespace-nowrap font-mono text-[12px] tabular-nums text-muted">
             {index + 1} / {questions.length}
           </span>
         </div>

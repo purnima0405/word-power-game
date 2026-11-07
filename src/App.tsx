@@ -3,6 +3,7 @@ import { Layout } from './components/Layout';
 import { Home } from './screens/Home';
 import { Learn } from './screens/Learn';
 import { QuickPlay } from './screens/QuickPlay';
+import { RootEntry, RootStudy, RootsIndex } from './screens/Roots';
 import { Review } from './screens/Review';
 import { SessionResults } from './screens/SessionResults';
 import { SessionRoute } from './screens/SessionPlayer';
@@ -15,6 +16,9 @@ export function AppRoutes() {
       <Route element={<Layout />}>
         <Route index element={<Home />} />
         <Route path="learn" element={<Learn />} />
+        <Route path="learn/roots" element={<RootsIndex />} />
+        <Route path="learn/roots/:id" element={<RootEntry />} />
+        <Route path="learn/roots/:id/study" element={<RootStudy />} />
         <Route path="review" element={<Review />} />
         <Route path="play" element={<QuickPlay />} />
         <Route path="map" element={<VocabMap />} />

@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { content } from '../content';
 import { FolioStrip, Ribbon } from '../components/book';
-import { Eyebrow, Lock, cx } from '../components/ui';
+import { Arrow, Eyebrow, Lock, cx } from '../components/ui';
 import { masteryLevel } from '../config/mastery';
 import { completedSessionNumbers, currentSessionNumber, sessionStatus, useProgress } from '../state/progress';
 import { levelColor } from './SessionResults';
@@ -45,6 +45,9 @@ export function Learn() {
             Not yet reached
           </li>
         </ul>
+        <Link to="/learn/roots" className="mt-5 inline-flex items-center gap-1.5 font-sans text-[14px] font-semibold text-accent hover:underline">
+          The roots you have reached <Arrow />
+        </Link>
       </div>
 
       <div className="mt-12 space-y-12">
