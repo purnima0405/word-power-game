@@ -49,3 +49,22 @@ Recorded 2026-10-10 against `design/exploration` at `94dcaae` (Modern Classic re
 The bot now finds controls by accessible role and name (matching lists "Words"/"Meanings",
 groups "Your answer"/"Word parts", the checkpoint's "Read on"), with the original selectors kept
 as fallbacks, so it runs against both `main` and the redesign.
+
+## Prototype integration run (design/prototype-integration)
+
+Recorded 2026-11-07 against the uncommitted work on top of `17f9309` (Roots, Quick Play modes,
+My Progress, Welcome, text size). Not one unbroken 1→47 run: the sessions each change could
+affect were played, seeding earlier ones with `--precomplete`.
+
+| Sessions played | Result |
+|---|---|
+| 1–6 | complete (Session 3 failed once mid-run while three browser jobs shared the dev server, after a forced click; two reruns of Session 3 alone passed) |
+| 16–19 | complete, including Comprehensive Test I (18) |
+| 38 | complete (Comprehensive Test II) |
+| 47 | complete (Comprehensive Test III) |
+| Progress after a full page reload | every played session still recorded complete |
+| Page errors / console errors | none |
+
+The bot now marks the Welcome page as seen before it starts (a brand-new learner is redirected
+there once) and finds answer options as buttons in the "Answers" list, falling back to the
+older `role=listitem` markup.
