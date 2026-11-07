@@ -37,6 +37,8 @@ describe('a root’s entry', () => {
     expect(screen.getAllByText(root.meaning).length).toBeGreaterThan(0);
     if (root.note) expect(screen.getByText(root.note)).toBeInTheDocument();
     expect(screen.getByRole('link', { name: /the roots/i })).toHaveAttribute('href', '/learn/roots');
+    // The page's title is the root: the family tree below it doesn't repeat it.
+    expect(screen.getAllByText('dexter', { selector: 'h1, p' })).toHaveLength(1);
   });
 
   it('draws the family so far as a tree, only with words reached', () => {

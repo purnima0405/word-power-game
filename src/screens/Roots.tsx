@@ -3,18 +3,17 @@ import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom';
 import { content, type Root } from '../content';
 import { Drill } from '../components/Drill';
 import { FamilyTree, highlightRoot } from '../components/FamilyTree';
-import { Arrow, Button, ButtonLink, Eyebrow, Lock, cx } from '../components/ui';
+import { Arrow, Button, ButtonLink, Eyebrow, Lock, cx, levelColor } from '../components/ui';
 import { masteryLevel } from '../config/mastery';
+import { localDay } from '../engine/calendar';
 import { createRng, newSeed } from '../engine/rng';
-import { ROOT_FILTERS, combinesWith, type AvailableRoot, filterRoots, isAffix, isRootFilter, isSuffix, localDay, matchesFilter, matchesSearch, rootOfTheDay, rootStudyQuestions } from '../engine/roots';
+import { ROOT_FILTERS, combinesWith, type AvailableRoot, filterRoots, isAffix, isRootFilter, isSuffix, matchesFilter, matchesSearch, rootOfTheDay, rootStudyQuestions } from '../engine/roots';
 import { availableRoots, currentSessionNumber, progressStore, unlockedWordIds, useProgress } from '../state/progress';
 import { readRememberedRoot, rememberRoot } from '../state/rootOfTheDay';
-import { levelColor } from './SessionResults';
 
 /** "Greek root", "Suffix", "Prefix" — from the book's origin, else from the spelling alone. */
 const kindOf = (r: Root) => (r.origin ? `${r.origin} root` : isSuffix(r) ? 'Suffix' : isAffix(r) ? 'Prefix' : 'Root');
-const sessionNumberOf = (r: Root) => content.session(r.sessionId)!.number;
-const textLink = 'inline-flex items-center gap-1.5 font-sans text-[14px] font-semibold text-accent hover:underline';
+const textLink = 'inline-flex items-center gap-1.5 font-sans text-[0.875rem] font-semibold text-accent hover:underline';
 
 /**
  * The roots index: every root the learner has reached, in the order the book teaches them,
@@ -53,8 +52,8 @@ export function RootsIndex() {
     return (
       <div className="max-w-xl">
         <Breadcrumb />
-        <h1 className="mt-4 font-display text-[44px] leading-tight">Your first roots will appear here.</h1>
-        <p className="mt-4 font-serif text-[18px] italic text-ink-soft">Each root joins the index once you reach the session that teaches it.</p>
+        <h1 className="mt-4 font-display text-[2.75rem] leading-tight">Your first roots will appear here.</h1>
+        <p className="mt-4 font-serif text-[1.125rem] italic text-ink-soft">Each root joins the index once you reach the session that teaches it.</p>
         {next && (
           <ButtonLink to={`/session/${reached}`} className="mt-9">
             {progress.runs[next.id] ? 'Continue' : 'Begin'} Session {reached} <Arrow />
@@ -70,8 +69,8 @@ export function RootsIndex() {
   return (
     <div>
       <Breadcrumb />
-      <h1 className="mt-4 font-display text-[44px] leading-[1.02] sm:text-[60px]">The roots</h1>
-      <p className="mt-3 max-w-[60ch] font-serif text-[18px] italic text-ink-soft">
+      <h1 className="mt-4 font-display text-[2.75rem] leading-[1.02] sm:text-[3.75rem]">The roots</h1>
+      <p className="mt-3 max-w-[60ch] font-serif text-[1.125rem] italic text-ink-soft">
         {available.length} {available.length === 1 ? 'root' : 'roots'} reached so far, in the order the book teaches them. Open one to see its family.
       </p>
 
@@ -92,7 +91,7 @@ export function RootsIndex() {
             value={query}
             onChange={(e) => setParam('q', e.target.value)}
             placeholder="Search a root or its meaning — try “hand”"
-            className="h-10 w-full min-w-0 bg-transparent font-serif text-[17px] text-ink placeholder:text-muted focus:outline-none"
+            className="h-10 w-full min-w-0 bg-transparent font-serif text-[1.0625rem] text-ink placeholder:text-muted focus:outline-none"
           />
         </div>
         <div role="group" aria-label="Filter by origin" className="flex flex-wrap gap-2">
@@ -105,7 +104,7 @@ export function RootsIndex() {
                 aria-pressed={filter === f.id}
                 onClick={() => setParam('origin', f.id === 'all' ? '' : f.id)}
                 className={cx(
-                  'inline-flex min-h-9 items-center gap-1.5 rounded-[2px] border px-3 font-mono text-[12px] transition-colors',
+                  'inline-flex min-h-9 items-center gap-1.5 rounded-[2px] border px-3 font-mono text-[0.75rem] transition-colors',
                   filter === f.id ? 'border-ink bg-ink text-paper' : 'border-line-strong text-ink-soft hover:border-ink',
                 )}
               >
@@ -115,7 +114,7 @@ export function RootsIndex() {
           })}
         </div>
       </div>
-      <p role="status" className="mt-3 font-mono text-[11px] uppercase tracking-[0.08em] text-muted">
+      <p role="status" className="mt-3 font-mono text-[0.6875rem] uppercase tracking-[0.08em] text-muted">
         {shown.length === available.length ? `${shown.length} ${shown.length === 1 ? 'root' : 'roots'}` : `${shown.length} of ${available.length} roots`}
       </p>
 
@@ -124,15 +123,15 @@ export function RootsIndex() {
           {shown.map(({ root, family }) => (
             <li key={root.id} className="min-w-0 border-b border-line">
               <Link to={`/learn/roots/${root.id}`} className="group block px-0.5 pb-4 pt-5">
-                <span className="block break-words font-display text-[30px] leading-none transition-colors group-hover:text-accent">{root.value}</span>
-                <span className="mt-1.5 block font-serif text-[17px] italic text-ink-soft">{root.meaning}</span>
-                <span className="mt-2 flex flex-wrap items-center gap-x-2 font-mono text-[11px] uppercase tracking-[0.08em] text-muted">
+                <span className="block break-words font-display text-[1.875rem] leading-none transition-colors group-hover:text-accent">{root.value}</span>
+                <span className="mt-1.5 block font-serif text-[1.0625rem] italic text-ink-soft">{root.meaning}</span>
+                <span className="mt-2 flex flex-wrap items-center gap-x-2 font-mono text-[0.6875rem] uppercase tracking-[0.08em] text-muted">
                   <span>{kindOf(root)}</span>
-                  <span>· Session {sessionNumberOf(root)}</span>
+                  <span>· Session {content.sessionNumber(root)}</span>
                   <span>
                     · {family.length} {family.length === 1 ? 'word' : 'words'}
                   </span>
-                  {sessionNumberOf(root) === reached && <span className="text-accent">· new</span>}
+                  {content.sessionNumber(root) === reached && <span className="text-accent">· new</span>}
                 </span>
               </Link>
             </li>
@@ -140,7 +139,7 @@ export function RootsIndex() {
         </ul>
       ) : (
         <div className="py-10">
-          <p className="font-serif text-[18px] italic text-ink-soft">
+          <p className="font-serif text-[1.125rem] italic text-ink-soft">
             No roots match{query.trim() ? ` “${query.trim()}”` : ''}
             {filter !== 'all' ? ` among ${ROOT_FILTERS.find((f) => f.id === filter)!.label.toLowerCase()}` : ''} yet.
           </p>
@@ -151,7 +150,7 @@ export function RootsIndex() {
       )}
 
       {ahead > 0 && (
-        <p className="mt-12 flex items-center gap-2 font-serif text-[16px] italic text-muted">
+        <p className="mt-12 flex items-center gap-2 font-serif text-[1rem] italic text-muted">
           <Lock /> {ahead} more {ahead === 1 ? 'root is' : 'roots are'} taught in the sessions ahead. They join the index as you reach them.
         </p>
       )}
@@ -177,12 +176,12 @@ function RootOfTheDay({ root, family }: AvailableRoot) {
         <Eyebrow>
           <span id="root-of-the-day">Root of the day</span>
         </Eyebrow>
-        <p className="mt-3 break-words font-display text-[56px] leading-none sm:text-[72px]">{root.value}</p>
-        <p className="mt-2 font-serif text-[22px] italic text-accent">
+        <p className="mt-3 break-words font-display text-[3.5rem] leading-none sm:text-[4.5rem]">{root.value}</p>
+        <p className="mt-2 font-serif text-[1.375rem] italic text-accent">
           {root.meaning}
-          {root.origin && <span className="ml-3 text-[16px] not-italic text-muted">{root.origin}</span>}
+          {root.origin && <span className="ml-3 text-[1rem] not-italic text-muted">{root.origin}</span>}
         </p>
-        <p className="mt-4 max-w-[56ch] font-serif text-[17px] leading-relaxed text-ink-soft">
+        <p className="mt-4 max-w-[56ch] font-serif text-[1.0625rem] leading-relaxed text-ink-soft">
           {root.note ?? `${family.length} of the words you have met ${family.length === 1 ? 'is' : 'are'} built on ${root.value}.`}
         </p>
         <div className="mt-6 flex flex-wrap gap-3">
@@ -199,12 +198,12 @@ function RootOfTheDay({ root, family }: AvailableRoot) {
         <ul className="mt-3 border-t border-ink">
           {family.slice(0, 8).map((w) => (
             <li key={w.id} className="flex items-baseline gap-3 border-b border-line py-2">
-              <span className="shrink-0 font-serif text-[17px]">{highlightRoot(w.word, root.value)}</span>
-              <span className="min-w-0 truncate font-serif text-[14px] italic text-muted">{w.definition}</span>
+              <span className="shrink-0 font-serif text-[1.0625rem]">{highlightRoot(w.word, root.value)}</span>
+              <span className="min-w-0 truncate font-serif text-[0.875rem] italic text-muted">{w.definition}</span>
             </li>
           ))}
         </ul>
-        {family.length > 8 && <p className="mt-2 font-mono text-[11px] uppercase tracking-[0.08em] text-muted">+ {family.length - 8} more in the entry</p>}
+        {family.length > 8 && <p className="mt-2 font-mono text-[0.6875rem] uppercase tracking-[0.08em] text-muted">+ {family.length - 8} more in the entry</p>}
       </div>
     </section>
   );
@@ -236,33 +235,33 @@ export function RootEntry() {
         <Link to="/learn/roots" className={textLink}>
           <span aria-hidden>←</span> The roots
         </Link>
-        <span className="font-serif text-[15px] italic text-ink-soft">
-          {kindOf(root)} · taught in Session {sessionNumberOf(root)}
+        <span className="font-serif text-[0.9375rem] italic text-ink-soft">
+          {kindOf(root)} · taught in Session {content.sessionNumber(root)}
         </span>
       </div>
 
       <div className="mt-8 grid gap-12 lg:grid-cols-12 lg:gap-0">
         <section className="min-w-0 lg:col-span-7 lg:pr-14">
-          <h1 className="break-words font-display text-[64px] leading-none sm:text-[88px]">{root.value}</h1>
-          <p className="mt-3 font-serif text-[24px] italic text-accent">
+          <h1 className="break-words font-display text-[4rem] leading-none sm:text-[5.5rem]">{root.value}</h1>
+          <p className="mt-3 font-serif text-[1.5rem] italic text-accent">
             {root.meaning}
-            {root.origin && <span className="ml-3 text-[16px] not-italic text-muted">{root.origin}</span>}
+            {root.origin && <span className="ml-3 text-[1rem] not-italic text-muted">{root.origin}</span>}
           </p>
-          {root.note && <p className="mt-5 max-w-[60ch] font-serif text-[18px] leading-relaxed text-ink-soft">{root.note}</p>}
+          {root.note && <p className="mt-5 max-w-[60ch] font-serif text-[1.125rem] leading-relaxed text-ink-soft">{root.note}</p>}
 
           <div className="mt-10">
             <Eyebrow>The family</Eyebrow>
             {family.length ? (
               <div className="mt-3">
-                <FamilyTree key={root.id} root={root} upto={reached} visibleWordIds={unlocked} rootIds={availableIds} />
+                <FamilyTree key={root.id} root={root} upto={reached} visibleWordIds={unlocked} rootIds={availableIds} showRoot={false} />
               </div>
             ) : (
-              <p className="mt-3 font-serif text-[17px] italic text-ink-soft">
+              <p className="mt-3 font-serif text-[1.0625rem] italic text-ink-soft">
                 {root.wordIds.length ? 'Its words come in the sessions ahead.' : 'The book lists no words built on this root.'}
               </p>
             )}
             {family.length > 0 && ahead > 0 && (
-              <p className="mt-3 flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.08em] text-muted">
+              <p className="mt-3 flex items-center gap-2 font-mono text-[0.6875rem] uppercase tracking-[0.08em] text-muted">
                 <Lock /> + {ahead} more in the sessions ahead
               </p>
             )}
@@ -283,7 +282,7 @@ export function RootEntry() {
                 <Button disabled aria-describedby="no-study">
                   Study this family
                 </Button>
-                <p id="no-study" className="w-full font-serif text-[15px] italic text-muted">
+                <p id="no-study" className="w-full font-serif text-[0.9375rem] italic text-muted">
                   There is nothing to study until you have met a word built on {root.value}.
                 </p>
               </>
@@ -297,20 +296,20 @@ export function RootEntry() {
             <ul className="mt-2 border-t border-line">
               {combines.map(({ other, shared }) => (
                 <li key={other.id} className="border-b border-line py-2.5">
-                  <Link to={`/learn/roots/${other.id}`} className="font-serif text-[18px] text-accent underline-offset-2 hover:underline">
+                  <Link to={`/learn/roots/${other.id}`} className="font-serif text-[1.125rem] text-accent underline-offset-2 hover:underline">
                     {other.value}
                   </Link>{' '}
-                  <span className="font-serif text-[14px] italic text-muted">{other.meaning}</span>
-                  <span className="block font-serif text-[14px] text-ink-soft">in {shared.map((w) => w.word).join(', ')}</span>
+                  <span className="font-serif text-[0.875rem] italic text-muted">{other.meaning}</span>
+                  <span className="block font-serif text-[0.875rem] text-ink-soft">in {shared.map((w) => w.word).join(', ')}</span>
                 </li>
               ))}
             </ul>
           ) : (
-            <p className="mt-2 font-serif text-[16px] italic text-muted">Stands alone, so far.</p>
+            <p className="mt-2 font-serif text-[1rem] italic text-muted">Stands alone, so far.</p>
           )}
 
           <Eyebrow className="mt-8">Your record</Eyebrow>
-          <p className="mt-2 font-serif text-[18px]">
+          <p className="mt-2 font-serif text-[1.125rem]">
             {family.length} {family.length === 1 ? 'word' : 'words'} met · {marked} marked for review
           </p>
           {marked > 0 && (
@@ -361,8 +360,8 @@ export function RootStudy() {
 function StudyLevel({ percent }: { percent: number }) {
   const level = masteryLevel(percent);
   return (
-    <p className="mt-5 font-serif text-[17px] text-ink-soft">
-      <span className={cx('text-[22px] italic', levelColor(level.id))}>{level.label}</span>
+    <p className="mt-5 font-serif text-[1.0625rem] text-ink-soft">
+      <span className={cx('text-[1.375rem] italic', levelColor(level.id))}>{level.label}</span>
       <span className="text-muted"> · {percent}% in this study. Your place in the book is unchanged.</span>
     </p>
   );

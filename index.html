@@ -27,6 +27,7 @@
         var root = document.documentElement;
         root.setAttribute('data-theme', theme);
         root.setAttribute('data-motion', motion);
+        root.setAttribute('data-text-size', s.textSize === 'large' ? 'large' : 'standard');
         var metas = document.querySelectorAll('meta[name="theme-color"]');
         for (var i = 0; i < metas.length; i++) metas[i].setAttribute('content', theme === 'dark' ? '#17140f' : '#f3ede2');
       })();

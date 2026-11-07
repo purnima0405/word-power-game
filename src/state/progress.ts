@@ -4,6 +4,9 @@
  */
 import { useSyncExternalStore } from 'react';
 import { content, type Content, type Root, type Word } from '../content';
+import { masteryLevel } from '../config/mastery';
+import { localDay } from '../engine/calendar';
+import type { QuickPlayMode } from '../engine/quickPlay';
 import type { AnswerRecord, SessionResult } from '../engine/scoring';
 
 export const STORAGE_KEY = 'wpme.progress.v1';
@@ -34,15 +37,40 @@ export interface RunState {
   startedAt: string;
 }
 
+/** A finished piece of learning, listed on My Progress. */
+export interface ActivityEntry {
+  /** ISO time it finished. */
+  at: string;
+  kind: 'session' | 'part' | 'review' | 'play';
+  title: string;
+  detail: string;
+}
+
+/**
+ * Saved progress. Fields added after the first release are optional, so progress saved by an
+ * older version still loads as it is; `version` changes only with a migration.
+ */
 export interface Progress {
   version: 1;
   sessions: Record<string, SessionProgress>;
   words: Record<string, WordProgress>;
   /** In-flight play-throughs, one per session. */
   runs: Record<string, RunState>;
+  /** Most recent last; capped at HISTORY_LIMIT. */
+  history?: ActivityEntry[];
+  /** Seconds of active learning per local day ("2026-11-07"); the last ACTIVE_DAYS_KEPT days. */
+  activeSeconds?: Record<string, number>;
+  /** Best score (answers right) per Quick Play mode. */
+  bests?: Partial<Record<QuickPlayMode, number>>;
 }
 
+/** Enough for months of daily use, and small enough to keep saving cheap. */
+export const HISTORY_LIMIT = 200;
+export const ACTIVE_DAYS_KEPT = 60;
+
 const empty = (): Progress => ({ version: 1, sessions: {}, words: {}, runs: {} });
+
+const isRecord = (v: unknown): v is Record<string, unknown> => typeof v === 'object' && v !== null && !Array.isArray(v);
 
 /** Set when saved progress couldn't be read or copied aside: it must not be saved over. */
 let keepStoredProgress = false;
@@ -51,7 +79,13 @@ function parse(raw: string): Progress | null {
   try {
     const parsed: unknown = JSON.parse(raw);
     if (typeof parsed !== 'object' || parsed === null || (parsed as Progress).version !== 1) return null;
-    return { ...empty(), ...(parsed as Progress) };
+    const p: Progress = { ...empty(), ...(parsed as Progress) };
+    // The newer, optional fields are display-only: a damaged one is dropped rather than
+    // costing the learner the progress around it.
+    if (p.history !== undefined && !Array.isArray(p.history)) delete p.history;
+    if (p.activeSeconds !== undefined && !isRecord(p.activeSeconds)) delete p.activeSeconds;
+    if (p.bests !== undefined && !isRecord(p.bests)) delete p.bests;
+    return p;
   } catch {
     return null;
   }
@@ -161,11 +195,49 @@ export function updateRun(sessionId: string, patch: Partial<Pick<RunState, 'step
   commit({ ...state, runs: { ...state.runs, [sessionId]: { ...run, ...patch } } });
 }
 
-export function completeSession(sessionId: string, result: SessionResult) {
+/** Adds an entry to the history, dropping the oldest beyond HISTORY_LIMIT. */
+const withActivity = (p: Progress, entry: Omit<ActivityEntry, 'at'>, now: Date): Progress => ({
+  ...p,
+  history: [...(p.history ?? []), { ...entry, at: now.toISOString() }].slice(-HISTORY_LIMIT),
+});
+
+export function recordActivity(entry: Omit<ActivityEntry, 'at'>, now = new Date()) {
+  commit(withActivity(state, entry, now));
+}
+
+/** Credits active learning time to the local day of `now`, keeping the last ACTIVE_DAYS_KEPT days. */
+export function addActiveTime(seconds: number, now = new Date()) {
+  if (!(seconds > 0)) return;
+  const day = localDay(now);
+  const all = { ...state.activeSeconds, [day]: (state.activeSeconds?.[day] ?? 0) + seconds };
+  // Day keys sort as dates ("2026-11-07").
+  const kept = Object.keys(all).sort().slice(-ACTIVE_DAYS_KEPT);
+  commit({ ...state, activeSeconds: Object.fromEntries(kept.map((d) => [d, all[d]])) });
+}
+
+/** Keeps a Quick Play score if it beats the mode's best. Returns whether it did. */
+export function recordBest(mode: QuickPlayMode, correct: number): boolean {
+  const best = state.bests?.[mode];
+  if (best !== undefined && best >= correct) return false;
+  commit({ ...state, bests: { ...state.bests, [mode]: correct } });
+  return true;
+}
+
+export function completeSession(sessionId: string, result: SessionResult, now = new Date()) {
   const prev = state.sessions[sessionId];
   const { [sessionId]: _finished, ...runs } = state.runs;
+  const session = content.session(sessionId);
+  const finished = withActivity(
+    state,
+    {
+      kind: 'session',
+      title: `Session ${session?.number ?? '?'} completed`,
+      detail: `${session?.title ?? sessionId} · ${result.mastery}% · ${masteryLevel(result.mastery).label}`,
+    },
+    now,
+  );
   commit({
-    ...state,
+    ...finished,
     runs,
     sessions: {
       ...state.sessions,
@@ -173,7 +245,7 @@ export function completeSession(sessionId: string, result: SessionResult) {
         completed: true,
         bestMastery: Math.max(prev?.bestMastery ?? 0, result.mastery),
         lastResult: result,
-        completedAt: new Date().toISOString(),
+        completedAt: now.toISOString(),
         plays: (prev?.plays ?? 0) + 1,
       },
     },

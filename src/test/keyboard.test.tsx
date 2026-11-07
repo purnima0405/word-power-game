@@ -1,4 +1,4 @@
-import { fireEvent, render, screen } from '@testing-library/react';
+import { fireEvent, render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { MemoryRouter } from 'react-router-dom';
 import { AppRoutes } from '../App';
@@ -179,7 +179,7 @@ describe('multiple-choice shortcuts (unchanged)', () => {
 
   it('numbers each option for assistive technology', () => {
     renderQuestion(choice());
-    const options = screen.getAllByRole('listitem');
+    const options = within(screen.getByRole('list', { name: 'Answers' })).getAllByRole('button');
     expect(options.map((o) => o.getAttribute('aria-keyshortcuts'))).toEqual(['1', '2', '3', '4']);
   });
 });

@@ -54,6 +54,10 @@ export class Content {
   sessionByNumber(n: number) {
     return this.sessions.find((s) => s.number === n);
   }
+  /** The number of the session a word or root is taught in. */
+  sessionNumber(item: { sessionId: string }) {
+    return this.sessionMap.get(item.sessionId)!.number;
+  }
   sessionOfWord(wordId: string) {
     return this.sessionMap.get(this.word(wordId).sessionId)!;
   }
@@ -77,7 +81,7 @@ export class Content {
   familyOf(rootId: string, uptoNumber: number) {
     return this.root(rootId)
       .wordIds.map((id) => this.word(id))
-      .filter((w) => this.session(w.sessionId)!.number <= uptoNumber);
+      .filter((w) => this.sessionNumber(w) <= uptoNumber);
   }
   /** All words from sessions numbered ≤ n, in book order. */
   wordsThrough(n: number) {

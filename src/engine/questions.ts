@@ -375,7 +375,7 @@ export function completeFamilyQuestion(root: Root, family: Word[], pool: Word[],
 export function buildChallenge(pool: Word[], rng: Rng, count = 10, c: Content = content): Question[] {
   if (!pool.length) return [];
   const sessionIds = new Set(pool.map((w) => w.sessionId));
-  const maxSession = Math.max(...pool.map((w) => c.session(w.sessionId)!.number));
+  const maxSession = Math.max(...pool.map((w) => c.sessionNumber(w)));
   const sessions = c.sessions.filter((s) => sessionIds.has(s.id));
   const roots = sessions.flatMap((s) => c.rootsOf(s));
   const knownRoots = c.sessions.filter((s) => s.number <= maxSession).flatMap((s) => c.rootsOf(s));

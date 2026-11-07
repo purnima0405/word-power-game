@@ -71,7 +71,7 @@ function ContinueBar({ onClick, label = 'Continue', children }: { onClick: () =>
         {label} <Arrow />
       </Button>
       {children}
-      {keyboardHints === 'show' && <span className="hidden font-mono text-[11px] uppercase tracking-[0.08em] text-muted lg:inline">↵ Enter</span>}
+      {keyboardHints === 'show' && <span className="hidden font-mono text-[0.6875rem] uppercase tracking-[0.08em] text-muted lg:inline">↵ Enter</span>}
     </div>
   );
 }
@@ -111,15 +111,15 @@ function ChoiceQuestion({ question: q, onComplete, continueLabel, onReveal }: Qu
           className={cx(
             'mt-4 text-ink',
             sentence
-              ? 'font-serif text-[24px] leading-snug sm:text-[30px]'
-              : 'font-display text-[52px] leading-[1] tracking-[-0.01em] sm:text-[72px]',
+              ? 'font-serif text-[1.5rem] leading-snug sm:text-[1.875rem]'
+              : 'font-display text-[3.25rem] leading-[1] tracking-[-0.01em] sm:text-[4.5rem]',
           )}
         >
           {q.focus}
         </p>
       )}
       {q.chips && (
-        <div className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-2 font-serif text-[19px]">
+        <div className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-2 font-serif text-[1.1875rem]">
           {q.chips.map((c) => (
             <span key={c} className="border-b border-ink/40">
               {c}
@@ -128,43 +128,43 @@ function ChoiceQuestion({ question: q, onComplete, continueLabel, onReveal }: Qu
           <span className="min-w-16 border-b-2 border-dashed border-accent text-center text-accent">?</span>
         </div>
       )}
-      <div className="mt-8 border-t border-ink" role="list">
+      <ul className="mt-8 border-t border-ink" aria-label="Answers">
         {q.options.map((o, i) => {
           const isAnswer = isRight(o.id);
           const isPicked = o.id === picked;
           const state = picked === null ? 'idle' : isAnswer ? 'right' : isPicked ? 'wrong' : 'dim';
           return (
-            <button
-              key={o.id}
-              role="listitem"
-              disabled={picked !== null}
-              onClick={() => pick(o.id)}
-              aria-keyshortcuts={String(i + 1)}
-              aria-label={state === 'right' ? `${o.label} — correct answer` : state === 'wrong' ? `${o.label} — your answer, incorrect` : undefined}
-              className={cx(
-                'group flex min-h-14 w-full items-baseline gap-4 border-b border-line px-1 py-3.5 text-left font-serif text-[18px] leading-snug transition-colors duration-150 sm:text-[19px]',
-                state === 'idle' && 'hover:bg-accent-soft/50',
-                state === 'right' && 'text-good',
-                state === 'wrong' && 'text-bad line-through decoration-[1.5px]',
-                state === 'dim' && 'text-muted',
-              )}
-            >
-              <span
+            <li key={o.id}>
+              <button
+                disabled={picked !== null}
+                onClick={() => pick(o.id)}
+                aria-keyshortcuts={String(i + 1)}
+                aria-label={state === 'right' ? `${o.label} — correct answer` : state === 'wrong' ? `${o.label} — your answer, incorrect` : undefined}
                 className={cx(
-                  'w-5 shrink-0 font-mono text-[13px] no-underline',
-                  state === 'idle' ? 'text-muted group-hover:text-accent' : state === 'right' ? 'text-good' : state === 'wrong' ? 'text-bad' : 'text-muted/60',
+                  'group flex min-h-14 w-full items-baseline gap-4 border-b border-line px-1 py-3.5 text-left font-serif text-[1.125rem] leading-snug transition-colors duration-150 sm:text-[1.1875rem]',
+                  state === 'idle' && 'hover:bg-accent-soft/50',
+                  state === 'right' && 'text-good',
+                  state === 'wrong' && 'text-bad line-through decoration-[1.5px]',
+                  state === 'dim' && 'text-muted',
                 )}
-                aria-hidden
               >
-                {i + 1}
-              </span>
-              <span className="flex-1">{o.label}</span>
-              {state === 'right' && <Check className="h-4 w-4 shrink-0 self-center" />}
-              {state === 'wrong' && <span aria-hidden className="shrink-0 self-center text-[15px] no-underline">✕</span>}
-            </button>
+                <span
+                  className={cx(
+                    'w-5 shrink-0 font-mono text-[0.8125rem] no-underline',
+                    state === 'idle' ? 'text-muted group-hover:text-accent' : state === 'right' ? 'text-good' : state === 'wrong' ? 'text-bad' : 'text-muted/60',
+                  )}
+                  aria-hidden
+                >
+                  {i + 1}
+                </span>
+                <span className="flex-1">{o.label}</span>
+                {state === 'right' && <Check className="h-4 w-4 shrink-0 self-center" />}
+                {state === 'wrong' && <span aria-hidden className="shrink-0 self-center text-[0.9375rem] no-underline">✕</span>}
+              </button>
+            </li>
           );
         })}
-      </div>
+      </ul>
       {picked !== null && (
         <div className="mt-7">
           <Feedback correct={correct} title={q.reveal.title}>
@@ -237,7 +237,7 @@ function YesNoQuestion({ question: q, onComplete, continueLabel, onReveal }: Que
       <Eyebrow>
         {yes} or {no.toLowerCase()}?
       </Eyebrow>
-      <p className="mt-4 font-serif text-[26px] leading-snug sm:text-[32px]">{q.prompt}</p>
+      <p className="mt-4 font-serif text-[1.625rem] leading-snug sm:text-[2rem]">{q.prompt}</p>
       <div className="mt-9 grid grid-cols-2 gap-3" role="group" aria-label="Your answer">
         {[true, false].map((v) => {
           const state = answer === null ? 'idle' : v === q.answer ? 'right' : v === answer ? 'wrong' : 'dim';
@@ -248,7 +248,7 @@ function YesNoQuestion({ question: q, onComplete, continueLabel, onReveal }: Que
               onClick={() => choose(v)}
               aria-keyshortcuts={keys ? (v ? keys[0] : keys[1]).toUpperCase() : undefined}
               className={cx(
-                'flex h-16 items-center justify-center gap-2 rounded-[2px] border font-serif text-[21px] transition-colors duration-150',
+                'flex h-16 items-center justify-center gap-2 rounded-[2px] border font-serif text-[1.3125rem] transition-colors duration-150',
                 state === 'idle' && 'border-ink hover:bg-accent-soft/50',
                 state === 'right' && 'border-good text-good',
                 state === 'wrong' && 'border-bad text-bad line-through decoration-[1.5px]',
@@ -319,7 +319,7 @@ function MatchQuestion({ question: q, onComplete, continueLabel }: QuestionProps
   // Ruled rows; the selected row gets the red pen's margin rule.
   const row = (active: boolean, isMatched: boolean, flash: boolean) =>
     cx(
-      'flex min-h-14 w-full items-center gap-2 border-b border-line py-3 pl-3 pr-2 text-left font-serif text-[16px] leading-snug transition-colors duration-150 sm:text-[17px]',
+      'flex min-h-14 w-full items-center gap-2 border-b border-line py-3 pl-3 pr-2 text-left font-serif text-[1rem] leading-snug transition-colors duration-150 sm:text-[1.0625rem]',
       isMatched && 'text-good',
       !isMatched && active && 'bg-accent-soft/70 shadow-[inset_2px_0_0_var(--color-accent)]',
       !isMatched && !active && 'hover:bg-ink/[0.03]',
@@ -329,8 +329,8 @@ function MatchQuestion({ question: q, onComplete, continueLabel }: QuestionProps
   return (
     <div>
       <Eyebrow>Matching</Eyebrow>
-      <p className="mt-4 font-serif text-[24px] leading-snug sm:text-[28px]">{q.prompt}</p>
-      <p className="mt-2 font-serif text-[15px] italic text-muted">Tap a word, then its meaning.</p>
+      <p className="mt-4 font-serif text-[1.5rem] leading-snug sm:text-[1.75rem]">{q.prompt}</p>
+      <p className="mt-2 font-serif text-[0.9375rem] italic text-muted">Tap a word, then its meaning.</p>
       <div className="mt-7 grid grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] gap-x-4 border-t border-ink sm:gap-x-8">
         <ul aria-label="Words">
           {q.pairs.map((p) => (
@@ -396,11 +396,11 @@ function BuildQuestion({ question: q, onComplete, continueLabel }: QuestionProps
   return (
     <div>
       <Eyebrow>Word builder</Eyebrow>
-      <p className="mt-4 font-serif text-[24px] italic leading-snug sm:text-[28px]">{q.definition}</p>
-      <div className="mt-10 flex flex-wrap items-baseline gap-x-3 gap-y-2 font-display text-[44px] leading-none sm:text-[56px]">
+      <p className="mt-4 font-serif text-[1.5rem] italic leading-snug sm:text-[1.75rem]">{q.definition}</p>
+      <div className="mt-10 flex flex-wrap items-baseline gap-x-3 gap-y-2 font-display text-[2.75rem] leading-none sm:text-[3.5rem]">
         {q.parts.map((p, i) => (
           <span key={i} className="flex items-baseline gap-3">
-            {i > 0 && <span className="font-serif text-[28px] text-muted">+</span>}
+            {i > 0 && <span className="font-serif text-[1.75rem] text-muted">+</span>}
             {i === q.blank ? (
               <span
                 className={cx(
@@ -425,7 +425,7 @@ function BuildQuestion({ question: q, onComplete, continueLabel }: QuestionProps
             disabled={picked !== null}
             onClick={() => setPicked(o)}
             className={cx(
-              'h-14 border-b border-line font-mono text-[16px] transition-colors',
+              'h-14 border-b border-line font-mono text-[1rem] transition-colors',
               i % 2 === 0 && 'border-r',
               picked === null && 'hover:bg-accent-soft/50',
               picked !== null && o === answer && 'text-good',
@@ -465,12 +465,12 @@ function TypeMeaningQuestion({ question: q, onComplete, continueLabel }: Questio
     <div>
       <Eyebrow>Your turn · what does this mean?</Eyebrow>
       <div className="mt-4 flex items-center gap-2">
-        <p lang="en" className="font-display text-[48px] leading-none sm:text-[64px]">
+        <p lang="en" className="font-display text-[3rem] leading-none sm:text-[4rem]">
           {word.word}
         </p>
         <SpeakButton text={word.word} />
       </div>
-      {word.pronunciation && <p className="mt-3 font-mono text-[14px] text-ink-soft">{word.pronunciation}</p>}
+      {word.pronunciation && <p className="mt-3 font-mono text-[0.875rem] text-ink-soft">{word.pronunciation}</p>}
       <form onSubmit={submit} className="mt-8">
         <label htmlFor={`a-${q.id}`} className="sr-only">
           Your answer
@@ -486,11 +486,11 @@ function TypeMeaningQuestion({ question: q, onComplete, continueLabel }: Questio
           }}
           rows={3}
           placeholder="In your own words…"
-          className="w-full resize-none rounded-[2px] border border-line-strong bg-card px-4 py-3.5 font-serif text-[18px] leading-relaxed outline-none transition placeholder:italic placeholder:text-muted/70 focus:border-ink disabled:bg-transparent"
+          className="w-full resize-none rounded-[2px] border border-line-strong bg-card px-4 py-3.5 font-serif text-[1.125rem] leading-relaxed outline-none transition placeholder:italic placeholder:text-muted/70 focus:border-ink disabled:bg-transparent"
         />
         {result === null && (
           <>
-            <p className="mt-2 font-serif text-[14px] italic text-muted">The book’s exact wording isn’t required.</p>
+            <p className="mt-2 font-serif text-[0.875rem] italic text-muted">The book’s exact wording isn’t required.</p>
             <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center">
               <Button type="submit" variant="ink" disabled={!text.trim()} className="sm:min-w-44">
                 Check
@@ -549,9 +549,9 @@ function TypeWordQuestion({ question: q, onComplete, continueLabel }: QuestionPr
   return (
     <div>
       <Eyebrow>Recall the word</Eyebrow>
-      <p className="mt-4 font-serif text-[26px] italic leading-snug sm:text-[32px]">{q.clue}</p>
+      <p className="mt-4 font-serif text-[1.625rem] italic leading-snug sm:text-[2rem]">{q.clue}</p>
       <form onSubmit={submit} className="mt-9">
-        <label htmlFor={`w-${q.id}`} className="font-mono text-[11px] uppercase tracking-[0.08em] text-muted">
+        <label htmlFor={`w-${q.id}`} className="font-mono text-[0.6875rem] uppercase tracking-[0.08em] text-muted">
           Starts with <b className="font-semibold text-accent">{target[0].toUpperCase()}</b> · {target.replace(/\s/g, '').length} letters
         </label>
         <input
@@ -567,9 +567,9 @@ function TypeWordQuestion({ question: q, onComplete, continueLabel }: QuestionPr
             if (state === 'close') setState('idle');
           }}
           placeholder={`${target[0]}${'_'.repeat(Math.max(3, target.length - 1))}`}
-          className="mt-3 w-full border-b-2 border-ink bg-transparent pb-2 font-display text-[40px] leading-tight outline-none transition placeholder:text-muted/30 focus:border-accent disabled:text-ink-soft"
+          className="mt-3 w-full border-b-2 border-ink bg-transparent pb-2 font-display text-[2.5rem] leading-tight outline-none transition placeholder:text-muted/30 focus:border-accent disabled:text-ink-soft"
         />
-        {state === 'close' && <p className="animate-rise mt-3 font-serif text-[16px] italic text-bad">Almost — check your spelling.</p>}
+        {state === 'close' && <p className="animate-rise mt-3 font-serif text-[1rem] italic text-bad">Almost — check your spelling.</p>}
         {!finished && (
           <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:items-center">
             <Button type="submit" variant="ink" disabled={!text.trim()} className="sm:min-w-44">
@@ -588,7 +588,7 @@ function TypeWordQuestion({ question: q, onComplete, continueLabel }: QuestionPr
             title={q.answers.join(' · or ')}
             label={state === 'correct' && tries > 1 ? 'Right, on the second try.' : undefined}
           >
-            {word?.pronunciation && <span className="mr-2 font-mono text-[14px] text-muted">{word.pronunciation}</span>}
+            {word?.pronunciation && <span className="mr-2 font-mono text-[0.875rem] text-muted">{word.pronunciation}</span>}
             {word?.definition}
           </Feedback>
           <ContinueBar label={continueLabel} onClick={() => onComplete(record(q, state === 'correct' && tries === 1))} />
@@ -605,10 +605,10 @@ function RevealQuestion({ question: q, onComplete, continueLabel }: QuestionProp
   return (
     <div>
       <Eyebrow>{q.prompt}</Eyebrow>
-      <p lang="en" className="mt-5 font-display text-[48px] leading-none sm:text-[64px]">
+      <p lang="en" className="mt-5 font-display text-[3rem] leading-none sm:text-[4rem]">
         {q.term}
       </p>
-      <p className="mt-5 font-serif text-[17px] italic leading-relaxed text-muted">
+      <p className="mt-5 font-serif text-[1.0625rem] italic leading-relaxed text-muted">
         Work it out from the roots you know, then check the book’s answer.
       </p>
       {!shown ? (
@@ -617,8 +617,8 @@ function RevealQuestion({ question: q, onComplete, continueLabel }: QuestionProp
         </Button>
       ) : (
         <div className="animate-rise mt-8">
-          <div className="border-l-2 border-ink py-1 pl-5 font-serif text-[17px] leading-[1.7] text-ink-soft">{q.answer}</div>
-          <p className="mt-8 font-serif text-[18px]">Did you work it out?</p>
+          <div className="border-l-2 border-ink py-1 pl-5 font-serif text-[1.0625rem] leading-[1.7] text-ink-soft">{q.answer}</div>
+          <p className="mt-8 font-serif text-[1.125rem]">Did you work it out?</p>
           <div className="mt-4 grid grid-cols-2 gap-3">
             <Button variant="secondary" onClick={() => onComplete({ correct: false, missedWordIds: [] })}>
               Not quite

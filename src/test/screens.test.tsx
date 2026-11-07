@@ -10,6 +10,7 @@ import { Checkpoint } from '../screens/SessionPlayer';
 import { missedReason, reviewOutcome, reviewPlan } from '../screens/Review';
 import { completeSession, progressStore, recordWordResult, type Progress } from '../state/progress';
 import { settingsStore } from '../state/settings';
+import { markWelcomeSeen } from '../state/welcome';
 
 const renderAt = (path: string) =>
   render(
@@ -42,6 +43,7 @@ beforeEach(() => {
 
 describe('Home · in this chapter', () => {
   it('lists the current chapter’s sessions from the book, linking only those that can be opened', () => {
+    markWelcomeSeen();
     renderAt('/');
     const list = screen.getByRole('list', { name: 'Chapter 3 sessions' });
     const rows = within(list).getAllByRole('listitem');
@@ -170,7 +172,7 @@ describe('results', () => {
     expect(steps.map((s) => s.textContent!.slice(0, 2))).toEqual(['01', '02', '03', '04']);
     expect(steps.map((s) => within(s).getByRole('link').getAttribute('href'))).toEqual(['/session/2', '/review', '/play', '/map']);
     expect(steps[1]).toHaveTextContent('1 word from this session is marked for review.');
-    expect(steps[2]).toHaveTextContent('Quick Play: ten mixed questions from Session 1.');
+    expect(steps[2]).toHaveTextContent('Quick Play: short rounds from Session 1.');
   });
 
   it('leaves out Review once the missed words are cleared, and renumbers', () => {
@@ -279,7 +281,7 @@ describe('review', () => {
     await user.click(within(screen.getByRole('group', { name: /practise one skill only/i })).getByRole('button', { name: 'Meaning' }));
     // Two multiple-choice questions on egoist: answer both right, by finding the correct option.
     for (let i = 0; i < 2; i++) {
-      const options = screen.getAllByRole('listitem');
+      const options = within(screen.getByRole('list', { name: 'Answers' })).getAllByRole('button');
       // Each option reads "<number><label>"; the right one is egoist or its definition.
       const right = options.find((o) => [`egoist`, content.word('egoist').definition].includes(o.textContent!.replace(/^\d/, '')));
       await user.click(right!);

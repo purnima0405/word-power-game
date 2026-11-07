@@ -9,9 +9,11 @@ import { minutesLeftInPart, partAt, partFigures, partsOf, type Part } from '../e
 import { newSeed } from '../engine/rng';
 import { scoreSession, type AnswerRecord } from '../engine/scoring';
 import { estimateMinutes, planSession, type SessionPlan, type Step } from '../engine/steps';
+import { useActiveTime } from '../state/activeTime';
 import {
   completeSession,
   markSeen,
+  recordActivity,
   recordWordResult,
   sessionStatus,
   startRun,
@@ -37,8 +39,8 @@ export function SessionRoute() {
   if (!session) {
     return (
       <Unavailable title={`Session ${n} hasn't been imported yet`}>
-        Add <code className="rounded bg-ink/5 px-1.5 py-0.5 text-[13px]">source/session-{String(n).padStart(2, '0')}/session.yaml</code> and run{' '}
-        <code className="rounded bg-ink/5 px-1.5 py-0.5 text-[13px]">npm run ingest</code>.
+        Add <code className="rounded bg-ink/5 px-1.5 py-0.5 text-[0.8125rem]">source/session-{String(n).padStart(2, '0')}/session.yaml</code> and run{' '}
+        <code className="rounded bg-ink/5 px-1.5 py-0.5 text-[0.8125rem]">npm run ingest</code>.
       </Unavailable>
     );
   }
@@ -49,8 +51,8 @@ function Unavailable({ title, children }: { title: string; children?: ReactNode 
   return (
     <div className="mx-auto max-w-lg px-4 py-24 sm:px-6">
       <Lock className="h-5 w-5 text-muted" />
-      <h1 className="mt-5 font-display text-[40px] leading-tight">{title}</h1>
-      {children && <p className="mt-4 font-serif text-[18px] leading-relaxed text-ink-soft">{children}</p>}
+      <h1 className="mt-5 font-display text-[2.5rem] leading-tight">{title}</h1>
+      {children && <p className="mt-4 font-serif text-[1.125rem] leading-relaxed text-ink-soft">{children}</p>}
       <ButtonLink to="/learn" variant="secondary" className="mt-9">
         Back to your journey
       </ButtonLink>
@@ -66,6 +68,7 @@ function SessionPlayer({ session }: { session: Session }) {
   // page lands a moment later; this stops the player starting a fresh run in between. It lives only
   // as long as this player: opening the session again mounts a new one, which starts a run as usual.
   const finished = useRef(false);
+  useActiveTime();
 
   useEffect(() => {
     if (!run && !finished.current) startRun(session.id, newSeed());
@@ -112,7 +115,16 @@ function SessionPlayer({ session }: { session: Session }) {
       return;
     }
     updateRun(session.id, { stepIndex: index + 1, answers });
-    if (parts.some((p) => p.start === index + 1)) setCheckpointAt(index + 1);
+    const finishedPart = parts.find((p) => p.end === index + 1);
+    if (finishedPart) {
+      const { answered, rightFirstTime } = partFigures(plan, finishedPart, answers);
+      recordActivity({
+        kind: 'part',
+        title: `Session ${session.number} · Part ${finishedPart.number} of ${parts.length} finished`,
+        detail: answered ? `${finishedPart.title} · ${rightFirstTime} of ${answered} right first time` : finishedPart.title,
+      });
+      setCheckpointAt(index + 1);
+    }
     window.scrollTo({ top: 0 });
   };
 
@@ -194,19 +206,19 @@ function PlayerHeader({ plan, index, parts, part }: { plan: SessionPlan; index: 
             </svg>
           </Link>
           <div className="flex min-w-0 flex-1 items-baseline gap-3">
-            <p className="shrink-0 font-mono text-[11px] font-medium uppercase tracking-[0.08em] text-ink">
+            <p className="shrink-0 font-mono text-[0.6875rem] font-medium uppercase tracking-[0.08em] text-ink">
               Session {plan.session.number} of {content.totalSessions}
             </p>
-            <p className="hidden truncate font-serif text-[15px] italic text-ink-soft sm:block">{plan.session.title}</p>
+            <p className="hidden truncate font-serif text-[0.9375rem] italic text-ink-soft sm:block">{plan.session.title}</p>
           </div>
-          <p className="shrink-0 truncate font-sans text-[13px] font-semibold text-ink">{positionLabel(plan, index)}</p>
+          <p className="shrink-0 truncate font-sans text-[0.8125rem] font-semibold text-ink">{positionLabel(plan, index)}</p>
         </div>
         <PartProgress parts={parts} index={index} className="mt-2.5" />
         <div className="flex items-baseline justify-between gap-3 pb-2.5 pt-2">
-          <p className="truncate font-mono text-[11px] uppercase tracking-[0.08em] text-muted">
+          <p className="truncate font-mono text-[0.6875rem] uppercase tracking-[0.08em] text-muted">
             Part {part.number} of {parts.length} · {part.title}
           </p>
-          <p className="hidden shrink-0 font-mono text-[11px] uppercase tracking-[0.08em] text-muted sm:block">
+          <p className="hidden shrink-0 font-mono text-[0.6875rem] uppercase tracking-[0.08em] text-muted sm:block">
             ~{minutesLeftInPart(plan, part, index)} min left in this part
           </p>
         </div>
@@ -256,9 +268,9 @@ function SessionMargin({ plan, part, step, revealed }: { plan: SessionPlan; part
   return (
     <aside className="hidden lg:col-span-4 lg:col-start-9 lg:block lg:border-l lg:border-line lg:pl-10" aria-label="Margin notes">
       <Eyebrow>In this part</Eyebrow>
-      <p className="mt-2 font-display text-[28px] leading-tight">{part.title}</p>
+      <p className="mt-2 font-display text-[1.75rem] leading-tight">{part.title}</p>
       {partRoots.length > 0 && (
-        <p className="mt-2 font-serif text-[15px] leading-relaxed text-ink-soft">{partRoots.map((r) => r.value).join(' · ')}</p>
+        <p className="mt-2 font-serif text-[0.9375rem] leading-relaxed text-ink-soft">{partRoots.map((r) => r.value).join(' · ')}</p>
       )}
 
       {family && (
@@ -267,21 +279,21 @@ function SessionMargin({ plan, part, step, revealed }: { plan: SessionPlan; part
             Root family · {family.root.value} ({family.root.meaning})
           </Eyebrow>
           {revealed ? (
-            <ul className="mt-3 space-y-1.5 font-serif text-[17px]">
+            <ul className="mt-3 space-y-1.5 font-serif text-[1.0625rem]">
               {family.members.slice(0, 10).map((m) => {
                 const earlier = m.sessionId !== plan.session.id;
                 const now = m.id === word!.id;
                 return (
                   <li key={m.id} className={cx('flex items-baseline gap-2', now && '-mx-2 bg-accent-soft/70 px-2', earlier && 'text-muted')}>
                     <span>{highlightRoot(m.word, family.root.value)}</span>
-                    {now && <span className="font-mono text-[10px] uppercase tracking-[0.08em] text-accent">now</span>}
-                    {earlier && <span className="font-mono text-[10px] text-muted">S{content.session(m.sessionId)!.number}</span>}
+                    {now && <span className="font-mono text-[0.625rem] uppercase tracking-[0.08em] text-accent">now</span>}
+                    {earlier && <span className="font-mono text-[0.625rem] text-muted">S{content.sessionNumber(m)}</span>}
                   </li>
                 );
               })}
             </ul>
           ) : (
-            <p className="mt-3 font-serif text-[15px] italic text-muted">The family appears here once you've answered.</p>
+            <p className="mt-3 font-serif text-[0.9375rem] italic text-muted">The family appears here once you've answered.</p>
           )}
         </div>
       )}
@@ -289,7 +301,7 @@ function SessionMargin({ plan, part, step, revealed }: { plan: SessionPlan; part
       {keyboardHints === 'show' && (
         <div className="mt-7 border-t border-line pt-6">
           <Eyebrow>Keys</Eyebrow>
-          <p className="mt-2 font-mono text-[12px] text-muted">{answerKeys ? `${answerKeys} answer · ↵ continue · esc leave` : '↵ continue · esc leave'}</p>
+          <p className="mt-2 font-mono text-[0.75rem] text-muted">{answerKeys ? `${answerKeys} answer · ↵ continue · esc leave` : '↵ continue · esc leave'}</p>
         </div>
       )}
     </aside>
@@ -322,7 +334,7 @@ function StepView({
         <div className="py-8 sm:py-14">
           <Eyebrow>Session {session.number} · Origins and related words</Eyebrow>
           <hr className="mt-5 border-0 border-t-[3px] border-double border-ink" />
-          <h2 className="mt-8 font-display text-[44px] italic leading-[1.05] sm:text-[60px]">{step.heading}</h2>
+          <h2 className="mt-8 font-display text-[2.75rem] italic leading-[1.05] sm:text-[3.75rem]">{step.heading}</h2>
           <Button variant="ink" className="mt-12 w-full sm:w-auto sm:min-w-52" onClick={() => onNext()}>
             Continue <Arrow />
           </Button>
@@ -336,10 +348,10 @@ function StepView({
           <Eyebrow>
             Idea {i + 1} of {plan.discoveryOrder.length}
           </Eyebrow>
-          <h2 className="mt-4 font-display text-[40px] italic leading-[1.05] sm:text-[52px]">{word.idea?.title}</h2>
-          <p className="mt-7 max-w-[62ch] font-serif text-[19px] leading-[1.7] text-ink-soft sm:text-[20px]">{word.idea?.text}</p>
+          <h2 className="mt-4 font-display text-[2.5rem] italic leading-[1.05] sm:text-[3.25rem]">{word.idea?.title}</h2>
+          <p className="mt-7 max-w-[62ch] font-serif text-[1.1875rem] leading-[1.7] text-ink-soft sm:text-[1.25rem]">{word.idea?.text}</p>
           <div className="mt-10 border-t border-line pt-6">
-            <p className="font-serif text-[16px] italic text-muted">The book always begins with the idea. Which word names this person?</p>
+            <p className="font-serif text-[1rem] italic text-muted">The book always begins with the idea. Which word names this person?</p>
             <Button variant="ink" className="mt-5 w-full sm:w-auto sm:min-w-52" onClick={() => onNext()}>
               Reveal the word
             </Button>
@@ -350,7 +362,7 @@ function StepView({
     case 'word': {
       const word = content.word(step.wordId);
       const root = step.rootId ? content.root(step.rootId) : null;
-      const roots = word.roots.map((r) => content.root(r)).filter((r) => content.session(r.sessionId)!.number <= session.number);
+      const roots = word.roots.map((r) => content.root(r)).filter((r) => content.sessionNumber(r) <= session.number);
       return (
         <article>
           <Eyebrow>
@@ -362,19 +374,19 @@ function StepView({
           </Eyebrow>
           {/* The entry: headword · respelling · part of speech */}
           <div className="mt-4 flex items-center gap-2">
-            <h2 lang="en" className="animate-rise font-display text-[52px] leading-[1] tracking-[-0.01em] sm:text-[72px]">
+            <h2 lang="en" className="animate-rise font-display text-[3.25rem] leading-[1] tracking-[-0.01em] sm:text-[4.5rem]">
               {word.word}
             </h2>
             <SpeakButton text={word.word} />
           </div>
           <p className="mt-3 flex flex-wrap items-baseline gap-x-3">
-            {word.pronunciation && <span className="font-mono text-[15px] text-ink-soft">{word.pronunciation}</span>}
-            {word.partOfSpeech && <i className="font-serif text-[16px] text-muted">{word.partOfSpeech}</i>}
+            {word.pronunciation && <span className="font-mono text-[0.9375rem] text-ink-soft">{word.pronunciation}</span>}
+            {word.partOfSpeech && <i className="font-serif text-[1rem] text-muted">{word.partOfSpeech}</i>}
           </p>
           <div className="mt-7 border-t border-ink pt-6">
-            <p className="font-serif text-[22px] leading-[1.5] text-ink sm:text-[24px]">{word.definition}</p>
+            <p className="font-serif text-[1.375rem] leading-[1.5] text-ink sm:text-[1.5rem]">{word.definition}</p>
             {roots.length > 0 && (
-              <p className="mt-3 font-serif text-[16px] text-ink-soft">
+              <p className="mt-3 font-serif text-[1rem] text-ink-soft">
                 [
                 {roots.map((r, i) => (
                   <span key={r.id}>
@@ -387,10 +399,10 @@ function StepView({
             )}
           </div>
           {word.explanation && (
-            <p className="mt-6 max-w-[64ch] font-serif text-[17px] leading-[1.65] text-ink-soft">{word.explanation}</p>
+            <p className="mt-6 max-w-[64ch] font-serif text-[1.0625rem] leading-[1.65] text-ink-soft">{word.explanation}</p>
           )}
           {word.examples.map((e) => (
-            <blockquote key={e} className="mt-5 max-w-[64ch] border-l-2 border-line-strong pl-4 font-serif text-[17px] italic leading-relaxed text-ink-soft">
+            <blockquote key={e} className="mt-5 max-w-[64ch] border-l-2 border-line-strong pl-4 font-serif text-[1.0625rem] italic leading-relaxed text-ink-soft">
               {e}
             </blockquote>
           ))}
@@ -405,10 +417,10 @@ function StepView({
       return (
         <div>
           <Eyebrow>Word family</Eyebrow>
-          <h2 className="mt-3 font-display text-[36px] leading-tight sm:text-[44px]">
+          <h2 className="mt-3 font-display text-[2.25rem] leading-tight sm:text-[2.75rem]">
             Words built on <i className="text-accent">{root.value}</i>
           </h2>
-          <p className="mt-2 font-serif text-[17px] italic text-muted">Tap any word for its entry.</p>
+          <p className="mt-2 font-serif text-[1.0625rem] italic text-muted">Tap any word for its entry.</p>
           <div className="mt-8">
             <FamilyTree root={root} upto={session.number} />
           </div>
@@ -421,11 +433,11 @@ function StepView({
     case 'pronounce':
       return (
         <div>
-          <p className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.08em] text-ink-soft">
+          <p className="flex items-center gap-2 font-mono text-[0.6875rem] uppercase tracking-[0.08em] text-ink-soft">
             <BookIcon /> From the book · Can you pronounce the words?
           </p>
-          <h2 className="mt-4 font-display text-[36px] leading-tight sm:text-[44px]">Say each word aloud</h2>
-          <p className="mt-3 max-w-[60ch] font-serif text-[17px] italic leading-relaxed text-ink-soft">
+          <h2 className="mt-4 font-display text-[2.25rem] leading-tight sm:text-[2.75rem]">Say each word aloud</h2>
+          <p className="mt-3 max-w-[60ch] font-serif text-[1.0625rem] italic leading-relaxed text-ink-soft">
             As you hear a word in your own voice, think of its meaning. Tap the speaker to check yourself.
           </p>
           <ul className="mt-7 border-t border-ink">
@@ -434,10 +446,10 @@ function StepView({
               return (
                 <li key={id} className="flex items-center gap-3 border-b border-line py-3">
                   <span className="min-w-0 flex-1">
-                    <span className="block font-serif text-[19px]">{w.word}</span>
-                    <span className="block truncate font-serif text-[14px] italic text-muted">{w.definition}</span>
+                    <span className="block font-serif text-[1.1875rem]">{w.word}</span>
+                    <span className="block truncate font-serif text-[0.875rem] italic text-muted">{w.definition}</span>
                   </span>
-                  <span className="hidden font-mono text-[13px] text-ink-soft sm:block">{w.pronunciation}</span>
+                  <span className="hidden font-mono text-[0.8125rem] text-ink-soft sm:block">{w.pronunciation}</span>
                   <SpeakButton text={w.word} />
                 </li>
               );
@@ -453,8 +465,8 @@ function StepView({
         <div className="py-8 sm:py-14">
           <Eyebrow>{step.phase === 'Challenge' ? `Session ${session.number} · the challenge` : step.phase}</Eyebrow>
           <hr className="mt-5 border-0 border-t-[3px] border-double border-ink" />
-          <h2 className="mt-8 font-display text-[44px] leading-[1.05] sm:text-[60px]">{step.title}</h2>
-          <p className="mt-5 max-w-[48ch] font-serif text-[19px] italic leading-relaxed text-ink-soft">{step.body}</p>
+          <h2 className="mt-8 font-display text-[2.75rem] leading-[1.05] sm:text-[3.75rem]">{step.title}</h2>
+          <p className="mt-5 max-w-[48ch] font-serif text-[1.1875rem] italic leading-relaxed text-ink-soft">{step.body}</p>
           {step.phase === 'Challenge' ? (
             <Button className="mt-12 w-full sm:w-auto sm:min-w-60" onClick={() => onNext()}>
               Begin the challenge <Arrow />
@@ -470,7 +482,7 @@ function StepView({
       return (
         <div>
           {step.source && step.phase !== 'Challenge' && (
-            <p className="mb-6 flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.08em] text-ink-soft">
+            <p className="mb-6 flex items-center gap-2 font-mono text-[0.6875rem] uppercase tracking-[0.08em] text-ink-soft">
               <BookIcon /> From the book · {step.source}
             </p>
           )}
@@ -483,8 +495,8 @@ function StepView({
 function Stat({ n, label }: { n: number; label: string }) {
   return (
     <div className="border-l border-line pl-4 first:border-l-0 first:pl-0">
-      <p className="font-display text-[40px] leading-none">{n}</p>
-      <p className="mt-1.5 font-serif text-[15px] italic text-muted">{label}</p>
+      <p className="font-display text-[2.5rem] leading-none">{n}</p>
+      <p className="mt-1.5 font-serif text-[0.9375rem] italic text-muted">{label}</p>
     </div>
   );
 }
@@ -512,14 +524,14 @@ function IntroStep({ plan, onStart }: { plan: SessionPlan; onStart: () => void }
       <div className="mt-5 flex items-start gap-4">
         <Ribbon className="mt-3 h-[34px] w-[14px] sm:h-[44px] sm:w-[18px]" />
         <div>
-          <h1 className="font-display text-[60px] leading-[0.95] sm:text-[84px]">Session {s.number}</h1>
-          <p className="mt-3 font-serif text-[20px] italic text-ink-soft sm:text-[24px]">
+          <h1 className="font-display text-[3.75rem] leading-[0.95] sm:text-[5.25rem]">Session {s.number}</h1>
+          <p className="mt-3 font-serif text-[1.25rem] italic text-ink-soft sm:text-[1.5rem]">
             {s.title}
             {s.subtitle && <span className="text-muted"> — {s.subtitle}</span>}
           </p>
         </div>
       </div>
-      {s.intro && <p className="mt-8 max-w-[62ch] font-serif text-[19px] leading-[1.7] text-ink-soft">{s.intro}</p>}
+      {s.intro && <p className="mt-8 max-w-[62ch] font-serif text-[1.1875rem] leading-[1.7] text-ink-soft">{s.intro}</p>}
 
       <div className="mt-9 border-t border-ink pt-6">
         <Eyebrow>{nWords ? 'Today’s session will introduce' : 'A drill session — no new words, practice on the whole chapter'}</Eyebrow>
@@ -528,7 +540,7 @@ function IntroStep({ plan, onStart }: { plan: SessionPlan; onStart: () => void }
             <Stat key={x.label} {...x} />
           ))}
         </div>
-        <p className="mt-5 text-[14px] text-muted">
+        <p className="mt-5 text-[0.875rem] text-muted">
           Estimated time · {estimateMinutes(plan)} · you can stop at the end of any part
         </p>
       </div>
@@ -536,8 +548,8 @@ function IntroStep({ plan, onStart }: { plan: SessionPlan; onStart: () => void }
       {s.teaser && (
         <div className="mt-9 border-l-2 border-accent pl-5">
           <Eyebrow>Teaser preview</Eyebrow>
-          <p className="mt-2 font-serif text-[19px]">{s.teaser.prompt}</p>
-          <ul className="mt-3 space-y-1 font-serif text-[17px] italic text-ink-soft">
+          <p className="mt-2 font-serif text-[1.1875rem]">{s.teaser.prompt}</p>
+          <ul className="mt-3 space-y-1 font-serif text-[1.0625rem] italic text-ink-soft">
             {s.teaser.items.map((t) => (
               <li key={t}>— {t}</li>
             ))}
@@ -545,7 +557,7 @@ function IntroStep({ plan, onStart }: { plan: SessionPlan; onStart: () => void }
         </div>
       )}
 
-      <Button className="mt-11 h-[60px] w-full px-9 text-[17px] sm:w-auto" onClick={onStart}>
+      <Button className="mt-11 h-[60px] w-full px-9 text-[1.0625rem] sm:w-auto" onClick={onStart}>
         Start session <Arrow />
       </Button>
     </div>
@@ -559,20 +571,20 @@ function ReviewIntro({ plan, onStart }: { plan: SessionPlan; onStart: () => void
   return (
     <div className="pt-2">
       <Eyebrow className="text-accent">Comprehensive Review</Eyebrow>
-      <h1 className="mt-5 font-display text-[52px] leading-[0.98] sm:text-[76px]">{s.title}</h1>
-      <p className="mt-5 font-serif text-[21px] italic text-ink-soft">
+      <h1 className="mt-5 font-display text-[3.25rem] leading-[0.98] sm:text-[4.75rem]">{s.title}</h1>
+      <p className="mt-5 font-serif text-[1.3125rem] italic text-ink-soft">
         You&rsquo;ve completed Sessions {from}–{to}. Let&rsquo;s see what you remember.
       </p>
-      {s.intro && <p className="mt-6 max-w-[62ch] font-serif text-[18px] leading-[1.7] text-ink-soft">{s.intro}</p>}
+      {s.intro && <p className="mt-6 max-w-[62ch] font-serif text-[1.125rem] leading-[1.7] text-ink-soft">{s.intro}</p>}
       <div className="mt-9 border-t border-ink pt-6">
         <div className="flex flex-wrap gap-x-6 gap-y-4">
           <Stat n={plan.reviewWordIds.length} label="words covered" />
           <Stat n={questions} label="questions" />
           <Stat n={partsOf(plan).length} label="parts" />
         </div>
-        <p className="mt-5 text-[14px] text-muted">No new words — only what you’ve already learned. Estimated time · {estimateMinutes(plan)}</p>
+        <p className="mt-5 text-[0.875rem] text-muted">No new words — only what you’ve already learned. Estimated time · {estimateMinutes(plan)}</p>
       </div>
-      <Button className="mt-11 h-[60px] w-full px-9 text-[17px] sm:w-auto" onClick={onStart}>
+      <Button className="mt-11 h-[60px] w-full px-9 text-[1.0625rem] sm:w-auto" onClick={onStart}>
         Start review <Arrow />
       </Button>
     </div>
@@ -609,12 +621,12 @@ export function Checkpoint({
         Session {plan.session.number} · end of part {done?.number ?? 1} of {parts.length}
       </Eyebrow>
       <Ribbon className="mt-7" />
-      <h2 className="mt-6 font-display text-[44px] leading-[1.02] sm:text-[60px]">
+      <h2 className="mt-6 font-display text-[2.75rem] leading-[1.02] sm:text-[3.75rem]">
         A good place to
         <br />
         set the book down.
       </h2>
-      <p className="mt-5 max-w-[48ch] font-serif text-[19px] italic leading-relaxed text-ink-soft">
+      <p className="mt-5 max-w-[48ch] font-serif text-[1.1875rem] italic leading-relaxed text-ink-soft">
         {(() => {
           const title = done?.title.replace(/ · \d+ of \d+$/, '') ?? 'This part';
           // "on love, hate, and marriage" reads well for the book's headings, not for generic part names.
@@ -628,18 +640,18 @@ export function Checkpoint({
       {figures && figures.answered > 0 && (
         <dl className="mt-8 grid max-w-[560px] grid-cols-2 border-t border-ink">
           <div className="border-b border-r border-line py-4 pr-4">
-            <dt className="font-mono text-[11px] uppercase tracking-[0.08em] text-muted">Right first time</dt>
-            <dd className="mt-1 font-serif text-[22px]">
-              {figures.rightFirstTime} <span className="text-[16px] text-muted">of {figures.answered}</span>
+            <dt className="font-mono text-[0.6875rem] uppercase tracking-[0.08em] text-muted">Right first time</dt>
+            <dd className="mt-1 font-serif text-[1.375rem]">
+              {figures.rightFirstTime} <span className="text-[1rem] text-muted">of {figures.answered}</span>
             </dd>
           </div>
           <div className="border-b border-line py-4 pl-4">
-            <dt className="font-mono text-[11px] uppercase tracking-[0.08em] text-muted">Marked for review</dt>
-            <dd className="mt-1 font-serif text-[22px]">
-              {figures.toReview.length} <span className="text-[16px] text-muted">{figures.toReview.length === 1 ? 'word' : 'words'}</span>
+            <dt className="font-mono text-[0.6875rem] uppercase tracking-[0.08em] text-muted">Marked for review</dt>
+            <dd className="mt-1 font-serif text-[1.375rem]">
+              {figures.toReview.length} <span className="text-[1rem] text-muted">{figures.toReview.length === 1 ? 'word' : 'words'}</span>
             </dd>
             {figures.toReview.length > 0 && (
-              <dd className="mt-1 font-serif text-[14px] italic text-ink-soft">
+              <dd className="mt-1 font-serif text-[0.875rem] italic text-ink-soft">
                 {figures.toReview.slice(0, 6).map((id) => content.word(id).word).join(', ')}
                 {figures.toReview.length > 6 && ` +${figures.toReview.length - 6}`}
               </dd>
@@ -648,7 +660,7 @@ export function Checkpoint({
         </dl>
       )}
       <PartProgress parts={parts} index={next.start} className="mt-9 max-w-[560px]" label="Parts completed" />
-      <p className="mt-3 font-mono text-[11px] uppercase tracking-[0.08em] text-muted">
+      <p className="mt-3 font-mono text-[0.6875rem] uppercase tracking-[0.08em] text-muted">
         Next · Part {next.number} · {next.title} · ~{Math.max(1, Math.round(next.seconds / 60))} min
       </p>
       <div className="mt-10 flex flex-col gap-3 sm:flex-row">

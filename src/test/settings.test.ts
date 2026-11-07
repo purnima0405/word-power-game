@@ -12,8 +12,15 @@ const stored = () => JSON.parse(localStorage.getItem(SETTINGS_KEY)!);
 afterEach(() => vi.restoreAllMocks());
 
 describe('settings defaults', () => {
-  it('match the app before preferences existed: follow the device, show hints and pronunciation', () => {
-    expect(DEFAULT_SETTINGS).toEqual({ theme: 'system', motion: 'system', keyboardHints: 'show', pronunciation: 'show' });
+  it('match the app before preferences existed: follow the device, show hints and pronunciation, standard text', () => {
+    expect(DEFAULT_SETTINGS).toEqual({
+      theme: 'system',
+      motion: 'system',
+      keyboardHints: 'show',
+      pronunciation: 'show',
+      textSize: 'standard',
+      dailyGoal: 15,
+    });
   });
 
   it('apply when nothing is saved, without writing anything', async () => {
@@ -27,7 +34,7 @@ describe('settings persistence', () => {
   it('saves a change under its own key and reads it back on the next visit', async () => {
     const first = await loadWith();
     expect(first.updateSettings({ theme: 'dark', keyboardHints: 'hide' })).toBe(true);
-    expect(stored()).toEqual({ version: 1, theme: 'dark', motion: 'system', keyboardHints: 'hide', pronunciation: 'show' });
+    expect(stored()).toEqual({ version: 1, ...DEFAULT_SETTINGS, theme: 'dark', keyboardHints: 'hide' });
 
     const next = await loadWith();
     expect(next.settingsStore.get()).toEqual({ ...DEFAULT_SETTINGS, theme: 'dark', keyboardHints: 'hide' });
@@ -51,8 +58,13 @@ describe('settings persistence', () => {
 
 describe('parseSettings', () => {
   it('keeps every valid preference and resets only the invalid ones', () => {
-    const raw = JSON.stringify({ version: 1, theme: 'sepia', motion: 'reduce', keyboardHints: 7, pronunciation: 'hide' });
-    expect(parseSettings(raw)).toEqual({ theme: 'system', motion: 'reduce', keyboardHints: 'show', pronunciation: 'hide' });
+    const raw = JSON.stringify({ version: 1, theme: 'sepia', motion: 'reduce', keyboardHints: 7, pronunciation: 'hide', textSize: 'large', dailyGoal: 25 });
+    expect(parseSettings(raw)).toEqual({ ...DEFAULT_SETTINGS, motion: 'reduce', pronunciation: 'hide', textSize: 'large' });
+  });
+
+  it('accepts only the offered daily goals, as numbers', () => {
+    expect(parseSettings('{"version":1,"dailyGoal":30}')!.dailyGoal).toBe(30);
+    expect(parseSettings('{"version":1,"dailyGoal":"30"}')!.dailyGoal).toBe(15);
   });
 
   it('fills in preferences the document does not mention, and ignores unknown ones', () => {

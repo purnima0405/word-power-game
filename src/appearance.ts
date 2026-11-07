@@ -1,6 +1,7 @@
 /**
- * Turns display preferences into the page's appearance: `data-theme` and `data-motion` on <html>
- * (which index.css keys its dark colours and reduced motion on) and the browser's theme colour.
+ * Turns display preferences into the page's appearance: `data-theme`, `data-motion` and
+ * `data-text-size` on <html> (which index.css keys its dark colours, reduced motion and larger
+ * root font size on) and the browser's theme colour.
  *
  * The inline script in index.html applies the same rules before the first paint, so a saved
  * theme never flashes the wrong colours. It has to stay tiny and dependency-free to run before
@@ -32,6 +33,7 @@ export function applyAppearance(settings: Settings, device: DevicePreferences, d
   const theme = resolveTheme(settings.theme, device.prefersDark);
   doc.documentElement.dataset.theme = theme;
   doc.documentElement.dataset.motion = resolveMotion(settings.motion, device.prefersReducedMotion);
+  doc.documentElement.dataset.textSize = settings.textSize;
   doc.querySelectorAll('meta[name="theme-color"]').forEach((m) => m.setAttribute('content', THEME_COLORS[theme]));
 }
 

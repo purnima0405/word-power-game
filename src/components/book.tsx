@@ -90,14 +90,21 @@ export function SessionContents({ parts, index, note = true }: { parts: Part[]; 
           const now = index >= p.start && index < p.end;
           return (
             <li key={p.number} className="flex items-baseline gap-4 border-b border-line py-2.5" aria-current={now ? 'step' : undefined}>
-              <span className={cx('w-6 font-mono text-[12px]', now ? 'text-accent' : 'text-muted')}>{String(p.number).padStart(2, '0')}</span>
-              <span className={cx('flex-1 font-serif text-[16px]', done ? 'text-muted' : 'text-ink', now && 'italic')}>{p.title}</span>
-              <span className="font-mono text-[12px] text-muted">{done ? '✓' : now ? 'now' : `${Math.max(1, Math.round(p.seconds / 60))} min`}</span>
+              <span className={cx('w-6 font-mono text-[0.75rem]', now ? 'text-accent' : 'text-muted')}>{String(p.number).padStart(2, '0')}</span>
+              <span className={cx('flex-1 font-serif text-[1rem]', done ? 'text-muted' : 'text-ink', now && 'italic')}>{p.title}</span>
+              <span className="font-mono text-[0.75rem] text-muted">{done ? '✓' : now ? 'now' : `${Math.max(1, Math.round(p.seconds / 60))} min`}</span>
             </li>
           );
         })}
       </ol>
-      {note && <p className="mt-3 text-[13px] text-muted">Each part ends at a natural stopping point. Your place is always kept.</p>}
+      {note && <p className="mt-3 text-[0.8125rem] text-muted">Each part ends at a natural stopping point. Your place is always kept.</p>}
     </div>
   );
 }
+
+/**
+ * "Session 4" or "Sessions 1–4" — the finished sessions a round draws on, which run in order.
+ * Word joiners keep "1–12" from breaking across lines at the dash.
+ */
+export const sessionsLabel = (nums: number[]) =>
+  nums.length === 0 ? '' : nums.length === 1 ? `Session ${nums[0]}` : `Sessions ${nums[0]}\u2060–\u2060${nums[nums.length - 1]}`;

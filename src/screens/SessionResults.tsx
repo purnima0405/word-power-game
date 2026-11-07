@@ -1,14 +1,13 @@
 import type { ReactNode } from 'react';
 import { Link, Navigate, useParams } from 'react-router-dom';
 import { content } from '../content';
-import { Ribbon } from '../components/book';
-import { Arrow, ButtonLink, Eyebrow, ProgressBar, cx } from '../components/ui';
+import { Ribbon, sessionsLabel } from '../components/book';
+import { SkillBars } from '../components/SkillBars';
+import { Arrow, ButtonLink, Eyebrow, ProgressBar, cx, levelColor } from '../components/ui';
 import { masteryLevel, ratio } from '../config/mastery';
 import type { SessionResult, Tally } from '../engine/scoring';
 import { SKILL_LABELS, resultSkills, weakSkills, type Skill } from '../engine/skills';
 import { completedSessionNumbers, useProgress } from '../state/progress';
-import { rangeLabel } from './Home';
-import { SkillBars } from './Review';
 
 /** The close of a session: one bar, one plain word, what to look at again, and what comes next. */
 export function SessionResults() {
@@ -32,10 +31,10 @@ export function SessionResults() {
   if (next && nextSession)
     nextSteps.push(
       <>
-        <p className="font-serif text-[17px] text-ink-soft">
+        <p className="font-serif text-[1.0625rem] text-ink-soft">
           Read on: Session {next}, <i>{nextSession.title}</i>.
         </p>
-        <ButtonLink to={`/session/${next}`} className="mt-3 h-[58px] px-8 text-[16px]">
+        <ButtonLink to={`/session/${next}`} className="mt-3 h-[58px] px-8 text-[1rem]">
           {content.book.outline[next - 1].kind === 'test' ? `Begin the Comprehensive Review` : `Begin Session ${next}`} <Arrow />
         </ButtonLink>
       </>,
@@ -43,7 +42,7 @@ export function SessionResults() {
   if (stillWeak.length)
     nextSteps.push(
       <>
-        <p className="font-serif text-[17px] text-ink-soft">
+        <p className="font-serif text-[1.0625rem] text-ink-soft">
           {stillWeak.length} {stillWeak.length === 1 ? 'word' : 'words'} from this session {stillWeak.length === 1 ? 'is' : 'are'} marked for review.
         </p>
         <ButtonLink to="/review" variant="secondary" className="mt-3">
@@ -54,8 +53,8 @@ export function SessionResults() {
   if (played.length)
     nextSteps.push(
       <>
-        <p className="font-serif text-[17px] text-ink-soft">
-          Quick Play: ten mixed questions from Session{played.length > 1 ? 's' : ''} {rangeLabel(played)}.
+        <p className="font-serif text-[1.0625rem] text-ink-soft">
+          Quick Play: short rounds from {sessionsLabel(played)}.
         </p>
         <StepLink to="/play">Play a round</StepLink>
       </>,
@@ -64,7 +63,7 @@ export function SessionResults() {
   if (session.wordIds.length)
     nextSteps.push(
       <>
-        <p className="font-serif text-[17px] text-ink-soft">See this session’s words in their root families.</p>
+        <p className="font-serif text-[1.0625rem] text-ink-soft">See this session’s words in their root families.</p>
         <StepLink to="/map">Open the Word Map</StepLink>
       </>,
     );
@@ -78,8 +77,8 @@ export function SessionResults() {
         <div className="mt-6 flex items-start gap-4">
           <Ribbon className="mt-3 h-[34px] w-[14px] sm:h-[44px] sm:w-[18px]" />
           <div>
-            <h1 className="font-display text-[72px] leading-[0.9] sm:text-[104px]">Finis.</h1>
-            <p className="mt-3 font-serif text-[20px] italic text-ink-soft sm:text-[24px]">{session.title}</p>
+            <h1 className="font-display text-[4.5rem] leading-[0.9] sm:text-[6.5rem]">Finis.</h1>
+            <p className="mt-3 font-serif text-[1.25rem] italic text-ink-soft sm:text-[1.5rem]">{session.title}</p>
           </div>
         </div>
 
@@ -87,17 +86,17 @@ export function SessionResults() {
         <div className="mt-10 border-t-[3px] border-double border-ink pt-6 sm:ml-[38px]">
           <Eyebrow>{isReview ? 'Overall retention' : 'Session mastery'}</Eyebrow>
           <p className="mt-3 flex items-baseline gap-3">
-            <span className="font-display text-[64px] leading-none">{r.mastery}</span>
-            <span className="font-serif text-[20px] text-ink-soft">per cent</span>
-            <span className={cx('ml-auto font-serif text-[22px] italic', levelColor(level.id))}>{level.label}</span>
+            <span className="font-display text-[4rem] leading-none">{r.mastery}</span>
+            <span className="font-serif text-[1.25rem] text-ink-soft">per cent</span>
+            <span className={cx('ml-auto font-serif text-[1.375rem] italic', levelColor(level.id))}>{level.label}</span>
           </p>
           <ProgressBar value={r.mastery / 100} className="mt-4" label={isReview ? 'Overall retention' : 'Session mastery'} />
           {lagging && (
-            <p className="mt-4 font-serif text-[16px] italic text-ink-soft">
+            <p className="mt-4 font-serif text-[1rem] italic text-ink-soft">
               {SKILL_LABELS[lagging].name} lagged behind — Review will lean on it.
             </p>
           )}
-          {!isReview && sp.bestMastery > r.mastery && <p className="mt-2 text-[13px] text-muted">Your best: {sp.bestMastery}%</p>}
+          {!isReview && sp.bestMastery > r.mastery && <p className="mt-2 text-[0.8125rem] text-muted">Your best: {sp.bestMastery}%</p>}
           {isReview && <BookVerdict r={r} scale={session.scale} />}
         </div>
 
@@ -108,7 +107,7 @@ export function SessionResults() {
             {isReview ? 'Words worth revisiting' : 'Worth another look'}
           </Eyebrow>
           {r.weakWordIds.length ? (
-            <p className="mt-3 font-serif text-[19px] italic leading-relaxed">
+            <p className="mt-3 font-serif text-[1.1875rem] italic leading-relaxed">
               {r.weakWordIds
                 .slice(0, 24)
                 .map((id) => content.word(id).word)
@@ -116,7 +115,7 @@ export function SessionResults() {
               {r.weakWordIds.length > 24 && <span className="not-italic text-muted"> · +{r.weakWordIds.length - 24} more</span>}
             </p>
           ) : (
-            <p className="mt-3 font-serif text-[19px] italic text-good">No slips worth reviewing — a clean {isReview ? 'review' : 'session'}.</p>
+            <p className="mt-3 font-serif text-[1.1875rem] italic text-good">No slips worth reviewing — a clean {isReview ? 'review' : 'session'}.</p>
           )}
         </div>
 
@@ -126,7 +125,7 @@ export function SessionResults() {
           <ol className="mt-3 border-t border-ink">
             {nextSteps.map((body, i) => (
               <li key={i} className="flex gap-4 border-b border-line py-4">
-                <span className="w-6 shrink-0 pt-1 font-mono text-[12px] text-muted">{String(i + 1).padStart(2, '0')}</span>
+                <span className="w-6 shrink-0 pt-1 font-mono text-[0.75rem] text-muted">{String(i + 1).padStart(2, '0')}</span>
                 <div className="min-w-0">{body}</div>
               </li>
             ))}
@@ -136,11 +135,11 @@ export function SessionResults() {
           </ButtonLink>
         </div>
         {next && !nextSession && (
-          <p className="mt-6 border-l-2 border-accent pl-4 font-serif text-[17px] italic text-ink-soft sm:ml-[38px]">
+          <p className="mt-6 border-l-2 border-accent pl-4 font-serif text-[1.0625rem] italic text-ink-soft sm:ml-[38px]">
             Session {next} is unlocked — its content hasn&rsquo;t been imported yet.
           </p>
         )}
-        {!next && <p className="mt-8 font-serif text-[20px] italic sm:ml-[38px]">You have read the whole book.</p>}
+        {!next && <p className="mt-8 font-serif text-[1.25rem] italic sm:ml-[38px]">You have read the whole book.</p>}
       </section>
 
       {/* Margin: the details, if wanted, and what was added to the map. */}
@@ -149,8 +148,8 @@ export function SessionResults() {
         {nextSession && (
           <div className="mt-8 hidden border-t border-line pt-6 lg:block">
             <Eyebrow>Next</Eyebrow>
-            <p className="mt-2 font-display text-[26px] leading-tight">Session {next}</p>
-            <p className="font-serif text-[16px] italic text-ink-soft">{nextSession.title}</p>
+            <p className="mt-2 font-display text-[1.625rem] leading-tight">Session {next}</p>
+            <p className="font-serif text-[1rem] italic text-ink-soft">{nextSession.title}</p>
           </div>
         )}
       </aside>
@@ -160,7 +159,7 @@ export function SessionResults() {
 
 function StepLink({ to, children }: { to: string; children: ReactNode }) {
   return (
-    <Link to={to} className="mt-2 inline-flex items-center gap-1.5 font-sans text-[14px] font-semibold text-accent hover:underline">
+    <Link to={to} className="mt-2 inline-flex items-center gap-1.5 font-sans text-[0.875rem] font-semibold text-accent hover:underline">
       {children} <Arrow />
     </Link>
   );
@@ -171,11 +170,11 @@ function LessonBreakdown({ r, lagging }: { r: SessionResult; lagging?: Skill }) 
     <div>
       <SkillBars profile={resultSkills(r)} focus={lagging ?? null} label="This session’s skills" />
       <Eyebrow className="mt-8">Added to your map</Eyebrow>
-      <p className="mt-2 font-serif text-[19px]">
+      <p className="mt-2 font-serif text-[1.1875rem]">
         {r.wordsLearned} words{r.totalRoots ? ` · ${r.totalRoots} roots` : ''}
       </p>
       <details className="group mt-6 border-t border-line pt-5">
-        <summary className="cursor-pointer list-none font-mono text-[11px] uppercase tracking-[0.08em] text-muted transition hover:text-ink">
+        <summary className="cursor-pointer list-none font-mono text-[0.6875rem] uppercase tracking-[0.08em] text-muted transition hover:text-ink">
           <span className="mr-1 inline-block transition group-open:rotate-90">›</span> Details
         </summary>
         <dl className="mt-3">
@@ -217,8 +216,8 @@ function Row({ k, t }: { k: string; t: Tally }) {
   const v = ratio(t);
   return (
     <div className="flex items-baseline justify-between border-b border-line py-2.5">
-      <dt className="font-serif text-[16px] text-ink-soft">{k}</dt>
-      <dd className="font-mono text-[13px] tabular-nums">{v === null ? '—' : `${Math.round(v * 100)}%`}</dd>
+      <dt className="font-serif text-[1rem] text-ink-soft">{k}</dt>
+      <dd className="font-mono text-[0.8125rem] tabular-nums">{v === null ? '—' : `${Math.round(v * 100)}%`}</dd>
     </div>
   );
 }
@@ -231,12 +230,10 @@ function BookVerdict({ r, scale }: { r: SessionResult; scale?: { outOf: number; 
   return (
     <figure className="mt-7 border-l-2 border-ink pl-5">
       <Eyebrow>The book’s verdict</Eyebrow>
-      <blockquote className="mt-2 font-serif text-[21px] italic leading-snug">“{verdict.text}”</blockquote>
-      <figcaption className="mt-2 text-[13px] text-muted">
+      <blockquote className="mt-2 font-serif text-[1.3125rem] italic leading-snug">“{verdict.text}”</blockquote>
+      <figcaption className="mt-2 text-[0.8125rem] text-muted">
         Your score on the book’s test: about {bookScore} out of {scale!.outOf}
       </figcaption>
     </figure>
   );
 }
-
-export const levelColor = (id: string) => (id === 'mastered' ? 'text-good' : id === 'learning' ? 'text-ink-soft' : 'text-bad');

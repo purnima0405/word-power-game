@@ -3,7 +3,8 @@
  * learner progress on purpose: a broken preference can never put learning data at risk.
  *
  * Defaults reproduce the app as it behaved before preferences existed: follow the device for
- * colours and motion, and show keyboard hints and the pronunciation button.
+ * colours and motion, show keyboard hints and the pronunciation button, standard text size.
+ * The daily goal starts at 15 minutes, the middle of the choices.
  */
 import { useSyncExternalStore } from 'react';
 
@@ -12,16 +13,23 @@ export const SETTINGS_KEY = 'wpme.settings.v1';
 export const THEMES = ['system', 'light', 'dark'] as const;
 export const MOTIONS = ['system', 'reduce', 'allow'] as const;
 export const VISIBILITY = ['show', 'hide'] as const;
+export const TEXT_SIZES = ['standard', 'large'] as const;
+/** Minutes of active learning a day. A line on the Progress chart, never a streak. */
+export const DAILY_GOALS = [10, 15, 20, 30] as const;
 
 export type ThemePreference = (typeof THEMES)[number];
 export type MotionPreference = (typeof MOTIONS)[number];
 export type Visibility = (typeof VISIBILITY)[number];
+export type TextSize = (typeof TEXT_SIZES)[number];
+export type DailyGoal = (typeof DAILY_GOALS)[number];
 
 export interface Settings {
   theme: ThemePreference;
   motion: MotionPreference;
   keyboardHints: Visibility;
   pronunciation: Visibility;
+  textSize: TextSize;
+  dailyGoal: DailyGoal;
 }
 
 export const DEFAULT_SETTINGS: Readonly<Settings> = {
@@ -29,6 +37,8 @@ export const DEFAULT_SETTINGS: Readonly<Settings> = {
   motion: 'system',
   keyboardHints: 'show',
   pronunciation: 'show',
+  textSize: 'standard',
+  dailyGoal: 15,
 };
 
 const ALLOWED: { [K in keyof Settings]: readonly Settings[K][] } = {
@@ -36,6 +46,8 @@ const ALLOWED: { [K in keyof Settings]: readonly Settings[K][] } = {
   motion: MOTIONS,
   keyboardHints: VISIBILITY,
   pronunciation: VISIBILITY,
+  textSize: TEXT_SIZES,
+  dailyGoal: DAILY_GOALS,
 };
 
 interface StoredSettings extends Settings {

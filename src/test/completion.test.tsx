@@ -3,6 +3,7 @@ import userEvent from '@testing-library/user-event';
 import { MemoryRouter, useNavigate, type NavigateFunction } from 'react-router-dom';
 import { AppRoutes } from '../App';
 import { content } from '../content';
+import { partsOf } from '../engine/parts';
 import { planSession } from '../engine/steps';
 import { progressStore, type Progress } from '../state/progress';
 
@@ -102,5 +103,33 @@ describe('finishing a session', () => {
     renderAt('/session/2');
     await screen.findByText(/^\s*Session 2 of 47/);
     expect(progressStore.get().runs.s02).toEqual(before.runs.s02);
+  });
+});
+
+describe('finishing a part', () => {
+  it('shows the checkpoint and adds the part to the history', async () => {
+    const plan = planSession(content.sessionByNumber(2)!, SEED);
+    const parts = partsOf(plan);
+    // A part (not the last) that ends on a multiple-choice question, answered with '1' then Enter.
+    const part = parts.slice(0, -1).find((p) => {
+      const s = plan.steps[p.end - 1];
+      return s.type === 'question' && s.question.kind === 'choice';
+    })!;
+    progressStore.reset({
+      ...atLastStep(),
+      runs: { s02: { sessionId: 's02', seed: SEED, stepIndex: part.end - 1, answers: {}, startedAt: '2026-10-02T00:00:00.000Z' } },
+    });
+    renderAt('/session/2');
+    const user = userEvent.setup();
+    await screen.findByText(/^\s*Session 2 of 47/);
+    await user.keyboard('1');
+    await user.keyboard('{Enter}');
+
+    expect(await screen.findByRole('heading', { name: /a good place to\s*set the book down/i })).toBeInTheDocument();
+    const p = progressStore.get();
+    expect(p.runs.s02.stepIndex).toBe(part.end);
+    expect(p.history).toEqual([
+      expect.objectContaining({ kind: 'part', title: `Session 2 · Part ${part.number} of ${parts.length} finished`, detail: expect.stringContaining('of 1 right first time') }),
+    ]);
   });
 });

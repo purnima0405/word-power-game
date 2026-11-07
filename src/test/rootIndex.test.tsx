@@ -3,8 +3,9 @@ import userEvent from '@testing-library/user-event';
 import { MemoryRouter } from 'react-router-dom';
 import { AppRoutes } from '../App';
 import { content } from '../content';
+import { localDay } from '../engine/calendar';
 import type { SessionResult } from '../engine/scoring';
-import { isAffix, isSuffix, localDay, matchesFilter, matchesSearch, rootOfTheDay } from '../engine/roots';
+import { isAffix, isSuffix, matchesFilter, matchesSearch, rootOfTheDay } from '../engine/roots';
 import { availableRoots, completeSession, markSeen, progressStore } from '../state/progress';
 
 const result = { mastery: 80 } as SessionResult;
@@ -308,10 +309,10 @@ describe('the roots index', () => {
     expect(screen.getByRole('link', { name: /the roots you have reached/i })).toHaveAttribute('href', '/learn/roots');
   });
 
-  it('adds no item to the main navigation', () => {
+  it('adds no Roots item to the main navigation', () => {
     renderAt('/learn/roots');
     for (const nav of screen.getAllByRole('navigation', { name: 'Main' })) {
-      expect(within(nav).getAllByRole('link').map((a) => a.textContent)).toEqual(['Home', 'Learn', 'Review', 'Quick Play', 'Map']);
+      expect(within(nav).getAllByRole('link').map((a) => a.textContent)).toEqual(['Home', 'Learn', 'Review', 'Quick Play', 'Map', 'Progress']);
     }
   });
 

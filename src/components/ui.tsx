@@ -4,6 +4,9 @@ import { useSettings } from '../state/settings';
 
 export const cx = (...c: (string | false | null | undefined)[]) => c.filter(Boolean).join(' ');
 
+/** The colour of a mastery level's label (see MASTERY_LEVELS): never the only signal, always beside the label. */
+export const levelColor = (id: string) => (id === 'mastered' ? 'text-good' : id === 'learning' ? 'text-ink-soft' : 'text-bad');
+
 /**
  * primary — the one rubric-red action on a screen
  * ink     — in-session Next / Continue
@@ -20,7 +23,7 @@ const variants: Record<Variant, string> = {
 };
 
 const buttonBase =
-  'inline-flex items-center justify-center gap-2.5 rounded-[2px] px-6 h-[52px] font-sans text-[15px] font-semibold tracking-[0.01em] transition-colors duration-150 disabled:cursor-not-allowed select-none'
+  'inline-flex items-center justify-center gap-2.5 rounded-[2px] px-6 h-[52px] font-sans text-[0.9375rem] font-semibold tracking-[0.01em] transition-colors duration-150 disabled:cursor-not-allowed select-none'
 
 export function Button({
   variant = 'primary',
@@ -51,8 +54,23 @@ export function ButtonLink({
   );
 }
 
-export function Eyebrow({ children, className }: { children: ReactNode; className?: string }) {
-  return <p className={cx('font-mono text-[11px] font-medium uppercase tracking-[0.08em] text-muted', className)}>{children}</p>;
+/** The small mono label above a title. `as` makes it a heading where it is the only title a page has. */
+export function Eyebrow({
+  children,
+  className,
+  as: Tag = 'p',
+  id,
+}: {
+  children: ReactNode;
+  className?: string;
+  as?: 'p' | 'h1' | 'h2';
+  id?: string;
+}) {
+  return (
+    <Tag id={id} className={cx('font-mono text-[0.6875rem] font-medium uppercase tracking-[0.08em] text-muted', className)}>
+      {children}
+    </Tag>
+  );
 }
 
 export function ProgressBar({
@@ -152,12 +170,12 @@ export function Feedback({
       role="status"
       className={cx('animate-rise border-l-2 py-1 pl-4 sm:pl-5', correct ? 'border-good' : 'border-bad')}
     >
-      <p className={cx('flex items-center gap-2 font-serif text-[17px] italic', correct ? 'text-good' : 'text-bad')}>
+      <p className={cx('flex items-center gap-2 font-serif text-[1.0625rem] italic', correct ? 'text-good' : 'text-bad')}>
         {correct ? <Check className="h-4 w-4 shrink-0" /> : <span aria-hidden className="not-italic">✕</span>}
         {label ?? (correct ? 'Right.' : 'Not quite.')}
       </p>
-      {title && <p className="mt-2 font-display text-[26px] leading-tight text-ink">{title}</p>}
-      {children && <div className="mt-1 font-serif text-[17px] leading-relaxed text-ink-soft">{children}</div>}
+      {title && <p className="mt-2 font-display text-[1.625rem] leading-tight text-ink">{title}</p>}
+      {children && <div className="mt-1 font-serif text-[1.0625rem] leading-relaxed text-ink-soft">{children}</div>}
     </div>
   );
 }

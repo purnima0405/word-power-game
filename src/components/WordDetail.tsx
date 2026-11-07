@@ -22,26 +22,26 @@ export function WordDetail({
 }) {
   const roots = word.roots
     .map((id) => content.root(id))
-    .filter((r) => content.session(r.sessionId)!.number <= upto && (!rootIds || rootIds.has(r.id)));
+    .filter((r) => content.sessionNumber(r) <= upto && (!rootIds || rootIds.has(r.id)));
   const session = content.sessionOfWord(word.id);
   return (
     <div className={cx('animate-rise', className)}>
       <div className="flex flex-wrap items-center gap-x-2">
-        <h3 lang="en" className="font-display text-[28px] leading-tight">
+        <h3 lang="en" className="font-display text-[1.75rem] leading-tight">
           {word.word}
         </h3>
         <SpeakButton text={word.word} />
-        <span className="ml-auto font-mono text-[11px] uppercase tracking-[0.08em] text-muted">Session {session.number}</span>
+        <span className="ml-auto font-mono text-[0.6875rem] uppercase tracking-[0.08em] text-muted">Session {session.number}</span>
       </div>
       {(word.pronunciation || word.partOfSpeech) && (
         <p className="mt-1 flex flex-wrap items-baseline gap-x-3">
-          {word.pronunciation && <span className="font-mono text-[13px] text-ink-soft">{word.pronunciation}</span>}
-          {word.partOfSpeech && <i className="font-serif text-[15px] text-muted">{word.partOfSpeech}</i>}
+          {word.pronunciation && <span className="font-mono text-[0.8125rem] text-ink-soft">{word.pronunciation}</span>}
+          {word.partOfSpeech && <i className="font-serif text-[0.9375rem] text-muted">{word.partOfSpeech}</i>}
         </p>
       )}
-      <p className="mt-3 font-serif text-[18px] leading-relaxed text-ink">{word.definition}</p>
+      <p className="mt-3 font-serif text-[1.125rem] leading-relaxed text-ink">{word.definition}</p>
       {roots.length > 0 && (
-        <p className="mt-2 font-serif text-[15px] text-ink-soft">
+        <p className="mt-2 font-serif text-[0.9375rem] text-ink-soft">
           [
           {roots.map((r, i) => (
             <span key={r.id}>
@@ -52,10 +52,10 @@ export function WordDetail({
           ]
         </p>
       )}
-      {!compact && word.explanation && <p className="mt-3 font-serif text-[16px] leading-relaxed text-ink-soft">{word.explanation}</p>}
+      {!compact && word.explanation && <p className="mt-3 font-serif text-[1rem] leading-relaxed text-ink-soft">{word.explanation}</p>}
       {!compact &&
         word.examples.map((e) => (
-          <blockquote key={e} className="mt-3 border-l-2 border-line-strong pl-3 font-serif text-[16px] italic leading-relaxed text-ink-soft">
+          <blockquote key={e} className="mt-3 border-l-2 border-line-strong pl-3 font-serif text-[1rem] italic leading-relaxed text-ink-soft">
             {e}
           </blockquote>
         ))}

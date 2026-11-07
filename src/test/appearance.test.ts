@@ -147,6 +147,8 @@ describe('the pre-paint script in index.html', () => {
   const stored = [
     null,
     '{"version":1,"theme":"dark","motion":"reduce"}',
+    '{"version":1,"theme":"dark","textSize":"large"}',
+    '{"version":1,"textSize":"huge"}',
     '{"version":1,"theme":"light","motion":"allow"}',
     '{"version":1,"theme":"sepia","motion":"fast"}',
     '{"version":1,"theme":"system","motion":"system"}',
@@ -167,13 +169,14 @@ describe('the pre-paint script in index.html', () => {
       window.matchMedia = fakeDevice(device).matchMedia;
 
       runScript();
-      const fromScript = { theme: root.dataset.theme, motion: root.dataset.motion, colors: themeColors() };
+      const fromScript = { theme: root.dataset.theme, motion: root.dataset.motion, textSize: root.dataset.textSize, colors: themeColors() };
 
       delete root.dataset.theme;
       delete root.dataset.motion;
+      delete root.dataset.textSize;
       const settings = (raw !== null && parseSettings(raw)) || DEFAULT_SETTINGS;
       applyAppearance(settings, { prefersDark: device.dark, prefersReducedMotion: device.reduced });
-      expect(fromScript).toEqual({ theme: root.dataset.theme, motion: root.dataset.motion, colors: themeColors() });
+      expect(fromScript).toEqual({ theme: root.dataset.theme, motion: root.dataset.motion, textSize: root.dataset.textSize, colors: themeColors() });
     },
   );
 
@@ -193,6 +196,7 @@ describe('index.css', () => {
   it('keys the dark colours and reduced motion on the resolved attributes, not on media queries', () => {
     expect(css).toContain(":root[data-theme='dark'] {");
     expect(css).toContain(":root[data-motion='reduce'] *");
+    expect(css).toContain(":root[data-text-size='large'] {");
     // A media query would override the learner's explicit choice.
     expect(css).not.toMatch(/@media\s*\(prefers-(color-scheme|reduced-motion)/);
   });

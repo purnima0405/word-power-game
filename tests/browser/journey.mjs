@@ -44,6 +44,8 @@ patch(Object.getPrototypeOf(page.locator('body')));
 const errors = [];
 page.on('pageerror', (e) => errors.push(e.message));
 page.on('console', (m) => m.type() === 'error' && errors.push(m.text()));
+// A brand-new learner is sent to the Welcome page once; the bot goes straight to the sessions.
+await page.addInitScript(() => localStorage.setItem('wpme.welcomed.v1', '1'));
 await page.goto(`${APP}/`);
 if (pre) {
   await page.evaluate((n) => {
@@ -110,7 +112,9 @@ for (const n of sessions) {
     const ynGroup = page.getByRole('group', { name: 'Your answer' }).getByRole('button');
     const yn = (await ynGroup.count()) ? ynGroup : page.locator('main .grid-cols-2 button.h-16');
     if (await yn.count()) { tag('yesno'); await shot(`s${n}-yesno`); await yn.first().click(); continue; }
-    const opts = page.locator('[role=listitem]');
+    // Options are buttons in the "Answers" list; older builds marked each button role=listitem.
+    const answers = page.getByRole('list', { name: 'Answers' }).getByRole('button');
+    const opts = (await answers.count()) ? answers : page.locator('[role=listitem]');
     if (await opts.count()) { const v = label.startsWith('Root') ? 'root' : 'choice'; tag(v); await shot(`s${n}-${v}-${counts[v] > 3 ? 'x' : counts[v]}`); await opts.first().click(); continue; }
     const partsGroup = page.getByRole('group', { name: 'Word parts' }).getByRole('button');
     const grid = (await partsGroup.count()) ? partsGroup : page.locator('main .grid-cols-2 button');

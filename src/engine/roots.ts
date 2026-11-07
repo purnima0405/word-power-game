@@ -5,6 +5,7 @@
  */
 import { headword, type Root, type Word } from '../content';
 import { completeFamilyQuestion, familyQuestion, meaningQuestion, oddOneOutQuestion, reverseQuestion, rootQuestion, type Question } from './questions';
+import { localDay } from './calendar';
 import { hashString, shuffle, type Rng } from './rng';
 
 /** A reached root with the family words the learner may see (see `availableRoots`). */
@@ -53,9 +54,6 @@ export function matchesSearch(r: Root, query: string) {
 
 export const filterRoots = (roots: AvailableRoot[], query: string, filter: RootFilter) =>
   roots.filter(({ root }) => matchesFilter(root, filter) && matchesSearch(root, query));
-
-/** The learner's own calendar day, e.g. "2026-11-02". */
-export const localDay = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 
 /** The day's pick, as remembered: which root was shown on which local day. */
 export interface RememberedRoot {

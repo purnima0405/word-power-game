@@ -12,6 +12,7 @@ export function FamilyTree({
   upto,
   visibleWordIds,
   rootIds,
+  showRoot = true,
   onExplore,
 }: {
   root: Root;
@@ -20,6 +21,8 @@ export function FamilyTree({
   visibleWordIds?: Set<string>;
   /** Optionally restrict the roots a word's entry may name (see `WordDetail`). */
   rootIds?: ReadonlySet<string>;
+  /** Set the root as the tree's headword. Off where the page's own title already is the root. */
+  showRoot?: boolean;
   onExplore?: (count: number) => void;
 }) {
   const family = content.familyOf(root.id, upto).filter((w) => !visibleWordIds || visibleWordIds.has(w.id));
@@ -36,17 +39,19 @@ export function FamilyTree({
   return (
     <div>
       {/* The root, set like a headword. */}
-      <div className="border-b border-ink pb-4">
-        <p className="font-display text-[44px] leading-none">{root.value}</p>
-        <p className="mt-2 font-serif text-[17px] italic text-accent">
-          {root.meaning}
-          {root.origin && <span className="text-muted"> · {root.origin}</span>}
-        </p>
-      </div>
+      {showRoot && (
+        <div className="pb-4">
+          <p className="font-display text-[2.75rem] leading-none">{root.value}</p>
+          <p className="mt-2 font-serif text-[1.0625rem] italic text-accent">
+            {root.meaning}
+            {root.origin && <span className="text-muted"> · {root.origin}</span>}
+          </p>
+        </div>
+      )}
       {/* Its family, hanging from it on a rule. */}
-      <ul className="relative ml-3 border-l border-ink">
+      <ul className="relative ml-3 border-l border-ink before:absolute before:-left-3 before:-top-px before:right-0 before:border-t before:border-ink">
         {family.map((w, i) => {
-          const fromEarlier = content.session(w.sessionId)!.number < upto;
+          const fromEarlier = content.sessionNumber(w) < upto;
           const isOpen = open === w.id;
           return (
             <li key={w.id} className="relative pl-6 animate-rise" style={{ animationDelay: `${i * 35}ms` }}>
@@ -59,9 +64,9 @@ export function FamilyTree({
                   isOpen ? 'bg-accent-soft/60' : 'hover:bg-ink/[0.03]',
                 )}
               >
-                <span className="font-serif text-[19px]">{highlightRoot(w.word, root.value)}</span>
-                <span className="flex shrink-0 items-center gap-2 font-mono text-[11px] text-muted">
-                  {fromEarlier && <span>S{content.session(w.sessionId)!.number}</span>}
+                <span className="font-serif text-[1.1875rem]">{highlightRoot(w.word, root.value)}</span>
+                <span className="flex shrink-0 items-center gap-2 font-mono text-[0.6875rem] text-muted">
+                  {fromEarlier && <span>S{content.sessionNumber(w)}</span>}
                   {explored.has(w.id) && !isOpen && <span className="text-accent" aria-label="explored">✓</span>}
                   <span aria-hidden className={cx('transition-transform', isOpen && 'rotate-90')}>›</span>
                 </span>

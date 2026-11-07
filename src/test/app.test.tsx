@@ -3,6 +3,7 @@ import userEvent from '@testing-library/user-event';
 import { MemoryRouter } from 'react-router-dom';
 import { AppRoutes } from '../App';
 import { progressStore } from '../state/progress';
+import { markWelcomeSeen } from '../state/welcome';
 
 const renderAt = (path: string) =>
   render(
@@ -15,6 +16,7 @@ beforeEach(() => progressStore.reset());
 
 describe('app', () => {
   it('home points to Session 1 with a single primary action', () => {
+    markWelcomeSeen();
     renderAt('/');
     expect(screen.getByRole('heading', { name: 'Session 1' })).toBeInTheDocument();
     expect(screen.getByText(/of 47 sessions/)).toBeInTheDocument();

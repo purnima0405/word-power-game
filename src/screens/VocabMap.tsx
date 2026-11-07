@@ -80,8 +80,8 @@ export function VocabMap() {
         <Eyebrow>
           <span className="mr-1.5 text-ink-soft">¶</span>Word map
         </Eyebrow>
-        <h1 className="mt-4 font-display text-[44px] leading-tight">Your first words will appear here.</h1>
-        <p className="mt-4 font-serif text-[18px] italic text-ink-soft">Begin Session 1 and the map starts to grow.</p>
+        <h1 className="mt-4 font-display text-[2.75rem] leading-tight">Your first words will appear here.</h1>
+        <p className="mt-4 font-serif text-[1.125rem] italic text-ink-soft">Begin Session 1 and the map starts to grow.</p>
         <ButtonLink to="/session/1" className="mt-9">
           Begin Session 1
         </ButtonLink>
@@ -95,18 +95,18 @@ export function VocabMap() {
         <Eyebrow>
           <span className="mr-1.5 text-ink-soft">¶</span>Word map
         </Eyebrow>
-        <h1 className="mt-4 font-display text-[44px] leading-[1.02] sm:text-[60px]">An etymological chart</h1>
-        <p className="mt-3 font-serif text-[18px] italic text-ink-soft">
+        <h1 className="mt-4 font-display text-[2.75rem] leading-[1.02] sm:text-[3.75rem]">An etymological chart</h1>
+        <p className="mt-3 font-serif text-[1.125rem] italic text-ink-soft">
           {wordCount} words · {rootCount} root {rootCount === 1 ? 'family' : 'families'} · {lastSession > 1 ? `Sessions 1–${lastSession}` : 'Session 1'}
         </p>
 
         <div className="mt-8 flex flex-wrap items-end justify-between gap-4 border-y border-line py-4">
           <label className="flex flex-wrap items-center gap-3">
-            <span className="font-mono text-[11px] font-medium uppercase tracking-[0.08em] text-muted">Show</span>
+            <span className="font-mono text-[0.6875rem] font-medium uppercase tracking-[0.08em] text-muted">Show</span>
             <select
               value={only}
               onChange={(e) => setOnly(e.target.value)}
-              className="h-10 max-w-[260px] rounded-[2px] border border-ink bg-card px-3 font-sans text-[14px] text-ink"
+              className="h-10 max-w-[260px] rounded-[2px] border border-ink bg-card px-3 font-sans text-[0.875rem] text-ink"
             >
               <option value="all">All sessions</option>
               {sections.map(({ session }) => (
@@ -124,7 +124,7 @@ export function VocabMap() {
                 aria-pressed={view === v}
                 onClick={() => setView(v)}
                 className={cx(
-                  'h-10 px-4 font-sans text-[14px] font-medium transition-colors first:border-r first:border-ink',
+                  'h-10 px-4 font-sans text-[0.875rem] font-medium transition-colors first:border-r first:border-ink',
                   view === v ? 'bg-ink text-paper' : 'hover:bg-ink/5',
                 )}
               >
@@ -138,8 +138,8 @@ export function VocabMap() {
           {visible.map(({ session, families, loose }) => (
             <section key={session.id} aria-labelledby={`map-${session.id}`}>
               <div className="flex items-baseline gap-3 border-b border-ink pb-2">
-                <span className="font-mono text-[12px] text-muted">{String(session.number).padStart(2, '0')}</span>
-                <h2 id={`map-${session.id}`} className="font-display text-[24px] leading-tight">
+                <span className="font-mono text-[0.75rem] text-muted">{String(session.number).padStart(2, '0')}</span>
+                <h2 id={`map-${session.id}`} className="font-display text-[1.5rem] leading-tight">
                   {session.title}
                 </h2>
               </div>
@@ -169,7 +169,7 @@ export function VocabMap() {
               {loose.length > 0 && (
                 <div className="mt-7">
                   <Eyebrow>{families.length ? 'Not yet linked to a root' : 'The words'}</Eyebrow>
-                  <p className="mt-3 font-serif text-[18px] leading-[2]">
+                  <p className="mt-3 font-serif text-[1.125rem] leading-[2]">
                     {loose.map((w, i) => (
                       <span key={w.id}>
                         {i > 0 && <span className="text-muted"> · </span>}
@@ -199,7 +199,7 @@ export function VocabMap() {
           ))}
         </div>
 
-        <p className="mt-14 flex items-center gap-2 font-serif text-[16px] italic text-muted">
+        <p className="mt-14 flex items-center gap-2 font-serif text-[1rem] italic text-muted">
           <Lock /> More families appear as you read on.
         </p>
       </section>
@@ -212,7 +212,7 @@ export function VocabMap() {
           ) : (
             <div>
               <Eyebrow>How to read the chart</Eyebrow>
-              <ul className="mt-4 space-y-3 font-serif text-[16px] leading-relaxed text-ink-soft">
+              <ul className="mt-4 space-y-3 font-serif text-[1rem] leading-relaxed text-ink-soft">
                 <li>Each root sits on top; the words built on it hang beneath.</li>
                 <li>
                   <span className="text-accent">●</span> marks a word built on two roots — it appears in both families.
@@ -252,10 +252,10 @@ function FamilyList({
               aria-pressed={rootSelected}
               className={cx('-ml-1.5 shrink-0 px-1.5 text-left transition-colors sm:w-52', rootSelected ? 'bg-accent-soft' : 'hover:bg-ink/[0.03]')}
             >
-              <span className="font-display text-[22px] leading-tight">{root.value}</span>{' '}
-              <span className="font-serif text-[14px] italic text-accent">{root.meaning}</span>
+              <span className="font-display text-[1.375rem] leading-tight">{root.value}</span>{' '}
+              <span className="font-serif text-[0.875rem] italic text-accent">{root.meaning}</span>
             </button>
-            <p className="mt-1 font-serif text-[16px] leading-[1.9] sm:mt-0">
+            <p className="mt-1 font-serif text-[1rem] leading-[1.9] sm:mt-0">
               {members.map((w, i) => {
                 const isSel = selected?.kind === 'word' && selected.id === w.id;
                 return (
@@ -271,7 +271,7 @@ function FamilyList({
                   </span>
                 );
               })}
-              {ahead > 0 && <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-muted"> · + {ahead} more ahead</span>}
+              {ahead > 0 && <span className="font-mono text-[0.6875rem] uppercase tracking-[0.08em] text-muted"> · + {ahead} more ahead</span>}
             </p>
           </li>
         );
@@ -315,14 +315,14 @@ function Family({
         aria-pressed={rootSelected}
         className={cx('-ml-1.5 block px-1.5 py-0.5 text-left transition-colors', rootSelected ? 'bg-accent-soft' : 'hover:bg-ink/[0.03]')}
       >
-        <span className="block font-display text-[32px] leading-none">{root.value}</span>
-        <span className="mt-1 block font-serif text-[15px] italic text-accent">{root.meaning}</span>
+        <span className="block font-display text-[2rem] leading-none">{root.value}</span>
+        <span className="mt-1 block font-serif text-[0.9375rem] italic text-accent">{root.meaning}</span>
       </button>
 
       {/* The family: a rule down from the root, every word branching off it as an equal. */}
       <ul className="ml-2 mt-3 border-l border-ink">
         {members.map((w) => {
-          const earlier = w.sessionId !== sessionId && content.session(w.sessionId)!.number < reached;
+          const earlier = w.sessionId !== sessionId && content.sessionNumber(w) < reached;
           const twoRoots = (familyCount.get(w.id)?.length ?? 0) > 1;
           const isSel = selected?.kind === 'word' && selected.id === w.id;
           return (
@@ -332,18 +332,18 @@ function Family({
                 onClick={() => onSelect({ kind: 'word', id: w.id })}
                 aria-pressed={isSel}
                 className={cx(
-                  'my-0.5 flex w-full items-baseline gap-1.5 px-1.5 py-1 text-left font-serif text-[16px] leading-snug transition-colors',
+                  'my-0.5 flex w-full items-baseline gap-1.5 px-1.5 py-1 text-left font-serif text-[1rem] leading-snug transition-colors',
                   earlier ? 'text-muted' : 'text-ink',
                   isSel ? 'bg-accent-soft' : 'hover:bg-ink/[0.04]',
                 )}
               >
                 <span>{highlightRoot(w.word, root.value)}</span>
                 {twoRoots && (
-                  <span className="text-[9px] text-accent" aria-label="built on two roots">
+                  <span className="text-[0.5625rem] text-accent" aria-label="built on two roots">
                     ●
                   </span>
                 )}
-                {earlier && <span className="ml-auto font-mono text-[10px]">S{content.session(w.sessionId)!.number}</span>}
+                {earlier && <span className="ml-auto font-mono text-[0.625rem]">S{content.sessionNumber(w)}</span>}
               </button>
             </li>
           );
@@ -351,7 +351,7 @@ function Family({
         {ahead > 0 && (
           <li className="relative pl-5">
             <span className="absolute left-0 top-1/2 h-px w-3.5 border-t border-dashed border-line-strong" aria-hidden />
-            <span className="block px-1.5 py-1 font-mono text-[11px] uppercase tracking-[0.08em] text-muted">+ {ahead} more ahead</span>
+            <span className="block px-1.5 py-1 font-mono text-[0.6875rem] uppercase tracking-[0.08em] text-muted">+ {ahead} more ahead</span>
           </li>
         )}
       </ul>
@@ -385,7 +385,7 @@ function Entry({
         <Eyebrow>The entry</Eyebrow>
         <WordDetail word={word} upto={reached} rootIds={availableIds} className="mt-3" />
         {roots.length > 0 && (
-          <p className="mt-5 font-mono text-[11px] uppercase tracking-[0.08em] text-muted">
+          <p className="mt-5 font-mono text-[0.6875rem] uppercase tracking-[0.08em] text-muted">
             In {roots.length === 1 ? 'the family of' : 'the families of'}{' '}
             {roots.map((r, i) => (
               <span key={r.id}>
@@ -407,14 +407,14 @@ function Entry({
   return (
     <div>
       <Eyebrow>
-        Root · {root.origin ?? 'origin'} · Session {content.session(root.sessionId)!.number}
+        Root · {root.origin ?? 'origin'} · Session {content.sessionNumber(root)}
       </Eyebrow>
-      <p className="mt-3 font-display text-[40px] leading-none">{root.value}</p>
-      <p className="mt-2 font-serif text-[19px] italic text-accent">{root.meaning}</p>
-      {root.note && <p className="mt-4 font-serif text-[16px] leading-relaxed text-ink-soft">{root.note}</p>}
+      <p className="mt-3 font-display text-[2.5rem] leading-none">{root.value}</p>
+      <p className="mt-2 font-serif text-[1.1875rem] italic text-accent">{root.meaning}</p>
+      {root.note && <p className="mt-4 font-serif text-[1rem] leading-relaxed text-ink-soft">{root.note}</p>}
       <Link
         to={`/learn/roots/${root.id}`}
-        className="mt-4 inline-flex items-center gap-1.5 font-sans text-[14px] font-semibold text-accent hover:underline"
+        className="mt-4 inline-flex items-center gap-1.5 font-sans text-[0.875rem] font-semibold text-accent hover:underline"
       >
         Open in The roots <Arrow />
       </Link>
@@ -425,8 +425,8 @@ function Entry({
               onClick={() => onSelect({ kind: 'word', id: w.id })}
               className="flex w-full items-baseline justify-between gap-3 border-b border-line py-2.5 text-left transition-colors hover:bg-ink/[0.03]"
             >
-              <span className="font-serif text-[17px]">{highlightRoot(w.word, root.value)}</span>
-              <span className="truncate font-serif text-[14px] italic text-muted">{w.definition}</span>
+              <span className="font-serif text-[1.0625rem]">{highlightRoot(w.word, root.value)}</span>
+              <span className="truncate font-serif text-[0.875rem] italic text-muted">{w.definition}</span>
             </button>
           </li>
         ))}
@@ -437,11 +437,11 @@ function Entry({
           <ul className="mt-2 border-t border-line">
             {combines.map(({ other, shared }) => (
               <li key={other.id} className="border-b border-line py-2.5">
-                <button className="font-serif text-[17px] text-accent underline-offset-2 hover:underline" onClick={() => onSelect({ kind: 'root', id: other.id })}>
+                <button className="font-serif text-[1.0625rem] text-accent underline-offset-2 hover:underline" onClick={() => onSelect({ kind: 'root', id: other.id })}>
                   {other.value}
                 </button>{' '}
-                <span className="font-serif text-[14px] italic text-muted">{other.meaning}</span>
-                <span className="block font-serif text-[14px] text-ink-soft">in {shared.map((w) => w.word).join(', ')}</span>
+                <span className="font-serif text-[0.875rem] italic text-muted">{other.meaning}</span>
+                <span className="block font-serif text-[0.875rem] text-ink-soft">in {shared.map((w) => w.word).join(', ')}</span>
               </li>
             ))}
           </ul>

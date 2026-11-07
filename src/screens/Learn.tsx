@@ -1,10 +1,9 @@
 import { Link } from 'react-router-dom';
 import { content } from '../content';
 import { FolioStrip, Ribbon } from '../components/book';
-import { Arrow, Eyebrow, Lock, cx } from '../components/ui';
+import { Arrow, Eyebrow, Lock, cx, levelColor } from '../components/ui';
 import { masteryLevel } from '../config/mastery';
 import { completedSessionNumbers, currentSessionNumber, sessionStatus, useProgress } from '../state/progress';
-import { levelColor } from './SessionResults';
 
 /** The whole book, in order — set as its table of contents. */
 export function Learn() {
@@ -15,15 +14,15 @@ export function Learn() {
   return (
     <div>
       <Eyebrow>{content.book.author}</Eyebrow>
-      <h1 className="mt-3 font-display text-[52px] leading-[0.95] sm:text-[72px]">Contents</h1>
-      <p className="mt-3 font-serif text-[19px] italic text-ink-soft">{content.book.title}</p>
+      <h1 className="mt-3 font-display text-[3.25rem] leading-[0.95] sm:text-[4.5rem]">Contents</h1>
+      <p className="mt-3 font-serif text-[1.1875rem] italic text-ink-soft">{content.book.title}</p>
       <div className="mt-7 border-t border-ink pt-5">
-        <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-muted">
+        <p className="font-mono text-[0.6875rem] uppercase tracking-[0.08em] text-muted">
           {done} of {content.totalSessions} sessions read
         </p>
         <FolioStrip progress={progress} current={current} className="mt-3 max-w-[560px]" />
         {/* The key to the rows below; each mark here is the one the rows use. */}
-        <ul aria-label="Key" className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-[13px] text-muted">
+        <ul aria-label="Key" className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-[0.8125rem] text-muted">
           <li className="flex items-center gap-2">
             <span aria-hidden className="text-ink">
               ✓
@@ -45,7 +44,7 @@ export function Learn() {
             Not yet reached
           </li>
         </ul>
-        <Link to="/learn/roots" className="mt-5 inline-flex items-center gap-1.5 font-sans text-[14px] font-semibold text-accent hover:underline">
+        <Link to="/learn/roots" className="mt-5 inline-flex items-center gap-1.5 font-sans text-[0.875rem] font-semibold text-accent hover:underline">
           The roots you have reached <Arrow />
         </Link>
       </div>
@@ -53,8 +52,8 @@ export function Learn() {
       <div className="mt-12 space-y-12">
         {content.book.chapters.map((ch) => (
           <section key={ch.number} aria-labelledby={`ch-${ch.number}`}>
-            <p className="font-mono text-[11px] uppercase tracking-[0.08em] text-muted">Chapter {ch.number}</p>
-            <h2 id={`ch-${ch.number}`} className="mt-1.5 font-display text-[28px] leading-tight sm:text-[32px]">
+            <p className="font-mono text-[0.6875rem] uppercase tracking-[0.08em] text-muted">Chapter {ch.number}</p>
+            <h2 id={`ch-${ch.number}`} className="mt-1.5 font-display text-[1.75rem] leading-tight sm:text-[2rem]">
               {ch.title}
             </h2>
             <ol className="mt-4 border-t border-ink">
@@ -69,31 +68,31 @@ export function Learn() {
                 const review = outline.kind === 'test';
                 const body = (
                   <>
-                    <span className={cx('w-8 shrink-0 font-mono text-[13px]', isCurrent ? 'text-accent' : 'text-muted')}>
+                    <span className={cx('w-8 shrink-0 font-mono text-[0.8125rem]', isCurrent ? 'text-accent' : 'text-muted')}>
                       {String(n).padStart(2, '0')}
                     </span>
                     <span className="min-w-0 flex-1">
-                      <span className={cx('block font-serif text-[18px] leading-snug', !playable && 'text-muted', isCurrent && 'italic')}>
+                      <span className={cx('block font-serif text-[1.125rem] leading-snug', !playable && 'text-muted', isCurrent && 'italic')}>
                         {s ? s.title : review ? 'Comprehensive Review' : `Session ${n}`}
                       </span>
-                      {s?.subtitle && <span className="block font-serif text-[15px] italic leading-snug text-muted">{s.subtitle}</span>}
+                      {s?.subtitle && <span className="block font-serif text-[0.9375rem] italic leading-snug text-muted">{s.subtitle}</span>}
                       {review && s && (
-                        <span className="block font-mono text-[11px] uppercase tracking-[0.08em] text-accent">
+                        <span className="block font-mono text-[0.6875rem] uppercase tracking-[0.08em] text-accent">
                           <span aria-hidden>§ </span>Comprehensive Review
                         </span>
                       )}
                       {s && status !== 'completed' && s.wordIds.length > 0 && (
-                        <span className="block font-mono text-[11px] uppercase tracking-[0.08em] text-muted">
+                        <span className="block font-mono text-[0.6875rem] uppercase tracking-[0.08em] text-muted">
                           {s.wordIds.length} words
                         </span>
                       )}
-                      {status === 'unavailable' && <span className="block text-[13px] text-muted">Unlocked · content not imported yet</span>}
+                      {status === 'unavailable' && <span className="block text-[0.8125rem] text-muted">Unlocked · content not imported yet</span>}
                     </span>
                     <span className="flex shrink-0 items-center gap-3">
                       {status === 'completed' && best !== undefined && (
                         <>
-                          <span className="font-mono text-[12px] tabular-nums text-muted">{best}%</span>
-                          <span className={cx('hidden font-serif text-[15px] italic sm:inline', levelColor(masteryLevel(best).id))}>
+                          <span className="font-mono text-[0.75rem] tabular-nums text-muted">{best}%</span>
+                          <span className={cx('hidden font-serif text-[0.9375rem] italic sm:inline', levelColor(masteryLevel(best).id))}>
                             {masteryLevel(best).label}
                           </span>
                           <span aria-label="completed" className="text-ink">
@@ -102,7 +101,7 @@ export function Learn() {
                         </>
                       )}
                       {isCurrent && playable && status !== 'completed' && (
-                        <span className="flex items-center gap-2 font-sans text-[13px] font-semibold text-accent">
+                        <span className="flex items-center gap-2 font-sans text-[0.8125rem] font-semibold text-accent">
                           <Ribbon className="h-[18px] w-[8px]" />
                           {inRun ? 'Resume' : 'Begin'}
                         </span>

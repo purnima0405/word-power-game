@@ -1,12 +1,13 @@
 import { useState, type ReactNode } from 'react';
 import { content, headword } from '../content';
 import { Drill } from '../components/Drill';
-import { Arrow, Button, ButtonLink, Eyebrow, cx } from '../components/ui';
-import { WEAK_SKILL_BELOW, ratio } from '../config/mastery';
+import { SkillBars } from '../components/SkillBars';
+import { Arrow, Button, ButtonLink, Eyebrow } from '../components/ui';
+import { WEAK_SKILL_BELOW, ratio, type Tally } from '../config/mastery';
 import { contextQuestion, buildQuestion, meaningQuestion, reverseQuestion, type Question } from '../engine/questions';
 import { createRng, newSeed, shuffle, type Rng } from '../engine/rng';
-import { SKILL_LABELS, sessionsWeakIn, skillProfile, weakSkills, type Skill } from '../engine/skills';
-import { unlockedWordIds, useProgress, weakWordIds, type Progress } from '../state/progress';
+import { SKILL_LABELS, SKILLS, sessionsWeakIn, skillProfile, weakSkills, type Skill } from '../engine/skills';
+import { recordActivity, unlockedWordIds, useProgress, weakWordIds, type Progress } from '../state/progress';
 
 const MAX_WORDS = 10;
 
@@ -31,6 +32,13 @@ export function Review() {
         questions={round.questions}
         review
         summary={<ReviewOutcome wordIds={round.wordIds} weakBefore={round.weakBefore} />}
+        onFinish={(score) =>
+          recordActivity({
+            kind: 'review',
+            title: 'Review',
+            detail: `${round.context} · ${round.wordIds.length} words · ${score.correct} of ${score.total} right`,
+          })
+        }
         onRestart={() => setRound(null)}
       />
     );
@@ -48,7 +56,7 @@ export function Review() {
         <Eyebrow>
           <span className="mr-1.5 text-ink-soft">†</span>Review
         </Eyebrow>
-        <h1 className="mt-4 font-display text-[44px] leading-[1.02] sm:text-[60px]">
+        <h1 className="mt-4 font-display text-[2.75rem] leading-[1.02] sm:text-[3.75rem]">
           {nothing
             ? 'Nothing to review.'
             : plan.weak.length
@@ -59,11 +67,11 @@ export function Review() {
         {plan.focus && (
           <div className="mt-7 border-l-2 border-accent py-1 pl-5">
             <Eyebrow className="text-accent">Focus · {SKILL_LABELS[plan.focus].name}</Eyebrow>
-            <p className="mt-2 font-serif text-[18px] italic leading-relaxed text-ink-soft">{focusSentence(plan.focus, plan.profile)}</p>
+            <p className="mt-2 font-serif text-[1.125rem] italic leading-relaxed text-ink-soft">{focusSentence(plan.focus, plan.profile)}</p>
           </div>
         )}
 
-        <p className="mt-6 max-w-[60ch] font-serif text-[17px] leading-relaxed text-ink-soft">
+        <p className="mt-6 max-w-[60ch] font-serif text-[1.0625rem] leading-relaxed text-ink-soft">
           {nothing
             ? 'Words you miss during a session land here automatically.'
             : 'Two correct answers in a row clears a word. Review sits beside the book — your place in the journey stays where it is.'}
@@ -78,12 +86,12 @@ export function Review() {
               Start review <Arrow />
             </Button>
             <div className="mt-6" role="group" aria-labelledby="one-skill">
-              <p id="one-skill" className="text-[14px] text-muted">
+              <p id="one-skill" className="text-[0.875rem] text-muted">
                 Or practise one skill only, with the same words:
               </p>
               <div className="mt-2 flex flex-wrap gap-2">
                 {PRACTISABLE.map((k) => (
-                  <Button key={k} variant="secondary" className="h-11 px-4 text-[14px]" onClick={() => start(k, `Practising: ${SKILL_LABELS[k].name}`)}>
+                  <Button key={k} variant="secondary" className="h-11 px-4 text-[0.875rem]" onClick={() => start(k, `Practising: ${SKILL_LABELS[k].name}`)}>
                     {SKILL_LABELS[k].name}
                   </Button>
                 ))}
@@ -121,46 +129,9 @@ export function Review() {
         {plan.hasProfile ? (
           <SkillBars profile={plan.profile} focus={plan.focus} />
         ) : (
-          <p className="font-serif text-[17px] italic text-muted">Your skills appear here after your first session.</p>
+          <p className="font-serif text-[1.0625rem] italic text-muted">Your skills appear here after your first session.</p>
         )}
       </aside>
-    </div>
-  );
-}
-
-/** One bar per skill that has answers; the focus skill is marked in words as well as colour. */
-export function SkillBars({
-  profile,
-  focus,
-  label = 'Your skills so far',
-}: {
-  profile: ReturnType<typeof skillProfile>;
-  focus: Skill | null;
-  label?: string;
-}) {
-  return (
-    <div>
-      <Eyebrow>{label}</Eyebrow>
-      <dl className="mt-4">
-        {(Object.keys(SKILL_LABELS) as Skill[]).map((k) => {
-          const r = ratio(profile[k]);
-          if (r === null) return null;
-          return (
-            <div key={k} className="border-b border-line py-3">
-              <div className="flex items-baseline justify-between">
-                <dt className={cx('font-serif text-[17px]', k === focus ? 'italic text-accent' : 'text-ink-soft')}>
-                  {SKILL_LABELS[k].name}
-                  {k === focus && <span className="ml-2 font-mono text-[10px] uppercase tracking-[0.08em]">focus</span>}
-                </dt>
-                <dd className="font-mono text-[13px] tabular-nums">{Math.round(r * 100)}%</dd>
-              </div>
-              <div className="mt-2 h-[3px] bg-line/70">
-                <div className={cx('h-full', k === focus ? 'bg-accent' : 'bg-ink')} style={{ width: `${r * 100}%` }} />
-              </div>
-            </div>
-          );
-        })}
-      </dl>
     </div>
   );
 }
@@ -168,7 +139,7 @@ export function SkillBars({
 function ReviewGroup({ heading, children }: { heading: string; children: ReactNode }) {
   return (
     <section className="mt-5" aria-label={heading}>
-      <h2 className="font-serif text-[16px] italic text-ink-soft">{heading}</h2>
+      <h2 className="font-serif text-[1rem] italic text-ink-soft">{heading}</h2>
       <ul className="mt-2 border-t border-ink">{children}</ul>
     </section>
   );
@@ -177,8 +148,8 @@ function ReviewGroup({ heading, children }: { heading: string; children: ReactNo
 function ReviewItem({ id, reason }: { id: string; reason: string }) {
   return (
     <li className="flex flex-col gap-0.5 border-b border-line py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4">
-      <span className="font-serif text-[19px]">{content.word(id).word}</span>
-      <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-muted">{reason}</span>
+      <span className="font-serif text-[1.1875rem]">{content.word(id).word}</span>
+      <span className="font-mono text-[0.6875rem] uppercase tracking-[0.08em] text-muted">{reason}</span>
     </li>
   );
 }
@@ -213,7 +184,7 @@ function ReviewOutcome({ wordIds, weakBefore }: { wordIds: string[]; weakBefore:
   ].filter(Boolean);
   if (!lines.length) return null;
   return (
-    <ul className="mt-6 space-y-2 border-l-2 border-line-strong pl-4 font-serif text-[17px] leading-relaxed text-ink-soft">
+    <ul className="mt-6 space-y-2 border-l-2 border-line-strong pl-4 font-serif text-[1.0625rem] leading-relaxed text-ink-soft">
       {lines.map((l) => (
         <li key={l as string}>{l}</li>
       ))}
@@ -221,9 +192,9 @@ function ReviewOutcome({ wordIds, weakBefore }: { wordIds: string[]; weakBefore:
   );
 }
 
-function focusSentence(focus: Skill, profile: ReturnType<typeof skillProfile>) {
+function focusSentence(focus: Skill, profile: Record<Skill, Tally>) {
   const pct = (k: Skill) => Math.round((ratio(profile[k]) ?? 0) * 100);
-  const strongest = (Object.keys(SKILL_LABELS) as Skill[])
+  const strongest = SKILLS
     .filter((k) => k !== focus && profile[k].total)
     .sort((a, b) => (ratio(profile[b]) ?? 0) - (ratio(profile[a]) ?? 0))[0];
   const contrast = strongest ? `You're at ${pct(strongest)}% on ${SKILL_LABELS[strongest].describes}, but ` : '';
