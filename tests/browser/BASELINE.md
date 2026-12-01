@@ -1,6 +1,6 @@
 # Browser regression baseline
 
-Recorded 2026-10-09 against `main` at `a0b4d39` (before any redesign).
+Recorded 2026-10-09 against `main` at `1cb6fc0` (before any redesign).
 
 `tests/browser/journey.mjs` played every session in order in a headless Chromium at phone size
 (390×844), answering like a careless learner (always the first option, typing filler for recall,
@@ -11,7 +11,7 @@ brute-forcing matching boards). Each session had to be unlocked by completing th
 | Sessions completed in order | **47 / 47** |
 | Comprehensive Tests (Sessions 18, 38, 47) | all completed, results screens rendered |
 | Progress after a full page reload | 47 / 47 sessions still recorded complete |
-| Page errors / console errors | none (after the True/False label fix, `d458d71`) |
+| Page errors / console errors | none (after the True/False label fix, `92e340e`) |
 | Forced clicks (headless "element not stable" fallbacks) | 8 — a headless timing quirk; replays pass without them |
 
 The run was done in segments (1–5, 6–15, 16, 17–28, 29–47) because long sessions take a while; a
@@ -35,7 +35,7 @@ A failing session writes `error-s<N>-<step>.png` / `stuck-s<N>.png` into the out
 
 ## Redesign run (design/exploration)
 
-Recorded 2026-10-10 against `design/exploration` at `94dcaae` (Modern Classic redesign, every screen).
+Recorded 2026-10-10 against `design/exploration` at `e3a15ea` (Modern Classic redesign, every screen).
 
 | Result | |
 |---|---|
@@ -52,7 +52,7 @@ as fallbacks, so it runs against both `main` and the redesign.
 
 ## Prototype integration run (design/prototype-integration)
 
-Recorded 2026-11-07 against the uncommitted work on top of `17f9309` (Roots, Quick Play modes,
+Recorded 2026-11-07 against the uncommitted work on top of `a27c069` (Roots, Quick Play modes,
 My Progress, Welcome, text size). Not one unbroken 1→47 run: the sessions each change could
 affect were played, seeding earlier ones with `--precomplete`.
 
